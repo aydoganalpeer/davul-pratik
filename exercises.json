@@ -5,15 +5,29 @@
    "id": "okuma",
    "mode": "pro",
    "name": {
-    "tr": "Ritim okuma",
-    "nl": "Ritme lezen",
-    "en": "Rhythm reading"
+    "tr": "Nota okuma (trampet)",
+    "nl": "Noten lezen (snare)",
+    "en": "Reading (snare)"
    },
    "desc": {
-    "tr": "Trampette okuma çalışmaları. Her basışta yeni bir nota, adım adım zorlaşır.",
-    "nl": "Leesoefeningen op de snare. Elke keer een nieuwe notatie, stap voor stap moeilijker.",
-    "en": "Reading exercises on the snare. A new piece every time, step by step harder."
+    "tr": "Dörtlükten triole, 6/8, aksan ve süslere 15 seviye. Her seviyede alıştırmalar, her seferinde yeni nota ve bir sınav.",
+    "nl": "15 niveaus, van kwartnoten tot triolen, 6/8, accenten en versieringen. Per niveau oefeningen, steeds nieuwe noten en een toets.",
+    "en": "15 levels, from quarter notes to triplets, 6/8, accents and ornaments. Each level has exercises, new notes every time and a test."
    }
+  },
+  {
+   "id": "rudiment",
+   "name": {
+    "tr": "Rudimentler",
+    "nl": "Rudimenten",
+    "en": "Rudiments"
+   },
+   "desc": {
+    "tr": "Aile aile, basitten zora: tek vuruş, rulo, paradiddle, flam, drag, ratamacue. Ayrıca 26 temel rudiment listesi.",
+    "nl": "Per familie, van makkelijk naar moeilijk: enkel, roffel, paradiddle, flam, drag, ratamacue. Plus de lijst van de 26 standaardrudimenten.",
+    "en": "Family by family, simple to hard: singles, rolls, paradiddles, flams, drags, ratamacues. Plus the list of the 26 standard rudiments."
+   },
+   "mode": "pro"
   },
   {
    "id": "temel",
@@ -37,37 +51,9 @@
     "en": "Hand–foot combinations"
    },
    "desc": {
-    "tr": "Elleri ve ayakları birbirinden bağımsız çalmak.",
-    "nl": "Handen en voeten onafhankelijk van elkaar spelen.",
-    "en": "Playing hands and feet independently."
-   },
-   "mode": "pro"
-  },
-  {
-   "id": "rudiment",
-   "name": {
-    "tr": "Rudimentler",
-    "nl": "Rudimenten",
-    "en": "Rudiments"
-   },
-   "desc": {
-    "tr": "Trampette baget kontrolü: single, double, paradiddle…",
-    "nl": "Stokcontrole op de snare: single, double, paradiddle…",
-    "en": "Stick control on the snare: singles, doubles, paradiddles…"
-   },
-   "mode": "pro"
-  },
-  {
-   "id": "rudiment-atak",
-   "name": {
-    "tr": "Rudimentlerle ataklar",
-    "nl": "Fills met rudimenten",
-    "en": "Fills with rudiments"
-   },
-   "desc": {
-    "tr": "Öğrendiğin rudimentleri setin etrafına taşı.",
-    "nl": "Breng je rudimenten naar het hele drumstel.",
-    "en": "Move your rudiments around the kit."
+    "tr": "Elleri ve ayakları birbirinden bağımsız çalmak: 16’lık kick kombinasyonları ve daha fazlası.",
+    "nl": "Handen en voeten onafhankelijk van elkaar: zestiende kickcombinaties en meer.",
+    "en": "Hands and feet independent of each other: sixteenth-note kick combinations and more."
    },
    "mode": "pro"
   },
@@ -82,6 +68,20 @@
     "tr": "Groove'dan atağa, ataktan tekrar groove'a temiz geçiş.",
     "nl": "Van groove naar fill en weer terug, zonder te haperen.",
     "en": "From groove to fill and back again, cleanly."
+   },
+   "mode": "pro"
+  },
+  {
+   "id": "rudiment-atak",
+   "name": {
+    "tr": "Rudimentlerle ataklar",
+    "nl": "Fills met rudimenten",
+    "en": "Fills with rudiments"
+   },
+   "desc": {
+    "tr": "Öğrendiğin rudimentleri setin etrafına taşı.",
+    "nl": "Breng je rudimenten naar het hele drumstel.",
+    "en": "Move your rudiments around the kit."
    },
    "mode": "pro"
   },
@@ -191,96 +191,6 @@
        "HF": "x-------"
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "single-stroke",
-   "cat": "rudiment",
-   "sample": true,
-   "level": 1,
-   "ts": "4/4",
-   "sub": 4,
-   "bpm": 70,
-   "goal": 120,
-   "title": {
-    "tr": "Single stroke roll",
-    "nl": "Single stroke roll",
-    "en": "Single stroke roll"
-   },
-   "tip": {
-    "tr": "Sağ-sol sırayla, iki el aynı yükseklikten. Aksanlar vuruşların başında.",
-    "nl": "Rechts-links om en om, beide handen even hoog. Accenten op de tel.",
-    "en": "Right-left alternating, both hands from the same height. Accents on the beat."
-   },
-   "lines": [
-    {
-     "bars": [
-      {
-       "SN": "XxxxXxxxXxxxXxxx"
-      }
-     ],
-     "st": "RLRLRLRLRLRLRLRL"
-    }
-   ]
-  },
-  {
-   "id": "double-stroke",
-   "cat": "rudiment",
-   "sample": true,
-   "level": 1,
-   "ts": "4/4",
-   "sub": 4,
-   "bpm": 60,
-   "goal": 100,
-   "title": {
-    "tr": "Double stroke roll",
-    "nl": "Double stroke roll",
-    "en": "Double stroke roll"
-   },
-   "tip": {
-    "tr": "Her elden iki eşit vuruş. İkinci vuruş birinci kadar güçlü olsun.",
-    "nl": "Twee gelijke slagen per hand. De tweede slag even sterk als de eerste.",
-    "en": "Two even strokes per hand. The second stroke as strong as the first."
-   },
-   "lines": [
-    {
-     "bars": [
-      {
-       "SN": "xxxxxxxxxxxxxxxx"
-      }
-     ],
-     "st": "RRLLRRLLRRLLRRLL"
-    }
-   ]
-  },
-  {
-   "id": "paradiddle",
-   "cat": "rudiment",
-   "sample": true,
-   "level": 2,
-   "ts": "4/4",
-   "sub": 4,
-   "bpm": 60,
-   "goal": 100,
-   "title": {
-    "tr": "Single paradiddle",
-    "nl": "Single paradiddle",
-    "en": "Single paradiddle"
-   },
-   "tip": {
-    "tr": "RLRR LRLL. Aksan her grubun ilk notasında, diğerleri alçaktan.",
-    "nl": "RLRR LRLL. Accent op de eerste noot van elke groep, de rest laag.",
-    "en": "RLRR LRLL. Accent the first note of each group, keep the rest low."
-   },
-   "lines": [
-    {
-     "bars": [
-      {
-       "SN": "XxxxXxxxXxxxXxxx"
-      }
-     ],
-     "st": "RLRRLRLLRLRRLRLL"
     }
    ]
   },
@@ -2482,180 +2392,5422 @@
    ]
   },
   {
-   "id": "read-1",
+   "id": "oku-1-1",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Dörtlük nota ve dörtlük sus · Alıştırma 1",
+    "nl": "Kwartnoten en kwartrusten · Oefening 1",
+    "en": "Quarter notes and quarter rests · Exercise 1"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxx"
+      },
+      {
+       "SN": "x-xx"
+      },
+      {
+       "SN": "xxxx"
+      },
+      {
+       "SN": "xxxx"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-1-2",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Dörtlük nota ve dörtlük sus · Alıştırma 2",
+    "nl": "Kwartnoten en kwartrusten · Oefening 2",
+    "en": "Quarter notes and quarter rests · Exercise 2"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxx"
+      },
+      {
+       "SN": "-x-x"
+      },
+      {
+       "SN": "--xx"
+      },
+      {
+       "SN": "xxxx"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-1-3",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Dörtlük nota ve dörtlük sus · Alıştırma 3",
+    "nl": "Kwartnoten en kwartrusten · Oefening 3",
+    "en": "Quarter notes and quarter rests · Exercise 3"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-"
+      },
+      {
+       "SN": "xxxx"
+      },
+      {
+       "SN": "xxx-"
+      },
+      {
+       "SN": "-xxx"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-1-yeni",
    "cat": "okuma",
    "builder": "read",
-   "read": 1,
+   "gen": {
+    "sub": 1,
+    "ts": "4/4",
+    "cells": [
+     [
+      "x",
+      3
+     ],
+     [
+      "-",
+      1
+     ]
+    ]
+   },
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Dörtlük nota ve dörtlük sus · Her seferinde yeni nota",
+    "nl": "Kwartnoten en kwartrusten · Elke keer nieuwe noten",
+    "en": "Quarter notes and quarter rests · New notes every time"
+   },
+   "tip": {
+    "tr": "Her basışta yeni bir parça gelir: “Yeni nota”ya bas. İlk görüşte okumak (deşifre) böyle gelişir. 4 ya da 8 ölçü seçebilirsin.",
+    "nl": "Elke keer een nieuw stuk: druk op “Nieuwe noten”. Zo groeit van-blad-lezen. Je kunt 4 of 8 maten kiezen.",
+    "en": "A new piece every time: press “New notes”. This is how sight-reading grows. You can choose 4 or 8 bars."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oku-1-sinav",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 100,
+   "test": true,
+   "title": {
+    "tr": "Dörtlük nota ve dörtlük sus · Seviye sınavı",
+    "nl": "Kwartnoten en kwartrusten · Niveautoets",
+    "en": "Quarter notes and quarter rests · Level test"
+   },
+   "tip": {
+    "tr": "Sınav: 8 ölçü, bu seviye ve önceki seviye karışık. Hedef tempoda iki kez üst üste hatasız çalabiliyorsan bir sonraki seviyeye geç.",
+    "nl": "Toets: 8 maten, dit niveau en het vorige door elkaar. Speel je het twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau.",
+    "en": "Test: 8 bars, this level and the previous one mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-xx"
+      },
+      {
+       "SN": "-xxx"
+      },
+      {
+       "SN": "xxxx"
+      },
+      {
+       "SN": "xxx-"
+      },
+      {
+       "SN": "xx--"
+      },
+      {
+       "SN": "xxx-"
+      },
+      {
+       "SN": "xxx-"
+      },
+      {
+       "SN": "-x-x"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-2-1",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "İkilik ve birlik nota · Alıştırma 1",
+    "nl": "Halve en hele noten · Oefening 1",
+    "en": "Half and whole notes · Exercise 1"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x---"
+      },
+      {
+       "SN": "x-x-"
+      },
+      {
+       "SN": "x-x-"
+      },
+      {
+       "SN": "x-xx"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-2-2",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "İkilik ve birlik nota · Alıştırma 2",
+    "nl": "Halve en hele noten · Oefening 2",
+    "en": "Half and whole notes · Exercise 2"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xx--"
+      },
+      {
+       "SN": "x--x"
+      },
+      {
+       "SN": "x---"
+      },
+      {
+       "SN": "x--x"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-2-3",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "İkilik ve birlik nota · Alıştırma 3",
+    "nl": "Halve en hele noten · Oefening 3",
+    "en": "Half and whole notes · Exercise 3"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x---"
+      },
+      {
+       "SN": "xxxx"
+      },
+      {
+       "SN": "x-x-"
+      },
+      {
+       "SN": "-xxx"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-2-yeni",
+   "cat": "okuma",
+   "builder": "read",
+   "gen": {
+    "sub": 1,
+    "ts": "4/4",
+    "cells": [
+     [
+      "x",
+      3
+     ],
+     [
+      "-",
+      1
+     ],
+     [
+      "x-",
+      3
+     ],
+     [
+      "--",
+      1
+     ],
+     [
+      "x---",
+      1
+     ],
+     [
+      "x--",
+      1
+     ]
+    ]
+   },
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "İkilik ve birlik nota · Her seferinde yeni nota",
+    "nl": "Halve en hele noten · Elke keer nieuwe noten",
+    "en": "Half and whole notes · New notes every time"
+   },
+   "tip": {
+    "tr": "Her basışta yeni bir parça gelir: “Yeni nota”ya bas. İlk görüşte okumak (deşifre) böyle gelişir. 4 ya da 8 ölçü seçebilirsin.",
+    "nl": "Elke keer een nieuw stuk: druk op “Nieuwe noten”. Zo groeit van-blad-lezen. Je kunt 4 of 8 maten kiezen.",
+    "en": "A new piece every time: press “New notes”. This is how sight-reading grows. You can choose 4 or 8 bars."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oku-2-sinav",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 100,
+   "test": true,
+   "title": {
+    "tr": "İkilik ve birlik nota · Seviye sınavı",
+    "nl": "Halve en hele noten · Niveautoets",
+    "en": "Half and whole notes · Level test"
+   },
+   "tip": {
+    "tr": "Sınav: 8 ölçü, bu seviye ve önceki seviye karışık. Hedef tempoda iki kez üst üste hatasız çalabiliyorsan bir sonraki seviyeye geç.",
+    "nl": "Toets: 8 maten, dit niveau en het vorige door elkaar. Speel je het twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau.",
+    "en": "Test: 8 bars, this level and the previous one mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-"
+      },
+      {
+       "SN": "x---"
+      },
+      {
+       "SN": "x-xx"
+      },
+      {
+       "SN": "x-x-"
+      },
+      {
+       "SN": "x-x-"
+      },
+      {
+       "SN": "xxxx"
+      },
+      {
+       "SN": "x-x-"
+      },
+      {
+       "SN": "x-xx"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-3-1",
+   "cat": "okuma",
+   "notation": "read",
    "level": 1,
    "ts": "4/4",
    "sub": 2,
    "bpm": 60,
    "goal": 100,
    "title": {
-    "tr": "1. Dörtlük ve dörtlük sus",
-    "nl": "1. Kwarten en kwartrusten",
-    "en": "1. Quarter notes and rests"
+    "tr": "Sekizlik notalar · Alıştırma 1",
+    "nl": "Achtste noten · Oefening 1",
+    "en": "Eighth notes · Exercise 1"
    },
    "tip": {
-    "tr": "Önce sadece tıkla, davul sesi kapalı oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra tekrar dene. \"Yeni nota\" ile her seferinde başka bir parça gelir.",
-    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer opnieuw. Met \"Nieuwe noten\" krijg je steeds een ander stuk.",
-    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. \"New notes\" gives you a different piece every time."
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
    },
    "lines": [
     {
      "bars": [
       {
-       "SN": "x-x-x-x-"
+       "SN": "xxxxx-x-"
+      },
+      {
+       "SN": "xxxxxxxx"
+      },
+      {
+       "SN": "xxx-x-xx"
+      },
+      {
+       "SN": "xxxxxxx-"
       }
-     ]
+     ],
+     "st": ""
     }
    ]
   },
   {
-   "id": "read-2",
+   "id": "oku-3-2",
    "cat": "okuma",
-   "builder": "read",
-   "read": 2,
+   "notation": "read",
    "level": 1,
    "ts": "4/4",
    "sub": 2,
    "bpm": 60,
    "goal": 100,
    "title": {
-    "tr": "2. Sekizlikler",
-    "nl": "2. Achtsten",
-    "en": "2. Eighth notes"
+    "tr": "Sekizlik notalar · Alıştırma 2",
+    "nl": "Achtste noten · Oefening 2",
+    "en": "Eighth notes · Exercise 2"
    },
    "tip": {
-    "tr": "Önce sadece tıkla, davul sesi kapalı oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra tekrar dene. \"Yeni nota\" ile her seferinde başka bir parça gelir.",
-    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer opnieuw. Met \"Nieuwe noten\" krijg je steeds een ander stuk.",
-    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. \"New notes\" gives you a different piece every time."
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
    },
    "lines": [
     {
      "bars": [
       {
-       "SN": "x-x-x-x-"
+       "SN": "x-xxxx--"
+      },
+      {
+       "SN": "x-----xx"
+      },
+      {
+       "SN": "xx--xxx-"
+      },
+      {
+       "SN": "--x-xxx-"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-3-3",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Sekizlik notalar · Alıştırma 3",
+    "nl": "Achtste noten · Oefening 3",
+    "en": "Eighth notes · Exercise 3"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xx----x-"
+      },
+      {
+       "SN": "xx--x-x-"
+      },
+      {
+       "SN": "x-------"
+      },
+      {
+       "SN": "x-xxxxx-"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-3-yeni",
+   "cat": "okuma",
+   "builder": "read",
+   "gen": {
+    "sub": 2,
+    "ts": "4/4",
+    "cells": [
+     [
+      "x-",
+      3
+     ],
+     [
+      "xx",
+      4
+     ],
+     [
+      "--",
+      1
+     ],
+     [
+      "x---",
+      1
+     ]
+    ]
+   },
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Sekizlik notalar · Her seferinde yeni nota",
+    "nl": "Achtste noten · Elke keer nieuwe noten",
+    "en": "Eighth notes · New notes every time"
+   },
+   "tip": {
+    "tr": "Her basışta yeni bir parça gelir: “Yeni nota”ya bas. İlk görüşte okumak (deşifre) böyle gelişir. 4 ya da 8 ölçü seçebilirsin.",
+    "nl": "Elke keer een nieuw stuk: druk op “Nieuwe noten”. Zo groeit van-blad-lezen. Je kunt 4 of 8 maten kiezen.",
+    "en": "A new piece every time: press “New notes”. This is how sight-reading grows. You can choose 4 or 8 bars."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-"
       }
      ]
     }
    ]
   },
   {
-   "id": "read-3",
+   "id": "oku-3-sinav",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "test": true,
+   "title": {
+    "tr": "Sekizlik notalar · Seviye sınavı",
+    "nl": "Achtste noten · Niveautoets",
+    "en": "Eighth notes · Level test"
+   },
+   "tip": {
+    "tr": "Sınav: 8 ölçü, bu seviye ve önceki seviye karışık. Hedef tempoda iki kez üst üste hatasız çalabiliyorsan bir sonraki seviyeye geç.",
+    "nl": "Toets: 8 maten, dit niveau en het vorige door elkaar. Speel je het twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau.",
+    "en": "Test: 8 bars, this level and the previous one mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x---xxx-"
+      },
+      {
+       "SN": "x-xxxx--"
+      },
+      {
+       "SN": "x-x-x-x-"
+      },
+      {
+       "SN": "x-x---xx"
+      },
+      {
+       "SN": "x---x---"
+      },
+      {
+       "SN": "x-----x-"
+      },
+      {
+       "SN": "x-xxx-x-"
+      },
+      {
+       "SN": "xxx-x-x-"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-4-1",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Sekizlik sus · Alıştırma 1",
+    "nl": "Achtste rusten · Oefening 1",
+    "en": "Eighth rests · Exercise 1"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x--x-x-x"
+      },
+      {
+       "SN": "x-xx-x-x"
+      },
+      {
+       "SN": "-x-xx-xx"
+      },
+      {
+       "SN": "-xx-xxx-"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-4-2",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Sekizlik sus · Alıştırma 2",
+    "nl": "Achtste rusten · Oefening 2",
+    "en": "Eighth rests · Exercise 2"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-xxx-xx"
+      },
+      {
+       "SN": "--xxxx--"
+      },
+      {
+       "SN": "-xxxxxx-"
+      },
+      {
+       "SN": "-x-x-xx-"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-4-3",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Sekizlik sus · Alıştırma 3",
+    "nl": "Achtste rusten · Oefening 3",
+    "en": "Eighth rests · Exercise 3"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-xxxx"
+      },
+      {
+       "SN": "xxxxxx-x"
+      },
+      {
+       "SN": "--x--x-x"
+      },
+      {
+       "SN": "x-x--xx-"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-4-yeni",
    "cat": "okuma",
    "builder": "read",
-   "read": 3,
+   "gen": {
+    "sub": 2,
+    "ts": "4/4",
+    "cells": [
+     [
+      "x-",
+      2
+     ],
+     [
+      "xx",
+      2
+     ],
+     [
+      "-x",
+      4
+     ],
+     [
+      "--",
+      1
+     ]
+    ]
+   },
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Sekizlik sus · Her seferinde yeni nota",
+    "nl": "Achtste rusten · Elke keer nieuwe noten",
+    "en": "Eighth rests · New notes every time"
+   },
+   "tip": {
+    "tr": "Her basışta yeni bir parça gelir: “Yeni nota”ya bas. İlk görüşte okumak (deşifre) böyle gelişir. 4 ya da 8 ölçü seçebilirsin.",
+    "nl": "Elke keer een nieuw stuk: druk op “Nieuwe noten”. Zo groeit van-blad-lezen. Je kunt 4 of 8 maten kiezen.",
+    "en": "A new piece every time: press “New notes”. This is how sight-reading grows. You can choose 4 or 8 bars."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oku-4-sinav",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "test": true,
+   "title": {
+    "tr": "Sekizlik sus · Seviye sınavı",
+    "nl": "Achtste rusten · Niveautoets",
+    "en": "Eighth rests · Level test"
+   },
+   "tip": {
+    "tr": "Sınav: 8 ölçü, bu seviye ve önceki seviye karışık. Hedef tempoda iki kez üst üste hatasız çalabiliyorsan bir sonraki seviyeye geç.",
+    "nl": "Toets: 8 maten, dit niveau en het vorige door elkaar. Speel je het twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau.",
+    "en": "Test: 8 bars, this level and the previous one mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxx-xx-x"
+      },
+      {
+       "SN": "x-xx-xxx"
+      },
+      {
+       "SN": "-xxxx-xx"
+      },
+      {
+       "SN": "xx-xxxx-"
+      },
+      {
+       "SN": "x-x--x-x"
+      },
+      {
+       "SN": "-x-xxx-x"
+      },
+      {
+       "SN": "-xxxxx--"
+      },
+      {
+       "SN": "-xx--xx-"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-5-1",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Noktalı dörtlük ve senkop · Alıştırma 1",
+    "nl": "Gepunteerde kwart en syncope · Oefening 1",
+    "en": "Dotted quarter and syncopation · Exercise 1"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xx-x--xx"
+      },
+      {
+       "SN": "x-xxx--x"
+      },
+      {
+       "SN": "xx--x--x"
+      },
+      {
+       "SN": "xx-xx-x-"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-5-2",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Noktalı dörtlük ve senkop · Alıştırma 2",
+    "nl": "Gepunteerde kwart en syncope · Oefening 2",
+    "en": "Dotted quarter and syncopation · Exercise 2"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xx--xx-x"
+      },
+      {
+       "SN": "x--xx--x"
+      },
+      {
+       "SN": "x--xx--x"
+      },
+      {
+       "SN": "-xx-xxx-"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-5-3",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Noktalı dörtlük ve senkop · Alıştırma 3",
+    "nl": "Gepunteerde kwart en syncope · Oefening 3",
+    "en": "Dotted quarter and syncopation · Exercise 3"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x--xx--x"
+      },
+      {
+       "SN": "--x---x-"
+      },
+      {
+       "SN": "xx-xx--x"
+      },
+      {
+       "SN": "-x-x--x-"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-5-yeni",
+   "cat": "okuma",
+   "builder": "read",
+   "gen": {
+    "sub": 2,
+    "ts": "4/4",
+    "cells": [
+     [
+      "x--x",
+      3
+     ],
+     [
+      "xx-x",
+      3
+     ],
+     [
+      "x-",
+      2
+     ],
+     [
+      "xx",
+      2
+     ],
+     [
+      "-x",
+      1
+     ],
+     [
+      "--",
+      1
+     ]
+    ]
+   },
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Noktalı dörtlük ve senkop · Her seferinde yeni nota",
+    "nl": "Gepunteerde kwart en syncope · Elke keer nieuwe noten",
+    "en": "Dotted quarter and syncopation · New notes every time"
+   },
+   "tip": {
+    "tr": "Her basışta yeni bir parça gelir: “Yeni nota”ya bas. İlk görüşte okumak (deşifre) böyle gelişir. 4 ya da 8 ölçü seçebilirsin.",
+    "nl": "Elke keer een nieuw stuk: druk op “Nieuwe noten”. Zo groeit van-blad-lezen. Je kunt 4 of 8 maten kiezen.",
+    "en": "A new piece every time: press “New notes”. This is how sight-reading grows. You can choose 4 or 8 bars."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oku-5-sinav",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "test": true,
+   "title": {
+    "tr": "Noktalı dörtlük ve senkop · Seviye sınavı",
+    "nl": "Gepunteerde kwart en syncope · Niveautoets",
+    "en": "Dotted quarter and syncopation · Level test"
+   },
+   "tip": {
+    "tr": "Sınav: 8 ölçü, bu seviye ve önceki seviye karışık. Hedef tempoda iki kez üst üste hatasız çalabiliyorsan bir sonraki seviyeye geç.",
+    "nl": "Toets: 8 maten, dit niveau en het vorige door elkaar. Speel je het twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau.",
+    "en": "Test: 8 bars, this level and the previous one mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xx-xxx-x"
+      },
+      {
+       "SN": "xxx-xx-x"
+      },
+      {
+       "SN": "xx-xx--x"
+      },
+      {
+       "SN": "x--x-xx-"
+      },
+      {
+       "SN": "x-x-xx-x"
+      },
+      {
+       "SN": "-xx-xx-x"
+      },
+      {
+       "SN": "x--xxx-x"
+      },
+      {
+       "SN": "x--x-xx-"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-6-1",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "3/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "3/4 ve 2/4 ölçü · Alıştırma 1",
+    "nl": "3/4- en 2/4-maat · Oefening 1",
+    "en": "3/4 and 2/4 time · Exercise 1"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xx--xx"
+      },
+      {
+       "SN": "x---xx"
+      },
+      {
+       "SN": "x-----"
+      },
+      {
+       "SN": "xxxxx-"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-6-2",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "2/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "3/4 ve 2/4 ölçü · Alıştırma 2",
+    "nl": "3/4- en 2/4-maat · Oefening 2",
+    "en": "3/4 and 2/4 time · Exercise 2"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xx-x"
+      },
+      {
+       "SN": "--xx"
+      },
+      {
+       "SN": "-xx-"
+      },
+      {
+       "SN": "--x-"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-6-3",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "3/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "3/4 ve 2/4 ölçü · Alıştırma 3",
+    "nl": "3/4- en 2/4-maat · Oefening 3",
+    "en": "3/4 and 2/4 time · Exercise 3"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-xxxx"
+      },
+      {
+       "SN": "x--x-x"
+      },
+      {
+       "SN": "x---xx"
+      },
+      {
+       "SN": "-xxxx-"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-6-yeni",
+   "cat": "okuma",
+   "builder": "read",
+   "gen": {
+    "sub": 2,
+    "ts": "3/4",
+    "cells": [
+     [
+      "x-",
+      3
+     ],
+     [
+      "xx",
+      3
+     ],
+     [
+      "-x",
+      2
+     ],
+     [
+      "--",
+      1
+     ],
+     [
+      "x--x",
+      1
+     ],
+     [
+      "x---",
+      1
+     ],
+     [
+      "x-----",
+      1
+     ]
+    ]
+   },
+   "level": 2,
+   "ts": "3/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "3/4 ve 2/4 ölçü · Her seferinde yeni nota",
+    "nl": "3/4- en 2/4-maat · Elke keer nieuwe noten",
+    "en": "3/4 and 2/4 time · New notes every time"
+   },
+   "tip": {
+    "tr": "Her basışta yeni bir parça gelir: “Yeni nota”ya bas. İlk görüşte okumak (deşifre) böyle gelişir. 4 ya da 8 ölçü seçebilirsin.",
+    "nl": "Elke keer een nieuw stuk: druk op “Nieuwe noten”. Zo groeit van-blad-lezen. Je kunt 4 of 8 maten kiezen.",
+    "en": "A new piece every time: press “New notes”. This is how sight-reading grows. You can choose 4 or 8 bars."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oku-6-sinav",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "3/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "test": true,
+   "title": {
+    "tr": "3/4 ve 2/4 ölçü · Seviye sınavı",
+    "nl": "3/4- en 2/4-maat · Niveautoets",
+    "en": "3/4 and 2/4 time · Level test"
+   },
+   "tip": {
+    "tr": "Sınav: 8 ölçü, bu seviye ve önceki seviye karışık. Hedef tempoda iki kez üst üste hatasız çalabiliyorsan bir sonraki seviyeye geç.",
+    "nl": "Toets: 8 maten, dit niveau en het vorige door elkaar. Speel je het twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau.",
+    "en": "Test: 8 bars, this level and the previous one mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxx-xx"
+      },
+      {
+       "SN": "-xx-x-"
+      },
+      {
+       "SN": "x--xx-"
+      },
+      {
+       "SN": "x---x-"
+      },
+      {
+       "SN": "x---x-"
+      },
+      {
+       "SN": "x-xxxx"
+      },
+      {
+       "SN": "xxx--x"
+      },
+      {
+       "SN": "---xx-"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-7-1",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "Onaltılıklar · Alıştırma 1",
+    "nl": "Zestiende noten · Oefening 1",
+    "en": "Sixteenth notes · Exercise 1"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxxxxxxxxx----"
+      },
+      {
+       "SN": "xxxxxxxxxxxxxxxx"
+      },
+      {
+       "SN": "x-x-xxxxxxxxxxxx"
+      },
+      {
+       "SN": "x---xxxxxxxxx---"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-7-2",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "Onaltılıklar · Alıştırma 2",
+    "nl": "Zestiende noten · Oefening 2",
+    "en": "Sixteenth notes · Exercise 2"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x---x---x---xxxx"
+      },
+      {
+       "SN": "x-----------xxxx"
+      },
+      {
+       "SN": "x-x-----x---xxxx"
+      },
+      {
+       "SN": "xxxxxxxxx-x-x---"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-7-3",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "Onaltılıklar · Alıştırma 3",
+    "nl": "Zestiende noten · Oefening 3",
+    "en": "Sixteenth notes · Exercise 3"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-----x-x-x-x-"
+      },
+      {
+       "SN": "x-----------x---"
+      },
+      {
+       "SN": "--------x-------"
+      },
+      {
+       "SN": "x---xxxxx-x-x---"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-7-yeni",
+   "cat": "okuma",
+   "builder": "read",
+   "gen": {
+    "sub": 4,
+    "ts": "4/4",
+    "cells": [
+     [
+      "xxxx",
+      4
+     ],
+     [
+      "x-x-",
+      2
+     ],
+     [
+      "x---",
+      2
+     ],
+     [
+      "----",
+      1
+     ]
+    ]
+   },
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "Onaltılıklar · Her seferinde yeni nota",
+    "nl": "Zestiende noten · Elke keer nieuwe noten",
+    "en": "Sixteenth notes · New notes every time"
+   },
+   "tip": {
+    "tr": "Her basışta yeni bir parça gelir: “Yeni nota”ya bas. İlk görüşte okumak (deşifre) böyle gelişir. 4 ya da 8 ölçü seçebilirsin.",
+    "nl": "Elke keer een nieuw stuk: druk op “Nieuwe noten”. Zo groeit van-blad-lezen. Je kunt 4 of 8 maten kiezen.",
+    "en": "A new piece every time: press “New notes”. This is how sight-reading grows. You can choose 4 or 8 bars."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oku-7-sinav",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "test": true,
+   "title": {
+    "tr": "Onaltılıklar · Seviye sınavı",
+    "nl": "Zestiende noten · Niveautoets",
+    "en": "Sixteenth notes · Level test"
+   },
+   "tip": {
+    "tr": "Sınav: 8 ölçü, bu seviye ve önceki seviye karışık. Hedef tempoda iki kez üst üste hatasız çalabiliyorsan bir sonraki seviyeye geç.",
+    "nl": "Toets: 8 maten, dit niveau en het vorige door elkaar. Speel je het twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau.",
+    "en": "Test: 8 bars, this level and the previous one mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxx---x---xxxx"
+      },
+      {
+       "SN": "x-x---x-xxxxx-x-"
+      },
+      {
+       "SN": "----x---xxxxx-x-"
+      },
+      {
+       "SN": "x---x-x-xxxxx-x-"
+      },
+      {
+       "SN": "xxxxx-x---x-xxxx"
+      },
+      {
+       "SN": "--x-xxxxx---x-x-"
+      },
+      {
+       "SN": "xxxxxxxxx---x---"
+      },
+      {
+       "SN": "x-----------x---"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-8-1",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "Sekizlik ve onaltılık · Alıştırma 1",
+    "nl": "Achtsten en zestienden · Oefening 1",
+    "en": "Eighths and sixteenths · Exercise 1"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxxxx-xxx-xxxx"
+      },
+      {
+       "SN": "xxx-xxx-x-xxx---"
+      },
+      {
+       "SN": "xxx-xxx-xxx-x-xx"
+      },
+      {
+       "SN": "x-x-x-xxxxx-x---"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-8-2",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "Sekizlik ve onaltılık · Alıştırma 2",
+    "nl": "Achtsten en zestienden · Oefening 2",
+    "en": "Eighths and sixteenths · Exercise 2"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x---x-x-x-xxx---"
+      },
+      {
+       "SN": "xxx-x-x-x---xxx-"
+      },
+      {
+       "SN": "x-xxx-xxx-xxxxx-"
+      },
+      {
+       "SN": "x-xxx---x-xxx---"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-8-3",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "Sekizlik ve onaltılık · Alıştırma 3",
+    "nl": "Achtsten en zestienden · Oefening 3",
+    "en": "Eighths and sixteenths · Exercise 3"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-xxxxx-xxxxxxx-"
+      },
+      {
+       "SN": "x-xxxxx-x-x-x---"
+      },
+      {
+       "SN": "x-xxx-xxxxxxxxx-"
+      },
+      {
+       "SN": "x-x-x---xxxxx---"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-8-yeni",
+   "cat": "okuma",
+   "builder": "read",
+   "gen": {
+    "sub": 4,
+    "ts": "4/4",
+    "cells": [
+     [
+      "x-xx",
+      4
+     ],
+     [
+      "xxx-",
+      4
+     ],
+     [
+      "xxxx",
+      1
+     ],
+     [
+      "x-x-",
+      1
+     ],
+     [
+      "x---",
+      1
+     ]
+    ]
+   },
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "Sekizlik ve onaltılık · Her seferinde yeni nota",
+    "nl": "Achtsten en zestienden · Elke keer nieuwe noten",
+    "en": "Eighths and sixteenths · New notes every time"
+   },
+   "tip": {
+    "tr": "Her basışta yeni bir parça gelir: “Yeni nota”ya bas. İlk görüşte okumak (deşifre) böyle gelişir. 4 ya da 8 ölçü seçebilirsin.",
+    "nl": "Elke keer een nieuw stuk: druk op “Nieuwe noten”. Zo groeit van-blad-lezen. Je kunt 4 of 8 maten kiezen.",
+    "en": "A new piece every time: press “New notes”. This is how sight-reading grows. You can choose 4 or 8 bars."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oku-8-sinav",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "test": true,
+   "title": {
+    "tr": "Sekizlik ve onaltılık · Seviye sınavı",
+    "nl": "Achtsten en zestienden · Niveautoets",
+    "en": "Eighths and sixteenths · Level test"
+   },
+   "tip": {
+    "tr": "Sınav: 8 ölçü, bu seviye ve önceki seviye karışık. Hedef tempoda iki kez üst üste hatasız çalabiliyorsan bir sonraki seviyeye geç.",
+    "nl": "Toets: 8 maten, dit niveau en het vorige door elkaar. Speel je het twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau.",
+    "en": "Test: 8 bars, this level and the previous one mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-xxxxxxxxxxx-x-"
+      },
+      {
+       "SN": "xxx-x-xxx-x-x-xx"
+      },
+      {
+       "SN": "xxx-xxx-xxxxxxx-"
+      },
+      {
+       "SN": "x---xxxxxxxxx-xx"
+      },
+      {
+       "SN": "x-xxxxx-x-xx----"
+      },
+      {
+       "SN": "xxx-xxx-x-xxx-xx"
+      },
+      {
+       "SN": "x-x-xxxxx-xxx-xx"
+      },
+      {
+       "SN": "xxxxx-xxxxxxx---"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-9-1",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "Noktalı sekizlik · Alıştırma 1",
+    "nl": "Gepunteerde achtste · Oefening 1",
+    "en": "Dotted eighth notes · Exercise 1"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xx--x---x--xxx--"
+      },
+      {
+       "SN": "xxxxx--xxx--x-xx"
+      },
+      {
+       "SN": "xxx-xx--x--xx--x"
+      },
+      {
+       "SN": "x--xx-xxx--xx---"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-9-2",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "Noktalı sekizlik · Alıştırma 2",
+    "nl": "Gepunteerde achtste · Oefening 2",
+    "en": "Dotted eighth notes · Exercise 2"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x--xx--xx--xx--x"
+      },
+      {
+       "SN": "x--xx--xxxxxx--x"
+      },
+      {
+       "SN": "x--xx--xx--xxxxx"
+      },
+      {
+       "SN": "xx--xx--x--xx---"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-9-3",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "Noktalı sekizlik · Alıştırma 3",
+    "nl": "Gepunteerde achtste · Oefening 3",
+    "en": "Dotted eighth notes · Exercise 3"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-xxxxx-x---x-xx"
+      },
+      {
+       "SN": "x-xxx-x-x---x-xx"
+      },
+      {
+       "SN": "xx--xxxxxx--x--x"
+      },
+      {
+       "SN": "x--xxxx-xx--x---"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-9-yeni",
+   "cat": "okuma",
+   "builder": "read",
+   "gen": {
+    "sub": 4,
+    "ts": "4/4",
+    "cells": [
+     [
+      "x--x",
+      4
+     ],
+     [
+      "xx--",
+      3
+     ],
+     [
+      "x-xx",
+      1
+     ],
+     [
+      "xxx-",
+      1
+     ],
+     [
+      "xxxx",
+      1
+     ],
+     [
+      "x---",
+      1
+     ]
+    ]
+   },
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "Noktalı sekizlik · Her seferinde yeni nota",
+    "nl": "Gepunteerde achtste · Elke keer nieuwe noten",
+    "en": "Dotted eighth notes · New notes every time"
+   },
+   "tip": {
+    "tr": "Her basışta yeni bir parça gelir: “Yeni nota”ya bas. İlk görüşte okumak (deşifre) böyle gelişir. 4 ya da 8 ölçü seçebilirsin.",
+    "nl": "Elke keer een nieuw stuk: druk op “Nieuwe noten”. Zo groeit van-blad-lezen. Je kunt 4 of 8 maten kiezen.",
+    "en": "A new piece every time: press “New notes”. This is how sight-reading grows. You can choose 4 or 8 bars."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oku-9-sinav",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "test": true,
+   "title": {
+    "tr": "Noktalı sekizlik · Seviye sınavı",
+    "nl": "Gepunteerde achtste · Niveautoets",
+    "en": "Dotted eighth notes · Level test"
+   },
+   "tip": {
+    "tr": "Sınav: 8 ölçü, bu seviye ve önceki seviye karışık. Hedef tempoda iki kez üst üste hatasız çalabiliyorsan bir sonraki seviyeye geç.",
+    "nl": "Toets: 8 maten, dit niveau en het vorige door elkaar. Speel je het twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau.",
+    "en": "Test: 8 bars, this level and the previous one mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x--xx--xxx--x-xx"
+      },
+      {
+       "SN": "xx--xxxxx---xxxx"
+      },
+      {
+       "SN": "x-xxxx--xxxxxxx-"
+      },
+      {
+       "SN": "x-xxx--xx--xxx--"
+      },
+      {
+       "SN": "xxx-x--xxx--x-xx"
+      },
+      {
+       "SN": "xx--x--xx--xx--x"
+      },
+      {
+       "SN": "x--xx---xxx-x--x"
+      },
+      {
+       "SN": "xxxxxx--xx--x---"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-10-1",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "Onaltılık suslar · Alıştırma 1",
+    "nl": "Zestiende rusten · Oefening 1",
+    "en": "Sixteenth rests · Exercise 1"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxx--x--x-x-xx"
+      },
+      {
+       "SN": "xx-x-xxx-xxx-xxx"
+      },
+      {
+       "SN": "-x--xx-x-xxxxx-x"
+      },
+      {
+       "SN": "-x---x-x--x-x---"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-10-2",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "Onaltılık suslar · Alıştırma 2",
+    "nl": "Zestiende rusten · Oefening 2",
+    "en": "Sixteenth rests · Exercise 2"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xx-xx----xxxxx-x"
+      },
+      {
+       "SN": "--x-x--x--x-x--x"
+      },
+      {
+       "SN": "--x--x-x-x-x--x-"
+      },
+      {
+       "SN": "xxxx-x-x--x-x---"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-10-3",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "Onaltılık suslar · Alıştırma 3",
+    "nl": "Zestiende rusten · Oefening 3",
+    "en": "Sixteenth rests · Exercise 3"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-xx-xxxx--xx--x"
+      },
+      {
+       "SN": "-x--xx--x--xx--x"
+      },
+      {
+       "SN": "-xxxxx--x-xxxxx-"
+      },
+      {
+       "SN": "xx-x--x--x-xx---"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-10-yeni",
+   "cat": "okuma",
+   "builder": "read",
+   "gen": {
+    "sub": 4,
+    "ts": "4/4",
+    "cells": [
+     [
+      "-xxx",
+      3
+     ],
+     [
+      "-x-x",
+      2
+     ],
+     [
+      "--x-",
+      1
+     ],
+     [
+      "-x--",
+      1
+     ],
+     [
+      "xx-x",
+      2
+     ],
+     [
+      "x-xx",
+      1
+     ],
+     [
+      "x--x",
+      1
+     ],
+     [
+      "xxxx",
+      1
+     ],
+     [
+      "x---",
+      1
+     ]
+    ]
+   },
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "Onaltılık suslar · Her seferinde yeni nota",
+    "nl": "Zestiende rusten · Elke keer nieuwe noten",
+    "en": "Sixteenth rests · New notes every time"
+   },
+   "tip": {
+    "tr": "Her basışta yeni bir parça gelir: “Yeni nota”ya bas. İlk görüşte okumak (deşifre) böyle gelişir. 4 ya da 8 ölçü seçebilirsin.",
+    "nl": "Elke keer een nieuw stuk: druk op “Nieuwe noten”. Zo groeit van-blad-lezen. Je kunt 4 of 8 maten kiezen.",
+    "en": "A new piece every time: press “New notes”. This is how sight-reading grows. You can choose 4 or 8 bars."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oku-10-sinav",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 80,
+   "test": true,
+   "title": {
+    "tr": "Onaltılık suslar · Seviye sınavı",
+    "nl": "Zestiende rusten · Niveautoets",
+    "en": "Sixteenth rests · Level test"
+   },
+   "tip": {
+    "tr": "Sınav: 8 ölçü, bu seviye ve önceki seviye karışık. Hedef tempoda iki kez üst üste hatasız çalabiliyorsan bir sonraki seviyeye geç.",
+    "nl": "Toets: 8 maten, dit niveau en het vorige door elkaar. Speel je het twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau.",
+    "en": "Test: 8 bars, this level and the previous one mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-----x--x-xx-xx"
+      },
+      {
+       "SN": "-x--x--x-x---xxx"
+      },
+      {
+       "SN": "-xxx--x-xx--xxx-"
+      },
+      {
+       "SN": "x--xxx-xxx-x-xxx"
+      },
+      {
+       "SN": "x-xxxx-xxx-xxx-x"
+      },
+      {
+       "SN": "-x---xxx-x-x-x--"
+      },
+      {
+       "SN": "-xxxx-xxx-xx-x-x"
+      },
+      {
+       "SN": "-x-xx--xx---x---"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-11-1",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 60,
+   "goal": 92,
+   "title": {
+    "tr": "Sekizlik triole · Alıştırma 1",
+    "nl": "Achtste triolen · Oefening 1",
+    "en": "Eighth-note triplets · Exercise 1"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-xxx-xxxxxx"
+      },
+      {
+       "SN": "x--xxxx--xx-"
+      },
+      {
+       "SN": "xxxxx-x-xx-x"
+      },
+      {
+       "SN": "---x-xxxxx--"
+      }
+     ],
+     "st": "R RLR RLRLRLR  LRLR  LR RLRLR R RL L   L LRLRL  "
+    }
+   ]
+  },
+  {
+   "id": "oku-11-2",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 60,
+   "goal": 92,
+   "title": {
+    "tr": "Sekizlik triole · Alıştırma 2",
+    "nl": "Achtste triolen · Oefening 2",
+    "en": "Eighth-note triplets · Exercise 2"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xx-x--xxxx-x"
+      },
+      {
+       "SN": "x-xxxxxx-xxx"
+      },
+      {
+       "SN": "x-x-xx---xx-"
+      },
+      {
+       "SN": "---xx-xxxx--"
+      }
+     ],
+     "st": "RL L  RLRL LR RLRLRL LRLR R RL   LR    LR RLRL  "
+    }
+   ]
+  },
+  {
+   "id": "oku-11-3",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 60,
+   "goal": 92,
+   "title": {
+    "tr": "Sekizlik triole · Alıştırma 3",
+    "nl": "Achtste triolen · Oefening 3",
+    "en": "Eighth-note triplets · Exercise 3"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xx-xxx-xx---"
+      },
+      {
+       "SN": "xxxx-xx-xx-x"
+      },
+      {
+       "SN": "xxx-xxxxxxxx"
+      },
+      {
+       "SN": "xx-x-xxxxx--"
+      }
+     ],
+     "st": "RL LRL LR   RLRL LR RL LRLR RLRLRLRLRL L LRLRL  "
+    }
+   ]
+  },
+  {
+   "id": "oku-11-yeni",
+   "cat": "okuma",
+   "builder": "read",
+   "gen": {
+    "sub": 3,
+    "ts": "4/4",
+    "cells": [
+     [
+      "xxx",
+      4
+     ],
+     [
+      "x--",
+      2
+     ],
+     [
+      "x-x",
+      2
+     ],
+     [
+      "xx-",
+      2
+     ],
+     [
+      "-xx",
+      1
+     ],
+     [
+      "---",
+      1
+     ]
+    ],
+    "st": "alt"
+   },
+   "level": 2,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 60,
+   "goal": 92,
+   "title": {
+    "tr": "Sekizlik triole · Her seferinde yeni nota",
+    "nl": "Achtste triolen · Elke keer nieuwe noten",
+    "en": "Eighth-note triplets · New notes every time"
+   },
+   "tip": {
+    "tr": "Her basışta yeni bir parça gelir: “Yeni nota”ya bas. İlk görüşte okumak (deşifre) böyle gelişir. 4 ya da 8 ölçü seçebilirsin.",
+    "nl": "Elke keer een nieuw stuk: druk op “Nieuwe noten”. Zo groeit van-blad-lezen. Je kunt 4 of 8 maten kiezen.",
+    "en": "A new piece every time: press “New notes”. This is how sight-reading grows. You can choose 4 or 8 bars."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x--"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oku-11-sinav",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 60,
+   "goal": 92,
+   "test": true,
+   "title": {
+    "tr": "Sekizlik triole · Seviye sınavı",
+    "nl": "Achtste triolen · Niveautoets",
+    "en": "Eighth-note triplets · Level test"
+   },
+   "tip": {
+    "tr": "Sınav: 8 ölçü, bu seviye ve önceki seviye karışık. Hedef tempoda iki kez üst üste hatasız çalabiliyorsan bir sonraki seviyeye geç.",
+    "nl": "Toets: 8 maten, dit niveau en het vorige door elkaar. Speel je het twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau.",
+    "en": "Test: 8 bars, this level and the previous one mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxx---x-x-xx"
+      },
+      {
+       "SN": "x-xxx-x-xx--"
+      },
+      {
+       "SN": "xxxx-xx--x--"
+      },
+      {
+       "SN": "-xxxxxx-x---"
+      },
+      {
+       "SN": "x-xxxxx--x-x"
+      },
+      {
+       "SN": "xxxxxxxx-xxx"
+      },
+      {
+       "SN": "x--xxxx--xxx"
+      },
+      {
+       "SN": "xxxx-xxxxx--"
+      }
+     ],
+     "st": "RLR   R R RLR RLR R RL  RLRL LR  L   LRLRLR R   R RLRLR  L LRLRLRLRL LRLR  LRLR  LRLRLRL LRLRL  "
+    }
+   ]
+  },
+  {
+   "id": "oku-12-1",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 6,
+   "bpm": 45,
+   "goal": 72,
+   "title": {
+    "tr": "Onaltılık triole · Alıştırma 1",
+    "nl": "Zestiende triolen · Oefening 1",
+    "en": "Sixteenth-note triplets · Exercise 1"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxx--xxxx--xxxx--x--xxx"
+      },
+      {
+       "SN": "xxxxxxx--xxxx--xxxxxxx--"
+      },
+      {
+       "SN": "x--xxxxxxx--xxxxxxxxxx--"
+      },
+      {
+       "SN": "x--xxxxxxx--xxxx--x-----"
+      }
+     ],
+     "st": "RLRL  RLRL  RLRL  R  LRLRLRLRLR  LRLR  LRLRLRL  R  LRLRLRL  RLRLRLRLRL  R  LRLRLRL  RLRL  R     "
+    }
+   ]
+  },
+  {
+   "id": "oku-12-2",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 6,
+   "bpm": 45,
+   "goal": 72,
+   "title": {
+    "tr": "Onaltılık triole · Alıştırma 2",
+    "nl": "Zestiende triolen · Oefening 2",
+    "en": "Sixteenth-note triplets · Exercise 2"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x--xxxx--xxxxxxx--x--x--"
+      },
+      {
+       "SN": "x--x--x--xxxxxxxxxx--xxx"
+      },
+      {
+       "SN": "xxxx--xxxxxxxxxx--x-----"
+      },
+      {
+       "SN": "xxxx--x--x--x-----x-----"
+      }
+     ],
+     "st": "R  LRLR  LRLRLRL  R  L  R  L  R  LRLRLRLRLR  LRLRLRL  RLRLRLRLRL  R     RLRL  R  L  R     R     "
+    }
+   ]
+  },
+  {
+   "id": "oku-12-3",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 6,
+   "bpm": 45,
+   "goal": 72,
+   "title": {
+    "tr": "Onaltılık triole · Alıştırma 3",
+    "nl": "Zestiende triolen · Oefening 3",
+    "en": "Sixteenth-note triplets · Exercise 3"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-xxxx--xxxxxxx--xxx"
+      },
+      {
+       "SN": "xxxx--x--x--x-x---xxxxxx"
+      },
+      {
+       "SN": "xxxx--xxxx--xxxx--xxxx--"
+      },
+      {
+       "SN": "xxxx--xxxx--x--x--x-----"
+      }
+     ],
+     "st": "R R R RLRL  RLRLRLR  LRLRLRL  R  L  R R   RLRLRLRLRL  RLRL  RLRL  RLRL  RLRL  RLRL  R  L  R     "
+    }
+   ]
+  },
+  {
+   "id": "oku-12-yeni",
+   "cat": "okuma",
+   "builder": "read",
+   "gen": {
+    "sub": 6,
+    "ts": "4/4",
+    "cells": [
+     [
+      "xxxx--",
+      4
+     ],
+     [
+      "x--xxx",
+      3
+     ],
+     [
+      "xxxxxx",
+      2
+     ],
+     [
+      "x--x--",
+      2
+     ],
+     [
+      "x-----",
+      1
+     ]
+    ],
+    "st": "alt"
+   },
+   "level": 3,
+   "ts": "4/4",
+   "sub": 6,
+   "bpm": 45,
+   "goal": 72,
+   "title": {
+    "tr": "Onaltılık triole · Her seferinde yeni nota",
+    "nl": "Zestiende triolen · Elke keer nieuwe noten",
+    "en": "Sixteenth-note triplets · New notes every time"
+   },
+   "tip": {
+    "tr": "Her basışta yeni bir parça gelir: “Yeni nota”ya bas. İlk görüşte okumak (deşifre) böyle gelişir. 4 ya da 8 ölçü seçebilirsin.",
+    "nl": "Elke keer een nieuw stuk: druk op “Nieuwe noten”. Zo groeit van-blad-lezen. Je kunt 4 of 8 maten kiezen.",
+    "en": "A new piece every time: press “New notes”. This is how sight-reading grows. You can choose 4 or 8 bars."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-----"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oku-12-sinav",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 6,
+   "bpm": 45,
+   "goal": 72,
+   "test": true,
+   "title": {
+    "tr": "Onaltılık triole · Seviye sınavı",
+    "nl": "Zestiende triolen · Niveautoets",
+    "en": "Sixteenth-note triplets · Level test"
+   },
+   "tip": {
+    "tr": "Sınav: 8 ölçü, bu seviye ve önceki seviye karışık. Hedef tempoda iki kez üst üste hatasız çalabiliyorsan bir sonraki seviyeye geç.",
+    "nl": "Toets: 8 maten, dit niveau en het vorige door elkaar. Speel je het twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau.",
+    "en": "Test: 8 bars, this level and the previous one mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-----xxxx--xxxx--"
+      },
+      {
+       "SN": "xxxxxxxxxx--x--xxxxxxx--"
+      },
+      {
+       "SN": "x-----------xxxx--x-x---"
+      },
+      {
+       "SN": "xxxx--x-x---x-------x-x-"
+      },
+      {
+       "SN": "x---x-xxxx--xxxx--x---x-"
+      },
+      {
+       "SN": "xxxx--x-x---x--xxxx--x--"
+      },
+      {
+       "SN": "xxxx--x-----x--x--xxxxxx"
+      },
+      {
+       "SN": "x--xxxx-x---x--x--x-----"
+      }
+     ],
+     "st": "R R R R     RLRL  RLRL  RLRLRLRLRL  R  LRLRLRL  R           RLRL  R R   RLRL  R R   R       R R R   R RLRL  RLRL  R   R RLRL  R R   R  LRLR  L  RLRL  R     R  L  RLRLRLR  LRLR R   R  L  R     "
+    }
+   ]
+  },
+  {
+   "id": "oku-13-1",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 3,
+   "ts": "6/8",
+   "sub": 3,
+   "bpm": 46,
+   "goal": 72,
+   "title": {
+    "tr": "6/8 ölçü · Alıştırma 1",
+    "nl": "6/8-maat · Oefening 1",
+    "en": "6/8 time · Exercise 1"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxx-x"
+      },
+      {
+       "SN": "x-xx-x"
+      },
+      {
+       "SN": "x-xxx-"
+      },
+      {
+       "SN": "xxxx--"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-13-2",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 3,
+   "ts": "6/8",
+   "sub": 3,
+   "bpm": 46,
+   "goal": 72,
+   "title": {
+    "tr": "6/8 ölçü · Alıştırma 2",
+    "nl": "6/8-maat · Oefening 2",
+    "en": "6/8 time · Exercise 2"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-xxxx"
+      },
+      {
+       "SN": "xxx---"
+      },
+      {
+       "SN": "x---xx"
+      },
+      {
+       "SN": "x--x--"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-13-3",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 3,
+   "ts": "6/8",
+   "sub": 3,
+   "bpm": 46,
+   "goal": 72,
+   "title": {
+    "tr": "6/8 ölçü · Alıştırma 3",
+    "nl": "6/8-maat · Oefening 3",
+    "en": "6/8 time · Exercise 3"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x--xxx"
+      },
+      {
+       "SN": "x-xx--"
+      },
+      {
+       "SN": "---x--"
+      },
+      {
+       "SN": "x-xx--"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-13-yeni",
+   "cat": "okuma",
+   "builder": "read",
+   "gen": {
+    "sub": 3,
+    "ts": "6/8",
+    "cells": [
+     [
+      "x-x",
+      3
+     ],
+     [
+      "xxx",
+      2
+     ],
+     [
+      "x--",
+      2
+     ],
+     [
+      "xx-",
+      1
+     ],
+     [
+      "-xx",
+      1
+     ],
+     [
+      "---",
+      1
+     ],
+     [
+      "x-----",
+      1
+     ]
+    ]
+   },
+   "level": 3,
+   "ts": "6/8",
+   "sub": 3,
+   "bpm": 46,
+   "goal": 72,
+   "title": {
+    "tr": "6/8 ölçü · Her seferinde yeni nota",
+    "nl": "6/8-maat · Elke keer nieuwe noten",
+    "en": "6/8 time · New notes every time"
+   },
+   "tip": {
+    "tr": "Her basışta yeni bir parça gelir: “Yeni nota”ya bas. İlk görüşte okumak (deşifre) böyle gelişir. 4 ya da 8 ölçü seçebilirsin.",
+    "nl": "Elke keer een nieuw stuk: druk op “Nieuwe noten”. Zo groeit van-blad-lezen. Je kunt 4 of 8 maten kiezen.",
+    "en": "A new piece every time: press “New notes”. This is how sight-reading grows. You can choose 4 or 8 bars."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x--"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oku-13-sinav",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 3,
+   "ts": "6/8",
+   "sub": 3,
+   "bpm": 46,
+   "goal": 72,
+   "test": true,
+   "title": {
+    "tr": "6/8 ölçü · Seviye sınavı",
+    "nl": "6/8-maat · Niveautoets",
+    "en": "6/8 time · Level test"
+   },
+   "tip": {
+    "tr": "Sınav: 8 ölçü, bu seviye ve önceki seviye karışık. Hedef tempoda iki kez üst üste hatasız çalabiliyorsan bir sonraki seviyeye geç.",
+    "nl": "Toets: 8 maten, dit niveau en het vorige door elkaar. Speel je het twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau.",
+    "en": "Test: 8 bars, this level and the previous one mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-xx"
+      },
+      {
+       "SN": "xxxx--"
+      },
+      {
+       "SN": "-xxx--"
+      },
+      {
+       "SN": "x-xx--"
+      },
+      {
+       "SN": "x-----"
+      },
+      {
+       "SN": "x--x-x"
+      },
+      {
+       "SN": "x-----"
+      },
+      {
+       "SN": "x-xx--"
+      }
+     ],
+     "st": ""
+    }
+   ]
+  },
+  {
+   "id": "oku-14-1",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 84,
+   "title": {
+    "tr": "Aksanlı okuma · Alıştırma 1",
+    "nl": "Accenten lezen · Oefening 1",
+    "en": "Reading accents · Exercise 1"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "XxXxxxxXxxxXxxxX"
+      },
+      {
+       "SN": "XxxXxxxXxxXxXxxx"
+      },
+      {
+       "SN": "XxxXXxxxXxxxXxxx"
+      },
+      {
+       "SN": "xxXxXxxxxXxxx---"
+      }
+     ],
+     "st": "RLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLR   "
+    }
+   ]
+  },
+  {
+   "id": "oku-14-2",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 84,
+   "title": {
+    "tr": "Aksanlı okuma · Alıştırma 2",
+    "nl": "Accenten lezen · Oefening 2",
+    "en": "Reading accents · Exercise 2"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "XxxxxXxxXxxXXxxx"
+      },
+      {
+       "SN": "X-x-xXxxX-x-XxxX"
+      },
+      {
+       "SN": "XxxxxxxXxXxxxXxx"
+      },
+      {
+       "SN": "xXxXxxXxXxxXx---"
+      }
+     ],
+     "st": "RLRLRLRLRLRLRLRLR R RLRLR R RLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLR   "
+    }
+   ]
+  },
+  {
+   "id": "oku-14-3",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 84,
+   "title": {
+    "tr": "Aksanlı okuma · Alıştırma 3",
+    "nl": "Accenten lezen · Oefening 3",
+    "en": "Reading accents · Exercise 3"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxXxxxXxXxxxxxX"
+      },
+      {
+       "SN": "xXxXXxxxxxxXxxXx"
+      },
+      {
+       "SN": "xxXxxxXxxxXxxXxx"
+      },
+      {
+       "SN": "XxxxxxXxxxXxx---"
+      }
+     ],
+     "st": "RLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLR   "
+    }
+   ]
+  },
+  {
+   "id": "oku-14-yeni",
+   "cat": "okuma",
+   "builder": "read",
+   "gen": {
+    "sub": 4,
+    "ts": "4/4",
+    "cells": [
+     [
+      "Xxxx",
+      4
+     ],
+     [
+      "xXxx",
+      2
+     ],
+     [
+      "xxXx",
+      2
+     ],
+     [
+      "xxxX",
+      2
+     ],
+     [
+      "XxxX",
+      1
+     ],
+     [
+      "XxXx",
+      1
+     ],
+     [
+      "xXxX",
+      1
+     ],
+     [
+      "X-x-",
+      1
+     ]
+    ],
+    "st": "alt"
+   },
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 84,
+   "title": {
+    "tr": "Aksanlı okuma · Her seferinde yeni nota",
+    "nl": "Accenten lezen · Elke keer nieuwe noten",
+    "en": "Reading accents · New notes every time"
+   },
+   "tip": {
+    "tr": "Her basışta yeni bir parça gelir: “Yeni nota”ya bas. İlk görüşte okumak (deşifre) böyle gelişir. 4 ya da 8 ölçü seçebilirsin.",
+    "nl": "Elke keer een nieuw stuk: druk op “Nieuwe noten”. Zo groeit van-blad-lezen. Je kunt 4 of 8 maten kiezen.",
+    "en": "A new piece every time: press “New notes”. This is how sight-reading grows. You can choose 4 or 8 bars."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oku-14-sinav",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 84,
+   "test": true,
+   "title": {
+    "tr": "Aksanlı okuma · Seviye sınavı",
+    "nl": "Accenten lezen · Niveautoets",
+    "en": "Reading accents · Level test"
+   },
+   "tip": {
+    "tr": "Sınav: 8 ölçü, bu seviye ve önceki seviye karışık. Hedef tempoda iki kez üst üste hatasız çalabiliyorsan bir sonraki seviyeye geç.",
+    "nl": "Toets: 8 maten, dit niveau en het vorige door elkaar. Speel je het twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau.",
+    "en": "Test: 8 bars, this level and the previous one mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "XxxxXxXxxxXxxxXx"
+      },
+      {
+       "SN": "xXxxxxXxxxXxXxxx"
+      },
+      {
+       "SN": "xXxxxxXxxxxXxXxX"
+      },
+      {
+       "SN": "XxxxxXxXXxxxxxXx"
+      },
+      {
+       "SN": "X-x-XxXxXxxxxXxX"
+      },
+      {
+       "SN": "xxxXXxxXxXxxX-x-"
+      },
+      {
+       "SN": "XxxxXxxxxXxxXxxx"
+      },
+      {
+       "SN": "XxXxXxxXXxxXx---"
+      }
+     ],
+     "st": "RLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLR R RLRLRLRLRLRLRLRLRLRLRLRLR R RLRLRLRLRLRLRLRLRLRLRLRLRLRLR   "
+    }
+   ]
+  },
+  {
+   "id": "oku-15-1",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 76,
+   "title": {
+    "tr": "Süslemeli okuma: flam, drag, rulo · Alıştırma 1",
+    "nl": "Lezen met versieringen: flam, drag, roffel · Oefening 1",
+    "en": "Reading with ornaments: flams, drags, rolls · Exercise 1"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "d---f---f---d---"
+      },
+      {
+       "SN": "FxFxd---d---d---"
+      },
+      {
+       "SN": "f-x-d-x-x-x-f---"
+      },
+      {
+       "SN": "xxxxX---xxxxX---"
+      }
+     ],
+     "st": "R   R   R   R   RRLLR   R   R   R L R L R R R   RRLLR   RRLLR   "
+    }
+   ]
+  },
+  {
+   "id": "oku-15-2",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 76,
+   "title": {
+    "tr": "Süslemeli okuma: flam, drag, rulo · Alıştırma 2",
+    "nl": "Lezen met versieringen: flam, drag, roffel · Oefening 2",
+    "en": "Reading with ornaments: flams, drags, rolls · Exercise 2"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxf-x-xxxxX---"
+      },
+      {
+       "SN": "d---f-x-xxxxX---"
+      },
+      {
+       "SN": "f-x-FxFxf---f-x-"
+      },
+      {
+       "SN": "x-x-f-x-d---f---"
+      }
+     ],
+     "st": "RLRLR L RRLLR   R   R L RRLLR   R L RRLLR   R L R R R L R   R   "
+    }
+   ]
+  },
+  {
+   "id": "oku-15-3",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 76,
+   "title": {
+    "tr": "Süslemeli okuma: flam, drag, rulo · Alıştırma 3",
+    "nl": "Lezen met versieringen: flam, drag, roffel · Oefening 3",
+    "en": "Reading with ornaments: flams, drags, rolls · Exercise 3"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla ve davul sesi kapalıyken oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra yine dene. Hedef tempoya 5’er BPM artırarak çık.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer het opnieuw. Ga in stappen van 5 BPM naar het doeltempo.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. Work up to the goal tempo in steps of 5 BPM."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "FxFxx-x-xxxxX---"
+      },
+      {
+       "SN": "f-x-d-x-d---f---"
+      },
+      {
+       "SN": "f-x-d---f---f---"
+      },
+      {
+       "SN": "xxxxx-x-xxxxX---"
+      }
+     ],
+     "st": "RRLLR R RRLLR   R L R L R   R   R L R   R   R   RLRLR R RRLLR   "
+    }
+   ]
+  },
+  {
+   "id": "oku-15-yeni",
+   "cat": "okuma",
+   "builder": "read",
+   "gen": {
+    "sub": 4,
+    "ts": "4/4",
+    "cells": [
+     [
+      "f---",
+      2,
+      "R   "
+     ],
+     [
+      "f-x-",
+      2,
+      "R L "
+     ],
+     [
+      "d---",
+      2,
+      "R   "
+     ],
+     [
+      "d-x-",
+      1,
+      "R L "
+     ],
+     [
+      "x-x-",
+      2
+     ],
+     [
+      "xxxx",
+      1
+     ],
+     [
+      "xxxxX---",
+      2,
+      "RRLLR   "
+     ],
+     [
+      "FxFx",
+      1,
+      "RRLL"
+     ]
+    ],
+    "st": "alt"
+   },
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 76,
+   "title": {
+    "tr": "Süslemeli okuma: flam, drag, rulo · Her seferinde yeni nota",
+    "nl": "Lezen met versieringen: flam, drag, roffel · Elke keer nieuwe noten",
+    "en": "Reading with ornaments: flams, drags, rolls · New notes every time"
+   },
+   "tip": {
+    "tr": "Her basışta yeni bir parça gelir: “Yeni nota”ya bas. İlk görüşte okumak (deşifre) böyle gelişir. 4 ya da 8 ölçü seçebilirsin.",
+    "nl": "Elke keer een nieuw stuk: druk op “Nieuwe noten”. Zo groeit van-blad-lezen. Je kunt 4 of 8 maten kiezen.",
+    "en": "A new piece every time: press “New notes”. This is how sight-reading grows. You can choose 4 or 8 bars."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oku-15-sinav",
+   "cat": "okuma",
+   "notation": "read",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 76,
+   "test": true,
+   "title": {
+    "tr": "Süslemeli okuma: flam, drag, rulo · Seviye sınavı",
+    "nl": "Lezen met versieringen: flam, drag, roffel · Niveautoets",
+    "en": "Reading with ornaments: flams, drags, rolls · Level test"
+   },
+   "tip": {
+    "tr": "Sınav: 8 ölçü, bu seviye ve önceki seviye karışık. Hedef tempoda iki kez üst üste hatasız çalabiliyorsan bir sonraki seviyeye geç.",
+    "nl": "Toets: 8 maten, dit niveau en het vorige door elkaar. Speel je het twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau.",
+    "en": "Test: 8 bars, this level and the previous one mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "f-x-d---f-x-d---"
+      },
+      {
+       "SN": "x-x-d---d---f---"
+      },
+      {
+       "SN": "d---xxxxf-x-f---"
+      },
+      {
+       "SN": "FxFxf-x-d-x-x-x-"
+      },
+      {
+       "SN": "xxxxX---FxFxd---"
+      },
+      {
+       "SN": "f---d-x-x-x-d---"
+      },
+      {
+       "SN": "xxxxX---FxFxxxxx"
+      },
+      {
+       "SN": "f-x-FxFxd-x-x---"
+      }
+     ],
+     "st": "R L R   R L R   R R R   R   R   R   RLRLR L R   RRLLR L R L R R RRLLR   RRLLR   R   R L R R R   RRLLR   RRLLRLRLR L RRLLR L R   "
+    }
+   ]
+  },
+  {
+   "id": "isaret-tekrar",
+   "cat": "okuma",
+   "notation": "read",
+   "road": true,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 72,
+   "goal": 100,
+   "title": {
+    "tr": "Tekrar işareti",
+    "nl": "Herhalingsteken",
+    "en": "Repeat sign"
+   },
+   "tip": {
+    "tr": "İki noktalı kalın çizgiler arası iki kez çalınır. Başta işaret yoksa parçanın başına dönülür. Çalış sırası (ölçü numaraları): 1 2 1 2 3 4.",
+    "nl": "Wat tussen de dikke strepen met twee puntjes staat, speel je twee keer. Staat er aan het begin geen teken, dan ga je terug naar het begin van het stuk. Speelvolgorde (maatnummers): 1 2 1 2 3 4.",
+    "en": "What sits between the thick bar lines with two dots is played twice. If there is no sign at the start, you go back to the beginning of the piece. Playing order (bar numbers): 1 2 1 2 3 4."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-",
+       "beg": "repeat"
+      },
+      {
+       "SN": "xxxxx-x-",
+       "end": "repeat"
+      },
+      {
+       "SN": "xx-xxx-x"
+      },
+      {
+       "SN": "x--x-xx-"
+      }
+     ],
+     "road": [
+      0,
+      1,
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isaret-volta",
+   "cat": "okuma",
+   "notation": "read",
+   "road": true,
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 72,
+   "goal": 100,
+   "title": {
+    "tr": "1. ve 2. son (volta)",
+    "nl": "1e en 2e eind (volta)",
+    "en": "1st and 2nd endings (volta)"
+   },
+   "tip": {
+    "tr": "İlk seferde “1.” ayraçlı ölçüyü çal ve başa dön. İkinci seferde “1.”i atla, “2.”den devam et. Çalış sırası (ölçü numaraları): 1 2 3 1 2 4 5.",
+    "nl": "De eerste keer speel je de maat onder de “1.”-haak en ga je terug. De tweede keer sla je de “1.” over en ga je verder bij “2.”. Speelvolgorde (maatnummers): 1 2 3 1 2 4 5.",
+    "en": "The first time, play the bar under the “1.” bracket and go back. The second time, skip the “1.” and carry on at “2.”. Playing order (bar numbers): 1 2 3 1 2 4 5."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-",
+       "beg": "repeat"
+      },
+      {
+       "SN": "xxxxx-x-"
+      },
+      {
+       "SN": "xx-xxx-x",
+       "volta": [
+        1,
+        "both"
+       ],
+       "end": "repeat"
+      },
+      {
+       "SN": "x--x-xx-",
+       "volta": [
+        2,
+        "both"
+       ]
+      },
+      {
+       "SN": "xxxxxxxx"
+      }
+     ],
+     "road": [
+      0,
+      1,
+      2,
+      0,
+      1,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isaret-dc-fine",
+   "cat": "okuma",
+   "notation": "read",
+   "road": true,
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 72,
+   "goal": 100,
+   "title": {
+    "tr": "D.C. al Fine",
+    "nl": "D.C. al Fine",
+    "en": "D.C. al Fine"
+   },
+   "tip": {
+    "tr": "D.C. (Da Capo) = baştan. “D.C. al Fine”: parçanın başına dön ve “Fine” yazan yerde bitir. Çalış sırası (ölçü numaraları): 1 2 3 4 1 2.",
+    "nl": "D.C. (da capo) = vanaf het begin. “D.C. al Fine”: ga terug naar het begin en stop bij “Fine”. Speelvolgorde (maatnummers): 1 2 3 4 1 2.",
+    "en": "D.C. (da capo) = from the top. “D.C. al Fine”: go back to the beginning and stop at “Fine”. Playing order (bar numbers): 1 2 3 4 1 2."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-"
+      },
+      {
+       "SN": "xxxxx-x-",
+       "rep": "fine",
+       "end": "end"
+      },
+      {
+       "SN": "xx-xxx-x"
+      },
+      {
+       "SN": "x--x-xx-",
+       "rep": "dcfine"
+      }
+     ],
+     "road": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isaret-ds-fine",
+   "cat": "okuma",
+   "notation": "read",
+   "road": true,
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 72,
+   "goal": 100,
+   "title": {
+    "tr": "D.S. al Fine (segno)",
+    "nl": "D.S. al Fine (segno)",
+    "en": "D.S. al Fine (segno)"
+   },
+   "tip": {
+    "tr": "D.S. (Dal Segno) = işaretten. Segno 𝄋 işaretine dön, oradan çal ve “Fine”da bitir. Çalış sırası (ölçü numaraları): 1 2 3 4 2 3.",
+    "nl": "D.S. (dal segno) = vanaf het teken. Ga terug naar het segno-teken 𝄋, speel vanaf daar en stop bij “Fine”. Speelvolgorde (maatnummers): 1 2 3 4 2 3.",
+    "en": "D.S. (dal segno) = from the sign. Go back to the segno sign 𝄋, play from there and stop at “Fine”. Playing order (bar numbers): 1 2 3 4 2 3."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-"
+      },
+      {
+       "SN": "xxxxx-x-",
+       "rep": "segno"
+      },
+      {
+       "SN": "xx-xxx-x",
+       "rep": "fine",
+       "end": "end"
+      },
+      {
+       "SN": "x--x-xx-",
+       "rep": "dsfine"
+      }
+     ],
+     "road": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isaret-dc-coda",
+   "cat": "okuma",
+   "notation": "read",
+   "road": true,
+   "level": 3,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 72,
+   "goal": 100,
+   "title": {
+    "tr": "D.C. al Coda",
+    "nl": "D.C. al Coda",
+    "en": "D.C. al Coda"
+   },
+   "tip": {
+    "tr": "Başa dön; “To Coda” yazan yere gelince Coda 𝄌 işaretli bölüme atla ve parçayı orada bitir. Çalış sırası (ölçü numaraları): 1 2 3 1 2 4.",
+    "nl": "Ga terug naar het begin; kom je bij “To Coda”, spring dan naar het deel met het coda-teken 𝄌 en speel het stuk daar uit. Speelvolgorde (maatnummers): 1 2 3 1 2 4.",
+    "en": "Go back to the top; when you reach “To Coda”, jump to the section marked with the coda sign 𝄌 and finish the piece there. Playing order (bar numbers): 1 2 3 1 2 4."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-"
+      },
+      {
+       "SN": "xxxxx-x-",
+       "rep": "tocoda"
+      },
+      {
+       "SN": "xx-xxx-x",
+       "rep": "dccoda",
+       "end": "double"
+      },
+      {
+       "SN": "x--x-xx-",
+       "rep": "coda"
+      }
+     ],
+     "road": [
+      0,
+      1,
+      2,
+      0,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isaret-ds-coda",
+   "cat": "okuma",
+   "notation": "read",
+   "road": true,
+   "level": 3,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 72,
+   "goal": 100,
+   "title": {
+    "tr": "D.S. al Coda",
+    "nl": "D.S. al Coda",
+    "en": "D.S. al Coda"
+   },
+   "tip": {
+    "tr": "Segno 𝄋’ya dön, “To Coda”ya kadar çal, sonra Coda 𝄌’ya atla. Pop ve rock şarkı formlarının çoğu böyle yazılır. Çalış sırası (ölçü numaraları): 1 2 3 4 2 3 5.",
+    "nl": "Ga terug naar het segno 𝄋, speel tot “To Coda” en spring dan naar de coda 𝄌. De meeste pop- en rocknummers worden zo genoteerd. Speelvolgorde (maatnummers): 1 2 3 4 2 3 5.",
+    "en": "Go back to the segno 𝄋, play up to “To Coda”, then jump to the coda 𝄌. Most pop and rock song charts are written like this. Playing order (bar numbers): 1 2 3 4 2 3 5."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-"
+      },
+      {
+       "SN": "xxxxx-x-",
+       "rep": "segno"
+      },
+      {
+       "SN": "xx-xxx-x",
+       "rep": "tocoda"
+      },
+      {
+       "SN": "x--x-xx-",
+       "rep": "dscoda",
+       "end": "double"
+      },
+      {
+       "SN": "xxxxxxxx",
+       "rep": "coda"
+      }
+     ],
+     "road": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isaret-dinamik",
+   "cat": "okuma",
+   "notation": "read",
+   "road": true,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 72,
+   "goal": 100,
+   "title": {
+    "tr": "Dinamikler: p, mf, f",
+    "nl": "Dynamiek: p, mf, f",
+    "en": "Dynamics: p, mf, f"
+   },
+   "tip": {
+    "tr": "p (piano) = hafif, mf (mezzo forte) = orta güçlü, f (forte) = güçlü. Ses yüksekliğini baget yüksekliğiyle değiştir: p alçak, f yüksek. İşaret değişene kadar geçerli. Çalış sırası (ölçü numaraları): 1 2 3 4 5 6.",
+    "nl": "p (piano) = zacht, mf (mezzo forte) = middelluid, f (forte) = luid. Verander het volume met de stokhoogte: p laag, f hoog. Het teken geldt tot er een nieuw komt. Speelvolgorde (maatnummers): 1 2 3 4 5 6.",
+    "en": "p (piano) = soft, mf (mezzo forte) = medium loud, f (forte) = loud. Change the volume with stick height: p low, f high. A marking holds until the next one. Playing order (bar numbers): 1 2 3 4 5 6."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-",
+       "dyn": "p"
+      },
+      {
+       "SN": "xxxxx-x-"
+      },
+      {
+       "SN": "xx-xxx-x",
+       "dyn": "mf"
+      },
+      {
+       "SN": "x--x-xx-"
+      },
+      {
+       "SN": "xxxxxxxx",
+       "dyn": "f"
+      },
+      {
+       "SN": "x-------"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isaret-uzun-sus",
+   "cat": "okuma",
+   "notation": "read",
+   "road": true,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 72,
+   "goal": 100,
+   "title": {
+    "tr": "Çok ölçülük sus",
+    "nl": "Meermaatse rust",
+    "en": "Multi-bar rest"
+   },
+   "tip": {
+    "tr": "Kalın çizgi ve üstündeki sayı: o kadar ölçü sus. Burada 4 ölçü boyunca 1 2 3 4 diye sayarak bekle (ölçüleri parmakla say), sonra gir. Orkestra ve şarkı notalarında çok sık.",
+    "nl": "Een dikke balk met een getal erboven: zoveel maten rust. Wacht hier 4 maten en tel 1 2 3 4 (tel de maten op je vingers), kom dan weer in. Heel gewoon in orkest- en songnotatie.",
+    "en": "A thick bar with a number above it: rest for that many bars. Wait 4 bars here counting 1 2 3 4 (count the bars on your fingers), then come back in. Very common in band and song charts."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-"
+      },
+      {
+       "mr": 4
+      },
+      {
+       "SN": "xxxxx-x-"
+      },
+      {
+       "SN": "xx-xxx-x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rud-tek-4",
+   "cat": "rudiment",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Dörtlük tek vuruşlar",
+    "nl": "Enkele slagen in kwarten",
+    "en": "Single strokes in quarters"
+   },
+   "tip": {
+    "tr": "R L R L. İki baget aynı yükseklikten başlasın ve aynı yere dönsün. Baget kafadan seksin, sen sadece yukarıda yakala.",
+    "nl": "R L R L. Beide stokken starten op dezelfde hoogte en keren terug naar dezelfde plek. Laat de stok terugveren en vang hem boven op.",
+    "en": "R L R L. Both sticks start from the same height and come back to the same place. Let the stick rebound and just catch it at the top."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxx"
+      },
+      {
+       "SN": "xxxx"
+      }
+     ],
+     "st": "RLRLRLRL"
+    }
+   ]
+  },
+  {
+   "id": "rud-tek-8",
+   "cat": "rudiment",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 110,
+   "title": {
+    "tr": "Sekizlik tek vuruşlar",
+    "nl": "Enkele slagen in achtsten",
+    "en": "Single strokes in eighths"
+   },
+   "tip": {
+    "tr": "Aynı hareket, iki kat sık. Sesler eşit olmalı: kayıt al, sağ ve sol aynı mı dinle.",
+    "nl": "Dezelfde beweging, twee keer zo vaak. De slagen moeten gelijk klinken: neem jezelf op en luister of rechts en links hetzelfde zijn.",
+    "en": "The same motion, twice as often. The strokes should sound even: record yourself and listen whether right and left match."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxxxxx"
+      },
+      {
+       "SN": "xxxxxxxx"
+      }
+     ],
+     "st": "RLRLRLRLRLRLRLRL"
+    }
+   ]
+  },
+  {
+   "id": "single-stroke",
+   "cat": "rudiment",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 120,
+   "title": {
+    "tr": "Single stroke roll",
+    "nl": "Single stroke roll",
+    "en": "Single stroke roll"
+   },
+   "tip": {
+    "tr": "Sağ-sol sırayla onaltılıklar. Aksanlar vuruş başlarında, diğerleri alçaktan. Hızlandıkça baget yüksekliği azalır, ses eşit kalır.",
+    "nl": "Rechts-links om en om in zestienden. Accenten op de tel, de rest laag. Sneller spelen betekent lagere stokken, het geluid blijft gelijk.",
+    "en": "Right-left alternating sixteenths. Accents on the beat, the rest low. As you speed up the sticks get lower; the sound stays even."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "XxxxXxxxXxxxXxxx"
+      }
+     ],
+     "st": "RLRLRLRLRLRLRLRL"
+    }
+   ]
+  },
+  {
+   "id": "rud-aksan-kay",
+   "cat": "rudiment",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 100,
+   "title": {
+    "tr": "Kayan aksan",
+    "nl": "Verschuivend accent",
+    "en": "Moving accent"
+   },
+   "tip": {
+    "tr": "Aksan her ölçüde bir onaltılık kayıyor: 1, e, ve, a. Aksansız notalar hep alçak. İki yükseklik arasında rahat geçiş, bütün rudimentlerin anahtarı.",
+    "nl": "Het accent schuift elke maat één zestiende op: 1, e, en, a. De noten zonder accent blijven laag. Soepel wisselen tussen twee hoogtes is de sleutel tot alle rudimenten.",
+    "en": "The accent moves one sixteenth each bar: 1, e, and, a. The unaccented notes stay low. Moving easily between two heights is the key to every rudiment."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "XxxxXxxxXxxxXxxx"
+      },
+      {
+       "SN": "xXxxxXxxxXxxxXxx"
+      },
+      {
+       "SN": "xxXxxxXxxxXxxxXx"
+      },
+      {
+       "SN": "xxxXxxxXxxxXxxxX"
+      }
+     ],
+     "st": "RLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRL"
+    }
+   ]
+  },
+  {
+   "id": "rud-cift-8",
+   "cat": "rudiment",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 110,
+   "title": {
+    "tr": "Sekizlik çift vuruşlar",
+    "nl": "Dubbele slagen in achtsten",
+    "en": "Double strokes in eighths"
+   },
+   "tip": {
+    "tr": "RR LL. İkinci vuruşu parmaklarla ve bilekle kendin çal, sekmeye bırakma. İki vuruş aynı sesle.",
+    "nl": "RR LL. Speel de tweede slag zelf met vingers en pols, laat hem niet aan de terugslag over. Beide slagen even sterk.",
+    "en": "RR LL. Play the second stroke yourself with fingers and wrist; don’t leave it to the bounce. Both strokes equally strong."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxxxxx"
+      },
+      {
+       "SN": "xxxxxxxx"
+      }
+     ],
+     "st": "RRLLRRLLRRLLRRLL"
+    }
+   ]
+  },
+  {
+   "id": "double-stroke",
+   "cat": "rudiment",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 120,
+   "title": {
+    "tr": "Long roll (double stroke open roll)",
+    "nl": "Long roll (double stroke open roll)",
+    "en": "Long roll (double stroke open roll)"
+   },
+   "tip": {
+    "tr": "Onaltılık çift vuruşlar: RR LL. Yavaşta her vuruş ayrı ayrı çalınır (açık), hızlandıkça kapanıp rulo olur. Yavaştan başla, hızlan, sonra yine yavaşla.",
+    "nl": "Dubbele slagen in zestienden: RR LL. Langzaam is elke slag apart te horen (open); sneller sluit het tot een roffel. Begin langzaam, versnel en vertraag weer.",
+    "en": "Double strokes in sixteenths: RR LL. Slowly, every stroke is separate (open); faster, it closes into a roll. Start slow, speed up, then slow down again."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxxxxxxxxxxxxx"
+      }
+     ],
+     "st": "RRLLRRLLRRLLRRLL"
+    }
+   ]
+  },
+  {
+   "id": "rud-5",
+   "cat": "rudiment",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Five stroke roll",
+    "nl": "Five stroke roll",
+    "en": "Five stroke roll"
+   },
+   "tip": {
+    "tr": "RR LL R: iki çift vuruş ve aksanlı bir son vuruş. Her grup diğer elle başlar. Aksan vuruşun başında.",
+    "nl": "RR LL R: twee dubbele slagen en een laatste slag met accent. Elke groep begint met de andere hand. Het accent valt op de tel.",
+    "en": "RR LL R: two doubles and an accented last stroke. Each group starts with the other hand. The accent lands on the beat."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxX---xxxxX---"
+      }
+     ],
+     "st": "RRLLR   LLRRL   "
+    }
+   ]
+  },
+  {
+   "id": "rud-7",
+   "cat": "rudiment",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Seven stroke roll",
+    "nl": "Seven stroke roll",
+    "en": "Seven stroke roll"
+   },
+   "tip": {
+    "tr": "LL RR LL R: üç çift vuruş ve bir aksan. Çift vuruşlar eşit, aksan net.",
+    "nl": "LL RR LL R: drie dubbele slagen en een accent. De dubbele slagen gelijk, het accent duidelijk.",
+    "en": "LL RR LL R: three doubles and an accent. Even doubles, a clear accent."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxxxX-xxxxxxX-"
+      }
+     ],
+     "st": "LLRRLLR RRLLRRL "
+    }
+   ]
+  },
+  {
+   "id": "rud-9",
+   "cat": "rudiment",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Nine stroke roll",
+    "nl": "Nine stroke roll",
+    "en": "Nine stroke roll"
+   },
+   "tip": {
+    "tr": "Dört çift vuruş + aksan: RR LL RR LL R. Aksandan sonra elleri yine alçak hazırla.",
+    "nl": "Vier dubbele slagen + accent: RR LL RR LL R. Breng na het accent je handen weer laag.",
+    "en": "Four doubles + accent: RR LL RR LL R. After the accent, bring your hands low again."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxxxxxX-------"
+      },
+      {
+       "SN": "xxxxxxxxX-------"
+      }
+     ],
+     "st": "RRLLRRLLR       LLRRLLRRL       "
+    }
+   ]
+  },
+  {
+   "id": "rud-10",
+   "cat": "rudiment",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Ten stroke roll",
+    "nl": "Ten stroke roll",
+    "en": "Ten stroke roll"
+   },
+   "tip": {
+    "tr": "Dört çift vuruş + iki aksanlı tek vuruş: RR LL RR LL R L.",
+    "nl": "Vier dubbele slagen + twee enkele slagen met accent: RR LL RR LL R L.",
+    "en": "Four doubles + two accented singles: RR LL RR LL R L."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxxxxxX-X-----"
+      },
+      {
+       "SN": "xxxxxxxxX-X-----"
+      }
+     ],
+     "st": "RRLLRRLLR L     RRLLRRLLR L     "
+    }
+   ]
+  },
+  {
+   "id": "rud-11",
+   "cat": "rudiment",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Eleven stroke roll",
+    "nl": "Eleven stroke roll",
+    "en": "Eleven stroke roll"
+   },
+   "tip": {
+    "tr": "Beş çift vuruş + aksan. Her ölçü diğer elle başlar.",
+    "nl": "Vijf dubbele slagen + accent. Elke maat begint met de andere hand.",
+    "en": "Five doubles + accent. Each bar starts with the other hand."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxxxxxxxX-----"
+      },
+      {
+       "SN": "xxxxxxxxxxX-----"
+      }
+     ],
+     "st": "RRLLRRLLRRL     LLRRLLRRLLR     "
+    }
+   ]
+  },
+  {
+   "id": "rud-13",
+   "cat": "rudiment",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Thirteen stroke roll",
+    "nl": "Thirteen stroke roll",
+    "en": "Thirteen stroke roll"
+   },
+   "tip": {
+    "tr": "Altı çift vuruş + aksan. Uzun rulolarda omuzlar gevşek, nefes al.",
+    "nl": "Zes dubbele slagen + accent. Bij lange roffels: schouders los en blijf ademen.",
+    "en": "Six doubles + accent. In long rolls keep your shoulders loose and keep breathing."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxxxxxxxxxX---"
+      },
+      {
+       "SN": "xxxxxxxxxxxxX---"
+      }
+     ],
+     "st": "RRLLRRLLRRLLR   LLRRLLRRLLRRL   "
+    }
+   ]
+  },
+  {
+   "id": "rud-15",
+   "cat": "rudiment",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Fifteen stroke roll",
+    "nl": "Fifteen stroke roll",
+    "en": "Fifteen stroke roll"
+   },
+   "tip": {
+    "tr": "Yedi çift vuruş + aksan. Sesin baştan sona aynı kalsın; sona doğru düşmesin.",
+    "nl": "Zeven dubbele slagen + accent. Het volume blijft van begin tot eind gelijk; laat het niet wegzakken.",
+    "en": "Seven doubles + accent. Keep the volume the same from start to end; don’t let it drop."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxxxxxxxxxxxX-"
+      },
+      {
+       "SN": "xxxxxxxxxxxxxxX-"
+      }
+     ],
+     "st": "RRLLRRLLRRLLRRL LLRRLLRRLLRRLLR "
+    }
+   ]
+  },
+  {
+   "id": "paradiddle",
+   "cat": "rudiment",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 110,
+   "title": {
+    "tr": "Single paradiddle",
+    "nl": "Single paradiddle",
+    "en": "Single paradiddle"
+   },
+   "tip": {
+    "tr": "RLRR LRLL. Aksan her grubun ilk notasında, diğerleri alçaktan. Çift vuruş (RR, LL) tek vuruşlar kadar net olsun.",
+    "nl": "RLRR LRLL. Accent op de eerste noot van elke groep, de rest laag. De dubbele slag (RR, LL) net zo helder als de enkele.",
+    "en": "RLRR LRLL. Accent the first note of each group, keep the rest low. The double (RR, LL) as clear as the singles."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "XxxxXxxxXxxxXxxx"
+      }
+     ],
+     "st": "RLRRLRLLRLRRLRLL"
+    }
+   ]
+  },
+  {
+   "id": "rud-dbl-para",
+   "cat": "rudiment",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Double paradiddle",
+    "nl": "Double paradiddle",
+    "en": "Double paradiddle"
+   },
+   "tip": {
+    "tr": "RLRLRR LRLRLL: dört tek + bir çift. Burada sekizlik triole ile yazıldı, aksan her altılı grubun başında.",
+    "nl": "RLRLRR LRLRLL: vier enkele + één dubbele. Hier in achtste triolen geschreven, met het accent aan het begin van elke zesgroep.",
+    "en": "RLRLRR LRLRLL: four singles + one double. Written in eighth-note triplets here, with the accent at the start of each group of six."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "XxxxxxXxxxxx"
+      },
+      {
+       "SN": "XxxxxxXxxxxx"
+      }
+     ],
+     "st": "RLRLRRLRLRLLRLRLRRLRLRLL"
+    }
+   ]
+  },
+  {
+   "id": "rud-pdd",
+   "cat": "rudiment",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 6,
+   "bpm": 50,
+   "goal": 84,
+   "title": {
+    "tr": "Paradiddle-diddle",
+    "nl": "Paradiddle-diddle",
+    "en": "Paradiddle-diddle"
+   },
+   "tip": {
+    "tr": "RLRRLL: iki tek + iki çift, hep aynı elle başlar. Onaltılık triolelerde akıcı bir figür; flam paradiddle-diddle’ın hazırlığı.",
+    "nl": "RLRRLL: twee enkele + twee dubbele, begint steeds met dezelfde hand. Loopt soepel in zestiende triolen; de voorbereiding op de flam paradiddle-diddle.",
+    "en": "RLRRLL: two singles + two doubles, always starting with the same hand. It flows in sixteenth triplets; the preparation for the flam paradiddle-diddle."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "XxxxxxXxxxxxXxxxxxXxxxxx"
+      }
+     ],
+     "st": "RLRRLLRLRRLLRLRRLLRLRRLL"
+    }
+   ]
+  },
+  {
+   "id": "rud-flam-hazir",
+   "cat": "rudiment",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 90,
+   "title": {
+    "tr": "Flam hazırlığı: tek elle",
+    "nl": "Flam-voorbereiding: één hand",
+    "en": "Flam preparation: one hand"
+   },
+   "tip": {
+    "tr": "Önce aynı tarafa: ilk ölçüde hep sağ flam (sol alçakta, sağ yukarıda), ikincide hep sol flam. Alçak baget kafaya 2–3 cm, yüksek baget 20–25 cm. İkisini birlikte bırak; alçak olan önce varır.",
+    "nl": "Eerst steeds dezelfde kant: in de eerste maat alleen rechter flams (links laag, rechts hoog), in de tweede alleen linker. De lage stok 2–3 cm boven het vel, de hoge 20–25 cm. Laat ze samen vallen; de lage komt als eerste aan.",
+    "en": "First one side only: in bar one only right flams (left low, right high), in bar two only left flams. Low stick 2–3 cm above the head, high stick 20–25 cm. Drop them together; the low one arrives first."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "ffff"
+      },
+      {
+       "SN": "ffff"
+      }
+     ],
+     "st": "RRRRLLLL"
+    }
+   ]
+  },
+  {
+   "id": "rud-flam",
+   "cat": "rudiment",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Flam",
+    "nl": "Flam",
+    "en": "Flam"
+   },
+   "tip": {
+    "tr": "Değişmeli flam: lR rL. Asıl notayı çalan el aşağıda kalır ve bir sonraki flam’in süs notası olur; süs notasını çalan el yukarı çıkar.",
+    "nl": "Wisselende flam: lR rL. De hand die de hoofdnoot speelt blijft laag en wordt het voorslagje van de volgende flam; de hand van het voorslagje gaat omhoog.",
+    "en": "Alternating flam: lR rL. The hand that plays the main note stays low and becomes the grace note of the next flam; the grace-note hand goes up."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "ffff"
+      },
+      {
+       "SN": "ffff"
+      }
+     ],
+     "st": "RLRLRLRL"
+    }
+   ]
+  },
+  {
+   "id": "rud-flam-tap",
+   "cat": "rudiment",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 92,
+   "title": {
+    "tr": "Flam tap",
+    "nl": "Flam tap",
+    "en": "Flam tap"
+   },
+   "tip": {
+    "tr": "lR R rL L: her çift vuruşun ilk notası flam. İkinci nota alçak bir dokunuş; o anda öbür el yukarı hazırlanır.",
+    "nl": "lR R rL L: de eerste noot van elke dubbele slag is een flam. De tweede noot is een lage tik; ondertussen gaat de andere hand omhoog.",
+    "en": "lR R rL L: the first note of each double is a flam. The second note is a low tap; meanwhile the other hand gets ready up high."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "FxFxFxFxFxFxFxFx"
+      }
+     ],
+     "st": "RRLLRRLLRRLLRRLL"
+    }
+   ]
+  },
+  {
+   "id": "rud-flam-acc",
+   "cat": "rudiment",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 50,
+   "goal": 92,
+   "title": {
+    "tr": "Flam accent",
+    "nl": "Flam accent",
+    "en": "Flam accent"
+   },
+   "tip": {
+    "tr": "lR L R – rL R L: triole başında aksanlı flam, sonra iki alçak nota. Eller her grupta yer değiştirir.",
+    "nl": "lR L R – rL R L: een geaccentueerde flam aan het begin van de triool, dan twee lage noten. De handen wisselen elke groep.",
+    "en": "lR L R – rL R L: an accented flam at the start of the triplet, then two low notes. The hands swap every group."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "FxxFxxFxxFxx"
+      },
+      {
+       "SN": "FxxFxxFxxFxx"
+      }
+     ],
+     "st": "RLRLRLRLRLRLRLRLRLRLRLRL"
+    }
+   ]
+  },
+  {
+   "id": "rud-flamacue",
+   "cat": "rudiment",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 92,
+   "title": {
+    "tr": "Flamacue",
+    "nl": "Flamacue",
+    "en": "Flamacue"
+   },
+   "tip": {
+    "tr": "lR L R L lR: ilk ve son nota flam, aksan ikinci notada (e). Aksanın flam’de değil ikinci notada olması bu rudimentin özü.",
+    "nl": "lR L R L lR: eerste en laatste noot zijn flams, het accent valt op de tweede noot (e). Dat het accent op de tweede noot zit en niet op de flam, is de kern.",
+    "en": "lR L R L lR: first and last notes are flams, the accent is on the second note (e). The accent sitting on the second note, not the flam, is the whole point."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "fXxxf---fXxxf---"
+      }
+     ],
+     "st": "RLRLR   LRLRL   "
+    }
+   ]
+  },
+  {
+   "id": "rud-flam-para",
+   "cat": "rudiment",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 92,
+   "title": {
+    "tr": "Flam paradiddle",
+    "nl": "Flam paradiddle",
+    "en": "Flam paradiddle"
+   },
+   "tip": {
+    "tr": "lR L R R – rL R L L: paradiddle’ın ilk notası flam. Çift vuruştan sonraki el hemen alçak hazırlanmalı.",
+    "nl": "lR L R R – rL R L L: de eerste noot van de paradiddle is een flam. Na de dubbele slag moet die hand meteen laag klaarstaan.",
+    "en": "lR L R R – rL R L L: the first note of the paradiddle is a flam. After the double, that hand must be ready low straight away."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "FxxxFxxxFxxxFxxx"
+      }
+     ],
+     "st": "RLRRLRLLRLRRLRLL"
+    }
+   ]
+  },
+  {
+   "id": "rud-flam-pdd",
+   "cat": "rudiment",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 6,
+   "bpm": 45,
+   "goal": 80,
+   "title": {
+    "tr": "Flam paradiddle-diddle",
+    "nl": "Flam paradiddle-diddle",
+    "en": "Flam paradiddle-diddle"
+   },
+   "tip": {
+    "tr": "lR L R R L L – rL R L L R R: paradiddle-diddle’ın ilk notası flam. Onaltılık triolelerde, her grup diğer elle.",
+    "nl": "lR L R R L L – rL R L L R R: de eerste noot van de paradiddle-diddle is een flam. In zestiende triolen, elke groep met de andere hand.",
+    "en": "lR L R R L L – rL R L L R R: the first note of the paradiddle-diddle is a flam. In sixteenth triplets, each group with the other hand."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "FxxxxxFxxxxxFxxxxxFxxxxx"
+      }
+     ],
+     "st": "RLRRLLLRLLRRRLRRLLLRLLRR"
+    }
+   ]
+  },
+  {
+   "id": "rud-drag-acik",
+   "cat": "rudiment",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Açık drag: LL R",
+    "nl": "Open drag: LL R",
+    "en": "Open drag: LL R"
+   },
+   "tip": {
+    "tr": "Drag’in yavaş hali: iki yumuşak çift vuruş + aksan, onaltılık olarak yazıldı. Çift vuruş alçak ve eşit olsun; tempo arttıkça bu iki nota küçülüp süs notası olur.",
+    "nl": "De langzame vorm van de drag: twee zachte dubbele slagen + accent, als zestienden geschreven. Houd de dubbele slag laag en gelijk; als het tempo stijgt worden het voorslagen.",
+    "en": "The slow form of the drag: two soft doubles + an accent, written as sixteenths. Keep the double low and even; as the tempo rises they shrink into grace notes."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "ggX-ggX-ggX-ggX-"
+      }
+     ],
+     "st": "LLR RRL LLR RRL "
+    }
+   ]
+  },
+  {
+   "id": "rud-drag",
+   "cat": "rudiment",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Drag (ruff)",
+    "nl": "Drag (ruff)",
+    "en": "Drag (ruff)"
+   },
+   "tip": {
+    "tr": "llR rrL: süs notaları bir çift vuruş, asıl nota aksanlı. Süs notaları kısa ve alçak, “brrrap” değil “dr-AP”.",
+    "nl": "llR rrL: de voorslagen zijn een dubbele slag, de hoofdnoot krijgt een accent. Voorslagen kort en laag: niet “brrrap” maar “dr-AP”.",
+    "en": "llR rrL: the grace notes are a double, the main note is accented. Grace notes short and low: not “brrrap” but “dr-AP”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "DDDD"
+      },
+      {
+       "SN": "DDDD"
+      }
+     ],
+     "st": "RLRLRLRL"
+    }
+   ]
+  },
+  {
+   "id": "rud-sdt",
+   "cat": "rudiment",
    "level": 2,
    "ts": "4/4",
    "sub": 2,
    "bpm": 60,
    "goal": 100,
    "title": {
-    "tr": "3. Sekizlik sus",
-    "nl": "3. Achtste rusten",
-    "en": "3. Eighth rests"
+    "tr": "Single drag tap",
+    "nl": "Single drag tap",
+    "en": "Single drag tap"
    },
    "tip": {
-    "tr": "Önce sadece tıkla, davul sesi kapalı oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra tekrar dene. \"Yeni nota\" ile her seferinde başka bir parça gelir.",
-    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer opnieuw. Met \"Nieuwe noten\" krijg je steeds een ander stuk.",
-    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. \"New notes\" gives you a different piece every time."
+    "tr": "llR L – rrL R: drag’li nota ve arkasından aksanlı tek vuruş. Aksan drag’de değil ikinci notada.",
+    "nl": "llR L – rrL R: een noot met drag en daarna een enkele slag met accent. Het accent valt niet op de drag maar op de tweede noot.",
+    "en": "llR L – rrL R: a note with a drag, then an accented single. The accent is not on the drag but on the second note."
    },
    "lines": [
     {
      "bars": [
       {
-       "SN": "x-x-x-x-"
+       "SN": "dXdXdXdX"
+      },
+      {
+       "SN": "dXdXdXdX"
       }
-     ]
+     ],
+     "st": "RLLRRLLRRLLRRLLR"
     }
    ]
   },
   {
-   "id": "read-4",
-   "cat": "okuma",
-   "builder": "read",
-   "read": 4,
+   "id": "rud-ddt",
+   "cat": "rudiment",
    "level": 2,
    "ts": "4/4",
-   "sub": 2,
-   "bpm": 60,
-   "goal": 100,
+   "sub": 4,
+   "bpm": 50,
+   "goal": 90,
    "title": {
-    "tr": "4. Onaltılıklar",
-    "nl": "4. Zestienden",
-    "en": "4. Sixteenth notes"
+    "tr": "Double drag tap",
+    "nl": "Double drag tap",
+    "en": "Double drag tap"
    },
    "tip": {
-    "tr": "Önce sadece tıkla, davul sesi kapalı oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra tekrar dene. \"Yeni nota\" ile her seferinde başka bir parça gelir.",
-    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer opnieuw. Met \"Nieuwe noten\" krijg je steeds een ander stuk.",
-    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. \"New notes\" gives you a different piece every time."
+    "tr": "llR llR L: aynı elle iki drag’li nota, sonra aksanlı tek vuruş. Süs notalarını hep aynı el çalar; o el alçakta kalsın.",
+    "nl": "llR llR L: twee noten met drag met dezelfde hand, dan een enkele slag met accent. De voorslagen komen steeds van dezelfde hand; houd die laag.",
+    "en": "llR llR L: two drag notes with the same hand, then an accented single. The grace notes always come from the same hand; keep it low."
    },
    "lines": [
     {
      "bars": [
       {
-       "SN": "x-x-x-x-"
+       "SN": "ddX-ddX-ddX-ddX-"
+      }
+     ],
+     "st": "RRL LLR RRL LLR "
+    }
+   ]
+  },
+  {
+   "id": "rud-l25",
+   "cat": "rudiment",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 92,
+   "title": {
+    "tr": "Lesson 25",
+    "nl": "Lesson 25",
+    "en": "Lesson 25"
+   },
+   "tip": {
+    "tr": "llR L R: drag’li nota, tek vuruş ve aksan; üçüncü nota aksanlı. Sonra diğer elle: rrL R L.",
+    "nl": "llR L R: een noot met drag, een enkele slag en een accent op de derde noot. Daarna met de andere hand: rrL R L.",
+    "en": "llR L R: a drag note, a single, and an accent on the third note. Then with the other hand: rrL R L."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "dxX-dxX-dxX-dxX-"
+      }
+     ],
+     "st": "RLR LRL RLR LRL "
+    }
+   ]
+  },
+  {
+   "id": "rud-dp1",
+   "cat": "rudiment",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 90,
+   "title": {
+    "tr": "Drag paradiddle #1",
+    "nl": "Drag paradiddle #1",
+    "en": "Drag paradiddle #1"
+   },
+   "tip": {
+    "tr": "R – llR L R R: aksanlı bir dörtlük, sonra ilk notası drag’li bir paradiddle.",
+    "nl": "R – llR L R R: een kwart met accent, dan een paradiddle met een drag op de eerste noot.",
+    "en": "R – llR L R R: an accented quarter, then a paradiddle with a drag on its first note."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "X---dxxxX---dxxx"
+      }
+     ],
+     "st": "R   RLRRL   LRLL"
+    }
+   ]
+  },
+  {
+   "id": "rud-dp2",
+   "cat": "rudiment",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 90,
+   "title": {
+    "tr": "Drag paradiddle #2",
+    "nl": "Drag paradiddle #2",
+    "en": "Drag paradiddle #2"
+   },
+   "tip": {
+    "tr": "R – llR – llR L R R: iki aksanlı sekizlik (ikincisi drag’li), sonra drag’li paradiddle.",
+    "nl": "R – llR – llR L R R: twee achtsten met accent (de tweede met drag), dan een paradiddle met drag.",
+    "en": "R – llR – llR L R R: two accented eighths (the second with a drag), then a paradiddle with a drag."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "X-D-dxxxX-D-dxxx"
+      }
+     ],
+     "st": "R R RLRRL L LRLL"
+    }
+   ]
+  },
+  {
+   "id": "rud-rata-hazir",
+   "cat": "rudiment",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 6,
+   "bpm": 50,
+   "goal": 84,
+   "title": {
+    "tr": "Ratamacue hazırlığı",
+    "nl": "Ratamacue-voorbereiding",
+    "en": "Ratamacue preparation"
+   },
+   "tip": {
+    "tr": "Drag’siz: onaltılık triole + aksanlı sekizlik. “1 la li ve”, aksan “ve”de. Bunu rahat çalınca ilk notaya drag ekle.",
+    "nl": "Zonder drag: zestiende triool + achtste met accent. “1 la li en”, het accent op “en”. Gaat dit makkelijk, zet dan een drag op de eerste noot.",
+    "en": "Without the drag: sixteenth triplet + accented eighth. “1 la li and”, accent on “and”. When this feels easy, add a drag to the first note."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxX--xxxX--xxxX--xxxX--"
+      }
+     ],
+     "st": "RLRL  LRLR  RLRL  LRLR  "
+    }
+   ]
+  },
+  {
+   "id": "rud-rata1",
+   "cat": "rudiment",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 6,
+   "bpm": 50,
+   "goal": 84,
+   "title": {
+    "tr": "Single ratamacue",
+    "nl": "Single ratamacue",
+    "en": "Single ratamacue"
+   },
+   "tip": {
+    "tr": "llR L R L>: drag’li triole ve aksanlı son nota. Sonra diğer elle: rrL R L R>.",
+    "nl": "llR L R L>: een triool met drag en een laatste noot met accent. Dan met de andere hand: rrL R L R>.",
+    "en": "llR L R L>: a triplet with a drag and an accented last note. Then with the other hand: rrL R L R>."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "dxxX--dxxX--dxxX--dxxX--"
+      }
+     ],
+     "st": "RLRL  LRLR  RLRL  LRLR  "
+    }
+   ]
+  },
+  {
+   "id": "rud-rata2",
+   "cat": "rudiment",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 6,
+   "bpm": 50,
+   "goal": 84,
+   "title": {
+    "tr": "Double ratamacue",
+    "nl": "Double ratamacue",
+    "en": "Double ratamacue"
+   },
+   "tip": {
+    "tr": "llR – llR L R L>: başta drag’li bir sekizlik, sonra single ratamacue.",
+    "nl": "llR – llR L R L>: eerst een achtste met drag, dan een single ratamacue.",
+    "en": "llR – llR L R L>: first an eighth with a drag, then a single ratamacue."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "d--dxxX-----d--dxxX-----"
+      }
+     ],
+     "st": "R  RLRL     L  LRLR     "
+    }
+   ]
+  },
+  {
+   "id": "rud-rata3",
+   "cat": "rudiment",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 6,
+   "bpm": 50,
+   "goal": 84,
+   "title": {
+    "tr": "Triple ratamacue",
+    "nl": "Triple ratamacue",
+    "en": "Triple ratamacue"
+   },
+   "tip": {
+    "tr": "llR – llR – llR L R L>: başta drag’li iki sekizlik, sonra single ratamacue. Aksan en sonda.",
+    "nl": "llR – llR – llR L R L>: eerst twee achtsten met drag, dan een single ratamacue. Het accent zit helemaal aan het eind.",
+    "en": "llR – llR – llR L R L>: first two eighths with drags, then a single ratamacue. The accent is at the very end."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "d--d--dxxX--d--d--dxxX--"
+      }
+     ],
+     "st": "R  R  RLRL  L  L  LRLR  "
+    }
+   ]
+  },
+  {
+   "id": "u-para-groove",
+   "cat": "rudiment-atak",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 70,
+   "goal": 96,
+   "title": {
+    "tr": "Paradiddle groove",
+    "nl": "Paradiddle-groove",
+    "en": "Paradiddle groove"
+   },
+   "tip": {
+    "tr": "Paradiddle sticking’i sete dağıldı: R’ler hi-hat’te, L’ler trampette. 2 ve 4’teki L aksanlı (backbeat), diğer L’ler ghost nota. Funk ve fusion’da çok kullanılan bir doku.",
+    "nl": "De paradiddle-sticking over het drumstel: de R’s op de hi-hat, de L’s op de snare. De L op 2 en 4 krijgt een accent (backbeat), de andere L’s zijn ghostnotes. Veel gebruikt in funk en fusion.",
+    "en": "The paradiddle sticking spread over the kit: R’s on the hi-hat, L’s on the snare. The L on 2 and 4 is accented (backbeat), the other L’s are ghost notes. A texture used a lot in funk and fusion."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-xx-x--x-xx-x--",
+       "SN": "-g--X-gg-g--X-gg",
+       "BD": "x---------x-----"
+      },
+      {
+       "HH": "x-xx-x--x-xx-x--",
+       "SN": "-g--X-gg-g--X-gg",
+       "BD": "x-------x-x-----"
+      }
+     ],
+     "st": "RLRRLRLLRLRRLRLLRLRRLRLLRLRRLRLL"
+    }
+   ]
+  },
+  {
+   "id": "u-marsch",
+   "cat": "rudiment-atak",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 76,
+   "goal": 104,
+   "title": {
+    "tr": "Marş: 5’li rulo ve flam",
+    "nl": "Mars: vijfslagroffel en flams",
+    "en": "March: five-stroke rolls and flams"
+   },
+   "tip": {
+    "tr": "Bando ve marş trampetinin dili: bas davul her vuruşta, trampette 5’li rulolar, flam’ler ve flam tap. Rudimentlerin müzikte ilk kullanıldığı yer burası.",
+    "nl": "De taal van de marssnare: de bassdrum op elke tel, op de snare vijfslagroffels, flams en flam taps. Hier werden rudimenten voor het eerst muzikaal gebruikt.",
+    "en": "The language of marching snare: bass drum on every beat, five-stroke rolls, flams and flam taps on the snare. This is where rudiments were first used musically."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxX---xxxxX---",
+       "BD": "x---x---x---x---"
+      },
+      {
+       "SN": "f---f---FxFxX---",
+       "BD": "x---x---x---x---"
+      }
+     ],
+     "st": "RRLLR   LLRRL   R   L   RRLLR   "
+    }
+   ]
+  },
+  {
+   "id": "u-flam-atak",
+   "cat": "rudiment-atak",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 80,
+   "goal": 110,
+   "title": {
+    "tr": "Flam’li atak",
+    "nl": "Fill met flams",
+    "en": "Fill with flams"
+   },
+   "tip": {
+    "tr": "Üç ölçü groove, dördüncüde flam’li atak: trampet, tom, yer tomu. Flam’ler atağı “kalın” duyurur; rock ve pop’ta çok sık.",
+    "nl": "Drie maten groove, in de vierde een fill met flams: snare, tom, floortom. Flams laten een fill “dik” klinken; heel gewoon in rock en pop.",
+    "en": "Three bars of groove, a flam fill in the fourth: snare, tom, floor tom. Flams make a fill sound “fat”; very common in rock and pop."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "SN": "F-x-F-x---------",
+       "T1": "--------F-x-----",
+       "FT": "------------F-x-",
+       "BD": "x-------x-------"
+      }
+     ],
+     "st": "                                                R L R L R L R L "
+    }
+   ]
+  },
+  {
+   "id": "u-rata-atak",
+   "cat": "rudiment-atak",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 6,
+   "bpm": 70,
+   "goal": 96,
+   "title": {
+    "tr": "Ratamacue atağı",
+    "nl": "Ratamacue-fill",
+    "en": "Ratamacue fill"
+   },
+   "tip": {
+    "tr": "Single ratamacue’nun triolesi trampette, aksanı tomlarda. Her vuruşta bir ratamacue; dört tane bir ölçüyü doldurur.",
+    "nl": "De triool van de single ratamacue op de snare, het accent op de toms. Elke tel één ratamacue; vier vullen een maat.",
+    "en": "The triplet of the single ratamacue on the snare, the accent on the toms. One ratamacue per beat; four fill a bar."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "CR": "x-----------------------",
+       "HH": "---x--x--x--x--x--x--x--",
+       "SN": "------x-----------x-----",
+       "BD": "x-----------x-----------"
+      },
+      {
+       "SN": "dxx---dxx---dxx---dxx---",
+       "T1": "---X-----------X--------",
+       "FT": "---------X-----------X--",
+       "BD": "x-----------x-----------"
+      }
+     ],
+     "st": "                        RLRL  LRLR  RLRL  LRLR  "
+    }
+   ]
+  },
+  {
+   "id": "kick16-1",
+   "cat": "el-ayak",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 70,
+   "goal": 100,
+   "title": {
+    "tr": "1 ve 3",
+    "nl": "1 en 3",
+    "en": "1 and 3"
+   },
+   "tip": {
+    "tr": "Başlangıç noktası: kick 1 ve 3’te. Hi-hat’i ve trampeti hiç değiştirmeden aşağıdaki adımlara geçeceğiz. Yüksek sesle “1 e ve a” say.",
+    "nl": "Het startpunt: kick op 1 en 3. Hi-hat en snare blijven in alle volgende stappen hetzelfde. Tel hardop “1 e en a”.",
+    "en": "The starting point: kick on 1 and 3. Hi-hat and snare stay the same in every next step. Count out loud “1 e and a”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
       }
      ]
     }
    ]
   },
   {
-   "id": "read-5",
-   "cat": "okuma",
-   "builder": "read",
-   "read": 5,
-   "level": 3,
+   "id": "kick16-2",
+   "cat": "el-ayak",
+   "level": 1,
    "ts": "4/4",
-   "sub": 2,
-   "bpm": 60,
+   "sub": 4,
+   "bpm": 70,
    "goal": 100,
    "title": {
-    "tr": "5. Sekizlik ve onaltılık",
-    "nl": "5. Achtsten en zestienden",
-    "en": "5. Eighths with sixteenths"
+    "tr": "“ve”ye kick",
+    "nl": "Kick op “en”",
+    "en": "Kick on the “and”"
    },
    "tip": {
-    "tr": "Önce sadece tıkla, davul sesi kapalı oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra tekrar dene. \"Yeni nota\" ile her seferinde başka bir parça gelir.",
-    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer opnieuw. Met \"Nieuwe noten\" krijg je steeds een ander stuk.",
-    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. \"New notes\" gives you a different piece every time."
+    "tr": "Kick 3’ün “ve”sine, sonra 1’in “ve”sine de geliyor. “ve”de hi-hat ile kick birlikte vurur.",
+    "nl": "De kick komt op 3-en, daarna ook op 1-en. Op “en” spelen hi-hat en kick samen.",
+    "en": "The kick goes to the “and” of 3, then the “and” of 1 too. On the “and”, hi-hat and kick play together."
    },
    "lines": [
     {
      "bars": [
       {
-       "SN": "x-x-x-x-"
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
       }
      ]
     }
    ]
   },
   {
-   "id": "read-6",
-   "cat": "okuma",
-   "builder": "read",
-   "read": 6,
-   "level": 3,
+   "id": "kick16-3",
+   "cat": "el-ayak",
+   "level": 2,
    "ts": "4/4",
-   "sub": 2,
-   "bpm": 60,
+   "sub": 4,
+   "bpm": 70,
    "goal": 100,
    "title": {
-    "tr": "6. Noktalı ve kaydırılmış",
-    "nl": "6. Gepunkteerd en verschoven",
-    "en": "6. Dotted and offbeat"
+    "tr": "“a”ya kick",
+    "nl": "Kick op de “a”",
+    "en": "Kick on the “a”"
    },
    "tip": {
-    "tr": "Önce sadece tıkla, davul sesi kapalı oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra tekrar dene. \"Yeni nota\" ile her seferinde başka bir parça gelir.",
-    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer opnieuw. Met \"Nieuwe noten\" krijg je steeds een ander stuk.",
-    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. \"New notes\" gives you a different piece every time."
+    "tr": "İlk onaltılık kick: 2’nin “a”sı, yani 3’ten hemen önce. Bu nota hi-hat’in arasına düşer: ellerin değil, ayağın çalıyor. Önce sadece kick ve hi-hat.",
+    "nl": "De eerste zestiende kick: 2-a, net voor 3. Deze noot valt tussen de hi-hat in: alleen je voet speelt. Eerst alleen kick en hi-hat.",
+    "en": "The first sixteenth-note kick: the “a” of 2, just before 3. This note falls between the hi-hat notes: only your foot plays. First just kick and hi-hat."
    },
    "lines": [
     {
      "bars": [
       {
-       "SN": "x-x-x-x-"
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x------xx-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x------xx-x-----"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kick16-4",
+   "cat": "el-ayak",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 70,
+   "goal": 100,
+   "title": {
+    "tr": "“e”ye kick",
+    "nl": "Kick op de “e”",
+    "en": "Kick on the “e”"
+   },
+   "tip": {
+    "tr": "Kick 3’ün “e”sinde: 3’teki kick’ten hemen sonra ikinci bir vuruş. Ayak bileğinden, küçük ve hızlı.",
+    "nl": "Kick op 3-e: direct na de kick op 3 een tweede slag. Vanuit de enkel, klein en snel.",
+    "en": "Kick on the “e” of 3: a second stroke right after the kick on 3. From the ankle, small and quick."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------xx------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "xx------x-x-----"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kick16-5",
+   "cat": "el-ayak",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 70,
+   "goal": 100,
+   "title": {
+    "tr": "Art arda iki onaltılık",
+    "nl": "Twee zestienden achter elkaar",
+    "en": "Two sixteenths in a row"
+   },
+   "tip": {
+    "tr": "“a” ve bir sonraki vuruş: iki kick art arda (a-3). İkinci ölçüde 4’ün “e”si de var. Çift kick’lerde ikinci vuruş birincisi kadar güçlü olsun.",
+    "nl": "De “a” en de volgende tel: twee kicks achter elkaar (a-3). In de tweede maat ook 4-e. Bij dubbele kicks is de tweede slag net zo sterk als de eerste.",
+    "en": "The “a” and the next beat: two kicks in a row (a-3). In the second bar also the “e” of 4. In double kicks the second stroke is as strong as the first."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x----xx-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x------xx-x--x--"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kick16-6",
+   "cat": "el-ayak",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 70,
+   "goal": 100,
+   "title": {
+    "tr": "Karışık kombinasyonlar",
+    "nl": "Gemengde combinaties",
+    "en": "Mixed combinations"
+   },
+   "tip": {
+    "tr": "Dört ölçü, her ölçüde başka bir kick dizilişi. Her ölçüyü ayrı ayrı döngüye al (↻ Döngü), sonra dördünü birlikte çal.",
+    "nl": "Vier maten, elke maat een andere kickverdeling. Zet elke maat apart in een lus (↻ Lus) en speel daarna alle vier achter elkaar.",
+    "en": "Four bars, a different kick layout in each. Loop each bar on its own (↻ Loop), then play all four in a row."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x----x--x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x--x--x---x--x--"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "xx-----xx-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----xx--x---x-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kick16-7",
+   "cat": "el-ayak",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 90,
+   "title": {
+    "tr": "Onaltılık hi-hat ile",
+    "nl": "Met zestienden op de hi-hat",
+    "en": "With sixteenth-note hi-hat"
+   },
+   "tip": {
+    "tr": "Hi-hat onaltılık (tek elle ya da RLRL). Artık her kick bir hi-hat notasıyla birlikte düşüyor; nerede olduğunu duymak kolay, kontrolü zor.",
+    "nl": "Hi-hat in zestienden (met één hand of RLRL). Elke kick valt nu samen met een hi-hatnoot: makkelijk te horen, lastig te beheersen.",
+    "en": "Hi-hat in sixteenths (one hand or RLRL). Every kick now lands with a hi-hat note: easy to hear, hard to control."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxxxxxxxxxx",
+       "SN": "----x-------x---",
+       "BD": "x-------x-xx----"
+      },
+      {
+       "HH": "xxxxxxxxxxxxxxxx",
+       "SN": "----x-------x---",
+       "BD": "x--x--x-x-------"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kick-rock",
+   "cat": "el-ayak",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 100,
+   "goal": 130,
+   "title": {
+    "tr": "Rock: “ve” kick’leri ve atak",
+    "nl": "Rock: kicks op “en” en een fill",
+    "en": "Rock: “and” kicks and a fill"
+   },
+   "tip": {
+    "tr": "Dört ölçülük bir rock cümlesi: kick’ler “ve”lerde, son ölçüde 4. vuruşta trampet atağı, başta crash. Rock’ta kick’in en sık oturduğu yerler bunlar.",
+    "nl": "Een rockzin van vier maten: kicks op de “en”, in de laatste maat een snarefill op tel 4 en een crash aan het begin. Dit zijn de plekken waar de kick in rock het vaakst zit.",
+    "en": "A four-bar rock phrase: kicks on the “and”s, a snare fill on beat 4 in the last bar, a crash at the top. These are the places the kick sits most often in rock."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x---x-"
+      },
+      {
+       "HH": "x-x-x-x-x-x-----",
+       "SN": "----x-------xxxx",
+       "BD": "x-------x-------"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kick-funk",
+   "cat": "el-ayak",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 88,
+   "goal": 104,
+   "title": {
+    "tr": "Funk: onaltılık kick ve ghost notalar",
+    "nl": "Funk: zestiende kicks en ghostnotes",
+    "en": "Funk: sixteenth kicks and ghost notes"
+   },
+   "tip": {
+    "tr": "Hi-hat sekizlik, trampette 2 ve 4 aksanlı, aralarda çok hafif ghost notalar. Kick “a” ve “e”lere oturuyor: funk’ın kıvrak hissi buradan gelir.",
+    "nl": "Hi-hat in achtsten, op de snare accenten op 2 en 4 met heel zachte ghostnotes ertussen. De kick zit op de “a” en de “e”: daar komt het soepele funkgevoel vandaan.",
+    "en": "Eighth-note hi-hat, accents on 2 and 4 on the snare with very soft ghost notes between. The kick sits on the “a” and the “e”: that’s where the supple funk feel comes from."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----X--g-g--X--g",
+       "BD": "x-x----x--x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----X--g-g--X--g",
+       "BD": "x-x----x--x--x--"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kick-hiphop",
+   "cat": "el-ayak",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 86,
+   "goal": 96,
+   "title": {
+    "tr": "Hip-hop (boom-bap)",
+    "nl": "Hiphop (boom-bap)",
+    "en": "Hip-hop (boom-bap)"
+   },
+   "tip": {
+    "tr": "Yavaş tempoda, ağır bir backbeat: kick 1’in “a”sında ve 3’ün çevresinde. Hip-hop ve R&B’de kick genelde ritmin melodisi gibidir.",
+    "nl": "Langzaam tempo, zware backbeat: kick op 1-a en rond tel 3. In hiphop en R&B is de kick vaak de melodie van het ritme.",
+    "en": "Slow tempo, heavy backbeat: kick on the “a” of 1 and around beat 3. In hip-hop and R&B the kick is often the melody of the beat."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----X-------X---",
+       "BD": "x--x----x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----X-------X---",
+       "BD": "x--x----x-----x-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kick-pop",
+   "cat": "el-ayak",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 96,
+   "goal": 116,
+   "title": {
+    "tr": "Pop: 3’ten önce “a”",
+    "nl": "Pop: de “a” voor 3",
+    "en": "Pop: the “a” before 3"
+   },
+   "tip": {
+    "tr": "Pop’ta en sevilen kick süsü: 2’nin “a”sı, 3’e iten küçük bir vuruş. İkinci ölçü cümleyi bir sonraki ölçüye bağlıyor.",
+    "nl": "De geliefdste kickversiering in pop: 2-a, een klein duwtje naar 3. De tweede maat verbindt de zin met de volgende.",
+    "en": "The favourite kick ornament in pop: the “a” of 2, a little push into 3. The second bar links the phrase to the next one."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x------xx-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x------xx-x---x-"
       }
      ]
     }
@@ -2864,5 +8016,936 @@
     ]
    }
   ]
- }
+ },
+ "topics": [
+  {
+   "id": "okuma-1",
+   "cat": "okuma",
+   "no": 1,
+   "level": 1,
+   "title": {
+    "tr": "Dörtlük nota ve dörtlük sus",
+    "nl": "Kwartnoten en kwartrusten",
+    "en": "Quarter notes and quarter rests"
+   },
+   "intro": {
+    "tr": "Her vuruş bir dörtlük: 1, 2, 3, 4 diye say, her sayıda bir nota. Dörtlük sus o vuruşta çalmadan saymaya devam etmek demek. Sayımı yüksek sesle söyle; susta da sayı devam eder.",
+    "nl": "Elke tel is een kwartnoot: tel 1, 2, 3, 4, op elke tel één noot. Een kwartrust betekent: op die tel niet spelen, maar wel doortellen. Tel hardop; ook in de rust loopt de tel door.",
+    "en": "Each beat is a quarter note: count 1, 2, 3, 4, one note on each count. A quarter rest means: don’t play on that beat, but keep counting. Count out loud; the count keeps going through the rest."
+   },
+   "steps": [
+    {
+     "ex": "oku-1-1"
+    },
+    {
+     "ex": "oku-1-2"
+    },
+    {
+     "ex": "oku-1-3"
+    },
+    {
+     "ex": "oku-1-yeni"
+    }
+   ],
+   "test": "oku-1-sinav",
+   "tags": "okuma reading lezen nota 4/4",
+   "theory": "nota-degerleri"
+  },
+  {
+   "id": "okuma-2",
+   "cat": "okuma",
+   "no": 2,
+   "level": 1,
+   "title": {
+    "tr": "İkilik ve birlik nota",
+    "nl": "Halve en hele noten",
+    "en": "Half and whole notes"
+   },
+   "intro": {
+    "tr": "İkilik nota iki vuruş, birlik nota dört vuruş sürer. Davulda ses uzamaz: notayı çalıp kalan vuruşları sayarak beklersin. Noktalı ikilik üç vuruş sürer. İkilik ve birlik sus da aynı uzunlukta sessizlik.",
+    "nl": "Een halve noot duurt twee tellen, een hele noot vier. Op de drum klinkt de noot niet door: je speelt hem en telt de rest van de tellen af. Een halve noot met punt duurt drie tellen. Halve en hele rusten zijn even lange stiltes.",
+    "en": "A half note lasts two beats, a whole note four. On the drum the sound doesn’t last: you play the note and count through the remaining beats. A dotted half note lasts three beats. Half and whole rests are silences of the same length."
+   },
+   "steps": [
+    {
+     "ex": "oku-2-1"
+    },
+    {
+     "ex": "oku-2-2"
+    },
+    {
+     "ex": "oku-2-3"
+    },
+    {
+     "ex": "oku-2-yeni"
+    }
+   ],
+   "test": "oku-2-sinav",
+   "tags": "okuma reading lezen nota 4/4",
+   "theory": "nota-degerleri"
+  },
+  {
+   "id": "okuma-3",
+   "cat": "okuma",
+   "no": 3,
+   "level": 1,
+   "title": {
+    "tr": "Sekizlik notalar",
+    "nl": "Achtste noten",
+    "en": "Eighth notes"
+   },
+   "intro": {
+    "tr": "Bir vuruşu ikiye böl: 1 ve 2 ve 3 ve 4 ve. Sekizlikler bu yarımlara düşer; iki sekizlik bir dörtlük eder. Sağ-sol sırayla çal, “ve”yi de yüksek sesle say.",
+    "nl": "Deel een tel in tweeën: 1 en 2 en 3 en 4 en. Achtsten vallen op die helften; twee achtsten zijn samen één kwart. Speel rechts-links om en om en tel de “en” hardop mee.",
+    "en": "Split each beat in two: 1 and 2 and 3 and 4 and. Eighth notes land on those halves; two eighths make one quarter. Play right-left alternating and say the “and” out loud."
+   },
+   "steps": [
+    {
+     "ex": "oku-3-1"
+    },
+    {
+     "ex": "oku-3-2"
+    },
+    {
+     "ex": "oku-3-3"
+    },
+    {
+     "ex": "oku-3-yeni"
+    }
+   ],
+   "test": "oku-3-sinav",
+   "tags": "okuma reading lezen nota 4/4",
+   "theory": "nota-degerleri"
+  },
+  {
+   "id": "okuma-4",
+   "cat": "okuma",
+   "no": 4,
+   "level": 1,
+   "title": {
+    "tr": "Sekizlik sus",
+    "nl": "Achtste rusten",
+    "en": "Eighth rests"
+   },
+   "intro": {
+    "tr": "Sekizlik sus yarım vuruşluk sessizlik. En önemlisi “ve”de başlayan notalar: önce “1” de, elini kaldır, “ve”de çal. Sayım hiç durmaz.",
+    "nl": "Een achtste rust is een halve tel stilte. Het belangrijkste zijn noten die op de “en” beginnen: zeg eerst “1”, hef je hand en speel op “en”. De tel loopt altijd door.",
+    "en": "An eighth rest is half a beat of silence. The key is notes that start on the “and”: say “1”, lift your hand, play on “and”. The count never stops."
+   },
+   "steps": [
+    {
+     "ex": "oku-4-1"
+    },
+    {
+     "ex": "oku-4-2"
+    },
+    {
+     "ex": "oku-4-3"
+    },
+    {
+     "ex": "oku-4-yeni"
+    }
+   ],
+   "test": "oku-4-sinav",
+   "tags": "okuma reading lezen nota 4/4",
+   "theory": "sus-noktali"
+  },
+  {
+   "id": "okuma-5",
+   "cat": "okuma",
+   "no": 5,
+   "level": 1,
+   "title": {
+    "tr": "Noktalı dörtlük ve senkop",
+    "nl": "Gepunteerde kwart en syncope",
+    "en": "Dotted quarter and syncopation"
+   },
+   "intro": {
+    "tr": "Nokta, notaya kendi uzunluğunun yarısını ekler: noktalı dörtlük bir buçuk vuruş sürer (1 ve 2), arkasından gelen sekizlik 2’nin “ve”sine düşer. Senkop: vuruşun arasında başlayan uzun nota (sekizlik, dörtlük, sekizlik). Sayarak oku, her notanın nerede başladığına bak.",
+    "nl": "Een punt voegt de helft van de lengte toe: een gepunteerde kwart duurt anderhalve tel (1 en 2), de achtste erna valt op 2-en. Syncope: een lange noot die tussen de tellen begint (achtste, kwart, achtste). Lees tellend en kijk waar elke noot begint.",
+    "en": "A dot adds half the note’s length: a dotted quarter lasts one and a half beats (1 and 2), the eighth after it lands on the “and” of 2. Syncopation: a long note that starts between beats (eighth, quarter, eighth). Read while counting and look at where each note starts."
+   },
+   "steps": [
+    {
+     "ex": "oku-5-1"
+    },
+    {
+     "ex": "oku-5-2"
+    },
+    {
+     "ex": "oku-5-3"
+    },
+    {
+     "ex": "oku-5-yeni"
+    }
+   ],
+   "test": "oku-5-sinav",
+   "tags": "okuma reading lezen nota 4/4",
+   "theory": "sus-noktali"
+  },
+  {
+   "id": "okuma-6",
+   "cat": "okuma",
+   "no": 6,
+   "level": 2,
+   "title": {
+    "tr": "3/4 ve 2/4 ölçü",
+    "nl": "3/4- en 2/4-maat",
+    "en": "3/4 and 2/4 time"
+   },
+   "intro": {
+    "tr": "Ölçü işaretindeki üstteki sayı bir ölçüdeki vuruş sayısını söyler. 3/4’te 1 2 3, 2/4’te 1 2 sayılır; 1 her zaman ölçünün başı. Ritimler bildiğin ritimler, sadece ölçü kısa. 3/4’te noktalı ikilik bütün ölçüyü doldurur.",
+    "nl": "Het bovenste getal van de maatsoort zegt hoeveel tellen er in een maat zitten. In 3/4 tel je 1 2 3, in 2/4 tel je 1 2; tel 1 is altijd het begin van de maat. De ritmes ken je al, alleen de maat is korter. In 3/4 vult een halve noot met punt de hele maat.",
+    "en": "The top number of the time signature tells you how many beats are in a bar. In 3/4 you count 1 2 3, in 2/4 you count 1 2; beat 1 is always the start of the bar. You already know the rhythms, only the bar is shorter. In 3/4 a dotted half note fills the whole bar."
+   },
+   "steps": [
+    {
+     "ex": "oku-6-1"
+    },
+    {
+     "ex": "oku-6-2"
+    },
+    {
+     "ex": "oku-6-3"
+    },
+    {
+     "ex": "oku-6-yeni"
+    }
+   ],
+   "test": "oku-6-sinav",
+   "tags": "okuma reading lezen nota 3/4",
+   "theory": "yapi-taslari"
+  },
+  {
+   "id": "okuma-7",
+   "cat": "okuma",
+   "no": 7,
+   "level": 2,
+   "title": {
+    "tr": "Onaltılıklar",
+    "nl": "Zestiende noten",
+    "en": "Sixteenth notes"
+   },
+   "intro": {
+    "tr": "Vuruşu dörde böl: 1 e ve a, 2 e ve a… Dört onaltılık bir dörtlük eder. Sağ-sol sırayla, iki el eşit; önce yavaş tempoda temiz say.",
+    "nl": "Deel de tel in vieren: 1 e en a, 2 e en a… Vier zestienden zijn samen één kwart. Rechts-links om en om, beide handen gelijk; tel eerst langzaam en netjes.",
+    "en": "Split the beat in four: 1 e and a, 2 e and a… Four sixteenths make one quarter. Right-left alternating, both hands even; count slowly and cleanly first."
+   },
+   "steps": [
+    {
+     "ex": "oku-7-1"
+    },
+    {
+     "ex": "oku-7-2"
+    },
+    {
+     "ex": "oku-7-3"
+    },
+    {
+     "ex": "oku-7-yeni"
+    }
+   ],
+   "test": "oku-7-sinav",
+   "tags": "okuma reading lezen nota 4/4",
+   "theory": "nota-degerleri"
+  },
+  {
+   "id": "okuma-8",
+   "cat": "okuma",
+   "no": 8,
+   "level": 2,
+   "title": {
+    "tr": "Sekizlik ve onaltılık",
+    "nl": "Achtsten en zestienden",
+    "en": "Eighths and sixteenths"
+   },
+   "intro": {
+    "tr": "Bir sekizlik + iki onaltılık (1 … ve a) ve iki onaltılık + bir sekizlik (1 e ve …): okumada en sık karşına çıkacak iki şekil. İçinden onaltılıkları saymaya devam et; sekizlik iki onaltılık kadar sürer.",
+    "nl": "Eén achtste + twee zestienden (1 … en a) en twee zestienden + één achtste (1 e en …): de twee figuren die je het vaakst zult lezen. Tel de zestienden in je hoofd door; een achtste duurt twee zestienden.",
+    "en": "One eighth + two sixteenths (1 … and a) and two sixteenths + one eighth (1 e and …): the two figures you’ll read most often. Keep counting sixteenths in your head; an eighth lasts two sixteenths."
+   },
+   "steps": [
+    {
+     "ex": "oku-8-1"
+    },
+    {
+     "ex": "oku-8-2"
+    },
+    {
+     "ex": "oku-8-3"
+    },
+    {
+     "ex": "oku-8-yeni"
+    }
+   ],
+   "test": "oku-8-sinav",
+   "tags": "okuma reading lezen nota 4/4",
+   "theory": "nota-degerleri"
+  },
+  {
+   "id": "okuma-9",
+   "cat": "okuma",
+   "no": 9,
+   "level": 2,
+   "title": {
+    "tr": "Noktalı sekizlik",
+    "nl": "Gepunteerde achtste",
+    "en": "Dotted eighth notes"
+   },
+   "intro": {
+    "tr": "Noktalı sekizlik üç onaltılık sürer. Noktalı sekizlik + onaltılık = 1 … … a (dörtnala ritmi). Tersi: onaltılık + noktalı sekizlik = 1 e … … Sayarken “e” ve “a”yı fısılda, sadece çaldığın yerleri yüksek söyle.",
+    "nl": "Een gepunteerde achtste duurt drie zestienden. Gepunteerde achtste + zestiende = 1 … … a (het galopritme). Omgekeerd: zestiende + gepunteerde achtste = 1 e … … Fluister de “e” en “a” en zeg alleen hardop waar je speelt.",
+    "en": "A dotted eighth lasts three sixteenths. Dotted eighth + sixteenth = 1 … … a (the gallop). The other way round: sixteenth + dotted eighth = 1 e … … Whisper the “e” and “a”; say out loud only where you play."
+   },
+   "steps": [
+    {
+     "ex": "oku-9-1"
+    },
+    {
+     "ex": "oku-9-2"
+    },
+    {
+     "ex": "oku-9-3"
+    },
+    {
+     "ex": "oku-9-yeni"
+    }
+   ],
+   "test": "oku-9-sinav",
+   "tags": "okuma reading lezen nota 4/4",
+   "theory": "sus-noktali"
+  },
+  {
+   "id": "okuma-10",
+   "cat": "okuma",
+   "no": 10,
+   "level": 2,
+   "title": {
+    "tr": "Onaltılık suslar",
+    "nl": "Zestiende rusten",
+    "en": "Sixteenth rests"
+   },
+   "intro": {
+    "tr": "Notalar artık “e” ve “a” üzerinde de başlıyor. Bütün onaltılıkları say; sus olan yerlerde elini hareket ettir ama vurma. Böylece yerini hiç kaybetmezsin.",
+    "nl": "Noten beginnen nu ook op de “e” en de “a”. Tel alle zestienden en beweeg op de rusten je hand wel, maar sla niet. Zo raak je je plek nooit kwijt.",
+    "en": "Notes now also start on the “e” and the “a”. Count all the sixteenths, and on the rests move your hand without hitting. That way you never lose your place."
+   },
+   "steps": [
+    {
+     "ex": "oku-10-1"
+    },
+    {
+     "ex": "oku-10-2"
+    },
+    {
+     "ex": "oku-10-3"
+    },
+    {
+     "ex": "oku-10-yeni"
+    }
+   ],
+   "test": "oku-10-sinav",
+   "tags": "okuma reading lezen nota 4/4",
+   "theory": "sus-noktali"
+  },
+  {
+   "id": "okuma-11",
+   "cat": "okuma",
+   "no": 11,
+   "level": 2,
+   "title": {
+    "tr": "Sekizlik triole",
+    "nl": "Achtste triolen",
+    "en": "Eighth-note triplets"
+   },
+   "intro": {
+    "tr": "Triole: vuruşu üçe bölmek. Üç sekizlik bir dörtlük eder, üstünde “3” yazar. “1 la li 2 la li” diye say. Sağ-sol sırayla çalınca her vuruş başka elle başlar; bu normal.",
+    "nl": "Triool: de tel in drieën delen. Drie achtsten zijn samen één kwart; er staat een “3” boven. Tel “1 la li 2 la li”. Speel je rechts-links om en om, dan begint elke tel met een andere hand: dat hoort zo.",
+    "en": "Triplet: splitting the beat in three. Three eighths make one quarter, with a “3” above them. Count “1 la li 2 la li”. Playing right-left alternating, each beat starts with a different hand: that’s normal."
+   },
+   "steps": [
+    {
+     "ex": "oku-11-1"
+    },
+    {
+     "ex": "oku-11-2"
+    },
+    {
+     "ex": "oku-11-3"
+    },
+    {
+     "ex": "oku-11-yeni"
+    }
+   ],
+   "test": "oku-11-sinav",
+   "tags": "okuma reading lezen nota 4/4"
+  },
+  {
+   "id": "okuma-12",
+   "cat": "okuma",
+   "no": 12,
+   "level": 3,
+   "title": {
+    "tr": "Onaltılık triole",
+    "nl": "Zestiende triolen",
+    "en": "Sixteenth-note triplets"
+   },
+   "intro": {
+    "tr": "Yarım vuruşa üç nota: onaltılık triole. En sık şekil onaltılık triole + sekizlik (“1 la li ve”). Sekizlik nabzını sabit tut, triole o nabzın içine sığsın.",
+    "nl": "Drie noten op een halve tel: de zestiende triool. De meest voorkomende vorm is zestiende triool + achtste (“1 la li en”). Houd de achtste puls stevig en laat de triool daarbinnen passen.",
+    "en": "Three notes in half a beat: the sixteenth-note triplet. The most common shape is sixteenth triplet + eighth (“1 la li and”). Keep the eighth-note pulse steady and fit the triplet inside it."
+   },
+   "steps": [
+    {
+     "ex": "oku-12-1"
+    },
+    {
+     "ex": "oku-12-2"
+    },
+    {
+     "ex": "oku-12-3"
+    },
+    {
+     "ex": "oku-12-yeni"
+    }
+   ],
+   "test": "oku-12-sinav",
+   "tags": "okuma reading lezen nota 4/4"
+  },
+  {
+   "id": "okuma-13",
+   "cat": "okuma",
+   "no": 13,
+   "level": 3,
+   "title": {
+    "tr": "6/8 ölçü",
+    "nl": "6/8-maat",
+    "en": "6/8 time"
+   },
+   "intro": {
+    "tr": "6/8’de bir ölçüde altı sekizlik var ve ikiye gruplanır: 1 2 3 4 5 6 ya da “1 ve a 2 ve a”, vurgu 1 ve 4’te. Tempo noktalı dörtlüğe göre sayılır, yani ölçüde iki büyük vuruş var; tık 1 ve 4’te çalar.",
+    "nl": "In 6/8 zitten zes achtsten in een maat, in twee groepen: 1 2 3 4 5 6 of “1 en a 2 en a”, met nadruk op 1 en 4. Het tempo telt in gepunteerde kwarten, dus twee grote tellen per maat; de klik valt op 1 en 4.",
+    "en": "In 6/8 there are six eighths in a bar, grouped in two: 1 2 3 4 5 6 or “1 and a 2 and a”, stressed on 1 and 4. The tempo counts dotted quarters, so there are two big beats per bar; the click plays on 1 and 4."
+   },
+   "steps": [
+    {
+     "ex": "oku-13-1"
+    },
+    {
+     "ex": "oku-13-2"
+    },
+    {
+     "ex": "oku-13-3"
+    },
+    {
+     "ex": "oku-13-yeni"
+    }
+   ],
+   "test": "oku-13-sinav",
+   "tags": "okuma reading lezen nota 6/8"
+  },
+  {
+   "id": "okuma-14",
+   "cat": "okuma",
+   "no": 14,
+   "level": 3,
+   "title": {
+    "tr": "Aksanlı okuma",
+    "nl": "Accenten lezen",
+    "en": "Reading accents"
+   },
+   "intro": {
+    "tr": "Aksan (>) o notayı daha yüksekten ve daha güçlü çal demek; diğer notalar alçaktan. İki yükseklik: aksan için baget yukarıda, normal notalar için kafaya yakın. Sağ-sol sırayla çal ve aksanın hangi ele düştüğüne dikkat et.",
+    "nl": "Een accent (>) betekent: die noot van hoger en harder spelen, de andere noten laag. Twee hoogtes: stok hoog voor het accent, dicht bij het vel voor de gewone noten. Speel rechts-links om en om en let op welke hand het accent krijgt.",
+    "en": "An accent (>) means play that note from higher and stronger; the other notes stay low. Two heights: stick up for the accent, close to the head for normal notes. Play right-left alternating and notice which hand gets the accent."
+   },
+   "steps": [
+    {
+     "ex": "oku-14-1"
+    },
+    {
+     "ex": "oku-14-2"
+    },
+    {
+     "ex": "oku-14-3"
+    },
+    {
+     "ex": "oku-14-yeni"
+    }
+   ],
+   "test": "oku-14-sinav",
+   "tags": "okuma reading lezen nota 4/4"
+  },
+  {
+   "id": "okuma-15",
+   "cat": "okuma",
+   "no": 15,
+   "level": 3,
+   "title": {
+    "tr": "Süslemeli okuma: flam, drag, rulo",
+    "nl": "Lezen met versieringen: flam, drag, roffel",
+    "en": "Reading with ornaments: flams, drags, rolls"
+   },
+   "intro": {
+    "tr": "Gerçek trampet parçalarında rudimentler notaların içinde gelir. Flam: önünde tek küçük nota. Drag: önünde iki küçük nota. 5’li rulo burada açık (ölçülü) yazıldı: RR LL R. Önce Rudimentler’deki flam ve drag adımlarını çalış, sonra buraya gel.",
+    "nl": "In echte snarestukken zitten de rudimenten midden in de noten. Flam: één klein nootje ervoor. Drag: twee kleine nootjes ervoor. De vijfslagroffel staat hier open (uitgeschreven): RR LL R. Oefen eerst de flam- en dragstappen bij Rudimenten en kom dan hier.",
+    "en": "In real snare pieces the rudiments sit inside the notes. Flam: one small grace note in front. Drag: two small grace notes in front. The five-stroke roll is written open (measured) here: RR LL R. Practise the flam and drag steps under Rudiments first, then come back here."
+   },
+   "steps": [
+    {
+     "ex": "oku-15-1"
+    },
+    {
+     "ex": "oku-15-2"
+    },
+    {
+     "ex": "oku-15-3"
+    },
+    {
+     "ex": "oku-15-yeni"
+    }
+   ],
+   "test": "oku-15-sinav",
+   "tags": "okuma reading lezen nota 4/4"
+  },
+  {
+   "id": "isaretler",
+   "cat": "okuma",
+   "no": 16,
+   "level": 2,
+   "title": {
+    "tr": "Müzik işaretleri: tekrar, volta, D.C., D.S., Coda",
+    "nl": "Muziektekens: herhaling, volta, D.C., D.S., coda",
+    "en": "Music signs: repeats, endings, D.C., D.S., coda"
+   },
+   "intro": {
+    "tr": "Bir şarkının notası her ölçüyü baştan sona yazmaz; tekrar eden bölümler işaretlerle gösterilir, nota bir yol haritası gibi okunur. Tekrar işareti iki kez çal demek; 1. ve 2. son tekrarın sonunu değiştirir. D.C. (Da Capo) baştan, D.S. (Dal Segno) 𝄋 işaretinden demek; “al Fine” Fine’da bitir, “al Coda” To Coda’dan Coda 𝄌 bölümüne atla demek. Dinamikler (p, mf, f) ne kadar güçlü çalacağını söyler.\nHer örnekte çalma sırası ipucunda ölçü numaralarıyla yazıyor; çalarken ışık o sırayla ilerler.",
+    "nl": "Een songpartij schrijft niet elke maat van begin tot eind uit; herhalingen worden met tekens aangegeven en je leest de partij als een routekaart. Een herhalingsteken betekent twee keer spelen; het 1e en 2e eind veranderen het slot van de herhaling. D.C. (da capo) betekent vanaf het begin, D.S. (dal segno) vanaf het teken 𝄋; “al Fine” stop bij Fine, “al Coda” spring bij To Coda naar de coda 𝄌. Dynamiek (p, mf, f) zegt hoe luid je speelt.\nBij elk voorbeeld staat de speelvolgorde in maatnummers bij de tip; tijdens het spelen loopt het licht in die volgorde mee.",
+    "en": "A song chart doesn’t write out every bar from start to end; repeated parts are shown with signs and you read the chart like a road map. A repeat sign means play it twice; 1st and 2nd endings change the end of the repeat. D.C. (da capo) means from the top, D.S. (dal segno) from the sign 𝄋; “al Fine” means stop at Fine, “al Coda” means jump from To Coda to the coda 𝄌. Dynamics (p, mf, f) tell you how loud to play.\nFor every example the playing order is given in bar numbers in the tip; while playing, the highlight follows that order."
+   },
+   "steps": [
+    {
+     "ex": "isaret-tekrar"
+    },
+    {
+     "ex": "isaret-volta"
+    },
+    {
+     "ex": "isaret-dc-fine"
+    },
+    {
+     "ex": "isaret-ds-fine"
+    },
+    {
+     "ex": "isaret-dc-coda"
+    },
+    {
+     "ex": "isaret-ds-coda"
+    },
+    {
+     "ex": "isaret-dinamik"
+    },
+    {
+     "ex": "isaret-uzun-sus"
+    }
+   ],
+   "tags": "işaret isaret sign teken coda segno dc ds da capo dal segno fine volta tekrar repeat herhaling dinamik dynamics forte piano yol haritası road map"
+  },
+  {
+   "id": "rud-tek",
+   "cat": "rudiment",
+   "no": 1,
+   "level": 1,
+   "title": {
+    "tr": "Tek vuruşlar",
+    "nl": "Enkele slagen",
+    "en": "Single strokes"
+   },
+   "intro": {
+    "tr": "Her vuruş bir el: R L R L. Bütün rudimentlerin temeli. Hedef iki elin aynı yükseklikten, aynı sesle çalması. Baget kafadan seker, sen sadece yönlendirirsin.",
+    "nl": "Elke slag één hand: R L R L. De basis van alle rudimenten. Doel: beide handen van dezelfde hoogte en met hetzelfde geluid. De stok veert terug, jij stuurt alleen.",
+    "en": "Every stroke is one hand: R L R L. The base of all rudiments. The aim: both hands from the same height with the same sound. The stick rebounds; you just guide it."
+   },
+   "steps": [
+    {
+     "ex": "rud-tek-4"
+    },
+    {
+     "ex": "rud-tek-8"
+    },
+    {
+     "ex": "single-stroke"
+    },
+    {
+     "ex": "rud-aksan-kay"
+    }
+   ],
+   "use": [],
+   "tags": "rudiment single stroke tek vuruş enkele"
+  },
+  {
+   "id": "rud-rulo",
+   "cat": "rudiment",
+   "no": 2,
+   "level": 2,
+   "title": {
+    "tr": "Çift vuruşlar ve rulolar",
+    "nl": "Dubbele slagen en roffels",
+    "en": "Double strokes and rolls"
+   },
+   "intro": {
+    "tr": "Her elden iki vuruş: RR LL. İkinci vuruş birincisi kadar net olmalı. Stroke roll’lar (5’li, 7’li, 9’lu…) çift vuruşlar ve sondaki bir aksandan oluşur; sayı toplam vuruş sayısıdır (5’li = RR LL R). Burada açık (ölçülü) yazıldılar; hızlandıkça kapanıp rulo olurlar.",
+    "nl": "Twee slagen per hand: RR LL. De tweede slag even helder als de eerste. Stroke rolls (5, 7, 9 …) bestaan uit dubbele slagen en een accent aan het eind; het getal is het aantal slagen (5 = RR LL R). Ze staan hier open (uitgeschreven); sneller gespeeld sluiten ze tot een roffel.",
+    "en": "Two strokes per hand: RR LL. The second stroke as clear as the first. Stroke rolls (5, 7, 9…) are doubles with an accent at the end; the number is the total number of strokes (5 = RR LL R). They’re written open (measured) here; played faster they close into a roll."
+   },
+   "steps": [
+    {
+     "ex": "rud-cift-8"
+    },
+    {
+     "ex": "double-stroke"
+    },
+    {
+     "ex": "rud-5"
+    },
+    {
+     "ex": "rud-7"
+    },
+    {
+     "ex": "rud-9"
+    },
+    {
+     "ex": "rud-10"
+    },
+    {
+     "ex": "rud-11"
+    },
+    {
+     "ex": "rud-13"
+    },
+    {
+     "ex": "rud-15"
+    }
+   ],
+   "use": [
+    {
+     "ex": "u-marsch"
+    }
+   ],
+   "tags": "rudiment double stroke roll rulo çift roffel"
+  },
+  {
+   "id": "rud-para",
+   "cat": "rudiment",
+   "no": 3,
+   "level": 2,
+   "title": {
+    "tr": "Paradiddle’lar",
+    "nl": "Paradiddles",
+    "en": "Paradiddles"
+   },
+   "intro": {
+    "tr": "Paradiddle = tek vuruşlar (para) + bir çift vuruş (diddle): R L R R – L R L L. Aksan grubun ilk notasında, diğerleri alçaktan. Double paradiddle dört tek + bir çift; paradiddle-diddle iki tek + iki çift.",
+    "nl": "Paradiddle = enkele slagen (para) + één dubbele (diddle): R L R R – L R L L. Accent op de eerste noot van de groep, de rest laag. Double paradiddle: vier enkele + één dubbele; paradiddle-diddle: twee enkele + twee dubbele.",
+    "en": "Paradiddle = singles (para) + one double (diddle): R L R R – L R L L. Accent the first note of the group, the rest low. Double paradiddle: four singles + one double; paradiddle-diddle: two singles + two doubles."
+   },
+   "steps": [
+    {
+     "ex": "paradiddle"
+    },
+    {
+     "ex": "rud-dbl-para"
+    },
+    {
+     "ex": "rud-pdd"
+    }
+   ],
+   "use": [
+    {
+     "ex": "u-para-groove"
+    },
+    {
+     "ex": "paradiddle-fill"
+    }
+   ],
+   "tags": "rudiment paradiddle"
+  },
+  {
+   "id": "rud-flam",
+   "cat": "rudiment",
+   "no": 4,
+   "level": 2,
+   "title": {
+    "tr": "Flam’ler",
+    "nl": "Flams",
+    "en": "Flams"
+   },
+   "intro": {
+    "tr": "Flam: iki el neredeyse aynı anda, biri alçaktan (küçük süs notası), biri yüksekten (asıl nota). Tek, kalın bir ses gibi duyulur. Sağ flam’de (lR) sol el alçakta, sağ el yukarıda; bir sonraki flam için eller yer değiştirir. Önce tek tek, sonra kalıpların içinde.",
+    "nl": "Flam: beide handen bijna tegelijk, één laag (het voorslagje), één hoog (de hoofdnoot). Het klinkt als één dikke slag. Bij een rechter flam (lR) is links laag en rechts hoog; voor de volgende wisselen de handen. Eerst los, dan in patronen.",
+    "en": "Flam: both hands almost together, one low (the grace note), one high (the main note). It sounds like one fat stroke. In a right flam (lR) the left is low and the right is high; for the next flam the hands swap. First on its own, then inside patterns."
+   },
+   "steps": [
+    {
+     "ex": "rud-flam-hazir"
+    },
+    {
+     "ex": "rud-flam"
+    },
+    {
+     "ex": "rud-flam-tap"
+    },
+    {
+     "ex": "rud-flam-acc"
+    },
+    {
+     "ex": "rud-flam-para"
+    },
+    {
+     "ex": "rud-flamacue"
+    },
+    {
+     "ex": "rud-flam-pdd"
+    }
+   ],
+   "use": [
+    {
+     "ex": "u-flam-atak"
+    },
+    {
+     "ex": "u-marsch"
+    }
+   ],
+   "tags": "rudiment flam"
+  },
+  {
+   "id": "rud-drag",
+   "cat": "rudiment",
+   "no": 5,
+   "level": 3,
+   "title": {
+    "tr": "Drag’ler",
+    "nl": "Drags",
+    "en": "Drags"
+   },
+   "intro": {
+    "tr": "Drag: asıl notadan önce aynı elden iki küçük, yumuşak vuruş (llR). İki süs notası bir çift vuruş gibi seker: kısa ve alçak. Önce açık (yavaş) çal, sonra sıkıştır.",
+    "nl": "Drag: twee kleine, zachte slagen met dezelfde hand vóór de hoofdnoot (llR). De twee voorslagen veren als een dubbele slag: kort en laag. Speel eerst open (langzaam) en maak het dan dichter.",
+    "en": "Drag: two small, soft strokes from the same hand before the main note (llR). The two grace notes bounce like a double: short and low. Play it open (slow) first, then close it up."
+   },
+   "steps": [
+    {
+     "ex": "rud-drag-acik"
+    },
+    {
+     "ex": "rud-drag"
+    },
+    {
+     "ex": "rud-sdt"
+    },
+    {
+     "ex": "rud-ddt"
+    },
+    {
+     "ex": "rud-l25"
+    },
+    {
+     "ex": "rud-dp1"
+    },
+    {
+     "ex": "rud-dp2"
+    }
+   ],
+   "use": [],
+   "tags": "rudiment drag ruff"
+  },
+  {
+   "id": "rud-rata",
+   "cat": "rudiment",
+   "no": 6,
+   "level": 3,
+   "title": {
+    "tr": "Ratamacue’lar",
+    "nl": "Ratamacues",
+    "en": "Ratamacues"
+   },
+   "intro": {
+    "tr": "Ratamacue: drag ile başlayan üç nota (onaltılık triole) ve aksanlı bir son nota: llR L R L>. Double ratamacue başına bir drag, triple iki drag ekler. Aksan hep en sonda.",
+    "nl": "Ratamacue: drie noten (zestiende triool) die met een drag beginnen, en een laatste noot met accent: llR L R L>. Double ratamacue zet er één drag voor, triple twee. Het accent zit altijd aan het eind.",
+    "en": "Ratamacue: three notes (a sixteenth triplet) starting with a drag, and an accented last note: llR L R L>. The double ratamacue adds one drag in front, the triple two. The accent is always at the end."
+   },
+   "steps": [
+    {
+     "ex": "rud-rata-hazir"
+    },
+    {
+     "ex": "rud-rata1"
+    },
+    {
+     "ex": "rud-rata2"
+    },
+    {
+     "ex": "rud-rata3"
+    }
+   ],
+   "use": [
+    {
+     "ex": "u-rata-atak"
+    }
+   ],
+   "tags": "rudiment ratamacue drag"
+  },
+  {
+   "id": "rud-26",
+   "cat": "rudiment",
+   "no": 7,
+   "level": 3,
+   "title": {
+    "tr": "26 temel rudiment (NARD)",
+    "nl": "De 26 standaardrudimenten (NARD)",
+    "en": "The 26 standard rudiments (NARD)"
+   },
+   "intro": {
+    "tr": "Amerikan Rudimental Davulcular Derneği (NARD) 1933’te “13 temel rudiment”i yayımladı, 1936’da 13 tane daha ekleyerek listeyi 26’ya tamamladı. PAS’ın bugünkü 40’lık listesi de bu 26’yı içeriyor. Sıra NARD’ın sırası: ilk 13 temel liste, sonraki 13 tamamlayanlar. Yeni başlıyorsan ailelerden (tek vuruş, rulo, paradiddle, flam, drag, ratamacue) adım adım çalış; bu sayfa kontrol listen.",
+    "nl": "De Amerikaanse vereniging van rudimentdrummers (NARD) publiceerde in 1933 de “13 essentiële rudimenten” en maakte de lijst in 1936 met nog 13 compleet tot 26. De huidige lijst van 40 van de PAS bevat deze 26 ook. De volgorde is die van NARD: eerst de 13 essentiële, dan de 13 aanvullende. Begin je net, werk dan per familie (enkel, roffel, paradiddle, flam, drag, ratamacue); deze pagina is je checklist.",
+    "en": "The National Association of Rudimental Drummers (NARD) published the “13 essential rudiments” in 1933 and completed the list to 26 with 13 more in 1936. Today’s PAS list of 40 includes these 26 too. The order is NARD’s: the essential 13 first, then the 13 that complete it. If you’re starting out, work family by family (singles, rolls, paradiddles, flams, drags, ratamacues); this page is your checklist."
+   },
+   "steps": [
+    {
+     "ex": "double-stroke"
+    },
+    {
+     "ex": "rud-5"
+    },
+    {
+     "ex": "rud-7"
+    },
+    {
+     "ex": "rud-flam"
+    },
+    {
+     "ex": "rud-flam-acc"
+    },
+    {
+     "ex": "rud-flam-para"
+    },
+    {
+     "ex": "rud-flamacue"
+    },
+    {
+     "ex": "rud-drag"
+    },
+    {
+     "ex": "rud-sdt"
+    },
+    {
+     "ex": "rud-ddt"
+    },
+    {
+     "ex": "rud-dbl-para"
+    },
+    {
+     "ex": "rud-rata1"
+    },
+    {
+     "ex": "rud-rata3"
+    },
+    {
+     "ex": "single-stroke"
+    },
+    {
+     "ex": "rud-9"
+    },
+    {
+     "ex": "rud-10"
+    },
+    {
+     "ex": "rud-11"
+    },
+    {
+     "ex": "rud-13"
+    },
+    {
+     "ex": "rud-15"
+    },
+    {
+     "ex": "rud-flam-tap"
+    },
+    {
+     "ex": "paradiddle"
+    },
+    {
+     "ex": "rud-dp1"
+    },
+    {
+     "ex": "rud-dp2"
+    },
+    {
+     "ex": "rud-flam-pdd"
+    },
+    {
+     "ex": "rud-l25"
+    },
+    {
+     "ex": "rud-rata2"
+    }
+   ],
+   "use": [],
+   "tags": "rudiment 26 nard standard rudiments temel"
+  },
+  {
+   "id": "kick16",
+   "cat": "el-ayak",
+   "no": 1,
+   "level": 2,
+   "title": {
+    "tr": "16’lık kick kombinasyonları",
+    "nl": "Zestiende kickcombinaties",
+    "en": "Sixteenth-note kick combinations"
+   },
+   "intro": {
+    "tr": "Sağ el hi-hat’te sekizlik, trampet 2 ve 4’te sabit kalıyor; değişen sadece bas davul. Her adımda kick bir onaltılık yere daha geliyor: 1 e ve a. Önce elleri çal, kick’i yüksek sesle sayarak ekle. Rock, funk, hip-hop ve pop’taki groove’ların çoğu bu yerleşimlerden kurulur; adımların ardından stillere göre örnekler var.",
+    "nl": "De rechterhand speelt achtsten op de hi-hat, de snare blijft op 2 en 4; alleen de bassdrum verandert. Bij elke stap komt de kick op een nieuwe zestiende plek: 1 e en a. Speel eerst de handen en voeg de kick toe terwijl je hardop telt. De meeste grooves in rock, funk, hiphop en pop zijn uit deze plekken opgebouwd; na de stappen volgen voorbeelden per stijl.",
+    "en": "The right hand plays eighths on the hi-hat and the snare stays on 2 and 4; only the bass drum changes. Each step puts the kick on one more sixteenth spot: 1 e and a. Play the hands first, then add the kick while counting out loud. Most grooves in rock, funk, hip-hop and pop are built from these spots; after the steps come examples by style."
+   },
+   "steps": [
+    {
+     "ex": "kick16-1"
+    },
+    {
+     "ex": "kick16-2"
+    },
+    {
+     "ex": "kick16-3"
+    },
+    {
+     "ex": "kick16-4"
+    },
+    {
+     "ex": "kick16-5"
+    },
+    {
+     "ex": "kick16-6"
+    },
+    {
+     "ex": "kick16-7"
+    }
+   ],
+   "use": [
+    {
+     "ex": "kick-rock"
+    },
+    {
+     "ex": "kick-funk"
+    },
+    {
+     "ex": "kick-hiphop"
+    },
+    {
+     "ex": "kick-pop"
+    }
+   ],
+   "tags": "kick bas davul bass drum bassdrum 16 onaltılık sixteenth zestiende groove ayak voet foot"
+  }
+ ]
 }
