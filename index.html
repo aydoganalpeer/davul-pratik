@@ -497,22 +497,33 @@ function formControls(state,onChange){
   };
   render();return box;
 }
-function prep(ex){
-  const [TN,TD]=String(ex.ts||'4/4').split('/').map(Number);
+// grid of a time signature: beats per bar, cells per beat, cells per bar
+function grid(ts,want){
+  const [TN,TD]=String(ts||'4/4').split('/').map(Number);
   const compound=TD===8&&TN%3===0;
-  const sub=compound?3:([1,2,3,4,6].includes(ex.sub)?ex.sub:2),tup=!compound&&(sub===3||sub===6);
+  const sub=compound?3:([1,2,3,4,6].includes(want)?want:2),tup=!compound&&(sub===3||sub===6);
   const beats=compound?TN/3:TN,res=beats*sub,six=compound?2:tup?0:4/sub;
-  // a bar may be a multi-bar rest {mr:n}: drawn once, played as n silent bars
-  const L=(ex.lines||[]).map(l=>{
-    let dg=1;const bars=(l.bars||[]).map(b=>{const mr=b.mr>0,o={mr,n:mr?Math.round(b.mr):1,silent:!!b.silent,beg:b.beg,end:b.end,volta:b.volta,rep:b.rep,dyn:b.dyn,sim:!!b.sim,sec:b.sec,txt:b.txt};if(b.dyn&&DYN[b.dyn])dg=DYN[b.dyn];o.dg=dg;INST.forEach(i=>{o[i.k]=mr?Array(res).fill(0):[...String(b[i.k]||'').padEnd(res,'-')].slice(0,res).map(c=>CODE[c]||0)});return o});
+  return {ts:String(ts||'4/4'),TN,TD,compound,tup,sub,beats,res,six};
+}
+function prep(ex){
+  const G0=grid(ex.ts,ex.sub),{res}=G0;
+  // a bar may be a multi-bar rest {mr:n}: drawn once, played as n silent bars;
+  // a line may have its own time signature or grid (a 3/4 bar, a triplet bar inside a song)
+  let prevTs=G0.ts;
+  const L=(ex.lines||[]).map((l,li)=>{
+    const G=(l.ts||l.sub)?grid(l.ts||ex.ts,l.sub||ex.sub):null,R=G?G.res:res;
+    let dg=1;const bars=(l.bars||[]).map(b=>{const mr=b.mr>0,o={mr,n:mr?Math.round(b.mr):1,silent:!!b.silent,beg:b.beg,end:b.end,volta:b.volta,rep:b.rep,dyn:b.dyn,sim:!!b.sim,sec:b.sec,txt:b.txt};if(b.dyn&&DYN[b.dyn])dg=DYN[b.dyn];o.dg=dg;INST.forEach(i=>{o[i.k]=mr?Array(R).fill(0):[...String(b[i.k]||'').padEnd(R,'-')].slice(0,R).map(c=>CODE[c]||0)});return o});
     bars.forEach((b,bi)=>{if(b.sim&&bi){const p=bars[bi-1];INST.forEach(i=>{b[i.k]=p[i.k].slice()});b.dg=p.dg}});
     const map=[];bars.forEach((b,bi)=>{b.m0=map.length;for(let k=0;k<b.n;k++)map.push(bi)});
     if(Array.isArray(l.road)&&l.road.every(i=>bars[i])){map.length=0;l.road.forEach(i=>{for(let k=0;k<bars[i].n;k++)map.push(i)});bars.forEach((b,bi)=>{b.m0=Math.max(0,map.indexOf(bi))})}
-    return {bars,st:String(l.st||''),name:l.name||null,map,meas:map.length,len:map.length*res};
+    const ts=(G||G0).ts,tsChange=li>0&&ts!==prevTs;prevTs=ts;
+    return {bars,st:String(l.st||''),name:l.name||null,map,meas:map.length,len:map.length*R,G,tsChange};
   }).filter(l=>l.bars.length);
   L.forEach(l=>{l.acc=new Set(INST.filter(i=>l.bars.some(b=>b[i.k].some(ACC))).map(i=>i.k))});
   const used=INST.filter(i=>L.some(l=>l.bars.some(b=>b[i.k].some(v=>v))));
-  return Object.assign({},ex,{TN,TD,compound,tup,sub,beats,res,six,L,used,bpm:ex.bpm||60,level:Math.min(3,Math.max(1,ex.level||1))});
+  const out=Object.assign({},ex,G0,{ts:ex.ts||'4/4',L,used,bpm:ex.bpm||60,level:Math.min(3,Math.max(1,ex.level||1))});
+  L.forEach(l=>{l.x=l.G?Object.assign({},out,l.G):out});
+  return out;
 }
 Promise.all([
   fetch('exercises.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),
@@ -600,6 +611,8 @@ function voiceNotes(VF,ex,bar,ins,dir,multi){
     };
     for(let b=0;b<ex.beats;b++){
       const s0=b*ex.sub,bp=pos.filter(p=>p>=s0&&p<s0+ex.sub);
+      if(ex.sub===3&&b+1<ex.beats){const two=pos.filter(p=>p>=s0&&p<s0+6);
+        if(two.length===3&&two[0]===s0&&two[1]===s0+2&&two[2]===s0+4){const ns=two.map(p=>add(at(p),p,2,'q'));out.tuplets.push(new VF.Tuplet(ns,{num_notes:3,notes_occupied:2,ratioed:false}));b++;continue}}
       if(ex.sub===3)grp(s0,3,'8','q','q');
       else if(!bp.length)add(null,s0,6,'q');
       else if(bp.every(p=>(p-s0)%2===0))grp(s0,6,'8','q','q',2); // only eighth-triplet slots: write as eighth triplets
@@ -637,7 +650,7 @@ function voiceNotes(VF,ex,bar,ins,dir,multi){
   return out;
 }
 function drawLine(VF,ex,line,li,host,showTs){
-  host.textContent='';
+  host.textContent='';ex=line.x||ex;showTs=showTs||line.tsChange;
   const Wc=host.clientWidth;if(!Wc)return[];
   const sc=ex.scale||1,W=Wc/sc;
   // width a bar needs depends on how many notes it really has, not on the grid
@@ -652,7 +665,7 @@ function drawLine(VF,ex,line,li,host,showTs){
   for(let r0=0;r0<nb;r0+=per){
     const row=h('div',{class:'row'});host.append(row);
     const R=new VF.Renderer(row,VF.Renderer.Backends.SVG);R.resize(Wc,Math.ceil(H*sc));const c=R.getContext();if(sc!==1)c.scale(sc,sc);
-    const n=Math.min(per,nb-r0),ts=showTs&&li===0&&r0===0,lead=ts?74:46,bw=(W-lead-2)/n;
+    const n=Math.min(per,nb-r0),ts=showTs&&(li===0||line.tsChange)&&r0===0,lead=ts?74:46,bw=(W-lead-2)/n;
     const hl=h('div',{class:'hl'});row.append(hl);
     for(let j=0;j<n;j++){
       const bi=r0+j,x=j?lead+j*bw:0,w=j?bw:bw+lead,bar=line.bars[bi];
@@ -960,10 +973,10 @@ function makePlayer(ex,full,style,hooks){
     while(S.next<ahead&&!S.done){
       const t=S.next;
       if(S.cin>0){
-        const k=ex.res-S.cin;if(k%ex.sub===0)click(t,k===0);
-        S.q.push({t,ci:Math.floor(k/ex.sub)+1});S.cin--;
+        const X=ex.L[S.line].x||ex,k=X.res-S.cin;if(k%X.sub===0)click(t,k===0);
+        S.q.push({t,ci:Math.floor(k/X.sub)+1});S.cin--;
       }else{
-        if(LP.r&&S.line===LP.r.li&&S.pos>=(LP.r.m1+1)*ex.res){S.pos=LP.r.m0*ex.res;S.loop++;S.loops++;if(hooks.onLoop)setTimeout(hooks.onLoop);if(full&&OPTS.ramp&&S.loops%4===0)setBpm(S.bpm+5)}
+        if(LP.r&&S.line===LP.r.li&&S.pos>=(LP.r.m1+1)*(ex.L[S.line].x||ex).res){S.pos=LP.r.m0*(ex.L[S.line].x||ex).res;S.loop++;S.loops++;if(hooks.onLoop)setTimeout(hooks.onLoop);if(full&&OPTS.ramp&&S.loops%4===0)setBpm(S.bpm+5)}
         else if(S.pos>=lineLen(S.line)){
           S.pos=0;S.loop++;S.loops++;if(hooks.onLoop)setTimeout(hooks.onLoop);
           if(song){
@@ -974,12 +987,12 @@ function makePlayer(ex,full,style,hooks){
             else if(S.cur!==S.line){S.line=S.cur;S.loop=0}
           }
         }
-        const ln=ex.L[S.line],m=Math.floor(S.pos/ex.res),bi=ln.map[m],s=S.pos%ex.res,bar=ln.bars[bi];
-        if(OPTS.click&&s%ex.sub===0)click(t,s===0&&m===0);
+        const ln=ex.L[S.line],X=ln.x||ex,m=Math.floor(S.pos/X.res),bi=ln.map[m],s=S.pos%X.res,bar=ln.bars[bi];
+        if(OPTS.click&&s%X.sub===0)click(t,s===0&&m===0);
         DYNG=bar.dg||1;if(OPTS.drums&&!bar.mr&&!bar.silent){const la=ln.acc;ex.used.forEach(i=>{const v=bar[i.k][s];if(v)hit(i,v,t,la.has(i.k))})}
         S.q.push({t,line:S.line,bi,m,s,loop:S.loop});S.pos++;
       }
-      S.next+=60/S.bpm/ex.sub;
+      S.next+=60/S.bpm/((ex.L[S.line]||ex.L[0]).x||ex).sub;
     }
   }
   function show(e){
@@ -1017,8 +1030,8 @@ function makePlayer(ex,full,style,hooks){
     if(SND.some(n=>!BUF[n])){playBtn.setAttribute('aria-busy','true');playBtn.title=T('load');await loadSounds();await decodeAll();playBtn.removeAttribute('aria-busy');playBtn.title=''}
     if(S.on||ACTIVE!==api||!playBtn.isConnected)return;
     if(LP.r){S.cur=LP.r.li;showLine(S.cur)}
-    const l0=ex.L[S.cur],p0=LP.r?LP.r.m0*ex.res:song&&l0.bars[0].mr&&l0.bars.some(b=>!b.mr)?l0.bars[0].n*ex.res:0;
-    Object.assign(S,{on:true,q:[],line:S.cur,pos:p0,loop:0,loops:0,done:false,endT:0,cin:OPTS.count?ex.res:0,next:ctx.currentTime+.1,lastKey:null});
+    const l0=ex.L[S.cur],R0=(l0.x||ex).res,p0=LP.r?LP.r.m0*R0:song&&l0.bars[0].mr&&l0.bars.some(b=>!b.mr)?l0.bars[0].n*R0:0;
+    Object.assign(S,{on:true,q:[],line:S.cur,pos:p0,loop:0,loops:0,done:false,endT:0,cin:OPTS.count?R0:0,next:ctx.currentTime+.1,lastKey:null});
     sched();S.timer=setInterval(sched,25);S.raf=requestAnimationFrame(frame);setIcon(true);
   }
   function stop(keepVideo){

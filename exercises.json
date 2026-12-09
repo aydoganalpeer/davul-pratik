@@ -18,9 +18,9 @@
   {
    "id": "rudiment",
    "name": {
-    "tr": "Rudimentler",
-    "nl": "Rudimenten",
-    "en": "Rudiments"
+    "tr": "Teknik ve rudimentler",
+    "nl": "Techniek en rudimenten",
+    "en": "Technique and rudiments"
    },
    "desc": {
     "tr": "Aile aile, basitten zora: tek vuruş, rulo, paradiddle, flam, drag, ratamacue. Ayrıca 26 temel rudiment listesi.",
@@ -32,56 +32,42 @@
   {
    "id": "temel",
    "name": {
-    "tr": "Temel patternler",
-    "nl": "Basispatronen",
-    "en": "Basic patterns"
+    "tr": "Groove ve koordinasyon",
+    "nl": "Groove en coördinatie",
+    "en": "Groove and coordination"
    },
    "desc": {
-    "tr": "Groove'un temeli: hi-hat, trampet ve bas davul birlikte.",
-    "nl": "De basis van een groove: hi-hat, snare en bassdrum samen.",
-    "en": "The groove basics: hi-hat, snare and bass drum together."
+    "tr": "Temel beat’ler, kick kombinasyonları, el–ayak bağımsızlığı.",
+    "nl": "Basisbeats, kickcombinaties, onafhankelijkheid van handen en voeten.",
+    "en": "Basic beats, kick combinations, hand–foot independence."
    },
    "mode": "pro"
   },
   {
-   "id": "el-ayak",
+   "id": "stil",
+   "mode": "pro",
    "name": {
-    "tr": "El–ayak kombinasyonları",
-    "nl": "Hand-voetcombinaties",
-    "en": "Hand–foot combinations"
+    "tr": "Stiller",
+    "nl": "Stijlen",
+    "en": "Styles"
    },
    "desc": {
-    "tr": "Elleri ve ayakları birbirinden bağımsız çalmak: 16’lık kick kombinasyonları ve daha fazlası.",
-    "nl": "Handen en voeten onafhankelijk van elkaar: zestiende kickcombinaties en meer.",
-    "en": "Hands and feet independent of each other: sixteenth-note kick combinations and more."
-   },
-   "mode": "pro"
+    "tr": "Rock, pop, funk, hip-hop ve marşın temel groove’ları.",
+    "nl": "De basisgrooves van rock, pop, funk, hiphop en mars.",
+    "en": "The core grooves of rock, pop, funk, hip-hop and march."
+   }
   },
   {
    "id": "atak",
    "name": {
-    "tr": "Basit ataklar",
-    "nl": "Eenvoudige fills",
-    "en": "Simple fills"
+    "tr": "Ataklar",
+    "nl": "Fills",
+    "en": "Fills"
    },
    "desc": {
-    "tr": "Groove'dan atağa, ataktan tekrar groove'a temiz geçiş.",
-    "nl": "Van groove naar fill en weer terug, zonder te haperen.",
-    "en": "From groove to fill and back again, cleanly."
-   },
-   "mode": "pro"
-  },
-  {
-   "id": "rudiment-atak",
-   "name": {
-    "tr": "Rudimentlerle ataklar",
-    "nl": "Fills met rudimenten",
-    "en": "Fills with rudiments"
-   },
-   "desc": {
-    "tr": "Öğrendiğin rudimentleri setin etrafına taşı.",
-    "nl": "Breng je rudimenten naar het hele drumstel.",
-    "en": "Move your rudiments around the kit."
+    "tr": "Groove’dan atağa ve geri: basit ataklardan rudimentli ataklara.",
+    "nl": "Van groove naar fill en terug: van eenvoudige fills tot fills met rudimenten.",
+    "en": "From groove to fill and back: from simple fills to fills with rudiments."
    },
    "mode": "pro"
   },
@@ -196,7 +182,7 @@
   },
   {
    "id": "paradiddle-fill",
-   "cat": "rudiment-atak",
+   "cat": "atak",
    "sample": true,
    "level": 3,
    "ts": "4/4",
@@ -5810,6 +5796,874 @@
    ]
   },
   {
+   "id": "livin-on-a-prayer",
+   "cat": "sarki",
+   "genre": "rock",
+   "artist": "Bon Jovi",
+   "song": true,
+   "voices": 1,
+   "start": 0,
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 123,
+   "goal": 123,
+   "ytq": "Bon Jovi Livin' on a Prayer",
+   "title": {
+    "tr": "Livin' on a Prayer",
+    "nl": "Livin' on a Prayer",
+    "en": "Livin' on a Prayer"
+   },
+   "tip": {
+    "tr": "Kıtalarda hi-hat sekizlik, nakaratta dörtlük. Ön nakaratın sonunda dörtlük triole: iki vuruşa üç eşit vuruş, trampet ve yer tomu birlikte. Köprüden sonra bir ölçü 3/4: üç vuruş say, sonra nakarata gir. Şarkı burada çalma sırasıyla yazıldı (D.C. al Coda açılmış hali); bölüm düğmeleriyle istediğin yere atla.",
+    "nl": "In de coupletten achtsten op de hi-hat, in het refrein kwarten. Aan het eind van de pre-chorus een kwarttriool: drie gelijke slagen over twee tellen, snare en floortom samen. Na de bridge één maat 3/4: tel drie tellen en ga dan het refrein in. Het nummer staat hier in speelvolgorde (D.C. al Coda uitgeschreven); spring met de deelknoppen naar waar je wilt.",
+    "en": "Eighths on the hi-hat in the verses, quarters in the chorus. At the end of the pre-chorus a quarter-note triplet: three even hits over two beats, snare and floor tom together. After the bridge one bar of 3/4: count three, then go into the chorus. The song is written here in playing order (D.C. al Coda written out); jump anywhere with the section buttons."
+   },
+   "lines": [
+    {
+     "name": {
+      "tr": "Sayım",
+      "nl": "Aftellen",
+      "en": "Count-in"
+     },
+     "bars": [
+      {
+       "mr": 3
+      },
+      {
+       "SN": "--------xxxxx-x-"
+      }
+     ],
+     "st": "                        RLRLR L "
+    },
+    {
+     "name": {
+      "tr": "Giriş",
+      "nl": "Intro",
+      "en": "Intro"
+     },
+     "bars": [
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-----x-",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-----x-"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-----x-",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-----x-",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-----x-",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-----",
+       "SN": "x-----x-----f---",
+       "BD": "--x-x---x-x-----"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kıta 1",
+      "nl": "Couplet 1",
+      "en": "Verse 1"
+     },
+     "bars": [
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-xx",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-xx",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-xx",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-o---",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-xx",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-xx",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-----x-x-x-",
+       "BD": "x-------x-------"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Ön nakarat 1",
+      "nl": "Pre-chorus 1",
+      "en": "Pre-chorus 1"
+     },
+     "bars": [
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "CR": "x---------------"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Ön nakarat 1: triole",
+      "nl": "Pre-chorus 1: triool",
+      "en": "Pre-chorus 1: triplets"
+     },
+     "bars": [
+      {
+       "SN": "x-x-x-x--f--",
+       "FT": "x-x-x-x-----"
+      }
+     ],
+     "sub": 3
+    },
+    {
+     "name": {
+      "tr": "Nakarat 1",
+      "nl": "Refrein 1",
+      "en": "Chorus 1"
+     },
+     "bars": [
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Ara (D.C. al Coda)",
+      "nl": "Tussenstuk (D.C. al Coda)",
+      "en": "Link (D.C. al Coda)"
+     },
+     "bars": [
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-------",
+       "SN": "----x-----x-x-x-",
+       "BD": "x-------x-------"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Giriş (D.C.)",
+      "nl": "Intro (D.C.)",
+      "en": "Intro (D.C.)"
+     },
+     "bars": [
+      {
+       "SN": "--------xxxxx-x-"
+      },
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-----x-",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-----x-"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-----x-",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-----x-",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-----x-",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-----",
+       "SN": "x-----x-----f---",
+       "BD": "--x-x---x-x-----"
+      }
+     ],
+     "st": "        RLRLR L                                                                                                                                                                                                 "
+    },
+    {
+     "name": {
+      "tr": "Kıta 2",
+      "nl": "Couplet 2",
+      "en": "Verse 2"
+     },
+     "bars": [
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-xx",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-xx",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-xx",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-o---",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-xx",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-xx",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-----x-x-x-",
+       "BD": "x-------x-------"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Ön nakarat 2",
+      "nl": "Pre-chorus 2",
+      "en": "Pre-chorus 2"
+     },
+     "bars": [
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "CR": "x---------------"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Ön nakarat 2: triole",
+      "nl": "Pre-chorus 2: triool",
+      "en": "Pre-chorus 2: triplets"
+     },
+     "bars": [
+      {
+       "SN": "x-x-x-x--f--",
+       "FT": "x-x-x-x-----"
+      }
+     ],
+     "sub": 3
+    },
+    {
+     "name": {
+      "tr": "Nakarat 2 (To Coda)",
+      "nl": "Refrein 2 (To Coda)",
+      "en": "Chorus 2 (To Coda)"
+     },
+     "bars": [
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Coda",
+      "nl": "Coda",
+      "en": "Coda"
+     },
+     "bars": [
+      {
+       "CR": "x-----x-----x---",
+       "SN": "----x-----------",
+       "BD": "x-----x-----x---"
+      },
+      {
+       "BD": "----------xx----",
+       "SN": "------------f---"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Köprü",
+      "nl": "Brug",
+      "en": "Bridge"
+     },
+     "bars": [
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-------x-",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-------x-",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-------x-",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x---x-----",
+       "CR": "x---------------"
+      },
+      {
+       "SN": "x-x-x-x-x-x-x-x-",
+       "FT": "x-x-x-x-x-x-x-x-",
+       "BD": "x---x---x---x---"
+      },
+      {
+       "SN": "x-x-x-x-x-x-f---",
+       "FT": "x-x-x-x-x-x-----",
+       "BD": "x---x---x---x---"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Ön nakarat 3",
+      "nl": "Pre-chorus 3",
+      "en": "Pre-chorus 3"
+     },
+     "bars": [
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "CR": "x---------------"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Ön nakarat 3: 3/4",
+      "nl": "Pre-chorus 3: 3/4",
+      "en": "Pre-chorus 3: 3/4"
+     },
+     "bars": [
+      {
+       "SN": "x-x-x-x--",
+       "FT": "x-x-x-x--"
+      }
+     ],
+     "ts": "3/4",
+     "sub": 3
+    },
+    {
+     "name": {
+      "tr": "Son nakarat (x3)",
+      "nl": "Slotrefrein (x3)",
+      "en": "Final chorus (x3)"
+     },
+     "bars": [
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      },
+      {
+       "HH": "x---x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------"
+      },
+      {
+       "HH": "----x---x---x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x-x-------",
+       "CR": "x---------------"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "the-reason",
    "cat": "sarki",
    "genre": "rock",
@@ -9047,7 +9901,7 @@
   },
   {
    "id": "u-para-groove",
-   "cat": "rudiment-atak",
+   "cat": "atak",
    "level": 2,
    "ts": "4/4",
    "sub": 4,
@@ -9083,7 +9937,7 @@
   },
   {
    "id": "u-marsch",
-   "cat": "rudiment-atak",
+   "cat": "atak",
    "level": 2,
    "ts": "4/4",
    "sub": 4,
@@ -9117,7 +9971,7 @@
   },
   {
    "id": "u-flam-atak",
-   "cat": "rudiment-atak",
+   "cat": "atak",
    "level": 2,
    "ts": "4/4",
    "sub": 4,
@@ -9165,7 +10019,7 @@
   },
   {
    "id": "u-rata-atak",
-   "cat": "rudiment-atak",
+   "cat": "atak",
    "level": 2,
    "ts": "4/4",
    "sub": 6,
@@ -9203,7 +10057,7 @@
   },
   {
    "id": "kick16-3",
-   "cat": "el-ayak",
+   "cat": "temel",
    "level": 2,
    "ts": "4/4",
    "sub": 4,
@@ -9238,7 +10092,7 @@
   },
   {
    "id": "kick16-a2",
-   "cat": "el-ayak",
+   "cat": "temel",
    "level": 2,
    "ts": "4/4",
    "sub": 4,
@@ -9273,7 +10127,7 @@
   },
   {
    "id": "kick16-4",
-   "cat": "el-ayak",
+   "cat": "temel",
    "level": 2,
    "ts": "4/4",
    "sub": 4,
@@ -9308,7 +10162,7 @@
   },
   {
    "id": "kick16-5",
-   "cat": "el-ayak",
+   "cat": "temel",
    "level": 2,
    "ts": "4/4",
    "sub": 4,
@@ -9343,7 +10197,7 @@
   },
   {
    "id": "kick16-6",
-   "cat": "el-ayak",
+   "cat": "temel",
    "level": 3,
    "ts": "4/4",
    "sub": 4,
@@ -9388,7 +10242,7 @@
   },
   {
    "id": "kick16-7",
-   "cat": "el-ayak",
+   "cat": "temel",
    "level": 3,
    "ts": "4/4",
    "sub": 4,
@@ -9423,7 +10277,7 @@
   },
   {
    "id": "kick-rock",
-   "cat": "el-ayak",
+   "cat": "temel",
    "level": 2,
    "ts": "4/4",
    "sub": 4,
@@ -9469,7 +10323,7 @@
   },
   {
    "id": "kick-funk",
-   "cat": "el-ayak",
+   "cat": "temel",
    "level": 3,
    "ts": "4/4",
    "sub": 4,
@@ -9504,7 +10358,7 @@
   },
   {
    "id": "kick-hiphop",
-   "cat": "el-ayak",
+   "cat": "temel",
    "level": 2,
    "ts": "4/4",
    "sub": 4,
@@ -9539,7 +10393,7 @@
   },
   {
    "id": "kick-pop",
-   "cat": "el-ayak",
+   "cat": "temel",
    "level": 2,
    "ts": "4/4",
    "sub": 4,
@@ -10716,8 +11570,8 @@
   },
   {
    "id": "kick16",
-   "cat": "el-ayak",
-   "no": 1,
+   "cat": "temel",
+   "no": 2,
    "level": 2,
    "title": {
     "tr": "16’lık kick kombinasyonları",
@@ -10764,6 +11618,54 @@
     }
    ],
    "tags": "kick bas davul bass drum bassdrum 16 onaltılık sixteenth zestiende groove ayak voet foot"
+  },
+  {
+   "id": "stiller",
+   "cat": "stil",
+   "no": 1,
+   "level": 2,
+   "title": {
+    "tr": "Stillerin temel groove’ları",
+    "nl": "De basisgrooves per stijl",
+    "en": "Core grooves by style"
+   },
+   "intro": {
+    "tr": "Her stilin kendine has bir hissi var: rock’ta düz sekizlikler, pop’ta kick süsleri, funk’ta onaltılık kick ve ghost notalar, hip-hop’ta ağır bir backbeat, marşta rudimentler. Her groove’u önce yavaş, sonra hedef tempoda çal ve kütüphanedeki şarkılarla birlikte dene.",
+    "nl": "Elke stijl heeft een eigen gevoel: rechte achtsten in rock, kickversieringen in pop, zestiende kicks en ghostnotes in funk, een zware backbeat in hiphop, rudimenten in de mars. Speel elke groove eerst langzaam, dan op doeltempo, en probeer hem met de nummers uit de bibliotheek.",
+    "en": "Every style has its own feel: straight eighths in rock, kick ornaments in pop, sixteenth kicks and ghost notes in funk, a heavy backbeat in hip-hop, rudiments in march. Play each groove slowly first, then at goal tempo, and try it with the songs in the library."
+   },
+   "steps": [
+    {
+     "ex": "kick-rock"
+    },
+    {
+     "ex": "kick-pop"
+    },
+    {
+     "ex": "kick-funk"
+    },
+    {
+     "ex": "u-para-groove"
+    },
+    {
+     "ex": "kick-hiphop"
+    },
+    {
+     "ex": "u-marsch"
+    }
+   ],
+   "use": [
+    {
+     "ex": "the-reason"
+    },
+    {
+     "ex": "sunflower"
+    },
+    {
+     "ex": "radioactive"
+    }
+   ],
+   "tags": "stil style stijl rock pop funk hiphop hip-hop marş march groove"
   }
  ]
 }
