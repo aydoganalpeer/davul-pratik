@@ -8775,44 +8775,40 @@
     "en": "Dynamics: p, mf, f"
    },
    "tip": {
-    "tr": "p (piano) = hafif, mf (mezzo forte) = orta güçlü, f (forte) = güçlü. Ses yüksekliğini baget yüksekliğiyle değiştir: p alçak, f yüksek. İşaret değişene kadar geçerli. Çalış sırası (ölçü numaraları): 1 2 3 4 5 6.",
-    "nl": "p (piano) = zacht, mf (mezzo forte) = middelluid, f (forte) = luid. Verander het volume met de stokhoogte: p laag, f hoog. Het teken geldt tot er een nieuw komt. Speelvolgorde (maatnummers): 1 2 3 4 5 6.",
-    "en": "p (piano) = soft, mf (mezzo forte) = medium loud, f (forte) = loud. Change the volume with stick height: p low, f high. A marking holds until the next one. Playing order (bar numbers): 1 2 3 4 5 6."
+    "tr": "p (piano) = hafif, mf (mezzo forte) = orta güçlü, f (forte) = güçlü. Ses yüksekliğini baget yüksekliğiyle değiştir: p alçak, f yüksek. İşaret değişene kadar geçerli. Çalış sırası (ölçü numaraları): 1 2 3 4 5 6 7 8.",
+    "nl": "p (piano) = zacht, mf (mezzo forte) = middelluid, f (forte) = luid. Verander het volume met de stokhoogte: p laag, f hoog. Het teken geldt tot er een nieuw komt. Speelvolgorde (maatnummers): 1 2 3 4 5 6 7 8.",
+    "en": "p (piano) = soft, mf (mezzo forte) = medium loud, f (forte) = loud. Change the volume with stick height: p low, f high. A marking holds until the next one. Playing order (bar numbers): 1 2 3 4 5 6 7 8."
    },
    "lines": [
     {
      "bars": [
       {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x---x---",
+       "SN": "xxxxxxxx",
        "dyn": "p"
       },
       {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "xx--xx--"
+       "SN": "xxxxxxxx"
       },
       {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x--xx--x",
+       "SN": "xxxxxxxx",
        "dyn": "mf"
       },
       {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x---xx-x"
+       "SN": "xxxxxxxx"
       },
       {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "-x-x-x-x",
+       "SN": "xxxxxxxx",
        "dyn": "f"
       },
       {
-       "CR": "x-------",
-       "BD": "x-------"
+       "SN": "xxxxxxxx"
+      },
+      {
+       "SN": "xxxxxxxx",
+       "dyn": "p"
+      },
+      {
+       "SN": "x-------"
       }
      ]
     }
