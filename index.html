@@ -981,7 +981,7 @@ const starsOf=k=>+(LS.get('stars',{})[k]||0);
 function setStars(k,n){const all=LS.get('stars',{});if(n>(all[k]||0)){all[k]=n;LS.set('stars',all)}}
 function starRow(n,max){const e=h('span',{class:'sts','aria-label':n+'/'+(max||3)});for(let i=0;i<(max||3);i++)e.append(i<n?h('b',{text:'★'}):'★');return e}
 // homework links: claude.ai shows the page in a frame, so share the artifact address there
-const APP_URL='https://claude.ai/artifact/2JKn2iBaBmQPEPgNT94xBA';
+const APP_URL='https://aydoganalpeer.github.io/davul-pratik/';
 function appUrl(){let fr=true;try{fr=window.top!==window}catch(e){}return fr?APP_URL:location.href.split('#')[0]}
 const kitArt=()=>{
   const drum=(cx,y,w,hh,e,c)=>'<path d="M'+(cx-w/2)+' '+y+'v'+hh+'a'+w/2+' '+e+' 0 0 0 '+w+' 0v'+(-hh)+'z" fill="'+c+'"/><ellipse cx="'+cx+'" cy="'+y+'" rx="'+w/2+'" ry="'+e+'" fill="#f4f4f2" stroke="'+c+'" stroke-width="3"/>';
