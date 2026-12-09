@@ -1,0 +1,68 @@
+{
+  "name": {"tr": "Davula giriş", "nl": "Aan de slag", "en": "Getting started"},
+  "desc": {"tr": "Teori: nota okuma, sayma ve ilk adımlar.", "nl": "Theorie: noten lezen, tellen en de eerste stappen.", "en": "Theory: reading notes, counting and first steps."},
+  "lessons": [
+    {"id": "nota-okuma",
+     "title": {"tr": "Davul notası nasıl okunur?", "nl": "Hoe lees je drumnoten?", "en": "How to read drum notation"},
+     "intro": {"tr": "Her çizgi ve aralık setteki bir parçaya ait.", "nl": "Elke lijn en elke ruimte hoort bij een deel van het drumstel.", "en": "Every line and space belongs to one part of the kit."},
+     "blocks": [
+       {"t": "p", "text": {"tr": "Davul notası beş çizgili porte üzerine yazılır. Bir notanın ne kadar yukarıda durduğu, hangi davula ya da zile vuracağını söyler. Ziller (hi-hat, ride, crash) × şeklinde, davullar dolu, yuvarlak nota başıyla yazılır.", "nl": "Drumnoten staan op een notenbalk met vijf lijnen. Hoe hoog een noot staat, vertelt je welke trommel of welk bekken je speelt. Bekkens (hi-hat, ride, crash) zijn een ×, trommels een dichte, ronde noot.", "en": "Drum notes are written on a five-line staff. How high a note sits tells you which drum or cymbal to play. Cymbals (hi-hat, ride, crash) are an ×, drums are a filled, round notehead."}},
+       {"t": "key"},
+       {"t": "p", "text": {"tr": "Ellerin çaldığı notalar genelde yukarı saplı, ayakların çaldıkları (bas davul, hi-hat ayağı) aşağı saplı yazılır. Böylece neyi elle, neyi ayakla çalacağını bir bakışta görürsün.", "nl": "Wat je handen spelen staat meestal met de stok omhoog, wat je voeten spelen (bassdrum, hi-hat voet) met de stok omlaag. Zo zie je in één oogopslag wat je met je handen en wat je met je voeten speelt.", "en": "What your hands play is usually written with stems up, what your feet play (bass drum, hi-hat foot) with stems down. That way you see at a glance what your hands and feet do."}},
+       {"t": "h", "text": {"tr": "İşaretler", "nl": "Tekens", "en": "Symbols"}},
+       {"t": "symbols"},
+       {"t": "ul", "items": {
+         "tr": ["> Aksan: notayı daha güçlü çal.", "( ) Hayalet nota: notayı çok hafif çal.", "o Açık hi-hat: hi-hat'i ayağınla biraz aç.", "R / L: sağ el / sol el.", "Tekrar işareti (iki nokta ve çift çizgi): o kısmı baştan tekrar çal."],
+         "nl": ["> Accent: speel de noot harder.", "( ) Ghostnoot: speel de noot heel zacht.", "o Open hi-hat: laat de hi-hat met je voet een beetje open.", "R / L: rechterhand / linkerhand.", "Herhalingsteken (twee puntjes en een dubbele streep): speel dat stuk opnieuw vanaf het begin."],
+         "en": ["> Accent: play the note louder.", "( ) Ghost note: play the note very softly.", "o Open hi-hat: let the hi-hat open a little with your foot.", "R / L: right hand / left hand.", "Repeat sign (two dots and a double bar): play that part again from the start."]}}
+     ]},
+
+    {"id": "nota-degerleri",
+     "title": {"tr": "Nota değerleri ve sayma", "nl": "Notenwaarden en tellen", "en": "Note values and counting"},
+     "intro": {"tr": "Tempo, nota değerleri ve sayma: hepsini duyarak öğren.", "nl": "Tempo, notenwaarden en tellen: leer het door te luisteren.", "en": "Tempo, note values and counting: learn them by listening."},
+     "blocks": [
+       {"t": "p", "text": {"tr": "Tempo (BPM), bir dakikadaki vuruş sayısıdır. Tempo 60 ise her saniye bir vuruş gelir. 4/4'lük ölçüde her ölçüde dört vuruş vardır: 1, 2, 3, 4.", "nl": "Tempo (BPM) is het aantal tellen per minuut. Bij tempo 60 komt er elke seconde een tel. In een 4/4-maat zitten vier tellen: 1, 2, 3, 4.", "en": "Tempo (BPM) is the number of beats per minute. At tempo 60 there is one beat every second. A 4/4 bar has four beats: 1, 2, 3, 4."}},
+       {"t": "p", "text": {"tr": "Her nota değeri bir öncekinin yarısıdır. Nota küçüldükçe bir ölçüye daha çok nota sığar ve onları daha hızlı çalarsın. Her örneği dinle, sayımı yüksek sesle söyle, sonra birlikte çal.", "nl": "Elke notenwaarde is de helft van de vorige. Hoe kleiner de noot, hoe meer noten in een maat en hoe sneller je ze speelt. Luister naar elk voorbeeld, tel hardop mee en speel dan mee.", "en": "Each note value is half of the one before. The smaller the note, the more notes fit in a bar and the faster you play them. Listen to each example, count out loud, then play along."}},
+       {"t": "ex", "cap": {"tr": "Birlik nota: ölçüde 1 nota, 4 vuruş sürer.", "nl": "Hele noot: 1 noot per maat, duurt 4 tellen.", "en": "Whole note: 1 note per bar, lasts 4 beats."},
+        "ex": {"ts": "4/4", "sub": 1, "sustain": true, "bpm": 60, "lines": [{"bars": [{"SN": "x---"}]}]}},
+       {"t": "ex", "cap": {"tr": "İkilik nota: ölçüde 2 nota, her biri 2 vuruş.", "nl": "Halve noot: 2 noten per maat, elk 2 tellen.", "en": "Half note: 2 notes per bar, 2 beats each."},
+        "ex": {"ts": "4/4", "sub": 1, "sustain": true, "bpm": 60, "lines": [{"bars": [{"SN": "x-x-"}]}]}},
+       {"t": "ex", "cap": {"tr": "Dörtlük nota: ölçüde 4 nota. Say: 1 2 3 4.", "nl": "Kwartnoot: 4 noten per maat. Tel: 1 2 3 4.", "en": "Quarter note: 4 notes per bar. Count: 1 2 3 4."},
+        "ex": {"ts": "4/4", "sub": 1, "bpm": 60, "lines": [{"bars": [{"SN": "xxxx"}], "st": "RLRL"}]}},
+       {"t": "ex", "cap": {"tr": "Sekizlik nota: ölçüde 8 nota. Say: 1 & 2 & 3 & 4 & (& = \"ve\").", "nl": "Achtste noot: 8 noten per maat. Tel: 1 & 2 & 3 & 4 & (& = \"en\").", "en": "Eighth note: 8 notes per bar. Count: 1 & 2 & 3 & 4 & (& = \"and\")."},
+        "ex": {"ts": "4/4", "sub": 2, "bpm": 60, "lines": [{"bars": [{"SN": "xxxxxxxx"}], "st": "RLRLRLRL"}]}},
+       {"t": "ex", "cap": {"tr": "On altılık nota: ölçüde 16 nota. Say: 1 e & a 2 e & a…", "nl": "Zestiende noot: 16 noten per maat. Tel: 1 e & a 2 e & a…", "en": "Sixteenth note: 16 notes per bar. Count: 1 e & a 2 e & a…"},
+        "ex": {"ts": "4/4", "sub": 4, "bpm": 60, "lines": [{"bars": [{"SN": "xxxxxxxxxxxxxxxx"}], "st": "RLRLRLRLRLRLRLRL"}]}}
+     ]},
+
+    {"id": "sus-noktali",
+     "title": {"tr": "Sususlar ve noktalı notalar", "nl": "Rusten en gepunteerde noten", "en": "Rests and dotted notes"},
+     "intro": {"tr": "Çalmadığın yerlerde de saymaya devam et.", "nl": "Blijf ook tellen als je niet speelt.", "en": "Keep counting, even when you are not playing."},
+     "blocks": [
+       {"t": "p", "text": {"tr": "Sus işareti, o süre boyunca çalmayacağın anlamına gelir. Ama saymayı bırakmazsın: sususlar da notalar kadar önemlidir.", "nl": "Een rust betekent dat je die tijd niet speelt. Maar je blijft wel tellen: rusten zijn net zo belangrijk als noten.", "en": "A rest means you don't play for that length of time. But you keep counting: rests matter as much as notes."}},
+       {"t": "ex", "cap": {"tr": "Dörtlük nota ve dörtlük sus: 1 ve 3'te çal, 2 ve 4'te sus ama say.", "nl": "Kwartnoten en kwartrusten: speel op 1 en 3, rust op 2 en 4 maar blijf tellen.", "en": "Quarter notes and quarter rests: play on 1 and 3, rest on 2 and 4 but keep counting."},
+        "ex": {"ts": "4/4", "sub": 1, "bpm": 60, "lines": [{"bars": [{"SN": "x-x-"}]}]}},
+       {"t": "p", "text": {"tr": "Nota başının yanındaki nokta, notanın süresine kendi yarısını ekler. Noktalı sekizlik = sekizlik + on altılık, yani üç on altılık sürer.", "nl": "Een punt naast een noot maakt hem de helft langer. Een gepunteerde achtste = een achtste + een zestiende, dus drie zestienden lang.", "en": "A dot next to a note makes it half as long again. A dotted eighth = an eighth + a sixteenth, so it lasts three sixteenths."}},
+       {"t": "ex", "cap": {"tr": "Bas davulda noktalı sekizlik + on altılık: 1 … a, 3 … a.", "nl": "Gepunteerde achtste + zestiende op de bassdrum: 1 … a, 3 … a.", "en": "Dotted eighth + sixteenth on the bass drum: 1 … a, 3 … a."},
+        "ex": {"ts": "4/4", "sub": 4, "bpm": 60, "lines": [{"bars": [{"HH": "x-x-x-x-x-x-x-x-", "SN": "----x-------x---", "BD": "x--x----x--x----"}]}]}}
+     ]},
+
+    {"id": "yapi-taslari",
+     "title": {"tr": "Yapı taşları: 2/4'ten 4/4'e", "nl": "Bouwstenen: van 2/4 naar 4/4", "en": "Building blocks: from 2/4 to 4/4"},
+     "intro": {"tr": "Kısa parçaları öğren, sonra birleştirip groove yap.", "nl": "Leer korte stukjes en plak ze aan elkaar tot een groove.", "en": "Learn short pieces, then join them into a groove."},
+     "blocks": [
+       {"t": "p", "text": {"tr": "2/4'lük bir ölçü sadece iki vuruştur. Önce bu kısa parçaları ayrı ayrı çal. İki tanesini arka arkaya koyduğunda tam bir 4/4'lük ölçü olur.", "nl": "Een 2/4-maat heeft maar twee tellen. Speel deze korte stukjes eerst los. Zet je er twee achter elkaar, dan heb je een hele 4/4-maat.", "en": "A 2/4 bar is only two beats. Play these short pieces on their own first. Put two of them back to back and you have a full 4/4 bar."}},
+       {"t": "ex", "cap": {"tr": "Parça A: bas davul 1'de.", "nl": "Stukje A: bassdrum op 1.", "en": "Piece A: bass drum on 1."},
+        "ex": {"ts": "2/4", "sub": 2, "bpm": 70, "lines": [{"bars": [{"HH": "xxxx", "SN": "--x-", "BD": "x---"}]}]}},
+       {"t": "ex", "cap": {"tr": "Parça B: bas davul 1'de ve 1'in &'inde.", "nl": "Stukje B: bassdrum op 1 en op de 'en' van 1.", "en": "Piece B: bass drum on 1 and on the 'and' of 1."},
+        "ex": {"ts": "2/4", "sub": 2, "bpm": 70, "lines": [{"bars": [{"HH": "xxxx", "SN": "--x-", "BD": "xx--"}]}]}},
+       {"t": "ex", "cap": {"tr": "A + B = bir ölçü 4/4.", "nl": "A + B = één maat 4/4.", "en": "A + B = one bar of 4/4."},
+        "ex": {"ts": "4/4", "sub": 2, "bpm": 70, "lines": [{"bars": [{"HH": "xxxxxxxx", "SN": "--x---x-", "BD": "x---xx--"}]}]}},
+       {"t": "p", "text": {"tr": "Aynı yöntemle farklı parçaları birleştirerek kendi groove'larını kurabilirsin.", "nl": "Zo kun je met verschillende stukjes je eigen grooves bouwen.", "en": "In the same way you can combine different pieces into your own grooves."}}
+     ]},
+
+    {"id": "baget-tutusu", "soon": true, "title": {"tr": "Baget tutuşu", "nl": "Stokken vasthouden", "en": "Holding the sticks"}},
+    {"id": "bas-davul-teknigi", "soon": true, "title": {"tr": "Bas davul tekniği", "nl": "Bassdrumtechniek", "en": "Bass drum technique"}},
+    {"id": "oturus", "soon": true, "title": {"tr": "Oturuş ve set düzeni", "nl": "Zithouding en opstelling", "en": "Posture and kit setup"}}
+  ]
+}

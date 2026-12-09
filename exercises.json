@@ -1,0 +1,2868 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "id": "okuma",
+   "mode": "pro",
+   "name": {
+    "tr": "Ritim okuma",
+    "nl": "Ritme lezen",
+    "en": "Rhythm reading"
+   },
+   "desc": {
+    "tr": "Trampette okuma çalışmaları. Her basışta yeni bir nota, adım adım zorlaşır.",
+    "nl": "Leesoefeningen op de snare. Elke keer een nieuwe notatie, stap voor stap moeilijker.",
+    "en": "Reading exercises on the snare. A new piece every time, step by step harder."
+   }
+  },
+  {
+   "id": "temel",
+   "name": {
+    "tr": "Temel patternler",
+    "nl": "Basispatronen",
+    "en": "Basic patterns"
+   },
+   "desc": {
+    "tr": "Groove'un temeli: hi-hat, trampet ve bas davul birlikte.",
+    "nl": "De basis van een groove: hi-hat, snare en bassdrum samen.",
+    "en": "The groove basics: hi-hat, snare and bass drum together."
+   },
+   "mode": "pro"
+  },
+  {
+   "id": "el-ayak",
+   "name": {
+    "tr": "El–ayak kombinasyonları",
+    "nl": "Hand-voetcombinaties",
+    "en": "Hand–foot combinations"
+   },
+   "desc": {
+    "tr": "Elleri ve ayakları birbirinden bağımsız çalmak.",
+    "nl": "Handen en voeten onafhankelijk van elkaar spelen.",
+    "en": "Playing hands and feet independently."
+   },
+   "mode": "pro"
+  },
+  {
+   "id": "rudiment",
+   "name": {
+    "tr": "Rudimentler",
+    "nl": "Rudimenten",
+    "en": "Rudiments"
+   },
+   "desc": {
+    "tr": "Trampette baget kontrolü: single, double, paradiddle…",
+    "nl": "Stokcontrole op de snare: single, double, paradiddle…",
+    "en": "Stick control on the snare: singles, doubles, paradiddles…"
+   },
+   "mode": "pro"
+  },
+  {
+   "id": "rudiment-atak",
+   "name": {
+    "tr": "Rudimentlerle ataklar",
+    "nl": "Fills met rudimenten",
+    "en": "Fills with rudiments"
+   },
+   "desc": {
+    "tr": "Öğrendiğin rudimentleri setin etrafına taşı.",
+    "nl": "Breng je rudimenten naar het hele drumstel.",
+    "en": "Move your rudiments around the kit."
+   },
+   "mode": "pro"
+  },
+  {
+   "id": "atak",
+   "name": {
+    "tr": "Basit ataklar",
+    "nl": "Eenvoudige fills",
+    "en": "Simple fills"
+   },
+   "desc": {
+    "tr": "Groove'dan atağa, ataktan tekrar groove'a temiz geçiş.",
+    "nl": "Van groove naar fill en weer terug, zonder te haperen.",
+    "en": "From groove to fill and back again, cleanly."
+   },
+   "mode": "pro"
+  },
+  {
+   "id": "sarki",
+   "name": {
+    "tr": "Şarkı kütüphanesi",
+    "nl": "Songbibliotheek",
+    "en": "Song library"
+   },
+   "desc": {
+    "tr": "Tarzlara ayrılmış şarkılar, bölüm bölüm tam notasıyla.",
+    "nl": "Nummers per stijl, deel voor deel met de complete notatie.",
+    "en": "Songs by style, section by section with the full chart."
+   },
+   "mode": "pro"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "rock-8",
+   "cat": "temel",
+   "sample": true,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 70,
+   "goal": 110,
+   "title": {
+    "tr": "Rock groove: sekizlik hi-hat",
+    "nl": "Rockgroove met achtsten",
+    "en": "Rock groove with eighth notes"
+   },
+   "tip": {
+    "tr": "Hi-hat'ler eşit, trampet 2 ve 4'te. Önce yavaş ve temiz, sonra hızlan.",
+    "nl": "Gelijke hi-hats, snare op 2 en 4. Eerst langzaam en strak, dan sneller.",
+    "en": "Even hi-hats, snare on 2 and 4. Slow and clean first, then speed up."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kick-and-2",
+   "cat": "temel",
+   "sample": true,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 90,
+   "title": {
+    "tr": "Bas davul 2'nin &'inde",
+    "nl": "Bassdrum op de 'en' van 2",
+    "en": "Kick on the 'and' of 2"
+   },
+   "tip": {
+    "tr": "Bas davul 2'nin &'ine kayıyor. Önce yüksek sesle say, sonra çal.",
+    "nl": "De bassdrum schuift naar de 'en' van 2. Tel eerst hardop, speel dan.",
+    "en": "The kick moves to the 'and' of 2. Count out loud first, then play."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--x----"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "open-hh",
+   "cat": "temel",
+   "sample": true,
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 70,
+   "title": {
+    "tr": "Açık hi-hat ile groove",
+    "nl": "Groove met open hi-hat",
+    "en": "Groove with an open hi-hat"
+   },
+   "tip": {
+    "tr": "4'ün &'inde hi-hat'i aç (o), 1'de ayakla kapat.",
+    "nl": "Open de hi-hat op de 'en' van 4 (o) en sluit hem op 1 met je voet.",
+    "en": "Open the hi-hat on the 'and' of 4 (o) and close it with your foot on 1."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxo",
+       "SN": "--x---x-",
+       "BD": "x---x-x-",
+       "HF": "x-------"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "single-stroke",
+   "cat": "rudiment",
+   "sample": true,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 70,
+   "goal": 120,
+   "title": {
+    "tr": "Single stroke roll",
+    "nl": "Single stroke roll",
+    "en": "Single stroke roll"
+   },
+   "tip": {
+    "tr": "Sağ-sol sırayla, iki el aynı yükseklikten. Aksanlar vuruşların başında.",
+    "nl": "Rechts-links om en om, beide handen even hoog. Accenten op de tel.",
+    "en": "Right-left alternating, both hands from the same height. Accents on the beat."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "XxxxXxxxXxxxXxxx"
+      }
+     ],
+     "st": "RLRLRLRLRLRLRLRL"
+    }
+   ]
+  },
+  {
+   "id": "double-stroke",
+   "cat": "rudiment",
+   "sample": true,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Double stroke roll",
+    "nl": "Double stroke roll",
+    "en": "Double stroke roll"
+   },
+   "tip": {
+    "tr": "Her elden iki eşit vuruş. İkinci vuruş birinci kadar güçlü olsun.",
+    "nl": "Twee gelijke slagen per hand. De tweede slag even sterk als de eerste.",
+    "en": "Two even strokes per hand. The second stroke as strong as the first."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxxxxxxxxxxxxxx"
+      }
+     ],
+     "st": "RRLLRRLLRRLLRRLL"
+    }
+   ]
+  },
+  {
+   "id": "paradiddle",
+   "cat": "rudiment",
+   "sample": true,
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Single paradiddle",
+    "nl": "Single paradiddle",
+    "en": "Single paradiddle"
+   },
+   "tip": {
+    "tr": "RLRR LRLL. Aksan her grubun ilk notasında, diğerleri alçaktan.",
+    "nl": "RLRR LRLL. Accent op de eerste noot van elke groep, de rest laag.",
+    "en": "RLRR LRLL. Accent the first note of each group, keep the rest low."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "XxxxXxxxXxxxXxxx"
+      }
+     ],
+     "st": "RLRRLRLLRLRRLRLL"
+    }
+   ]
+  },
+  {
+   "id": "paradiddle-fill",
+   "cat": "rudiment-atak",
+   "sample": true,
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 65,
+   "title": {
+    "tr": "Paradiddle atağı: aksanlar tomlarda",
+    "nl": "Paradiddle-fill: accenten op de toms",
+    "en": "Paradiddle fill: accents on the toms"
+   },
+   "tip": {
+    "tr": "Bir ölçü groove, bir ölçü paradiddle. Aksanlı notalar tomlara, diğerleri trampete.",
+    "nl": "Eén maat groove, één maat paradiddle. Accenten op de toms, de rest op de snare.",
+    "en": "One bar of groove, one bar of paradiddle. Accents on the toms, the rest on the snare."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "SN": "-xxx-xxx-xxx-xxx",
+       "T1": "X---X-----------",
+       "FT": "--------X---X---",
+       "BD": "x---------------"
+      }
+     ],
+     "st": "                RLRRLRLLRLRRLRLL"
+    }
+   ]
+  },
+  {
+   "id": "form-builder",
+   "cat": "atak",
+   "builder": "form",
+   "level": 1,
+   "bpm": 80,
+   "title": {
+    "tr": "Atak ve form çalışması",
+    "nl": "Fills en vorm",
+    "en": "Fills and form"
+   },
+   "tip": {
+    "tr": "Cümle uzunluğunu ve atak tipini seç. Ölçüleri de say: atak her cümlenin son ölçüsünde gelir, sonra crash ile yeni cümleye başlarsın. Sayaca bakmadan ne zaman atak geleceğini hissetmeye çalış.",
+    "nl": "Kies de lengte van de zin en het soort fill. Tel ook de maten: de fill komt in de laatste maat van elke zin, daarna begin je met de crash aan een nieuwe zin. Probeer te voelen wanneer de fill komt, zonder naar de teller te kijken.",
+    "en": "Pick the phrase length and the kind of fill. Count the bars too: the fill comes in the last bar of each phrase, then you start the next phrase with the crash. Try to feel when the fill is coming without looking at the counter."
+   }
+  },
+  {
+   "id": "fill-8",
+   "cat": "atak",
+   "sample": true,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 70,
+   "title": {
+    "tr": "Sekizlik trampet atağı",
+    "nl": "Fill met achtsten op de snare",
+    "en": "Eighth-note snare fill"
+   },
+   "tip": {
+    "tr": "Atak 3. vuruşta başlar. Sonunda crash ile 1'e dön.",
+    "nl": "De fill begint op tel 3. Kom met de crash terug op 1.",
+    "en": "The fill starts on beat 3. Land back on 1 with the crash."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "CR": "x-------",
+       "HH": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      },
+      {
+       "HH": "xxxx----",
+       "SN": "--x-xxxx",
+       "BD": "x-------"
+      }
+     ],
+     "st": "            RLRL"
+    }
+   ]
+  },
+  {
+   "id": "fill-16-toms",
+   "cat": "atak",
+   "sample": true,
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 65,
+   "title": {
+    "tr": "16'lık atak: trampetten tomlara",
+    "nl": "Fill in zestienden: van snare naar toms",
+    "en": "Sixteenth-note fill: snare to toms"
+   },
+   "tip": {
+    "tr": "Eller sağ-sol sırayla, tomlara geçerken sıra bozulmasın.",
+    "nl": "Handen om en om, ook als je naar de toms gaat.",
+    "en": "Keep alternating hands, even when you move to the toms."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x---------",
+       "SN": "----x---xxxx----",
+       "T1": "------------xx--",
+       "FT": "--------------xx",
+       "BD": "x-------x-------"
+      }
+     ],
+     "st": "                        RLRLRLRL"
+    }
+   ]
+  },
+  {
+   "id": "21-guns",
+   "cat": "sarki",
+   "artist": "Green Day",
+   "genre": "rock",
+   "song": true,
+   "voices": 1,
+   "start": 0,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 80,
+   "goal": 80,
+   "license": "pending",
+   "title": {
+    "tr": "Green Day – 21 Guns (basit)",
+    "nl": "Green Day – 21 Guns (eenvoudig)",
+    "en": "Green Day – 21 Guns (simplified)"
+   },
+   "tip": {
+    "tr": "Nakaratta iki el tom 2 ve yer tomunu bas davulla aynı anda vurur; 2 ve 4'te trampette flam. Köprü ve soloda hi-hat açık, soloda 2'nin 'a'sında ekstra trampet var. Önce zor bölümü 'Bölümü tekrarla' ile yavaş çalış, sonra baştan sona çal.",
+    "nl": "In het refrein slaan beide handen tom 2 en de floortom samen met de bassdrum; op 2 en 4 een flam op de snare. In de brug en de solo staat de hi-hat open, in de solo komt er een extra snare op de 'a' van 2. Oefen eerst het lastige deel langzaam met 'Deel herhalen', speel daarna het hele nummer.",
+    "en": "In the chorus both hands hit tom 2 and the floor tom together with the bass drum; flams on the snare on 2 and 4. Open hi-hat in the bridge and solo, and the solo adds an extra snare on the 'a' of 2. Practise the hard section slowly with 'Repeat section' first, then play the whole song."
+   },
+   "yt": {
+    "id": "r00ikilDxW4",
+    "map": [
+     [
+      0,
+      18.15
+     ],
+     [
+      8,
+      41.97
+     ],
+     [
+      26,
+      95.56
+     ],
+     [
+      42,
+      143.99
+     ],
+     [
+      52,
+      173.6
+     ],
+     [
+      70,
+      225.25
+     ],
+     [
+      82,
+      262.0
+     ],
+     [
+      100,
+      315.3
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "name": {
+      "tr": "Kıta 1",
+      "nl": "Couplet 1",
+      "en": "Verse 1"
+     },
+     "bars": [
+      {
+       "mr": 8
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x---x-"
+      },
+      {
+       "CR": "x---------------",
+       "BD": "x---x---x---x---"
+      },
+      {
+       "BD": "x---x---x---x---",
+       "SN": "------------x---",
+       "FT": "------------x---"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Nakarat 1",
+      "nl": "Refrein 1",
+      "en": "Chorus 1"
+     },
+     "bars": [
+      {
+       "T2": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "SN": "----f-------f---"
+      },
+      {
+       "T2": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "SN": "----f-------x-xx"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "T2": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "SN": "----f-------f---"
+      },
+      {
+       "T2": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "SN": "----f-------x-xx"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-----",
+       "SN": "----x-------f---",
+       "BD": "x-x-----x-x---x-"
+      },
+      {
+       "CR": "x---------------",
+       "BD": "x---------------",
+       "SN": "------------x---",
+       "T1": "-------------x--",
+       "FT": "--------------x-"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kıta 2",
+      "nl": "Couplet 2",
+      "en": "Verse 2"
+     },
+     "bars": [
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-----",
+       "SN": "----x-------xx--",
+       "T1": "--------------xx",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x---x-"
+      },
+      {
+       "CR": "x---------------",
+       "BD": "x---x---x---x---"
+      },
+      {
+       "BD": "x---x---x---x---",
+       "SN": "------------x---",
+       "FT": "------------x---"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Nakarat 2",
+      "nl": "Refrein 2",
+      "en": "Chorus 2"
+     },
+     "bars": [
+      {
+       "T2": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "SN": "----f-------f---"
+      },
+      {
+       "T2": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "SN": "----f-------x-xx"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "T2": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "SN": "----f-------f---"
+      },
+      {
+       "T2": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "SN": "----f-------x-xx"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "x-x-x-x---------",
+       "SN": "----x---xxxxxxxx",
+       "BD": "x-x-------------"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Köprü",
+      "nl": "Brug",
+      "en": "Bridge"
+     },
+     "bars": [
+      {
+       "CR": "x---------------",
+       "HH": "--o-o-o-o-o-o-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "o-o-o-o-o-o-o-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "o-o-o-o-o-o-o-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "o-o-o-o-o-o-o-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "o-o-o-o-o-o-o-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "o-o-o-o-o-o-o-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "o-o-o-o-o-o-o-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "o-o-o-o---------",
+       "SN": "----x---xx--xx--",
+       "T1": "----------xx----",
+       "FT": "--------------xx",
+       "BD": "x-x-------------"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Solo",
+      "nl": "Solo",
+      "en": "Solo"
+     },
+     "bars": [
+      {
+       "CR": "x---------------",
+       "HH": "--o-o-o-o-o-o-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "o-o-o-o-o-o-o-o-",
+       "SN": "----x--x----x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "o-o-o-o-o-o-o-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "o-o-o-o-o-o-o-o-",
+       "SN": "----x--x----x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "o-o-o-o-o-o-o-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "o-o-o-o-o-o-o-o-",
+       "SN": "----x--x----x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "o-o-o-o-o-o-o-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "o-o-o-o-o-o-o-o-",
+       "SN": "----x--x----x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "o-o-o-o-o-o-o-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "SN": "x-x-x-x-x-x-x-x-",
+       "FT": "x-x-x-x-x-x-x-x-"
+      },
+      {
+       "mr": 4
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kıta 3",
+      "nl": "Couplet 3",
+      "en": "Verse 3"
+     },
+     "bars": [
+      {
+       "mr": 8
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Nakarat 3",
+      "nl": "Refrein 3",
+      "en": "Chorus 3"
+     },
+     "bars": [
+      {
+       "T2": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "SN": "----f-------f---"
+      },
+      {
+       "T2": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "SN": "----f-------x-xx"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "T2": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "SN": "----f-------f---"
+      },
+      {
+       "T2": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "SN": "----f-------x-xx"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "T2": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "SN": "----f-------f---"
+      },
+      {
+       "T2": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "SN": "----f-------x-xx"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "T2": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "SN": "----f-------f---"
+      },
+      {
+       "T2": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "SN": "----f-------x-xx"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Bitiş",
+      "nl": "Slot",
+      "en": "Ending"
+     },
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-----",
+       "SN": "----x-------f---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "CR": "x---------------",
+       "BD": "x---------------"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-tek",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 70,
+   "title": {
+    "tr": "Tek tek vur",
+    "nl": "Eén voor één",
+    "en": "One at a time"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxx"
+      },
+      {
+       "SN": "xxxx"
+      }
+     ],
+     "st": "RLRLRLRL"
+    }
+   ],
+   "tip": {
+    "tr": "Sağ el, sol el, sırayla. Her daire bir vuruş. Saymayı birlikte yapın: 1, 2, 3, 4.",
+    "nl": "Rechts, links, om de beurt. Elke cirkel is één slag. Tel samen: 1, 2, 3, 4.",
+    "en": "Right, left, taking turns. Each circle is one hit. Count together: 1, 2, 3, 4."
+   }
+  },
+  {
+   "id": "m-buyuk-kucuk",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 70,
+   "title": {
+    "tr": "Büyük davul, küçük davul",
+    "nl": "Grote trom, kleine trom",
+    "en": "Big drum, small drum"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "FT": "x-x-",
+       "SN": "-x-x"
+      },
+      {
+       "FT": "x-x-",
+       "SN": "-x-x"
+      }
+     ],
+     "st": "RLRLRLRL"
+    }
+   ],
+   "tip": {
+    "tr": "Mavi daire büyük davul (sağ el), kırmızı daire küçük davul (sol el).",
+    "nl": "Blauwe cirkel is de grote trom (rechterhand), rode cirkel de kleine trom (linkerhand).",
+    "en": "Blue circle is the big drum (right hand), red circle the small drum (left hand)."
+   }
+  },
+  {
+   "id": "m-yavas-hizli",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 66,
+   "title": {
+    "tr": "Yavaş, hızlı",
+    "nl": "Langzaam, snel",
+    "en": "Slow, fast"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-"
+      },
+      {
+       "SN": "xxxxxxxx"
+      }
+     ],
+     "st": "R L R L RLRLRLRL"
+    }
+   ],
+   "tip": {
+    "tr": "Önce yürüyoruz, sonra koşuyoruz. Küçük daireler arada çalınır.",
+    "nl": "Eerst lopen we, dan rennen we. De kleine cirkels speel je ertussen.",
+    "en": "First we walk, then we run. The small circles go in between."
+   }
+  },
+  {
+   "id": "m-cal-dur",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 70,
+   "title": {
+    "tr": "Çal ve dur",
+    "nl": "Spelen en stoppen",
+    "en": "Play and stop"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xx--"
+      },
+      {
+       "SN": "xx--"
+      }
+     ],
+     "st": "RL  RL  "
+    }
+   ],
+   "tip": {
+    "tr": "İki vuruş, sonra eller havada iki vuruş bekle.",
+    "nl": "Twee slagen, dan handen omhoog en twee tellen wachten.",
+    "en": "Two hits, then hands up and wait for two beats."
+   }
+  },
+  {
+   "id": "m-yanki",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 66,
+   "title": {
+    "tr": "Yankı oyunu",
+    "nl": "Echo-spel",
+    "en": "Echo game"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-xxx-"
+      },
+      {
+       "SN": "x-x-xxx-",
+       "silent": true
+      }
+     ],
+     "st": "R L RLR R L RLR "
+    }
+   ],
+   "tip": {
+    "tr": "Önce dinle, sonra aynısını sen çal. Mavi bölümde davul susar, sıra sende.",
+    "nl": "Eerst luisteren, dan speel jij hetzelfde. In het blauwe deel zwijgt de drum: jouw beurt.",
+    "en": "Listen first, then play the same. In the blue part the drum is quiet: your turn."
+   }
+  },
+  {
+   "id": "m-wwry",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 81,
+   "title": {
+    "tr": "We Will Rock You",
+    "nl": "We Will Rock You",
+    "en": "We Will Rock You"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "FT": "xx--xx--",
+       "SN": "--x---x-"
+      },
+      {
+       "FT": "xx--xx--",
+       "SN": "--x---x-"
+      }
+     ],
+     "st": "RRL RRL RRL RRL "
+    }
+   ],
+   "tip": {
+    "tr": "Queen şarkısı: büyük davula iki kez, küçük davula bir kez. Bum bum ta!",
+    "nl": "Het nummer van Queen: twee keer op de grote trom, één keer op de kleine. Boem boem tak!",
+    "en": "The Queen song: twice on the big drum, once on the small one. Boom boom clap!"
+   }
+  },
+  {
+   "id": "kid-1",
+   "cat": "_kid",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 70,
+   "title": {
+    "tr": "Kick ve trampet",
+    "nl": "Kick en snare",
+    "en": "Kick and snare"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "-x-x",
+       "BD": "x-x-"
+      },
+      {
+       "SN": "-x-x",
+       "BD": "x-x-"
+      },
+      {
+       "SN": "-x-x",
+       "BD": "x-x-"
+      },
+      {
+       "SN": "-x-x",
+       "BD": "x-x-"
+      }
+     ],
+     "st": ""
+    }
+   ],
+   "tip": {
+    "tr": "Ayak 1 ve 3'te, el 2 ve 4'te. Yüksek sesle say.",
+    "nl": "Voet op 1 en 3, hand op 2 en 4. Tel hardop.",
+    "en": "Foot on 1 and 3, hand on 2 and 4. Count out loud."
+   },
+   "goal": 100
+  },
+  {
+   "id": "kid-2",
+   "cat": "_kid",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 70,
+   "title": {
+    "tr": "Hi-hat ekle",
+    "nl": "Hi-hat erbij",
+    "en": "Add the hi-hat"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx",
+       "SN": "-x-x",
+       "BD": "x-x-"
+      },
+      {
+       "HH": "xxxx",
+       "SN": "-x-x",
+       "BD": "x-x-"
+      },
+      {
+       "HH": "xxxx",
+       "SN": "-x-x",
+       "BD": "x-x-"
+      },
+      {
+       "HH": "xxxx",
+       "SN": "-x-x",
+       "BD": "x-x-"
+      }
+     ],
+     "st": ""
+    }
+   ],
+   "tip": {
+    "tr": "Sağ el her vuruşta hi-hat'te. Sol el 2 ve 4'te trampette.",
+    "nl": "Rechterhand op elke tel op de hi-hat. Linkerhand op 2 en 4 op de snare.",
+    "en": "Right hand on the hi-hat on every beat. Left hand on the snare on 2 and 4."
+   },
+   "goal": 100
+  },
+  {
+   "id": "kid-3",
+   "cat": "_kid",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 70,
+   "title": {
+    "tr": "Sekizlik hi-hat",
+    "nl": "Hi-hat in achtsten",
+    "en": "Eighth-note hi-hat"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      }
+     ],
+     "st": ""
+    }
+   ],
+   "tip": {
+    "tr": "Hi-hat iki kat: 1 ve 2 ve… Kick ve trampet yine aynı yerde.",
+    "nl": "Hi-hat twee keer zo vaak: 1 en 2 en… Kick en snare blijven op dezelfde plek.",
+    "en": "Hi-hat twice as often: 1 and 2 and… Kick and snare stay in the same place."
+   },
+   "goal": 100
+  },
+  {
+   "id": "wwry",
+   "cat": "_kid",
+   "kidSong": true,
+   "level": 1,
+   "ts": "4/4",
+   "title": "We Will Rock You",
+   "artist": "Queen",
+   "songBpm": 81,
+   "bpm": 81,
+   "goal": 81,
+   "ytq": "Queen We Will Rock You official video",
+   "variants": [
+    {
+     "lv": 1,
+     "name": {
+      "tr": "Sadece eller",
+      "nl": "Alleen handen",
+      "en": "Hands only"
+     },
+     "sub": 2,
+     "lines": [
+      {
+       "bars": [
+        {
+         "FT": "xx--xx--",
+         "SN": "--x---x-"
+        },
+        {
+         "FT": "xx--xx--",
+         "SN": "--x---x-"
+        },
+        {
+         "FT": "xx--xx--",
+         "SN": "--x---x-"
+        },
+        {
+         "FT": "xx--xx--",
+         "SN": "--x---x-"
+        }
+       ],
+       "st": "RRL RRL RRL RRL RRL RRL RRL RRL "
+      }
+     ]
+    },
+    {
+     "lv": 2,
+     "name": {
+      "tr": "Ayak + el",
+      "nl": "Voet + hand",
+      "en": "Foot + hand"
+     },
+     "sub": 2,
+     "lines": [
+      {
+       "bars": [
+        {
+         "BD": "xx--xx--",
+         "SN": "--x---x-"
+        },
+        {
+         "BD": "xx--xx--",
+         "SN": "--x---x-"
+        },
+        {
+         "BD": "xx--xx--",
+         "SN": "--x---x-"
+        },
+        {
+         "BD": "xx--xx--",
+         "SN": "--x---x-"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 3,
+     "name": {
+      "tr": "Crash ve 8 ölçü",
+      "nl": "Crash en 8 maten",
+      "en": "Crash and 8 bars"
+     },
+     "sub": 2,
+     "lines": [
+      {
+       "bars": [
+        {
+         "CR": "x-------",
+         "BD": "xx--xx--",
+         "SN": "--x---x-"
+        },
+        {
+         "BD": "xx--xx--",
+         "SN": "--x---x-"
+        },
+        {
+         "BD": "xx--xx--",
+         "SN": "--x---x-"
+        },
+        {
+         "BD": "xx--xx--",
+         "SN": "--x---x-"
+        },
+        {
+         "BD": "xx--xx--",
+         "SN": "--x---x-"
+        },
+        {
+         "BD": "xx--xx--",
+         "SN": "--x---x-"
+        },
+        {
+         "BD": "xx--xx--",
+         "SN": "--x---x-"
+        },
+        {
+         "BD": "xx--xx--",
+         "SN": "--x---xx"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tip": {
+    "tr": "Bum bum ta! Şarkı boyunca hep aynı ritim. Önce ellerle, sonra ayak ve elle.",
+    "nl": "Boem boem tak! Het hele nummer hetzelfde ritme. Eerst met de handen, dan met voet en hand.",
+    "en": "Boom boom clap! The same beat through the whole song. Hands first, then foot and hand."
+   }
+  },
+  {
+   "id": "cant-stop",
+   "cat": "_kid",
+   "kidSong": true,
+   "level": 1,
+   "ts": "4/4",
+   "title": "Can't Stop the Feeling!",
+   "artist": "Justin Timberlake",
+   "songBpm": 113,
+   "bpm": 80,
+   "goal": 113,
+   "ytq": "Justin Timberlake Can't Stop the Feeling official video",
+   "variants": [
+    {
+     "lv": 1,
+     "name": {
+      "tr": "Kick + trampet",
+      "nl": "Kick + snare",
+      "en": "Kick + snare"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 2,
+     "name": {
+      "tr": "+ dörtlük hi-hat",
+      "nl": "+ hi-hat in kwarten",
+      "en": "+ quarter-note hi-hat"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 3,
+     "name": {
+      "tr": "+ sekizlik hi-hat, crash, atak",
+      "nl": "+ achtsten, crash, fill",
+      "en": "+ eighths, crash, fill"
+     },
+     "sub": 2,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "-xxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-",
+         "CR": "x-------"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxx--",
+         "BD": "x---x---",
+         "SN": "--x---xx"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seven-nation",
+   "cat": "_kid",
+   "kidSong": true,
+   "level": 1,
+   "ts": "4/4",
+   "title": "Seven Nation Army",
+   "artist": "The White Stripes",
+   "songBpm": 124,
+   "bpm": 80,
+   "goal": 124,
+   "ytq": "The White Stripes Seven Nation Army official video",
+   "variants": [
+    {
+     "lv": 1,
+     "name": {
+      "tr": "Kick + trampet",
+      "nl": "Kick + snare",
+      "en": "Kick + snare"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 2,
+     "name": {
+      "tr": "+ dörtlük hi-hat",
+      "nl": "+ hi-hat in kwarten",
+      "en": "+ quarter-note hi-hat"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 3,
+     "name": {
+      "tr": "+ sekizlik hi-hat, crash, atak",
+      "nl": "+ achtsten, crash, fill",
+      "en": "+ eighths, crash, fill"
+     },
+     "sub": 2,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "-xxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-",
+         "CR": "x-------"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxx--",
+         "BD": "x---x---",
+         "SN": "--x---xx"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "another-one",
+   "cat": "_kid",
+   "kidSong": true,
+   "level": 1,
+   "ts": "4/4",
+   "title": "Another One Bites the Dust",
+   "artist": "Queen",
+   "songBpm": 110,
+   "bpm": 75,
+   "goal": 110,
+   "ytq": "Queen Another One Bites the Dust official video",
+   "variants": [
+    {
+     "lv": 1,
+     "name": {
+      "tr": "Kick + trampet",
+      "nl": "Kick + snare",
+      "en": "Kick + snare"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 2,
+     "name": {
+      "tr": "+ dörtlük hi-hat",
+      "nl": "+ hi-hat in kwarten",
+      "en": "+ quarter-note hi-hat"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 3,
+     "name": {
+      "tr": "+ sekizlik hi-hat, crash, atak",
+      "nl": "+ achtsten, crash, fill",
+      "en": "+ eighths, crash, fill"
+     },
+     "sub": 2,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "-xxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-",
+         "CR": "x-------"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxx--",
+         "BD": "x---x---",
+         "SN": "--x---xx"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 4,
+     "name": {
+      "tr": "Şarkının ritmi",
+      "nl": "Het ritme van het nummer",
+      "en": "The song's own beat"
+     },
+     "sub": 2,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x-x-x-x-",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x-x-x-x-",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x-x-x-x-",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x-x-x-x-",
+         "SN": "--x---x-"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tip": {
+    "tr": "Seviye 4'te bas davul her vuruşta: 1, 2, 3, 4.",
+    "nl": "In level 4 speelt de bassdrum op elke tel: 1, 2, 3, 4.",
+    "en": "In level 4 the bass drum plays every beat: 1, 2, 3, 4."
+   }
+  },
+  {
+   "id": "billie-jean",
+   "cat": "_kid",
+   "kidSong": true,
+   "level": 1,
+   "ts": "4/4",
+   "title": "Billie Jean",
+   "artist": "Michael Jackson",
+   "songBpm": 117,
+   "bpm": 80,
+   "goal": 117,
+   "ytq": "Michael Jackson Billie Jean official video",
+   "variants": [
+    {
+     "lv": 1,
+     "name": {
+      "tr": "Kick + trampet",
+      "nl": "Kick + snare",
+      "en": "Kick + snare"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 2,
+     "name": {
+      "tr": "+ dörtlük hi-hat",
+      "nl": "+ hi-hat in kwarten",
+      "en": "+ quarter-note hi-hat"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 3,
+     "name": {
+      "tr": "+ sekizlik hi-hat, crash, atak",
+      "nl": "+ achtsten, crash, fill",
+      "en": "+ eighths, crash, fill"
+     },
+     "sub": 2,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "-xxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-",
+         "CR": "x-------"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxx--",
+         "BD": "x---x---",
+         "SN": "--x---xx"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 4,
+     "name": {
+      "tr": "Şarkının ritmi",
+      "nl": "Het ritme van het nummer",
+      "en": "The song's own beat"
+     },
+     "sub": 2,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uptown-funk",
+   "cat": "_kid",
+   "kidSong": true,
+   "level": 1,
+   "ts": "4/4",
+   "title": "Uptown Funk",
+   "artist": "Mark Ronson ft. Bruno Mars",
+   "songBpm": 115,
+   "bpm": 80,
+   "goal": 115,
+   "ytq": "Mark Ronson Uptown Funk Bruno Mars official video",
+   "variants": [
+    {
+     "lv": 1,
+     "name": {
+      "tr": "Kick + trampet",
+      "nl": "Kick + snare",
+      "en": "Kick + snare"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 2,
+     "name": {
+      "tr": "+ dörtlük hi-hat",
+      "nl": "+ hi-hat in kwarten",
+      "en": "+ quarter-note hi-hat"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 3,
+     "name": {
+      "tr": "+ sekizlik hi-hat, crash, atak",
+      "nl": "+ achtsten, crash, fill",
+      "en": "+ eighths, crash, fill"
+     },
+     "sub": 2,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "-xxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-",
+         "CR": "x-------"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxx--",
+         "BD": "x---x---",
+         "SN": "--x---xx"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "believer",
+   "cat": "_kid",
+   "kidSong": true,
+   "level": 1,
+   "ts": "4/4",
+   "title": "Believer",
+   "artist": "Imagine Dragons",
+   "songBpm": 125,
+   "bpm": 80,
+   "goal": 125,
+   "ytq": "Imagine Dragons Believer official video",
+   "variants": [
+    {
+     "lv": 1,
+     "name": {
+      "tr": "Kick + trampet",
+      "nl": "Kick + snare",
+      "en": "Kick + snare"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 2,
+     "name": {
+      "tr": "+ dörtlük hi-hat",
+      "nl": "+ hi-hat in kwarten",
+      "en": "+ quarter-note hi-hat"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 3,
+     "name": {
+      "tr": "+ sekizlik hi-hat, crash, atak",
+      "nl": "+ achtsten, crash, fill",
+      "en": "+ eighths, crash, fill"
+     },
+     "sub": 2,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "-xxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-",
+         "CR": "x-------"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxx--",
+         "BD": "x---x---",
+         "SN": "--x---xx"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "golden",
+   "cat": "_kid",
+   "kidSong": true,
+   "level": 1,
+   "ts": "4/4",
+   "title": "Golden",
+   "artist": "HUNTR/X (KPop Demon Hunters)",
+   "songBpm": 123,
+   "bpm": 80,
+   "goal": 123,
+   "ytq": "HUNTR/X Golden KPop Demon Hunters official",
+   "variants": [
+    {
+     "lv": 1,
+     "name": {
+      "tr": "Kick + trampet",
+      "nl": "Kick + snare",
+      "en": "Kick + snare"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 2,
+     "name": {
+      "tr": "+ dörtlük hi-hat",
+      "nl": "+ hi-hat in kwarten",
+      "en": "+ quarter-note hi-hat"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 3,
+     "name": {
+      "tr": "+ sekizlik hi-hat, crash, atak",
+      "nl": "+ achtsten, crash, fill",
+      "en": "+ eighths, crash, fill"
+     },
+     "sub": 2,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "-xxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-",
+         "CR": "x-------"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxxxx",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "xxxxxx--",
+         "BD": "x---x---",
+         "SN": "--x---xx"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read-1",
+   "cat": "okuma",
+   "builder": "read",
+   "read": 1,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "1. Dörtlük ve dörtlük sus",
+    "nl": "1. Kwarten en kwartrusten",
+    "en": "1. Quarter notes and rests"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla, davul sesi kapalı oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra tekrar dene. \"Yeni nota\" ile her seferinde başka bir parça gelir.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer opnieuw. Met \"Nieuwe noten\" krijg je steeds een ander stuk.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. \"New notes\" gives you a different piece every time."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read-2",
+   "cat": "okuma",
+   "builder": "read",
+   "read": 2,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "2. Sekizlikler",
+    "nl": "2. Achtsten",
+    "en": "2. Eighth notes"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla, davul sesi kapalı oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra tekrar dene. \"Yeni nota\" ile her seferinde başka bir parça gelir.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer opnieuw. Met \"Nieuwe noten\" krijg je steeds een ander stuk.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. \"New notes\" gives you a different piece every time."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read-3",
+   "cat": "okuma",
+   "builder": "read",
+   "read": 3,
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "3. Sekizlik sus",
+    "nl": "3. Achtste rusten",
+    "en": "3. Eighth rests"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla, davul sesi kapalı oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra tekrar dene. \"Yeni nota\" ile her seferinde başka bir parça gelir.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer opnieuw. Met \"Nieuwe noten\" krijg je steeds een ander stuk.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. \"New notes\" gives you a different piece every time."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read-4",
+   "cat": "okuma",
+   "builder": "read",
+   "read": 4,
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "4. Onaltılıklar",
+    "nl": "4. Zestienden",
+    "en": "4. Sixteenth notes"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla, davul sesi kapalı oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra tekrar dene. \"Yeni nota\" ile her seferinde başka bir parça gelir.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer opnieuw. Met \"Nieuwe noten\" krijg je steeds een ander stuk.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. \"New notes\" gives you a different piece every time."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read-5",
+   "cat": "okuma",
+   "builder": "read",
+   "read": 5,
+   "level": 3,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "5. Sekizlik ve onaltılık",
+    "nl": "5. Achtsten en zestienden",
+    "en": "5. Eighths with sixteenths"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla, davul sesi kapalı oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra tekrar dene. \"Yeni nota\" ile her seferinde başka bir parça gelir.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer opnieuw. Met \"Nieuwe noten\" krijg je steeds een ander stuk.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. \"New notes\" gives you a different piece every time."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read-6",
+   "cat": "okuma",
+   "builder": "read",
+   "read": 6,
+   "level": 3,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "6. Noktalı ve kaydırılmış",
+    "nl": "6. Gepunkteerd en verschoven",
+    "en": "6. Dotted and offbeat"
+   },
+   "tip": {
+    "tr": "Önce sadece tıkla, davul sesi kapalı oku: gerçek okuma budur. Takılırsan sesi aç, dinle, sonra tekrar dene. \"Yeni nota\" ile her seferinde başka bir parça gelir.",
+    "nl": "Lees eerst alleen met de klik en het drumgeluid uit: dat is echt lezen. Lukt het niet, zet het geluid aan, luister en probeer opnieuw. Met \"Nieuwe noten\" krijg je steeds een ander stuk.",
+    "en": "Read with only the click first, drum sound off: that is real reading. If you get stuck, turn the sound on, listen, then try again. \"New notes\" gives you a different piece every time."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "paths": {
+  "mini": [
+   "m-tek",
+   "m-buyuk-kucuk",
+   "m-yavas-hizli",
+   "m-cal-dur",
+   "m-yanki",
+   "m-wwry"
+  ],
+  "kid": [
+   {
+    "id": "k1",
+    "title": {
+     "tr": "Kick ve trampet",
+     "nl": "Kick en snare",
+     "en": "Kick and snare"
+    },
+    "desc": {
+     "tr": "Ayak 1 ve 3'te, el 2 ve 4'te. Şarkılarla birlikte çal.",
+     "nl": "Voet op 1 en 3, hand op 2 en 4. Speel mee met liedjes.",
+     "en": "Foot on 1 and 3, hand on 2 and 4. Play along with songs."
+    },
+    "items": [
+     {
+      "ex": "kid-1"
+     },
+     {
+      "ex": "wwry",
+      "lv": 1
+     },
+     {
+      "ex": "cant-stop",
+      "lv": 1
+     },
+     {
+      "ex": "seven-nation",
+      "lv": 1
+     },
+     {
+      "ex": "another-one",
+      "lv": 1
+     },
+     {
+      "ex": "billie-jean",
+      "lv": 1
+     },
+     {
+      "ex": "uptown-funk",
+      "lv": 1
+     },
+     {
+      "ex": "believer",
+      "lv": 1
+     },
+     {
+      "ex": "golden",
+      "lv": 1
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "title": {
+     "tr": "Hi-hat ekle",
+     "nl": "Hi-hat erbij",
+     "en": "Add the hi-hat"
+    },
+    "desc": {
+     "tr": "Sağ el hi-hat'te, her vuruşta.",
+     "nl": "Rechterhand op de hi-hat, op elke tel.",
+     "en": "Right hand on the hi-hat, every beat."
+    },
+    "items": [
+     {
+      "ex": "kid-2"
+     },
+     {
+      "ex": "cant-stop",
+      "lv": 2
+     },
+     {
+      "ex": "seven-nation",
+      "lv": 2
+     },
+     {
+      "ex": "another-one",
+      "lv": 2
+     },
+     {
+      "ex": "billie-jean",
+      "lv": 2
+     },
+     {
+      "ex": "uptown-funk",
+      "lv": 2
+     },
+     {
+      "ex": "believer",
+      "lv": 2
+     },
+     {
+      "ex": "golden",
+      "lv": 2
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "title": {
+     "tr": "Sekizlik hi-hat",
+     "nl": "Hi-hat in achtsten",
+     "en": "Eighth-note hi-hat"
+    },
+    "desc": {
+     "tr": "Hi-hat iki kat. 8 ölçüde bir atak ve crash.",
+     "nl": "Hi-hat twee keer zo vaak. Elke 8 maten een fill en een crash.",
+     "en": "Hi-hat twice as often. A fill and a crash every 8 bars."
+    },
+    "items": [
+     {
+      "ex": "kid-3"
+     },
+     {
+      "ex": "wwry",
+      "lv": 3
+     },
+     {
+      "ex": "cant-stop",
+      "lv": 3
+     },
+     {
+      "ex": "seven-nation",
+      "lv": 3
+     },
+     {
+      "ex": "another-one",
+      "lv": 3
+     },
+     {
+      "ex": "billie-jean",
+      "lv": 3
+     },
+     {
+      "ex": "uptown-funk",
+      "lv": 3
+     },
+     {
+      "ex": "believer",
+      "lv": 3
+     },
+     {
+      "ex": "golden",
+      "lv": 3
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "title": {
+     "tr": "İlk ataklar",
+     "nl": "Eerste fills",
+     "en": "First fills"
+    },
+    "desc": {
+     "tr": "Adım adım atak merdiveni.",
+     "nl": "Stap voor stap de fill-ladder op.",
+     "en": "Step by step up the fill ladder."
+    },
+    "items": [
+     {
+      "ex": "form-builder"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "title": {
+     "tr": "Şarkının ritmi",
+     "nl": "Het ritme van het nummer",
+     "en": "The song's own beat"
+    },
+    "desc": {
+     "tr": "Şarkılardaki asıl ritimler.",
+     "nl": "De echte ritmes uit de nummers.",
+     "en": "The real beats from the songs."
+    },
+    "items": [
+     {
+      "ex": "wwry",
+      "lv": 2
+     },
+     {
+      "ex": "another-one",
+      "lv": 4
+     },
+     {
+      "ex": "billie-jean",
+      "lv": 4
+     }
+    ]
+   }
+  ]
+ }
+}
