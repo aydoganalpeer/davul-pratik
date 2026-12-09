@@ -5811,7 +5811,7 @@
   },
   {
    "id": "isaret-tekrar",
-   "cat": "okuma",
+   "cat": "teori",
    "notation": "read",
    "road": true,
    "level": 1,
@@ -5860,7 +5860,7 @@
   },
   {
    "id": "isaret-volta",
-   "cat": "okuma",
+   "cat": "teori",
    "notation": "read",
    "road": true,
    "level": 2,
@@ -5921,7 +5921,7 @@
   },
   {
    "id": "isaret-dc-fine",
-   "cat": "okuma",
+   "cat": "teori",
    "notation": "read",
    "road": true,
    "level": 2,
@@ -5971,7 +5971,7 @@
   },
   {
    "id": "isaret-ds-fine",
-   "cat": "okuma",
+   "cat": "teori",
    "notation": "read",
    "road": true,
    "level": 2,
@@ -6022,7 +6022,7 @@
   },
   {
    "id": "isaret-dc-coda",
-   "cat": "okuma",
+   "cat": "teori",
    "notation": "read",
    "road": true,
    "level": 3,
@@ -6073,7 +6073,7 @@
   },
   {
    "id": "isaret-ds-coda",
-   "cat": "okuma",
+   "cat": "teori",
    "notation": "read",
    "road": true,
    "level": 3,
@@ -6129,7 +6129,7 @@
   },
   {
    "id": "isaret-dinamik",
-   "cat": "okuma",
+   "cat": "teori",
    "notation": "read",
    "road": true,
    "level": 1,
@@ -6177,7 +6177,7 @@
   },
   {
    "id": "isaret-uzun-sus",
-   "cat": "okuma",
+   "cat": "teori",
    "notation": "read",
    "road": true,
    "level": 1,
@@ -7408,76 +7408,6 @@
    ]
   },
   {
-   "id": "kick16-1",
-   "cat": "el-ayak",
-   "level": 1,
-   "ts": "4/4",
-   "sub": 4,
-   "bpm": 70,
-   "goal": 100,
-   "title": {
-    "tr": "1 ve 3",
-    "nl": "1 en 3",
-    "en": "1 and 3"
-   },
-   "tip": {
-    "tr": "Başlangıç noktası: kick 1 ve 3’te. Hi-hat’i ve trampeti hiç değiştirmeden aşağıdaki adımlara geçeceğiz. Yüksek sesle “1 e ve a” say.",
-    "nl": "Het startpunt: kick op 1 en 3. Hi-hat en snare blijven in alle volgende stappen hetzelfde. Tel hardop “1 e en a”.",
-    "en": "The starting point: kick on 1 and 3. Hi-hat and snare stay the same in every next step. Count out loud “1 e and a”."
-   },
-   "lines": [
-    {
-     "bars": [
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-------"
-      },
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-------"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "kick16-2",
-   "cat": "el-ayak",
-   "level": 1,
-   "ts": "4/4",
-   "sub": 4,
-   "bpm": 70,
-   "goal": 100,
-   "title": {
-    "tr": "“ve”ye kick",
-    "nl": "Kick op “en”",
-    "en": "Kick on the “and”"
-   },
-   "tip": {
-    "tr": "Kick 3’ün “ve”sine, sonra 1’in “ve”sine de geliyor. “ve”de hi-hat ile kick birlikte vurur.",
-    "nl": "De kick komt op 3-en, daarna ook op 1-en. Op “en” spelen hi-hat en kick samen.",
-    "en": "The kick goes to the “and” of 3, then the “and” of 1 too. On the “and”, hi-hat and kick play together."
-   },
-   "lines": [
-    {
-     "bars": [
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-x-----"
-      },
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "kick16-3",
    "cat": "el-ayak",
    "level": 2,
@@ -7491,7 +7421,7 @@
     "en": "Kick on the “a”"
    },
    "tip": {
-    "tr": "İlk onaltılık kick: 2’nin “a”sı, yani 3’ten hemen önce. Bu nota hi-hat’in arasına düşer: ellerin değil, ayağın çalıyor. Önce sadece kick ve hi-hat.",
+    "tr": "İlk onaltılık kick: 2’nin “a”sı, yani 3’ten hemen önce. Hi-hat ve trampet temel rock beat’teki gibi. Bu nota hi-hat’in arasına düşer: ellerin değil, ayağın çalıyor. Önce sadece kick ve hi-hat.",
     "nl": "De eerste zestiende kick: 2-a, net voor 3. Deze noot valt tussen de hi-hat in: alleen je voet speelt. Eerst alleen kick en hi-hat.",
     "en": "The first sixteenth-note kick: the “a” of 2, just before 3. This note falls between the hi-hat notes: only your foot plays. First just kick and hi-hat."
    },
@@ -7507,6 +7437,41 @@
        "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
        "BD": "x------xx-x-----"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kick16-a2",
+   "cat": "el-ayak",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 70,
+   "goal": 100,
+   "title": {
+    "tr": "Her yarımda “1 … a”",
+    "nl": "“1 … a” in elke helft",
+    "en": "“1 … a” in each half"
+   },
+   "tip": {
+    "tr": "Kick 1’de ve hemen 1’in “a”sında, aynısı 3’te. Hi-hat iki kick’in arasında kalıyor: önce kick + hi-hat, sonra trampeti ekle. İkinci ölçüde 4’ün “a”sı bir sonraki 1’e bağlanıyor.",
+    "nl": "Kick op 1 en meteen op 1-a, hetzelfde op 3. De hi-hat valt tussen de twee kicks: eerst kick + hi-hat, dan de snare erbij. In de tweede maat leidt 4-a naar de volgende 1.",
+    "en": "Kick on 1 and right on the “a” of 1, the same on 3. The hi-hat falls between the two kicks: first kick + hi-hat, then add the snare. In the second bar the “a” of 4 leads into the next 1."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x--x----x--x----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x--x----x------x"
       }
      ]
     }
@@ -7671,14 +7636,14 @@
    "bpm": 100,
    "goal": 130,
    "title": {
-    "tr": "Rock: “ve” kick’leri ve atak",
-    "nl": "Rock: kicks op “en” en een fill",
-    "en": "Rock: “and” kicks and a fill"
+    "tr": "Rock: 16’lık kick ve atak",
+    "nl": "Rock: zestiende kicks en een fill",
+    "en": "Rock: sixteenth kicks and a fill"
    },
    "tip": {
-    "tr": "Dört ölçülük bir rock cümlesi: kick’ler “ve”lerde, son ölçüde 4. vuruşta trampet atağı, başta crash. Rock’ta kick’in en sık oturduğu yerler bunlar.",
-    "nl": "Een rockzin van vier maten: kicks op de “en”, in de laatste maat een snarefill op tel 4 en een crash aan het begin. Dit zijn de plekken waar de kick in rock het vaakst zit.",
-    "en": "A four-bar rock phrase: kicks on the “and”s, a snare fill on beat 4 in the last bar, a crash at the top. These are the places the kick sits most often in rock."
+    "tr": "Dört ölçülük bir rock cümlesi: kick 2’nin ve 1’in “a”sında, son ölçüde 4. vuruşta trampet atağı, başta crash.",
+    "nl": "Een rockzin van vier maten: kick op 2-a en 1-a, in de laatste maat een snarefill op tel 4 en een crash aan het begin.",
+    "en": "A four-bar rock phrase: kicks on the “a” of 2 and of 1, a snare fill on beat 4 in the last bar, a crash at the top."
    },
    "lines": [
     {
@@ -7686,18 +7651,18 @@
       {
        "HH": "--x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-------x-x-----",
+       "BD": "x------xx-x-----",
        "CR": "x---------------"
       },
       {
        "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x--x----x-x-----"
       },
       {
        "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-------x-x---x-"
+       "BD": "x------xx-x---x-"
       },
       {
        "HH": "x-x-x-x-x-x-----",
@@ -8510,8 +8475,8 @@
   },
   {
    "id": "isaretler",
-   "cat": "okuma",
-   "no": 16,
+   "cat": "teori",
+   "no": 0,
    "level": 2,
    "title": {
     "tr": "Müzik işaretleri: tekrar, volta, D.C., D.S., Coda",
@@ -8904,19 +8869,16 @@
     "en": "Sixteenth-note kick combinations"
    },
    "intro": {
-    "tr": "Sağ el hi-hat’te sekizlik, trampet 2 ve 4’te sabit kalıyor; değişen sadece bas davul. Her adımda kick bir onaltılık yere daha geliyor: 1 e ve a. Önce elleri çal, kick’i yüksek sesle sayarak ekle. Rock, funk, hip-hop ve pop’taki groove’ların çoğu bu yerleşimlerden kurulur; adımların ardından stillere göre örnekler var.",
-    "nl": "De rechterhand speelt achtsten op de hi-hat, de snare blijft op 2 en 4; alleen de bassdrum verandert. Bij elke stap komt de kick op een nieuwe zestiende plek: 1 e en a. Speel eerst de handen en voeg de kick toe terwijl je hardop telt. De meeste grooves in rock, funk, hiphop en pop zijn uit deze plekken opgebouwd; na de stappen volgen voorbeelden per stijl.",
-    "en": "The right hand plays eighths on the hi-hat and the snare stays on 2 and 4; only the bass drum changes. Each step puts the kick on one more sixteenth spot: 1 e and a. Play the hands first, then add the kick while counting out loud. Most grooves in rock, funk, hip-hop and pop are built from these spots; after the steps come examples by style."
+    "tr": "Sağ el hi-hat’te sekizlik, trampet 2 ve 4’te sabit kalıyor; değişen sadece bas davul. Kick’in 1, 3 ve “ve”lerde olduğu temel beat’leri bildiğini varsayıyoruz; burada kick yalnızca onaltılık yerlere (“e” ve “a”) geliyor. Önce elleri çal, kick’i yüksek sesle sayarak ekle. Rock, funk, hip-hop ve pop’taki groove’ların çoğu bu yerleşimlerden kurulur; adımların ardından stillere göre örnekler var.",
+    "nl": "De rechterhand speelt achtsten op de hi-hat, de snare blijft op 2 en 4; alleen de bassdrum verandert. We gaan ervan uit dat je de basisbeats met de kick op 1, 3 en de “en” kent; hier komt de kick alleen op de zestiende plekken (“e” en “a”). Speel eerst de handen en voeg de kick toe terwijl je hardop telt. De meeste grooves in rock, funk, hiphop en pop zijn uit deze plekken opgebouwd; na de stappen volgen voorbeelden per stijl.",
+    "en": "The right hand plays eighths on the hi-hat and the snare stays on 2 and 4; only the bass drum changes. We assume you know the basic beats with the kick on 1, 3 and the “and”s; here the kick goes only to the sixteenth spots (“e” and “a”). Play the hands first, then add the kick while counting out loud. Most grooves in rock, funk, hip-hop and pop are built from these spots; after the steps come examples by style."
    },
    "steps": [
     {
-     "ex": "kick16-1"
-    },
-    {
-     "ex": "kick16-2"
-    },
-    {
      "ex": "kick16-3"
+    },
+    {
+     "ex": "kick16-a2"
     },
     {
      "ex": "kick16-4"

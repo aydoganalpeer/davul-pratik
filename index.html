@@ -1052,12 +1052,12 @@ function viewHome(){
   const qOut=h('div');
   const runQ=q=>{const r=search(q);LS.set('q',q);cats.hidden=!!r;qOut.replaceChildren();if(!r)return;
     if(!r.tops.length&&!r.exs.length){qOut.append(h('p',{class:'empty',text:T('qNone')}));return}
-    if(r.tops.length)qOut.append(h('ol',{class:'tops'},r.tops.map((t,i)=>{const c=DB.cats.find(x=>x.id===t.cat);const li=topicCard(t,i);li.querySelector('.no').textContent=t.no||'';li.querySelector('p').prepend(h('small',{text:tx(c&&c.name)}));return li})));
+    if(r.tops.length)qOut.append(h('ol',{class:'tops'},r.tops.map((t,i)=>{const c=t.cat==='teori'?{name:TH.name}:DB.cats.find(x=>x.id===t.cat);const li=topicCard(t,i);li.querySelector('.no').textContent=t.no||'';li.querySelector('p').prepend(h('small',{text:tx(c&&c.name)}));return li})));
     if(r.exs.length)qOut.append(h('ul',{class:'exs',style:'margin-top:12px'},r.exs.map(exCard)))};
   const qBox=h('input',{class:'libq',type:'search',placeholder:T('qP'),'aria-label':T('qP'),value:LS.get('q',''),oninput:e=>runQ(e.target.value)});
   runQ(LS.get('q',''));
   const last=DB.ex.find(e=>e.id===LS.get('last',''));
-  const ready=TH.lessons.filter(l=>!l.soon).length;
+  const ready=TH.lessons.filter(l=>!l.soon).length+catTopics('teori').length;
   view.replaceChildren(
     h('section',{class:'band hero'},h('div',{class:'wrap'},
       h('h1',{text:T('hero')}),h('p',{text:T('intro')}),
@@ -1209,12 +1209,12 @@ function stepCard(e,n,cls,note){const mine=LS.get('bpm.'+e.id,null),st=starsOf(s
     h('span',{class:'r'},mine&&h('b',{text:T('mine')+': '+mine}),st?starRow(st):null)))}
 function viewTopic(t){
   LS.set('topic',t.id);
-  const c=DB.cats.find(x=>x.id===t.cat),sib=catTopics(t.cat),ix=sib.indexOf(t),pv=sib[ix-1],nx=sib[ix+1];
+  const c=t.cat==='teori'?{name:TH.name}:DB.cats.find(x=>x.id===t.cat),sib=catTopics(t.cat),ix=sib.indexOf(t),pv=sib[ix-1],nx=sib[ix+1];
   document.title=tx(t.title)+' · '+T('app');
   const short=e=>{const tt=tx(e.title),k=tt.lastIndexOf(' · ');return k>0&&tt.startsWith(tx(t.title))?tt.slice(k+3):tt};
   const steps=t.steps.map(x=>exById(x.ex)).filter(Boolean),use=(t.use||[]).map(x=>exById(x.ex)).filter(Boolean),test=t.test&&exById(t.test);
   const th=t.theory&&TH.lessons.find(l=>l.id===t.theory&&!l.soon);
-  view.replaceChildren(hero(['#k-'+t.cat,tx(c&&c.name)],tx(t.title),null),
+  view.replaceChildren(hero([t.cat==='teori'?'#teori':'#k-'+t.cat,tx(c&&c.name)],tx(t.title),null),
     h('section',{class:'band'},h('div',{class:'wrap'},
       h('div',{class:'tintro'},tx(t.intro).split(/\n+/).map(x=>h('p',{text:x}))),
       th&&h('a',{class:'tlink',href:'#t-'+th.id},'📖 '+T('tTheory')+': '+tx(th.title)),
@@ -1307,9 +1307,11 @@ function viewTheory(){
   document.title=tx(TH.name)+' · '+T('app');
   let n=0;
   view.replaceChildren(hero(['#',T('home')],tx(TH.name),tx(TH.desc)),
-    h('section',{class:'band'},h('div',{class:'wrap'},h('ol',{class:'cats'},TH.lessons.map(l=>{
+    h('section',{class:'band'},h('div',{class:'wrap'},h('ol',{class:'cats'},TH.lessons.filter(l=>!l.soon).map(l=>{
       const inner=[h('span',{class:'no',text:++n}),h('div',{},h('h3',{text:tx(l.title)}),l.intro&&h('p',{text:tx(l.intro)})),l.soon?h('span',{class:'tag',text:T('soon')}):null];
-      return h('li',{},l.soon?h('div',{class:'cat soon'},inner):h('a',{class:'cat',href:'#t-'+l.id},inner))})))));
+      return h('li',{},l.soon?h('div',{class:'cat soon'},inner):h('a',{class:'cat',href:'#t-'+l.id},inner))}),
+      catTopics('teori').map(t=>{const li=topicCard(t,0);li.querySelector('.no').textContent=++n;return li}),
+      TH.lessons.filter(l=>l.soon).map(l=>h('li',{},h('div',{class:'cat soon'},h('span',{class:'no',text:++n}),h('div',{},h('h3',{text:tx(l.title)})),h('span',{class:'tag',text:T('soon')}))))))));
 }
 function viewLesson(ls){
   document.title=tx(ls.title)+' · '+T('app');
