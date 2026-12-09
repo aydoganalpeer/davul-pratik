@@ -272,6 +272,9 @@ a.cat.theory:hover{border-color:#fff}
 .tst.test{border:2px solid var(--red)}.tst.test .n{background:var(--red);color:#fff}
 .tintro{max-width:68ch;font-size:17px}
 .cat p small{display:block;font-weight:600}
+.row .bsec{position:absolute;top:2px;font-weight:800;font-size:13px;color:var(--red);white-space:nowrap;pointer-events:none}
+.row .btxt{position:absolute;top:2px;transform:translateX(-100%);font-weight:700;font-size:13px;color:#333;pointer-events:none}
+.row .bsim{position:absolute;transform:translate(-50%,-50%);line-height:0;pointer-events:none}
 .row .dyn{position:absolute;font:italic 700 20px Georgia,'Times New Roman',serif;color:var(--ink);transform:translateX(-50%);pointer-events:none}
 .tintro p{margin:0 0 12px}
 .tlink{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);font-weight:600;text-decoration:none;margin:4px 0 8px}
@@ -501,9 +504,10 @@ function prep(ex){
   const beats=compound?TN/3:TN,res=beats*sub,six=compound?2:tup?0:4/sub;
   // a bar may be a multi-bar rest {mr:n}: drawn once, played as n silent bars
   const L=(ex.lines||[]).map(l=>{
-    let dg=1;const bars=(l.bars||[]).map(b=>{const mr=b.mr>0,o={mr,n:mr?Math.round(b.mr):1,silent:!!b.silent,beg:b.beg,end:b.end,volta:b.volta,rep:b.rep,dyn:b.dyn};if(b.dyn&&DYN[b.dyn])dg=DYN[b.dyn];o.dg=dg;INST.forEach(i=>{o[i.k]=mr?Array(res).fill(0):[...String(b[i.k]||'').padEnd(res,'-')].slice(0,res).map(c=>CODE[c]||0)});return o});
+    let dg=1;const bars=(l.bars||[]).map(b=>{const mr=b.mr>0,o={mr,n:mr?Math.round(b.mr):1,silent:!!b.silent,beg:b.beg,end:b.end,volta:b.volta,rep:b.rep,dyn:b.dyn,sim:!!b.sim,sec:b.sec,txt:b.txt};if(b.dyn&&DYN[b.dyn])dg=DYN[b.dyn];o.dg=dg;INST.forEach(i=>{o[i.k]=mr?Array(res).fill(0):[...String(b[i.k]||'').padEnd(res,'-')].slice(0,res).map(c=>CODE[c]||0)});return o});
+    bars.forEach((b,bi)=>{if(b.sim&&bi){const p=bars[bi-1];INST.forEach(i=>{b[i.k]=p[i.k].slice()});b.dg=p.dg}});
     const map=[];bars.forEach((b,bi)=>{b.m0=map.length;for(let k=0;k<b.n;k++)map.push(bi)});
-    if(Array.isArray(l.road)&&l.road.every(i=>bars[i]&&!bars[i].mr)){map.length=0;l.road.forEach(i=>map.push(i));bars.forEach((b,bi)=>{b.m0=Math.max(0,map.indexOf(bi))})}
+    if(Array.isArray(l.road)&&l.road.every(i=>bars[i])){map.length=0;l.road.forEach(i=>{for(let k=0;k<bars[i].n;k++)map.push(i)});bars.forEach((b,bi)=>{b.m0=Math.max(0,map.indexOf(bi))})}
     return {bars,st:String(l.st||''),name:l.name||null,map,meas:map.length,len:map.length*res};
   }).filter(l=>l.bars.length);
   L.forEach(l=>{l.acc=new Set(INST.filter(i=>l.bars.some(b=>b[i.k].some(ACC))).map(i=>i.k))});
@@ -665,6 +669,14 @@ function drawLine(VF,ex,line,li,host,showTs){
       else if(ex.song){if(bi===nb-1)st.setEndBarType(li===ex.L.length-1?VF.Barline.type.END:VF.Barline.type.DOUBLE)}
       else{if(bi===0)st.setBegBarType(VF.Barline.type.REPEAT_BEGIN);if(bi===nb-1)st.setEndBarType(VF.Barline.type.REPEAT_END)}
       st.setContext(c).draw();
+      if(ex.road&&(bar.sec||bar.txt)){
+        if(bar.sec){const t=h('span',{class:'bsec',text:bar.sec});t.style.left=(j?x:st.getNoteStartX()-30)*sc+'px';row.append(t)}
+        if(bar.txt){const t=h('span',{class:'btxt',text:bar.txt});t.style.left=(x+w-4)*sc+'px';row.append(t)}}
+      if(bar.sim){
+        const x0=st.getNoteStartX()+8,x1=st.getNoteEndX()-8,xs=Array.from({length:ex.res+1},(_,s)=>(x0+(x1-x0)*s/ex.res)*sc);
+        const t=h('span',{class:'bsim'});t.innerHTML='<svg viewBox="0 0 40 30" width="40" height="30"><path d="M9 27L31 3" stroke="#111" stroke-width="6"/><circle cx="9" cy="8" r="3.6" fill="#111"/><circle cx="31" cy="22" r="3.6" fill="#111"/></svg>';t.style.left=(x0+x1)/2*sc+'px';t.style.top=(Y+40)*sc+'px';row.append(t);
+        geo.push({xs,hl,cnt:[],stk:[],row,x0:(j?x:st.getNoteStartX()-8)*sc,x1:(x+w)*sc});continue;
+      }
       if(bar.mr){
         const mm=new VF.MultiMeasureRest(bar.n,{number_of_measures:bar.n});mm.setStave(st);mm.setContext(c).draw();
         const x0=st.getNoteStartX()+8,x1=st.getNoteEndX()-8,xs=Array.from({length:ex.res+1},(_,s)=>(x0+(x1-x0)*s/ex.res)*sc);

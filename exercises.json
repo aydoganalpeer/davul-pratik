@@ -5810,9 +5810,1741 @@
    ]
   },
   {
+   "id": "the-reason",
+   "cat": "sarki",
+   "genre": "rock",
+   "artist": "Hoobastank",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 82,
+   "goal": 82,
+   "road": true,
+   "title": {
+    "tr": "The Reason",
+    "nl": "The Reason",
+    "en": "The Reason"
+   },
+   "tip": {
+    "tr": "Baştan sona temel rock beat’i: hi-hat sekizlik, kick 1 ve 3, trampet 2 ve 4. Zorluk yolu takip etmekte: tekrar işaretleri, crash’ler ve köprünün sonundaki tom atağı. Yavaş bir şarkı, sabit tempo çalışmak için ideal.",
+    "nl": "Van begin tot eind de basis-rockbeat: hi-hat in achtsten, kick op 1 en 3, snare op 2 en 4. De uitdaging is de route: herhalingstekens, crashes en de tomfill aan het eind van de bridge. Een langzaam nummer, ideaal om een vast tempo te oefenen.",
+    "en": "The basic rock beat from start to finish: eighth-note hi-hat, kick on 1 and 3, snare on 2 and 4. The challenge is the route: repeat signs, crashes and the tom fill at the end of the bridge. A slow song, ideal for practising a steady tempo."
+   },
+   "ytq": "Hoobastank The Reason",
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "----------------",
+       "sec": "Intro"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "sec": "Verse 1"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "beg": "repeat"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "end": "repeat"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "sec": "Chorus",
+       "beg": "repeat"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "end": "repeat"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "sec": "Verse 2"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "sec": "Chorus",
+       "beg": "repeat"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "end": "repeat"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "sec": "Bridge"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x---------",
+       "SN": "----x---x-------",
+       "T1": "----------x-----",
+       "T2": "------------x---",
+       "FT": "--------------xx",
+       "BD": "x---------------"
+      },
+      {
+       "CR": "x---------------",
+       "BD": "x---------------"
+      },
+      {
+       "mr": 3
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "sec": "Chorus (down)"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------",
+       "sec": "Chorus (full)"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "CR": "x---------------",
+       "BD": "x---------------",
+       "end": "end"
+      }
+     ],
+     "road": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "radioactive",
+   "cat": "sarki",
+   "genre": "rock",
+   "artist": "Imagine Dragons",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 68,
+   "goal": 68,
+   "road": true,
+   "title": {
+    "tr": "Radioactive",
+    "nl": "Radioactive",
+    "en": "Radioactive"
+   },
+   "tip": {
+    "tr": "Ağır, yarım tempo hissi: kick 1, 2’nin “ve”si, 3 ve 4’ün “ve”sinde; trampet 2 ve 4. Uzun suslarda (16 ölçü intro, köprü) ölçüleri sayarak bekle, flam’le gir.",
+    "nl": "Zwaar, half-time gevoel: kick op 1, 2-en, 3 en 4-en; snare op 2 en 4. Wacht bij de lange rusten (16 maten intro, bridge) en tel de maten; kom binnen met de flam.",
+    "en": "Heavy, half-time feel: kick on 1, the “and” of 2, 3 and the “and” of 4; snare on 2 and 4. On the long rests (16-bar intro, bridge) count the bars and come in with the flam."
+   },
+   "ytq": "Imagine Dragons Radioactive",
+   "lines": [
+    {
+     "bars": [
+      {
+       "mr": 16,
+       "sec": "Intro"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x",
+       "sec": "Verse 1"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x"
+      },
+      {
+       "HH": "x-------",
+       "BD": "x-------"
+      },
+      {
+       "CR": "x-------",
+       "HH": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x"
+      },
+      {
+       "HH": "xxx-----",
+       "SN": "--x---f-",
+       "BD": "x-------"
+      },
+      {
+       "CR": "x-------",
+       "HH": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x",
+       "sec": "Chorus"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx---"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-"
+      },
+      {
+       "CR": "x-------",
+       "HH": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx---"
+      },
+      {
+       "SN": "--------"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x",
+       "sec": "Verse 2"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x--x"
+      },
+      {
+       "CR": "x-------",
+       "HH": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x"
+      },
+      {
+       "HH": "xxx-----",
+       "SN": "--x---f-",
+       "BD": "x-------"
+      },
+      {
+       "CR": "x-------",
+       "HH": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x",
+       "sec": "Chorus"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx---"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-"
+      },
+      {
+       "CR": "x-------",
+       "HH": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx---"
+      },
+      {
+       "SN": "------f-"
+      },
+      {
+       "mr": 3,
+       "sec": "Bridge"
+      },
+      {
+       "SN": "------f-"
+      },
+      {
+       "CR": "x-------",
+       "HH": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x",
+       "sec": "Chorus"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx---"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-"
+      },
+      {
+       "CR": "x-------",
+       "HH": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx---"
+      },
+      {
+       "SN": "------f-",
+       "end": "end"
+      }
+     ],
+     "road": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sunflower",
+   "cat": "sarki",
+   "genre": "pop",
+   "artist": "Post Malone",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 90,
+   "goal": 90,
+   "road": true,
+   "title": {
+    "tr": "Sunflower",
+    "nl": "Sunflower",
+    "en": "Sunflower"
+   },
+   "tip": {
+    "tr": "İlk vuruşta dört onaltılık hi-hat (R L R L), sonra sekizlikler; kick 1’de ve 2’nin “ve”sinde. Ölçü tekrar işareti (𝄎) “bir önceki ölçünün aynısı” demek; x4 ve x6 kaç kez tekrar edeceğini söyler.",
+    "nl": "Op de eerste tel vier zestienden op de hi-hat (R L R L), daarna achtsten; kick op 1 en 2-en. Het maatherhalingsteken (𝄎) betekent “hetzelfde als de vorige maat”; x4 en x6 zeggen hoe vaak je herhaalt.",
+    "en": "Four sixteenths on the hi-hat on beat one (R L R L), then eighths; kick on 1 and the “and” of 2. The bar-repeat sign (𝄎) means “same as the previous bar”; x4 and x6 tell you how many times to repeat."
+   },
+   "ytq": "Post Malone Sunflower",
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sec": "Intro"
+      },
+      {
+       "HH": "xxxx--x-x-x-x---",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------"
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "beg": "repeat"
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true,
+       "end": "repeat"
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sec": "Verse 1",
+       "beg": "repeat"
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true,
+       "end": "repeat"
+      },
+      {
+       "HH": "xxxx-xxxxxxx-xxx",
+       "SN": "----x-------x---",
+       "sec": "Bridge",
+       "beg": "repeat",
+       "end": "repeat",
+       "txt": "x4"
+      },
+      {
+       "mr": 3,
+       "sec": "Pre-chorus"
+      },
+      {
+       "SN": "------------f---"
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sec": "Chorus"
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------"
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true
+      },
+      {
+       "HH": "xxxx--x---------",
+       "SN": "----x-----------",
+       "BD": "x-----x---------"
+      },
+      {
+       "SN": "----------------",
+       "sec": "Verse 2"
+      },
+      {
+       "SN": "------------f---"
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "beg": "repeat",
+       "end": "repeat",
+       "txt": "x6"
+      },
+      {
+       "HH": "xxxx-xxxxxxx-xxx",
+       "SN": "----x-------x---",
+       "sec": "Bridge",
+       "beg": "repeat",
+       "end": "repeat"
+      },
+      {
+       "SN": "----------------"
+      },
+      {
+       "SN": "------------f---"
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sec": "Chorus"
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------"
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true
+      },
+      {
+       "HH": "xxxx--x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-----x---------",
+       "sim": true,
+       "end": "end"
+      }
+     ],
+     "road": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      6,
+      7,
+      8,
+      9,
+      10,
+      10,
+      10,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      25,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ],
+     "st": "RLRLR                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           "
+    }
+   ]
+  },
+  {
+   "id": "boulevard",
+   "cat": "sarki",
+   "genre": "rock",
+   "artist": "Green Day",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 83,
+   "goal": 83,
+   "road": true,
+   "title": {
+    "tr": "Boulevard of Broken Dreams",
+    "nl": "Boulevard of Broken Dreams",
+    "en": "Boulevard of Broken Dreams"
+   },
+   "tip": {
+    "tr": "Okuma pratiği için tam bir yol haritası: tekrar işaretleri, 1. ve 2. sonlar, ölçü tekrar işareti (𝄎), D.S. al Coda ve Fine. Nakarat crash üzerinde sekizlik, kick 1’in “ve”sinde. Çalarken ışık sırayı takip eder; önce sadece notayı izleyerek yolu bul.",
+    "nl": "Een volledige routekaart om te lezen: herhalingstekens, 1e en 2e eind, maatherhalingsteken (𝄎), D.S. al Coda en Fine. Het refrein in achtsten op de crash, kick op 1-en. Tijdens het spelen volgt het licht de volgorde; volg eerst alleen de noten en vind de weg.",
+    "en": "A full road map for reading practice: repeat signs, 1st and 2nd endings, the bar-repeat sign (𝄎), D.S. al Coda and Fine. The chorus is eighths on the crash with the kick on the “and” of 1. While playing, the highlight follows the order; first just follow the chart and find the way."
+   },
+   "ytq": "Green Day Boulevard of Broken Dreams",
+   "lines": [
+    {
+     "bars": [
+      {
+       "mr": 6,
+       "sec": "Intro"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sec": "Verse"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-o-----------",
+       "CR": "--------x-x-----",
+       "SN": "----x-------xxxx",
+       "BD": "x-------x-x-x-x-"
+      },
+      {
+       "CR": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----",
+       "sec": "Chorus",
+       "beg": "repeat"
+      },
+      {
+       "CR": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x---x-"
+      },
+      {
+       "CR": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "CR": "x-x-x-x-x-x-x-x-",
+       "SN": "----x--x----x---",
+       "BD": "x-x-----x-x---x-",
+       "volta": [
+        1,
+        "both"
+       ],
+       "end": "repeat"
+      },
+      {
+       "CR": "x-x-x-x-x-------",
+       "SN": "x-x-x-x-x--xxx--",
+       "T1": "--------------x-",
+       "FT": "---------------x",
+       "BD": "x-x-x-x-x-------",
+       "volta": [
+        2,
+        "both"
+       ]
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sec": "Verse",
+       "beg": "repeat"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true,
+       "volta": [
+        1,
+        "both"
+       ],
+       "end": "repeat"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true,
+       "volta": [
+        2,
+        "begin"
+       ]
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true,
+       "volta": [
+        0,
+        "mid"
+       ]
+      },
+      {
+       "HH": "x-x-o-----------",
+       "CR": "--------x-x-----",
+       "SN": "----x-------xxxx",
+       "BD": "x-------x-x-x-x-",
+       "volta": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "CR": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----",
+       "sec": "Chorus",
+       "beg": "repeat",
+       "rep": "segno"
+      },
+      {
+       "CR": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x---x-"
+      },
+      {
+       "CR": "x-x-x-x-x-x-x-x-",
+       "SN": "----x--x----x---",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "CR": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x---x-",
+       "volta": [
+        1,
+        "both"
+       ],
+       "end": "repeat",
+       "rep": "tocoda"
+      },
+      {
+       "CR": "x-x-x-x-x-------",
+       "SN": "--------x-------",
+       "BD": "x-x-x-x-x-------",
+       "volta": [
+        2,
+        "both"
+       ]
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----",
+       "sim": true
+      },
+      {
+       "HH": "x-x-o-----------",
+       "CR": "--------x-x-----",
+       "SN": "----x-------xxxx",
+       "BD": "x-------x-x-x-x-"
+      },
+      {
+       "CR": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x-----",
+       "sec": "Instrumental"
+      },
+      {
+       "CR": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x-----x-x---x-"
+      },
+      {
+       "CR": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x--x",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "CR": "x-x-x-x-x-x-----",
+       "SN": "------------f---",
+       "BD": "x-x-----x-x---x-"
+      },
+      {
+       "SN": "x-x-----x-x-----",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----"
+      },
+      {
+       "CR": "x-x-x-x-x-x-----",
+       "SN": "----x--x----f---",
+       "BD": "x-x-----x-x---x-"
+      },
+      {
+       "SN": "x-x-----x-x---x-",
+       "FT": "x-x-----x-x-----",
+       "BD": "x-x-----x-x-----",
+       "HH": "--------------o-"
+      },
+      {
+       "CR": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "CR": "x-x-x-x-x-------",
+       "SN": "--------x-------",
+       "BD": "x-x-x-x-x-------"
+      },
+      {
+       "mr": 3,
+       "sec": "Verse"
+      },
+      {
+       "SN": "-----------xx-x-",
+       "FT": "-----------xx-x-",
+       "BD": "-----------xx-x-",
+       "rep": "dscoda",
+       "end": "double"
+      },
+      {
+       "SN": "x-x-x-x-x-x-x-x-",
+       "FT": "x-x-x-x-x-x-x-x-",
+       "BD": "x-x-x-x-x-x-x-x-",
+       "rep": "coda",
+       "sec": "Coda"
+      },
+      {
+       "SN": "x-x-x-x-x-x-x-x-",
+       "FT": "x-x-x-x-x-x-x-x-",
+       "BD": "x-x-x-x-x-x-x-x-"
+      },
+      {
+       "CR": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-",
+       "sec": "Outro",
+       "beg": "repeat",
+       "end": "repeat",
+       "txt": "11x"
+      },
+      {
+       "SN": "x-x-x-x---------",
+       "FT": "x-x-x-x---------",
+       "BD": "x-x-x-x---------",
+       "rep": "fine"
+      }
+     ],
+     "road": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      30,
+      31,
+      32,
+      33,
+      30,
+      31,
+      32,
+      50,
+      51,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beat-a",
+   "cat": "temel",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "title": {
+    "tr": "A: Kick 1 ve 3",
+    "nl": "A: Kick op 1 en 3",
+    "en": "A: Kick on 1 and 3"
+   },
+   "tip": {
+    "tr": "Hi-hat sekizlik, trampet 2 ve 4’te sabit; sadece kick değişiyor. Önce kick ile hi-hat’i birlikte çal, sonra trampeti ekle. Yüksek sesle “1 ve 2 ve” say.",
+    "nl": "Hi-hat in achtsten, snare vast op 2 en 4; alleen de kick verandert. Speel eerst kick en hi-hat samen, voeg dan de snare toe. Tel hardop “1 en 2 en”.",
+    "en": "Eighth-note hi-hat, snare fixed on 2 and 4; only the kick changes. Play kick and hi-hat together first, then add the snare. Count out loud “1 and 2 and”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beat-b",
+   "cat": "temel",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "title": {
+    "tr": "B: Kick 1 ve, 3 ve",
+    "nl": "B: Kick op 1 en, 3 en",
+    "en": "B: Kick on 1 and, 3 and"
+   },
+   "tip": {
+    "tr": "Hi-hat sekizlik, trampet 2 ve 4’te sabit; sadece kick değişiyor. Önce kick ile hi-hat’i birlikte çal, sonra trampeti ekle. Yüksek sesle “1 ve 2 ve” say.",
+    "nl": "Hi-hat in achtsten, snare vast op 2 en 4; alleen de kick verandert. Speel eerst kick en hi-hat samen, voeg dan de snare toe. Tel hardop “1 en 2 en”.",
+    "en": "Eighth-note hi-hat, snare fixed on 2 and 4; only the kick changes. Play kick and hi-hat together first, then add the snare. Count out loud “1 and 2 and”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "xx--xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "xx--xx--"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beat-c",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "title": {
+    "tr": "C: Kick 1, 2 ve, 3, 4 ve",
+    "nl": "C: Kick op 1, 2-en, 3, 4-en",
+    "en": "C: Kick on 1, 2-and, 3, 4-and"
+   },
+   "tip": {
+    "tr": "Hi-hat sekizlik, trampet 2 ve 4’te sabit; sadece kick değişiyor. Önce kick ile hi-hat’i birlikte çal, sonra trampeti ekle. Yüksek sesle “1 ve 2 ve” say.",
+    "nl": "Hi-hat in achtsten, snare vast op 2 en 4; alleen de kick verandert. Speel eerst kick en hi-hat samen, voeg dan de snare toe. Tel hardop “1 en 2 en”.",
+    "en": "Eighth-note hi-hat, snare fixed on 2 and 4; only the kick changes. Play kick and hi-hat together first, then add the snare. Count out loud “1 and 2 and”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beat-d",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "title": {
+    "tr": "D: Kick 1 ve, 2 ve, 3",
+    "nl": "D: Kick op 1 en, 2-en, 3",
+    "en": "D: Kick on 1 and, 2-and, 3"
+   },
+   "tip": {
+    "tr": "Hi-hat sekizlik, trampet 2 ve 4’te sabit; sadece kick değişiyor. Önce kick ile hi-hat’i birlikte çal, sonra trampeti ekle. Yüksek sesle “1 ve 2 ve” say.",
+    "nl": "Hi-hat in achtsten, snare vast op 2 en 4; alleen de kick verandert. Speel eerst kick en hi-hat samen, voeg dan de snare toe. Tel hardop “1 en 2 en”.",
+    "en": "Eighth-note hi-hat, snare fixed on 2 and 4; only the kick changes. Play kick and hi-hat together first, then add the snare. Count out loud “1 and 2 and”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "xx-xx---"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "xx-xx---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beat-e",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "title": {
+    "tr": "E: Kick 1, 3 ve, 4 ve",
+    "nl": "E: Kick op 1, 3 en, 4-en",
+    "en": "E: Kick on 1, 3 and, 4-and"
+   },
+   "tip": {
+    "tr": "Hi-hat sekizlik, trampet 2 ve 4’te sabit; sadece kick değişiyor. Önce kick ile hi-hat’i birlikte çal, sonra trampeti ekle. Yüksek sesle “1 ve 2 ve” say.",
+    "nl": "Hi-hat in achtsten, snare vast op 2 en 4; alleen de kick verandert. Speel eerst kick en hi-hat samen, voeg dan de snare toe. Tel hardop “1 en 2 en”.",
+    "en": "Eighth-note hi-hat, snare fixed on 2 and 4; only the kick changes. Play kick and hi-hat together first, then add the snare. Count out loud “1 and 2 and”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx-x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx-x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beat-f",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "title": {
+    "tr": "F: Kick sadece “ve”lerde",
+    "nl": "F: Kick alleen op de “en”",
+    "en": "F: Kick only on the “and”s"
+   },
+   "tip": {
+    "tr": "Hi-hat sekizlik, trampet 2 ve 4’te sabit; sadece kick değişiyor. Önce kick ile hi-hat’i birlikte çal, sonra trampeti ekle. Yüksek sesle “1 ve 2 ve” say.",
+    "nl": "Hi-hat in achtsten, snare vast op 2 en 4; alleen de kick verandert. Speel eerst kick en hi-hat samen, voeg dan de snare toe. Tel hardop “1 en 2 en”.",
+    "en": "Eighth-note hi-hat, snare fixed on 2 and 4; only the kick changes. Play kick and hi-hat together first, then add the snare. Count out loud “1 and 2 and”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "-x-x-x-x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "-x-x-x-x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beat-g",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "title": {
+    "tr": "G: Kick 1, 2 ve, 3 ve",
+    "nl": "G: Kick op 1, 2-en, 3-en",
+    "en": "G: Kick on 1, 2-and, 3-and"
+   },
+   "tip": {
+    "tr": "Hi-hat sekizlik, trampet 2 ve 4’te sabit; sadece kick değişiyor. Önce kick ile hi-hat’i birlikte çal, sonra trampeti ekle. Yüksek sesle “1 ve 2 ve” say.",
+    "nl": "Hi-hat in achtsten, snare vast op 2 en 4; alleen de kick verandert. Speel eerst kick en hi-hat samen, voeg dan de snare toe. Tel hardop “1 en 2 en”.",
+    "en": "Eighth-note hi-hat, snare fixed on 2 and 4; only the kick changes. Play kick and hi-hat together first, then add the snare. Count out loud “1 and 2 and”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--x-x--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--x-x--"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "isaret-tekrar",
    "cat": "teori",
-   "notation": "read",
    "road": true,
    "level": 1,
    "ts": "4/4",
@@ -5833,18 +7565,26 @@
     {
      "bars": [
       {
-       "SN": "x-x-x-x-",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---",
        "beg": "repeat"
       },
       {
-       "SN": "xxxxx-x-",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "xx--xx--",
        "end": "repeat"
       },
       {
-       "SN": "xx-xxx-x"
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x"
       },
       {
-       "SN": "x--x-xx-"
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx-x"
       }
      ],
      "road": [
@@ -5861,7 +7601,6 @@
   {
    "id": "isaret-volta",
    "cat": "teori",
-   "notation": "read",
    "road": true,
    "level": 2,
    "ts": "4/4",
@@ -5882,14 +7621,20 @@
     {
      "bars": [
       {
-       "SN": "x-x-x-x-",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---",
        "beg": "repeat"
       },
       {
-       "SN": "xxxxx-x-"
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "xx--xx--"
       },
       {
-       "SN": "xx-xxx-x",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x",
        "volta": [
         1,
         "both"
@@ -5897,14 +7642,18 @@
        "end": "repeat"
       },
       {
-       "SN": "x--x-xx-",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx-x",
        "volta": [
         2,
         "both"
        ]
       },
       {
-       "SN": "xxxxxxxx"
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "-x-x-x-x"
       }
      ],
      "road": [
@@ -5922,7 +7671,6 @@
   {
    "id": "isaret-dc-fine",
    "cat": "teori",
-   "notation": "read",
    "road": true,
    "level": 2,
    "ts": "4/4",
@@ -5943,18 +7691,26 @@
     {
      "bars": [
       {
-       "SN": "x-x-x-x-"
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
       },
       {
-       "SN": "xxxxx-x-",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "xx--xx--",
        "rep": "fine",
        "end": "end"
       },
       {
-       "SN": "xx-xxx-x"
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x"
       },
       {
-       "SN": "x--x-xx-",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx-x",
        "rep": "dcfine"
       }
      ],
@@ -5972,7 +7728,6 @@
   {
    "id": "isaret-ds-fine",
    "cat": "teori",
-   "notation": "read",
    "road": true,
    "level": 2,
    "ts": "4/4",
@@ -5993,19 +7748,27 @@
     {
      "bars": [
       {
-       "SN": "x-x-x-x-"
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
       },
       {
-       "SN": "xxxxx-x-",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "xx--xx--",
        "rep": "segno"
       },
       {
-       "SN": "xx-xxx-x",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x",
        "rep": "fine",
        "end": "end"
       },
       {
-       "SN": "x--x-xx-",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx-x",
        "rep": "dsfine"
       }
      ],
@@ -6023,7 +7786,6 @@
   {
    "id": "isaret-dc-coda",
    "cat": "teori",
-   "notation": "read",
    "road": true,
    "level": 3,
    "ts": "4/4",
@@ -6044,19 +7806,27 @@
     {
      "bars": [
       {
-       "SN": "x-x-x-x-"
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
       },
       {
-       "SN": "xxxxx-x-",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "xx--xx--",
        "rep": "tocoda"
       },
       {
-       "SN": "xx-xxx-x",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x",
        "rep": "dccoda",
        "end": "double"
       },
       {
-       "SN": "x--x-xx-",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx-x",
        "rep": "coda"
       }
      ],
@@ -6074,7 +7844,6 @@
   {
    "id": "isaret-ds-coda",
    "cat": "teori",
-   "notation": "read",
    "road": true,
    "level": 3,
    "ts": "4/4",
@@ -6095,23 +7864,33 @@
     {
      "bars": [
       {
-       "SN": "x-x-x-x-"
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
       },
       {
-       "SN": "xxxxx-x-",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "xx--xx--",
        "rep": "segno"
       },
       {
-       "SN": "xx-xxx-x",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x",
        "rep": "tocoda"
       },
       {
-       "SN": "x--x-xx-",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx-x",
        "rep": "dscoda",
        "end": "double"
       },
       {
-       "SN": "xxxxxxxx",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "-x-x-x-x",
        "rep": "coda"
       }
      ],
@@ -6130,7 +7909,6 @@
   {
    "id": "isaret-dinamik",
    "cat": "teori",
-   "notation": "read",
    "road": true,
    "level": 1,
    "ts": "4/4",
@@ -6151,25 +7929,36 @@
     {
      "bars": [
       {
-       "SN": "x-x-x-x-",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---",
        "dyn": "p"
       },
       {
-       "SN": "xxxxx-x-"
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "xx--xx--"
       },
       {
-       "SN": "xx-xxx-x",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x",
        "dyn": "mf"
       },
       {
-       "SN": "x--x-xx-"
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx-x"
       },
       {
-       "SN": "xxxxxxxx",
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "-x-x-x-x",
        "dyn": "f"
       },
       {
-       "SN": "x-------"
+       "CR": "x-------",
+       "BD": "x-------"
       }
      ]
     }
@@ -6178,7 +7967,6 @@
   {
    "id": "isaret-uzun-sus",
    "cat": "teori",
-   "notation": "read",
    "road": true,
    "level": 1,
    "ts": "4/4",
@@ -6199,16 +7987,22 @@
     {
      "bars": [
       {
-       "SN": "x-x-x-x-"
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
       },
       {
        "mr": 4
       },
       {
-       "SN": "xxxxx-x-"
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "xx--xx--"
       },
       {
-       "SN": "xx-xxx-x"
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x"
       }
      ]
     }
@@ -8514,7 +10308,69 @@
      "ex": "isaret-uzun-sus"
     }
    ],
+   "use": [
+    {
+     "ex": "the-reason"
+    },
+    {
+     "ex": "sunflower"
+    },
+    {
+     "ex": "boulevard"
+    }
+   ],
    "tags": "işaret isaret sign teken coda segno dc ds da capo dal segno fine volta tekrar repeat herhaling dinamik dynamics forte piano yol haritası road map"
+  },
+  {
+   "id": "temel-beat",
+   "cat": "temel",
+   "no": 1,
+   "level": 1,
+   "title": {
+    "tr": "Temel beat’ler: 8’lik kick varyasyonları",
+    "nl": "Basisbeats: kickvariaties in achtsten",
+    "en": "Basic beats: eighth-note kick variations"
+   },
+   "intro": {
+    "tr": "Yedi temel rock beat’i (A–G). Sağ el hi-hat’te sekizlik, trampet 2 ve 4’te; değişen sadece kick’in yeri. Her beat’i önce 80 BPM’de dört kez temiz çal, sonra 5’er BPM artır. Ardından aynı beat’lerin gerçek şarkılarda nasıl kullanıldığını dinle ve birlikte çal.",
+    "nl": "Zeven basis-rockbeats (A–G). Rechterhand in achtsten op de hi-hat, snare op 2 en 4; alleen de plek van de kick verandert. Speel elke beat eerst vier keer netjes op 80 BPM en ga dan in stappen van 5 BPM omhoog. Luister daarna hoe dezelfde beats in echte nummers klinken en speel mee.",
+    "en": "Seven basic rock beats (A–G). Right hand in eighths on the hi-hat, snare on 2 and 4; only the kick’s place changes. Play each beat cleanly four times at 80 BPM first, then go up in steps of 5 BPM. Then hear how the same beats are used in real songs and play along."
+   },
+   "steps": [
+    {
+     "ex": "beat-a"
+    },
+    {
+     "ex": "beat-b"
+    },
+    {
+     "ex": "beat-c"
+    },
+    {
+     "ex": "beat-d"
+    },
+    {
+     "ex": "beat-e"
+    },
+    {
+     "ex": "beat-f"
+    },
+    {
+     "ex": "beat-g"
+    }
+   ],
+   "use": [
+    {
+     "ex": "the-reason"
+    },
+    {
+     "ex": "radioactive"
+    },
+    {
+     "ex": "boulevard"
+    }
+   ],
+   "tags": "beat rock temel basic basis groove kick 8 sekizlik achtsten eighth"
   },
   {
    "id": "rud-tek",
