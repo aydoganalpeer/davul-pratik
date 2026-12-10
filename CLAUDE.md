@@ -42,13 +42,13 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 ## Kütüphane
 - Bölümler: Teori, Nota okuma (15 seviye), Teknik ve rudimentler (26 NARD dahil), Groove ve koordinasyon, Stiller, Ataklar, Şarkılar.
 - Groove ve koordinasyon içindeki konular: temel beat'ler → off-beat hi-hat (`offbeat`, Alper'in el yazısı notalarından) → 2/4 parçalarla groove kurucu → 16'lık hi-hat (Moeller ve sırayla) → 16'lık kick → senkoplu beat'ler (`senkop`).
-- Konulardaki `use` listesi "Müzikte kullanımı" olarak görünür; Alper önemli beat'lere şarkı kesitleri ekleyecek.
+- "Müzikte kullanımı" (`use`) bölümleri 11 Aralık'ta bütün konulardan kaldırıldı (Alper istedi). Yerine: her ritim egzersizinin altına, o ritmin çalındığı şarkılardan kısa bir kesit gelecek, sadece o egzersizde. Biçimini Alper söyleyecek.
 - 16'lık hi-hat Moeller (`hh16-1`, `hh16-2`): aksan her sekizlikte (1 ve an) = shank, aradaki e ve a = tip (Alper'in notu).
 - **Stiller ve Ataklar bölümleri tamamen değişecek**: Alper notaları tek tek gönderecek; gelene kadar bu bölümlere yeni içerik ekleme.
 
 ## Şarkı kesitleri (`clip`)
 - `clip: N` olan egzersiz: kısa bir groove (1–2 ölçü), şarkının bir bölümünde N ölçü boyunca döngüde çalınır, sonra durur. `yt.map` şarkının haritasından kesilir: 0. ölçü bölümün başı (`cmap`, betik `lessons_clips.py` mantığı). Şarkıya 2 saniye önceden girer.
-- Şimdiki kesitler `blok-…` (The Reason 1+1, 21 Guns 1+2 ve 2+2, Radioactive 3+3|1+3, Livin' 3+1, Sunflower 3+8): "Parçalarla groove kur" konusunun `use` listesinde ve "Yapı taşları" dersinin sonunda. Parça numaraları groove kurucudaki `G24` ile aynı.
+- Şimdiki kesitler `blok-…` (The Reason 1+1, 21 Guns 1+2 ve 2+2, Radioactive 3+3|1+3, Livin' 3+1, Sunflower 3+8): "Yapı taşları" dersinin sonunda. Parça numaraları groove kurucudaki `G24` ile aynı.
 - Teori derslerinde `{"t":"songs","items":[…]}` bloğu egzersiz kartları listeler.
 
 ## Yol haritası (Müzik işaretleri konusu, `isaretler`)

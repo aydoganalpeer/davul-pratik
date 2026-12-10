@@ -15270,17 +15270,6 @@
      "ex": "beat-g"
     }
    ],
-   "use": [
-    {
-     "ex": "the-reason"
-    },
-    {
-     "ex": "radioactive"
-    },
-    {
-     "ex": "boulevard"
-    }
-   ],
    "tags": "beat rock temel basic basis groove kick 8 sekizlik achtsten eighth"
   },
   {
@@ -15340,7 +15329,6 @@
      "ex": "rud-aksan-kay"
     }
    ],
-   "use": [],
    "tags": "rudiment single stroke tek vuruş enkele"
   },
   {
@@ -15387,11 +15375,6 @@
      "ex": "rud-15"
     }
    ],
-   "use": [
-    {
-     "ex": "u-marsch"
-    }
-   ],
    "tags": "rudiment double stroke roll rulo çift roffel"
   },
   {
@@ -15418,14 +15401,6 @@
     },
     {
      "ex": "rud-pdd"
-    }
-   ],
-   "use": [
-    {
-     "ex": "u-para-groove"
-    },
-    {
-     "ex": "paradiddle-fill"
     }
    ],
    "tags": "rudiment paradiddle"
@@ -15468,14 +15443,6 @@
      "ex": "rud-flam-pdd"
     }
    ],
-   "use": [
-    {
-     "ex": "u-flam-atak"
-    },
-    {
-     "ex": "u-marsch"
-    }
-   ],
    "tags": "rudiment flam"
   },
   {
@@ -15516,7 +15483,6 @@
      "ex": "rud-dp2"
     }
    ],
-   "use": [],
    "tags": "rudiment drag ruff"
   },
   {
@@ -15546,11 +15512,6 @@
     },
     {
      "ex": "rud-rata3"
-    }
-   ],
-   "use": [
-    {
-     "ex": "u-rata-atak"
     }
    ],
    "tags": "rudiment ratamacue drag"
@@ -15650,7 +15611,6 @@
      "ex": "rud-rata2"
     }
    ],
-   "use": [],
    "tags": "rudiment 26 nard standard rudiments temel"
   },
   {
@@ -15686,20 +15646,6 @@
     },
     {
      "ex": "kick16-7"
-    }
-   ],
-   "use": [
-    {
-     "ex": "kick-rock"
-    },
-    {
-     "ex": "kick-funk"
-    },
-    {
-     "ex": "kick-hiphop"
-    },
-    {
-     "ex": "kick-pop"
     }
    ],
    "tags": "kick bas davul bass drum bassdrum 16 onaltılık sixteenth zestiende groove ayak voet foot"
@@ -15765,14 +15711,6 @@
     },
     {
      "ex": "hh16-4"
-    }
-   ],
-   "use": [
-    {
-     "ex": "kick16-7"
-    },
-    {
-     "ex": "kick-funk"
     }
    ],
    "tags": "16 onaltılık sixteenth zestienden hi-hat hihat moeller groove alternating sırayla"
@@ -15842,35 +15780,6 @@
      "ex": "groove-builder"
     }
    ],
-   "use": [
-    {
-     "ex": "beat-a"
-    },
-    {
-     "ex": "beat-c"
-    },
-    {
-     "ex": "rock-8"
-    },
-    {
-     "ex": "blok-the-reason-11"
-    },
-    {
-     "ex": "blok-21-guns-12"
-    },
-    {
-     "ex": "blok-21-guns-22"
-    },
-    {
-     "ex": "blok-radioactive-3313"
-    },
-    {
-     "ex": "blok-livin-on-a-prayer-31"
-    },
-    {
-     "ex": "blok-sunflower-38"
-    }
-   ],
    "tags": "groove kur builder bouwen 2/4 parça stuk piece kombinasyon combine kendi own eigen"
   },
   {
@@ -15906,17 +15815,6 @@
     },
     {
      "ex": "u-marsch"
-    }
-   ],
-   "use": [
-    {
-     "ex": "the-reason"
-    },
-    {
-     "ex": "sunflower"
-    },
-    {
-     "ex": "radioactive"
     }
    ],
    "tags": "stil style stijl rock pop funk hiphop hip-hop marş march groove"
