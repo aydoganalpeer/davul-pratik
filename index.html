@@ -198,23 +198,33 @@ a.cat.theory:hover{border-color:#fff}
 .lp{position:absolute;top:16px;bottom:0;background:rgba(47,125,225,.1);border:2px solid rgba(47,125,225,.6);border-radius:6px;pointer-events:none}
 .lp.a{border-style:dashed}
 .mrow.inlp{outline:3px solid #2f7de1;outline-offset:-3px}
-/* minik grid: one row of big circles per bar */
-.mrow{position:relative;display:flex;gap:clamp(4px,1.4vw,10px);padding:16px clamp(6px,2vw,14px) 12px;border-radius:18px;background:#fff6d6;margin:10px 0}
-.mrow.you{background:#e6f4ff;outline:3px dashed #7dbbea;outline-offset:-3px;padding-top:34px}
+/* minik grid: each bar is a block with one coloured lane per drum, counts on top, hands below */
+.mrow{position:relative;display:flex;gap:0;padding:10px clamp(6px,1.6vw,12px) 8px;border-radius:18px;background:#fff;border:2px solid #f3dc8a;margin:10px 0}
+.mrow.you{background:#f2f9ff;border-color:transparent;outline:3px dashed #7dbbea;outline-offset:-3px;padding-top:34px}
 .yt{position:absolute;top:8px;left:50%;transform:translateX(-50%);font:800 17px/1 'Baloo 2',sans-serif;color:#1b6fb3;white-space:nowrap}
-.mc{flex:1 1 0;display:flex;flex-direction:column;align-items:center;gap:8px;padding:10px 0 8px;border-radius:14px;transition:transform .08s,background .08s}
-.mc.on{background:#ffd84a;transform:scale(1.07)}
+.mlab,.mc{display:flex;flex-direction:column;gap:4px}
+.mlab{flex:0 0 auto;width:clamp(66px,17vw,104px)}
+.mc{flex:1 1 0;min-width:0;align-items:stretch;border-radius:10px;padding:0 0 4px;transition:background .08s}
+.mc:not(.off) .lane{box-shadow:inset 2px 0 0 rgba(255,255,255,.9)}
+.mc.on{background:#ffd84a}
 .mrow.you .mc.on{background:#b9defa}
-.dts{display:flex;flex-direction:column;align-items:center;gap:6px;min-height:clamp(36px,10vw,66px);justify-content:center}
-.dot{display:block;width:clamp(34px,9.5vw,64px);aspect-ratio:1;border-radius:50%;box-shadow:inset 0 -5px 0 rgba(0,0,0,.18)}
-.mc.off .dot{width:clamp(22px,6vw,40px)}
-.mrow.you .dot{opacity:.45}
-.dot.rest{background:none;box-shadow:none;border:3px dashed #e3c96a;width:clamp(24px,6vw,40px)}
-.d-SN{background:#e5322d}.d-FT{background:#127a8a}.d-BD{background:#2456d6}.d-HH{background:#d9a000}.d-T1,.d-T2{background:#1f9e5a}.d-CR,.d-RD{background:#8b3fd9}.d-HF{background:#d9a000}
-.mn{font:800 clamp(20px,5vw,34px)/1 'Baloo 2',sans-serif;color:#2b2100;min-height:1em}
+.mn,.mlab .sp{height:clamp(26px,6vw,40px);display:flex;align-items:center;justify-content:center}
+.mn{font:800 clamp(20px,5vw,34px)/1 'Baloo 2',sans-serif;color:#2b2100}
 .mc.off .mn{font-size:clamp(14px,3.4vw,20px);color:#b39a4a}
 .mc.on .mn{color:#e5322d}
-.hand{width:clamp(22px,5.6vw,34px);height:clamp(22px,5.6vw,34px);display:block}
+.lane{height:clamp(34px,8.4vw,54px);display:flex;align-items:center;justify-content:center}
+.mlab .lane{justify-content:flex-start;gap:5px;padding:0 4px 0 6px;border-radius:10px 0 0 10px;font:700 clamp(10px,2.6vw,15px)/1.05 Archivo,sans-serif;color:#2b2100}
+.mc:last-child .lane{border-radius:0 10px 10px 0}
+.mlab .lane i{flex:none;width:clamp(12px,3vw,18px);height:clamp(12px,3vw,18px);border-radius:50%}
+.dot{display:block;width:clamp(24px,6.6vw,44px);aspect-ratio:1;border-radius:50%;box-shadow:inset 0 -4px 0 rgba(0,0,0,.18);transition:transform .08s}
+.mc.off .dot{width:clamp(18px,5vw,34px)}
+.mc.on .dot{transform:scale(1.15)}
+.dot.rest{width:7px;background:rgba(43,33,0,.18);box-shadow:none}
+.mc.off .dot.rest{width:5px}
+.mrow.you .dot{opacity:.45}
+.d-SN{background:#e5322d}.d-FT{background:#127a8a}.d-BD{background:#2456d6}.d-HH{background:#d9a000}.d-T1,.d-T2{background:#1f9e5a}.d-CR,.d-RD{background:#8b3fd9}.d-HF{background:#d9a000}
+.hcell{height:clamp(26px,6vw,38px);display:flex;align-items:center;justify-content:center}
+.hand{width:clamp(20px,5vw,30px);height:clamp(20px,5vw,30px);display:block}
 .hand.L{transform:scaleX(-1)}
 .mleg{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 18px;margin:12px 0 2px;font-size:15px;color:#555}
 .mleg span{display:inline-flex;align-items:center;gap:8px}.mleg i{width:22px;height:22px;border-radius:50%;display:inline-block}
@@ -732,13 +742,19 @@ function handEl(c){const e=h('span',{class:'hand '+c,title:T(c==='R'?'hR':'hL')}
 // minik: no staff; each bar is a row of big coloured circles with the count and the hand
 function drawMini(ex,line,li,host){
   host.textContent='';const geo=[];
+  // one lane per drum the exercise uses, high (cymbals) to low (bass drum)
+  const lanes=ex.used.slice().sort((a,b)=>b.ln-a.ln),hands=/[RL]/i.test(line.st||'');
+  const tint=k=>COL[k]+'24';
   line.bars.forEach((bar,bi)=>{
-    const row=h('div',{class:'mrow'+(bar.silent?' you':'')},bar.silent&&h('span',{class:'yt',text:T('yourTurn')}));host.append(row);
+    const lab=h('div',{class:'mlab','aria-hidden':'true'},h('span',{class:'sp'}),
+      ...lanes.map(i=>h('div',{class:'lane',style:'background:'+tint(i.k)},h('i',{class:'d-'+i.k}),T('ins')[i.k])),hands&&h('span',{class:'hcell'}));
+    const row=h('div',{class:'mrow'+(bar.silent?' you':'')},bar.silent&&h('span',{class:'yt',text:T('yourTurn')}),lab);host.append(row);
     const cells=[];
     for(let s=0;s<ex.res;s++){
-      const hits=INST.filter(i=>bar[i.k][s]),ch=(line.st[bi*ex.res+s]||' ').trim().toUpperCase();
-      const c=h('div',{class:'mc'+(s%ex.sub?' off':'')},h('div',{class:'dts'},hits.length?hits.map(i=>h('i',{class:'dot d-'+i.k})):h('i',{class:'dot rest'})),
-        h('b',{class:'mn',text:s%ex.sub?'&':String(s/ex.sub+1)}),ch==='R'||ch==='L'?handEl(ch):h('span',{class:'hand'}));
+      const ch=(line.st[bi*ex.res+s]||' ').trim().toUpperCase();
+      const c=h('div',{class:'mc'+(s%ex.sub?' off':'')},h('b',{class:'mn',text:s%ex.sub?'&':String(s/ex.sub+1)}),
+        ...lanes.map(i=>h('div',{class:'lane',style:'background:'+tint(i.k)},h('i',{class:'dot '+(bar[i.k][s]?'d-'+i.k:'rest')}))),
+        hands&&h('span',{class:'hcell'},ch==='R'||ch==='L'?handEl(ch):null));
       row.append(c);cells.push(c);
     }
     geo.push({mini:true,cells,row,cnt:[],stk:[]});
@@ -747,7 +763,7 @@ function drawMini(ex,line,li,host){
 }
 function miniKey(host,ex){
   const used=ex.used.slice().sort((a,b)=>b.ln-a.ln),st=ex.L.some(l=>/[RL]/i.test(l.st));
-  host.replaceChildren(...used.map(i=>h('span',{},h('i',{class:'d-'+i.k}),T('ins')[i.k])),...(st?[h('span',{},handEl('R'),T('hR')),h('span',{},handEl('L'),T('hL'))]:[]));
+  host.replaceChildren(...(st?[h('span',{},handEl('R'),T('hR')),h('span',{},handEl('L'),T('hL'))]:[]));
 }
 function drawKey(host,items){
   const VF=window.Vex&&Vex.Flow;host.textContent='';
