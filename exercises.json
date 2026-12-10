@@ -37,9 +37,9 @@
     "en": "Groove and coordination"
    },
    "desc": {
-    "tr": "Temel beat’ler, kick kombinasyonları, el–ayak bağımsızlığı.",
-    "nl": "Basisbeats, kickcombinaties, onafhankelijkheid van handen en voeten.",
-    "en": "Basic beats, kick combinations, hand–foot independence."
+    "tr": "Temel beat’ler, kick kombinasyonları, senkoplu beat’ler, el–ayak bağımsızlığı.",
+    "nl": "Basisbeats, kickcombinaties, gesyncopeerde beats, onafhankelijkheid van handen en voeten.",
+    "en": "Basic beats, kick combinations, syncopated beats, hand–foot independence."
    },
    "mode": "pro"
   },
@@ -11902,6 +11902,171 @@
      ]
     }
    ]
+  },
+  {
+   "id": "senkop-1",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 70,
+   "goal": 100,
+   "title": {
+    "tr": "Trampet 2’nin “a”sında",
+    "nl": "Snare op 2-a",
+    "en": "Snare on the “a” of 2"
+   },
+   "tip": {
+    "tr": "Trampet 2’de çalıyor ve hemen 2’nin “a”sında tekrar geliyor (noktalı sekizlik + onaltılık). Bu “a” hi-hat’lerin arasına düşer: sadece sol el çalar. Önce elleri “1 e ve a” diye sayarak çal, sonra kick’i 1 ve 3’e ekle.",
+    "nl": "De snare speelt op 2 en komt meteen terug op 2-a (gepunteerde achtste + zestiende). Die “a” valt tussen de hi-hats: alleen je linkerhand speelt. Speel eerst de handen terwijl je “1 e en a” telt, voeg dan de kick op 1 en 3 toe.",
+    "en": "The snare plays on 2 and comes right back on the “a” of 2 (dotted eighth + sixteenth). That “a” falls between the hi-hats: only your left hand plays. Play the hands first while counting “1 e and a”, then add the kick on 1 and 3."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x--x----x---",
+       "BD": "x-------x-------"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "senkop-2",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 70,
+   "goal": 100,
+   "title": {
+    "tr": "Araya kick: 2’nin “ve”si",
+    "nl": "Een kick ertussen: 2-en",
+    "en": "A kick in between: the “and” of 2"
+   },
+   "tip": {
+    "tr": "Aynı trampet figürü, iki trampetin arasında 2’nin “ve”sinde bir kick. Kick 2’nin “ve”sinde, trampet “a”da, kick yine 3’te: ayak, el, ayak, art arda üç onaltılık.",
+    "nl": "Dezelfde snarefiguur, met een kick op 2-en tussen de twee snares. Kick op 2-en, snare op 2-a, kick op 3: voet, hand, voet, drie zestienden achter elkaar.",
+    "en": "The same snare figure with a kick on the “and” of 2 between the two snares. Kick on 2-and, snare on 2-a, kick on 3: foot, hand, foot, three sixteenths in a row."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x--x----x---",
+       "BD": "x-----x-x-------"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "senkop-3",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 70,
+   "goal": 100,
+   "title": {
+    "tr": "Kick 3’ün “ve”sine kayıyor",
+    "nl": "De kick schuift naar 3-en",
+    "en": "The kick moves to the “and” of 3"
+   },
+   "tip": {
+    "tr": "3’teki kick kalkıyor ve 3’ün “ve”sine kayıyor. 3. vuruşta sadece hi-hat var; o boşluğu sayarak hisset, kick’i erken çalma.",
+    "nl": "De kick op 3 verdwijnt en schuift naar 3-en. Op tel 3 speelt alleen de hi-hat; voel die ruimte door te tellen en speel de kick niet te vroeg.",
+    "en": "The kick on 3 goes away and moves to the “and” of 3. On beat 3 only the hi-hat plays; feel that space by counting and don’t rush the kick."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x--x----x---",
+       "BD": "x---------x-----"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "senkop-4",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 70,
+   "goal": 100,
+   "title": {
+    "tr": "Trampet 3’ün “e”sinde ve 4’ün “a”sında",
+    "nl": "Snare op 3-e en 4-a",
+    "en": "Snare on the “e” of 3 and the “a” of 4"
+   },
+   "tip": {
+    "tr": "Önceki beat’e iki trampet daha: 3’ün “e”si ve 4’ün “a”sı. 3’te sıra hi-hat, trampet, hi-hat ile kick; 4’te 2’deki figürün aynısı. Yavaş başla, “a”ları kısa ve net çal.",
+    "nl": "Twee snares erbij: 3-e en 4-a. Op 3 is de volgorde hi-hat, snare, hi-hat met kick; op 4 dezelfde figuur als op 2. Begin langzaam en speel de “a”’s kort en duidelijk.",
+    "en": "Two more snares: the “e” of 3 and the “a” of 4. On 3 the order is hi-hat, snare, hi-hat with kick; on 4 the same figure as on 2. Start slowly and keep the “a”s short and clear."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x--x-x--x--x",
+       "BD": "x---------x-----"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "senkop-cumle",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 65,
+   "goal": 95,
+   "title": {
+    "tr": "Dört beat art arda",
+    "nl": "De vier beats achter elkaar",
+    "en": "The four beats in a row"
+   },
+   "tip": {
+    "tr": "Dört beat’i art arda çal, her ölçüde bir sonraki. Geçişlerde tempo kaymasın; zorlanırsan döngüyle iki ölçüyü tekrar et.",
+    "nl": "Speel de vier beats achter elkaar, elke maat de volgende. Houd het tempo vast bij de wissels; lukt het niet, herhaal dan twee maten met de loop.",
+    "en": "Play the four beats in a row, a new one every bar. Keep the tempo steady at the changes; if it’s hard, loop two bars."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x--x----x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x--x----x---",
+       "BD": "x-----x-x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x--x----x---",
+       "BD": "x---------x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x--x-x--x--x",
+       "BD": "x---------x-----"
+      }
+     ]
+    }
+   ]
   }
  ],
  "paths": {
@@ -13084,6 +13249,35 @@
      },
      {
       "title": {
+       "tr": "Senkoplu beat’ler",
+       "nl": "Gesyncopeerde beats",
+       "en": "Syncopated beats"
+      },
+      "note": {
+       "tr": "Trampet vuruşların arasında: 2’nin “a”sı, 3’ün “e”si, 4’ün “a”sı.",
+       "nl": "De snare tussen de tellen: 2-a, 3-e, 4-a.",
+       "en": "The snare between the beats: the “a” of 2, the “e” of 3, the “a” of 4."
+      },
+      "items": [
+       {
+        "d": "senkop"
+       },
+       {
+        "e": "senkop-1"
+       },
+       {
+        "e": "senkop-2"
+       },
+       {
+        "e": "senkop-3"
+       },
+       {
+        "e": "senkop-4"
+       }
+      ]
+     },
+     {
+      "title": {
        "tr": "Ghost notalar ve paradiddle groove",
        "nl": "Ghostnotes en paradiddlegroove",
        "en": "Ghost notes and paradiddle groove"
@@ -14146,6 +14340,40 @@
     }
    ],
    "tags": "kick bas davul bass drum bassdrum 16 onaltılık sixteenth zestiende groove ayak voet foot"
+  },
+  {
+   "id": "senkop",
+   "cat": "temel",
+   "no": 5,
+   "level": 2,
+   "title": {
+    "tr": "Senkoplu beat’ler",
+    "nl": "Gesyncopeerde beats",
+    "en": "Syncopated beats"
+   },
+   "intro": {
+    "tr": "Senkopta vurgu beklenmedik bir yere, vuruşların arasına kayar. Bu beat’lerde trampet sadece 2 ve 4’te kalmıyor: 2’nin “a”sında da geliyor (noktalı sekizlik + onaltılık), sonra kick ve trampet başka onaltılık yerlere kayıyor. Hi-hat hep sekizlik. Her beat’i önce 70 BPM’de dört kez temiz çal, sonra 5’er BPM artır. Noktalı sekizliği okumakta zorlanırsan önce Nota okuma 9. seviyeye bak.",
+    "nl": "Bij syncope valt de nadruk op een onverwachte plek, tussen de tellen in. In deze beats blijft de snare niet alleen op 2 en 4: hij komt ook op 2-a (gepunteerde achtste + zestiende), daarna schuiven kick en snare naar andere zestiende plekken. De hi-hat speelt steeds achtsten. Speel elke beat eerst vier keer netjes op 70 BPM en ga dan in stappen van 5 BPM omhoog. Is de gepunteerde achtste lastig om te lezen, kijk dan eerst bij Noten lezen, niveau 9.",
+    "en": "In syncopation the accent moves to an unexpected spot, between the beats. In these beats the snare doesn’t stay only on 2 and 4: it also comes on the “a” of 2 (dotted eighth + sixteenth), then the kick and snare move to other sixteenth spots. The hi-hat stays in eighths. Play each beat cleanly four times at 70 BPM first, then go up in steps of 5 BPM. If the dotted eighth is hard to read, look at Reading level 9 first."
+   },
+   "steps": [
+    {
+     "ex": "senkop-1"
+    },
+    {
+     "ex": "senkop-2"
+    },
+    {
+     "ex": "senkop-3"
+    },
+    {
+     "ex": "senkop-4"
+    },
+    {
+     "ex": "senkop-cumle"
+    }
+   ],
+   "tags": "senkop senkoplu syncope syncopation syncopated gesyncopeerd groove trampet snare noktalı gepunteerd dotted 16 onaltılık zestiende sixteenth"
   },
   {
    "id": "hh16",

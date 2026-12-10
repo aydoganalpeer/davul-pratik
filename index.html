@@ -945,7 +945,7 @@ function makePlayer(ex,full,style,hooks){
   const TAP={on:false,t:[]};
   const firstDrum=li=>{const l=ex.L[li];for(let m=0;m<l.meas;m++){const b=l.bars[l.map[m]];if(!b.mr&&!b.silent&&INST.some(i=>b[i.k].some(v=>v)))return M0[li]+m}return M0[li]};
   const tapN=h('span',{class:'tapn'}),tapMsg=h('p',{class:'tapmsg'});
-  const tapBtn=h('button',{class:'tapbig',type:'button',text:T('tapBtn'),onpointerdown:e=>{e.preventDefault();if(!Y.ready)return;TAP.t.push(Y.player.getCurrentTime());tapN.textContent=T('tapN')(TAP.t.length);tapSave.disabled=TAP.t.length<4}});
+  const tapBtn=h('button',{class:'tapbig',type:'button',text:T('tapBtn'),onpointerdown:e=>{e.preventDefault();if(!Y.ready)return;TAP.t.push(vtime());tapN.textContent=T('tapN')(TAP.t.length);tapSave.disabled=TAP.t.length<4}});
   const tapSave=h('button',{class:'tapsm',type:'button',text:T('tapSave'),disabled:true,onclick:()=>{
     const m0=firstDrum(S.cur),xs=TAP.t.map((_,i)=>BA[Math.min(m0+i,TOT)]),n=xs.length;
     let c=60/ex.bpm,a;
@@ -1194,6 +1194,8 @@ function viewMsg(){view.replaceChildren(h('section',{class:'band'},h('div',{clas
 function hero(crumb,title,text){return h('section',{class:'band hero'},h('div',{class:'wrap'},crumb&&h('a',{class:'crumb',href:crumb[0],text:'← '+crumb[1]}),h('h1',{text:title}),text&&h('p',{text})))}
 /* learning paths (teens & adults): ordered routes through the library */
 const pathsPro=()=>DB.paths.pro||[];
+// progress is kept by step number: when a step is inserted, move the marks after it once
+(()=>{if(LS.get('pver',0)>=1)return;const a=LS.get('pdone',null);if(a&&Array.isArray(a.groove)){a.groove=a.groove.map(i=>i>=7?i+1:i);LS.set('pdone',a)}LS.set('pver',1)})();
 function pDone(pid){return new Set((LS.get('pdone',{})[pid])||[])}
 function pSet(pid,i,on){const a=LS.get('pdone',{}),st=new Set(a[pid]||[]);on?st.add(i):st.delete(i);a[pid]=[...st];LS.set('pdone',a)}
 function pCur(P){const d=pDone(P.id);return P.steps.findIndex((_,k)=>!d.has(k))}
@@ -1288,8 +1290,8 @@ function instBox(){
   return h('div',{class:'inst',id:'instBox'},h('h2',{text:T('inst')}),h('p',{text:T('instP')}),btn,(ios||!and)&&h('p',{class:'mu',text:T('instIOS')}),(and||!ios)&&h('p',{class:'mu',text:T('instAnd')}));
 }
 if('serviceWorker' in navigator&&!framed()&&isSecureContext)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
-// default video sync, measured by Alper on 21 Guns; a song can override it with yt.off
-const YT_OFF=-0.1;
+// default video sync: none. The bar map itself should be right; a song can override it with yt.off, a student nudges it on the device
+const YT_OFF=0;
 const APP_URL='https://aydoganalpeer.github.io/davul-pratik/';
 function appUrl(){let fr=true;try{fr=window.top!==window}catch(e){}return fr?APP_URL:location.href.split('#')[0]}
 const kitArt=()=>{

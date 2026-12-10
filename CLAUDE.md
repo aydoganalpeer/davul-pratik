@@ -7,7 +7,7 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 
 ## Kurallar (Alper'in istekleri)
 - Mesaj ya da e-posta göndermeden önce mutlaka Alper'e sor.
-- YouTube senkronunun varsayılanı **−0.10 s** (`YT_OFF`). Dokunarak senkronladıktan sonra da −0.10 s'de kalır.
+- YouTube senkronunun varsayılanı **0** (`YT_OFF`). −0.10 s sadece ilk şarkıda tutmuştu, genel değil. Senkronu ofsetle değil, ölçü haritasını (`yt.map`) sese göre doğru kurarak sağla; olmazsa Alper uygulamadan kendisi ayarlar.
 - Şarkılarda klip değil, **resmi audio / albüm sesi** kullan.
 - 21 Guns notasyonunun alındığı videodaki kişinin adı asla geçmeyecek.
 - Şarkı sözü yazma. Kitaplardan alıştırma kopyalama (site herkese açık); sadece yöntemi al, alıştırmaları kendin üret.
