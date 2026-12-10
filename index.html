@@ -1324,7 +1324,8 @@ function instBox(){
 if('serviceWorker' in navigator&&!framed()&&isSecureContext)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 // default video sync: none. The bar map itself should be right; a song can override it with yt.off, a student nudges it on the device
 const YT_OFF=0;
-const APP_URL='https://aydoganalpeer.github.io/drum-lab/';
+// share links point at the site the page is served from (works before and after a repo rename); the Claude copy uses the public address
+const APP_URL=/\.github\.io$/.test(location.hostname)?location.origin+location.pathname.replace(/[^/]*$/,''):'https://aydoganalpeer.github.io/drum-lab/';
 function appUrl(){let fr=true;try{fr=window.top!==window}catch(e){}return fr?APP_URL:location.href.split('#')[0]}
 const kitArt=()=>{
   const drum=(cx,y,w,hh,e,c)=>'<path d="M'+(cx-w/2)+' '+y+'v'+hh+'a'+w/2+' '+e+' 0 0 0 '+w+' 0v'+(-hh)+'z" fill="'+c+'"/><ellipse cx="'+cx+'" cy="'+y+'" rx="'+w/2+'" ry="'+e+'" fill="#f4f4f2" stroke="'+c+'" stroke-width="3"/>';

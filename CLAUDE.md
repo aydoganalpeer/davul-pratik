@@ -2,7 +2,7 @@
 
 Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygulaması. Arayüz Türkçe, Hollandaca ve İngilizce. Alper Türkçe yazar, ona Türkçe cevap ver.
 
-- Uygulamanın adı **Drum Lab** (10 Aralık 2026'da Alper seçti; üç dilde de aynı). Repo 10 Aralık 2026'da `davul-pratik`ten `drum-lab`a yeniden adlandırıldı; eski site adresi artık çalışmıyor.
+- Uygulamanın adı **Drum Lab** (10 Aralık 2026'da Alper seçti; üç dilde de aynı). Repo `davul-pratik` → `drum-lab` olarak yeniden adlandırılacak (Alper GitHub ayarlarından yapacak; bu oturumun bağlantısı repo ayarlarını değiştiremiyor). Yeniden adlandırınca eski site adresi çalışmaz.
 - Canlı site: https://aydoganalpeer.github.io/drum-lab/ (GitHub Pages, bu repo: aydoganalpeer/drum-lab). Paylaşım linkleri `APP_URL`'den üretilir.
 - Claude artifact kopyası: slug 0a845aa6-41df-43a9-9895-dfd31b05b301. Her yayında repo ile birlikte o da güncellenir.
 
