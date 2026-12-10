@@ -26,6 +26,10 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - **Çocuklar** (`#cocuk`): duraklar ve şarkı seviyeleri. Çocuk şarkıları (`kidSong`) kısa döngüler; `yt.id` (resmi albüm sesi) ile "Şarkıyla çal" açılır ve döngü şarkı boyunca tekrar eder (`loopSong`). Haritaları yok: Alper uygulamada "Dokunarak senkronla" ile ayarlayıp "Senkron değerlerini kopyala" ile gönderecek, değerler `yt.map`'e girecek.
 - **Genç ve yetişkin** (ana sayfa): Yollar ve kütüphane.
 
+## Çalma kontrolü
+- Çal düğmesi ekrandan çıkınca altta yüzen panel (`updFab`, `.fab`): çal/durdur ve tempo −/+ (şarkıyla çalarken sadece çal/durdur). Kullanıcı ekranı kaydırınca otomatik takip 6 saniye bekler (`UT`).
+- CSS sınıf adları çakışmasın: Minikler'de zil nota başı `.mnx` (`.nx` "Sonraki" kartının sınıfı), yol haritası şeridi `.rmap` (`.road` çocuk yolu).
+
 ## Yollar (`paths.pro`)
 - Sıfırdan başlayanlar (14 adım), Okumayı geliştir (10 adım), Groove'u geliştir (11 adım; 8. adım Senkoplu beat'ler).
 - İlerleme adım numarasıyla saklanır: araya adım eklersen `index.html`'deki `pver` taşımasını güncelle.
@@ -44,6 +48,8 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - Notanın altında "Yol haritası" şeridi (`roadRuns`, CSS `.rmap`): her tur bir renkli satır (mavi ilk tur, kırmızı geri dönüş, yeşil Coda), çalarken ölçü kutusu ve vurgu o turun renginde yanar. Ölçü numaraları notada gri yazar. `.road` sınıfı çocuk yolu için kullanılıyor, karıştırma.
 - `sim: true` = % (önceki ölçü), `sim2: true` = 2 ölçülük tekrar (bu ve sonraki ölçü, önceki iki ölçüyü çalar; sonraki ölçü `{}` boş yazılır).
 - Teori dersi `yol-haritasi` (theory.json): işaretlerin tanımları ve D.C. al Coda örneği; konu `theory` alanıyla buna bağlı.
+- Konunun son adımı `isaret-sarki`: bütün işaretleri kullanan basit ritimli parça. Seviye sınavı `isaret-sinav`: yol haritası kapalı başlar, egzersizdeki `quiz` soruları (`q`, `o` seçenekler, `a` doğru sıra) doğru cevaplanınca açılır. "Müzikte kullanımı" bu konuda yok (Alper istemedi: şarkılarda yol haritası şeridi yok).
+- İşaret yükseklikleri: sağdaki yazılar (To Coda, D.S./D.C.…) ve Coda −30, segno −12, volta −10; notalarla ve sayım satırıyla çakışmasın diye. Değiştirirsen ekran görüntüsüyle kontrol et.
 
 ## Gösterim videoları
 - Konulara, egzersizlere ve teori derslerine `demo: {yt: "VIDEO_ID", start?: saniye}` eklenebilir; video sayfanın içinde oynar.

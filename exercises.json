@@ -10071,6 +10071,302 @@
    ]
   },
   {
+   "id": "isaret-sarki",
+   "cat": "teori",
+   "road": true,
+   "level": 3,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 72,
+   "goal": 100,
+   "title": {
+    "tr": "Hepsi bir arada: yol haritası şarkısı",
+    "nl": "Alles samen: een routekaart-nummer",
+    "en": "All together: a road-map song"
+   },
+   "tip": {
+    "tr": "Bu parçada işaretlerin hepsi var: çok ölçülük sus, tekrar, %, 2 ölçülük %, 1. ve 2. son, 𝄋, To Coda, D.S. al Coda, Coda ve dinamikler (mf, f). Intro’da 2 ölçü susup say. Önce yolu parmağınla takip et ve kaç ölçü çalacağını say, sonra Yol haritası’yla karşılaştır. D.S.’den sonra tekrarı yapmazsın.",
+    "nl": "In dit stuk zitten alle tekens: meermaatse rust, herhaling, %, %-teken over twee maten, 1e en 2e eind, 𝄋, To Coda, D.S. al Coda, coda en dynamiek (mf, f). Rust en tel 2 maten in de intro. Volg eerst de route met je vinger en tel hoeveel maten je speelt, vergelijk dan met de routekaart. Na de D.S. speel je de herhaling niet nog eens.",
+    "en": "This piece uses all the signs: multi-bar rest, repeat, %, two-bar %, 1st and 2nd endings, 𝄋, To Coda, D.S. al Coda, coda and dynamics (mf, f). Rest and count 2 bars in the intro. First follow the route with your finger and count how many bars you will play, then compare with the road map. After the D.S. you don’t take the repeat again."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "mr": 2,
+       "sec": "Intro"
+      },
+      {
+       "HH": "xxxx----",
+       "SN": "--x-xxxx",
+       "BD": "x-------",
+       "dyn": "mf"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---",
+       "beg": "repeat",
+       "rep": "segno",
+       "sec": "A"
+      },
+      {
+       "sim": true
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--",
+       "rep": "tocoda"
+      },
+      {
+       "HH": "xxxx----",
+       "SN": "--x-xxxx",
+       "BD": "x-------",
+       "volta": [
+        1,
+        "both"
+       ],
+       "end": "repeat"
+      },
+      {
+       "RD": "xxxx----",
+       "SN": "--x-----",
+       "CR": "----x---",
+       "BD": "x---x---",
+       "volta": [
+        2,
+        "both"
+       ]
+      },
+      {
+       "CR": "x-------",
+       "RD": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x-x-",
+       "sec": "B",
+       "dyn": "f"
+      },
+      {
+       "RD": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx---"
+      },
+      {
+       "sim2": true
+      },
+      {},
+      {
+       "T1": "xx------",
+       "T2": "--xx----",
+       "FT": "----xx--",
+       "SN": "------xx",
+       "rep": "dscoda",
+       "end": "double"
+      },
+      {
+       "CR": "x-------",
+       "RD": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x-x-",
+       "rep": "coda"
+      },
+      {
+       "CR": "x-------",
+       "BD": "x-------"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isaret-sinav",
+   "cat": "teori",
+   "road": true,
+   "level": 3,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 72,
+   "goal": 100,
+   "title": {
+    "tr": "Sınav: yolu kendin bul",
+    "nl": "Toets: vind zelf de route",
+    "en": "Test: find the route yourself"
+   },
+   "tip": {
+    "tr": "Yol haritası kapalı. Notayı oku ve soruları cevapla; hepsini bilince yol haritası açılır. Sonra çal ve ışığın senin bulduğun yoldan gittiğini gör.",
+    "nl": "De routekaart is dicht. Lees de noten en beantwoord de vragen; heb je alles goed, dan gaat de routekaart open. Speel daarna en kijk of het licht jouw route volgt.",
+    "en": "The road map is closed. Read the notes and answer the questions; when they are all right, the road map opens. Then play and watch the highlight follow the route you found."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---",
+       "beg": "repeat"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxx----",
+       "SN": "--x-xxxx",
+       "BD": "x-------",
+       "volta": [
+        1,
+        "both"
+       ],
+       "end": "repeat"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---",
+       "volta": [
+        2,
+        "both"
+       ]
+      },
+      {
+       "RD": "xxxx----",
+       "SN": "--x-----",
+       "CR": "----x---",
+       "BD": "x---x---",
+       "rep": "fine",
+       "end": "double"
+      },
+      {
+       "CR": "x-------",
+       "RD": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x-x-"
+      },
+      {
+       "sim": true
+      },
+      {
+       "RD": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx---"
+      },
+      {
+       "T1": "xx------",
+       "T2": "--xx----",
+       "FT": "----xx--",
+       "SN": "------xx",
+       "rep": "dcfine"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "tr": "7. ölçüde % var. Orada ne çalarsın?",
+      "nl": "In maat 7 staat %. Wat speel je daar?",
+      "en": "Bar 7 has a %. What do you play there?"
+     },
+     "o": {
+      "tr": [
+       "Hiçbir şey, susarım",
+       "6. ölçünün aynısını",
+       "5. ölçünün aynısını"
+      ],
+      "nl": [
+       "Niets, ik rust",
+       "Precies maat 6",
+       "Precies maat 5"
+      ],
+      "en": [
+       "Nothing, I rest",
+       "Bar 6 again",
+       "Bar 5 again"
+      ]
+     },
+     "a": 1
+    },
+    {
+     "q": {
+      "tr": "D.C. ile başa döndükten sonra 1. sonu (3. ölçü) yine çalar mısın?",
+      "nl": "Speel je het 1e eind (maat 3) nog eens nadat je bij D.C. naar het begin bent gegaan?",
+      "en": "After going back to the start at D.C., do you play the 1st ending (bar 3) again?"
+     },
+     "o": {
+      "tr": [
+       "Evet, yine çalarım",
+       "Hayır, 2. sona (4. ölçü) geçerim"
+      ],
+      "nl": [
+       "Ja, nog een keer",
+       "Nee, ik ga naar het 2e eind (maat 4)"
+      ],
+      "en": [
+       "Yes, again",
+       "No, I go to the 2nd ending (bar 4)"
+      ]
+     },
+     "a": 1
+    },
+    {
+     "q": {
+      "tr": "Parça hangi ölçüde biter?",
+      "nl": "In welke maat eindigt het stuk?",
+      "en": "In which bar does the piece end?"
+     },
+     "o": {
+      "tr": [
+       "9. ölçü",
+       "5. ölçü (Fine)",
+       "3. ölçü"
+      ],
+      "nl": [
+       "Maat 9",
+       "Maat 5 (Fine)",
+       "Maat 3"
+      ],
+      "en": [
+       "Bar 9",
+       "Bar 5 (Fine)",
+       "Bar 3"
+      ]
+     },
+     "a": 1
+    },
+    {
+     "q": {
+      "tr": "Toplam kaç ölçü çalarsın?",
+      "nl": "Hoeveel maten speel je in totaal?",
+      "en": "How many bars do you play in total?"
+     },
+     "o": {
+      "tr": [
+       "9",
+       "11",
+       "15",
+       "18"
+      ],
+      "nl": [
+       "9",
+       "11",
+       "15",
+       "18"
+      ],
+      "en": [
+       "9",
+       "11",
+       "15",
+       "18"
+      ]
+     },
+     "a": 2
+    }
+   ]
+  },
+  {
    "id": "rud-tek-4",
    "cat": "rudiment",
    "level": 1,
@@ -14400,21 +14696,14 @@
     },
     {
      "ex": "isaret-uzun-sus"
-    }
-   ],
-   "use": [
-    {
-     "ex": "the-reason"
     },
     {
-     "ex": "sunflower"
-    },
-    {
-     "ex": "boulevard"
+     "ex": "isaret-sarki"
     }
    ],
    "tags": "işaret isaret sign teken coda segno dc ds da capo dal segno fine volta tekrar repeat herhaling dinamik dynamics forte piano yol haritası road map ölçü tekrarı % simile maatherhaling bar repeat to coda kuyruk routekaart",
-   "theory": "yol-haritasi"
+   "theory": "yol-haritasi",
+   "test": "isaret-sinav"
   },
   {
    "id": "temel-beat",
