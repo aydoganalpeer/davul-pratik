@@ -12213,6 +12213,949 @@
      }
     ]
    }
+  ],
+  "pro": [
+   {
+    "id": "baslangic",
+    "title": {
+     "tr": "Sıfırdan başlayanlar",
+     "nl": "Vanaf nul beginnen",
+     "en": "Starting from zero"
+    },
+    "desc": {
+     "tr": "İlk dersten onaltılıklara. Her adımda biraz okuma, teknik, groove ve bir şarkı.",
+     "nl": "Van de eerste les tot de zestienden. Elke stap een beetje lezen, techniek, groove en een nummer.",
+     "en": "From the first lesson to sixteenth notes. Each step a bit of reading, technique, groove and a song."
+    },
+    "steps": [
+     {
+      "title": {
+       "tr": "İlk ders: oturuş, tutuş, dörtlükler",
+       "nl": "Eerste les: zitten, vasthouden, kwarten",
+       "en": "First lesson: posture, grip, quarter notes"
+      },
+      "note": {
+       "tr": "Sete doğru otur, bageti tut, trampette dörtlük vur ve oku.",
+       "nl": "Zit goed aan het drumstel, houd de stokken goed vast, speel en lees kwarten op de snare.",
+       "en": "Sit at the kit, hold the sticks, play and read quarter notes on the snare."
+      },
+      "items": [
+       {
+        "t": "oturus"
+       },
+       {
+        "t": "baget-tutusu"
+       },
+       {
+        "t": "nota-okuma"
+       },
+       {
+        "e": "rud-tek-4"
+       },
+       {
+        "e": "oku-1-1"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Dörtlük okuma ve ayak",
+       "nl": "Kwarten lezen en de voet",
+       "en": "Reading quarters and the foot"
+      },
+      "note": {
+       "tr": "Nota değerleri, bas davul tekniği ve ilk iki vuruşluk groove parçası.",
+       "nl": "Nootwaarden, bassdrumtechniek en het eerste groovestuk van twee tellen.",
+       "en": "Note values, bass drum technique and the first two-beat groove piece."
+      },
+      "items": [
+       {
+        "t": "nota-degerleri"
+       },
+       {
+        "t": "bas-davul-teknigi"
+       },
+       {
+        "e": "oku-1-2"
+       },
+       {
+        "e": "oku-1-3"
+       },
+       {
+        "e": "g24-1"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "İlk groove",
+       "nl": "De eerste groove",
+       "en": "Your first groove"
+      },
+      "note": {
+       "tr": "Parça 1 + parça 1 = temel rock beat. Okumada ikilik ve birlik notalar.",
+       "nl": "Stuk 1 + stuk 1 = de basis-rockbeat. Bij het lezen halve en hele noten.",
+       "en": "Piece 1 + piece 1 = the basic rock beat. Half and whole notes in reading."
+      },
+      "items": [
+       {
+        "e": "g44-1-1"
+       },
+       {
+        "e": "rock-8"
+       },
+       {
+        "e": "oku-2-1"
+       },
+       {
+        "e": "oku-2-2"
+       },
+       {
+        "e": "rud-tek-8"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "İlk şarkı",
+       "nl": "Het eerste nummer",
+       "en": "Your first song"
+      },
+      "note": {
+       "tr": "Temel beat’le bir şarkının tamamını çal. Sonra okuma sınavı.",
+       "nl": "Speel een heel nummer met de basisbeat. Daarna de leestoets.",
+       "en": "Play a whole song with the basic beat. Then the reading test."
+      },
+      "items": [
+       {
+        "e": "21-guns"
+       },
+       {
+        "e": "oku-1-sinav"
+       },
+       {
+        "e": "oku-2-sinav"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Sekizlik notalar",
+       "nl": "Achtste noten",
+       "en": "Eighth notes"
+      },
+      "note": {
+       "tr": "Sekizlik okuma, tek vuruşlar ve kick’in yeri değişen iki parça.",
+       "nl": "Achtsten lezen, enkele slagen en twee stukken waarin de kick verschuift.",
+       "en": "Reading eighths, single strokes and two pieces where the kick moves."
+      },
+      "items": [
+       {
+        "e": "oku-3-1"
+       },
+       {
+        "e": "oku-3-2"
+       },
+       {
+        "e": "single-stroke"
+       },
+       {
+        "e": "g24-2"
+       },
+       {
+        "e": "g24-3"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Groove’ları birleştir",
+       "nl": "Grooves combineren",
+       "en": "Combining grooves"
+      },
+      "note": {
+       "tr": "İki parçayı yan yana koy, sonra kendi groove’unu kur.",
+       "nl": "Zet twee stukken naast elkaar en bouw daarna je eigen groove.",
+       "en": "Put two pieces side by side, then build your own groove."
+      },
+      "items": [
+       {
+        "e": "g44-1-3"
+       },
+       {
+        "e": "g44-3-1"
+       },
+       {
+        "e": "g44-2-1"
+       },
+       {
+        "e": "groove-builder"
+       },
+       {
+        "e": "oku-3-sinav"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "İlk atak",
+       "nl": "De eerste fill",
+       "en": "Your first fill"
+      },
+      "note": {
+       "tr": "Groove’dan atağa ve geri. Okumada sekizlik suslar.",
+       "nl": "Van groove naar fill en terug. Bij het lezen achtste rusten.",
+       "en": "From groove to fill and back. Eighth rests in reading."
+      },
+      "items": [
+       {
+        "e": "fill-8"
+       },
+       {
+        "e": "form-builder"
+       },
+       {
+        "e": "oku-4-1"
+       },
+       {
+        "e": "oku-4-2"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Bir ballad: The Reason",
+       "nl": "Een ballad: The Reason",
+       "en": "A ballad: The Reason"
+      },
+      "note": {
+       "tr": "Yavaş bir şarkıda sabit kalmak. Suslar ve noktalı notalar.",
+       "nl": "Strak blijven in een langzaam nummer. Rusten en gepunteerde noten.",
+       "en": "Staying steady in a slow song. Rests and dotted notes."
+      },
+      "items": [
+       {
+        "e": "the-reason"
+       },
+       {
+        "t": "sus-noktali"
+       },
+       {
+        "e": "oku-4-sinav"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Şarkının haritası: tekrar ve volta",
+       "nl": "De kaart van het nummer: herhaling en volta",
+       "en": "The map of a song: repeats and voltas"
+      },
+      "note": {
+       "tr": "Tekrar işaretleri ve 1.–2. sonlar, groove’larla.",
+       "nl": "Herhaaltekens en 1e–2e eindes, met grooves.",
+       "en": "Repeat signs and 1st–2nd endings, with grooves."
+      },
+      "items": [
+       {
+        "d": "isaretler"
+       },
+       {
+        "e": "isaret-tekrar"
+       },
+       {
+        "e": "isaret-volta"
+       },
+       {
+        "e": "isaret-dinamik"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Kick varyasyonları",
+       "nl": "Kickvariaties",
+       "en": "Kick variations"
+      },
+      "note": {
+       "tr": "Sekizlik kick’ler: “ve”ler devreye giriyor. Çift vuruşa başla.",
+       "nl": "Achtste kicks: de “en” komen erbij. Begin met dubbele slagen.",
+       "en": "Eighth-note kicks: the “ands” come in. Start double strokes."
+      },
+      "items": [
+       {
+        "e": "beat-b"
+       },
+       {
+        "e": "beat-c"
+       },
+       {
+        "e": "beat-d"
+       },
+       {
+        "e": "kick-and-2"
+       },
+       {
+        "e": "rud-cift-8"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Senkop",
+       "nl": "Syncope",
+       "en": "Syncopation"
+      },
+      "note": {
+       "tr": "Noktalı dörtlük ve vuruş dışı notalar, okumada ve kick’te.",
+       "nl": "Gepunteerde kwarten en noten tussen de tellen, bij het lezen en in de kick.",
+       "en": "Dotted quarters and off-beat notes, in reading and in the kick."
+      },
+      "items": [
+       {
+        "e": "oku-5-1"
+       },
+       {
+        "e": "oku-5-2"
+       },
+       {
+        "e": "beat-e"
+       },
+       {
+        "e": "beat-f"
+       },
+       {
+        "e": "oku-5-sinav"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Çift vuruş, paradiddle, açık hi-hat",
+       "nl": "Dubbele slagen, paradiddle, open hi-hat",
+       "en": "Doubles, paradiddle, open hi-hat"
+      },
+      "note": {
+       "tr": "İki yeni rudiment ve hi-hat’i açıp kapamak.",
+       "nl": "Twee nieuwe rudimenten en de hi-hat open en dicht.",
+       "en": "Two new rudiments and opening and closing the hi-hat."
+      },
+      "items": [
+       {
+        "e": "double-stroke"
+       },
+       {
+        "e": "paradiddle"
+       },
+       {
+        "e": "rud-aksan-kay"
+       },
+       {
+        "e": "open-hh"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Şarkılar: D.C., D.S., Coda",
+       "nl": "Nummers: D.C., D.S., Coda",
+       "en": "Songs: D.C., D.S., Coda"
+      },
+      "note": {
+       "tr": "Atlamalı şarkı formları ve bunları kullanan iki şarkı.",
+       "nl": "Songvormen met sprongen en twee nummers die ze gebruiken.",
+       "en": "Song forms with jumps and two songs that use them."
+      },
+      "items": [
+       {
+        "e": "isaret-dc-fine"
+       },
+       {
+        "e": "isaret-ds-coda"
+       },
+       {
+        "e": "radioactive"
+       },
+       {
+        "e": "sunflower"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Onaltılıklara geçiş",
+       "nl": "Op naar de zestienden",
+       "en": "Into sixteenth notes"
+      },
+      "note": {
+       "tr": "Onaltılık okuma, 16’lık hi-hat ve ilk 16’lık atak. Buradan sonra “Okumayı geliştir” ve “Groove’u geliştir” yolları.",
+       "nl": "Zestienden lezen, zestienden op de hi-hat en de eerste zestiende fill. Daarna de routes “Beter lezen” en “Betere grooves”.",
+       "en": "Reading sixteenths, sixteenth-note hi-hat and the first sixteenth-note fill. After this: the “Better reading” and “Better grooves” paths."
+      },
+      "items": [
+       {
+        "e": "oku-7-1"
+       },
+       {
+        "e": "hh16-1"
+       },
+       {
+        "e": "hh16-3"
+       },
+       {
+        "e": "fill-16-toms"
+       },
+       {
+        "e": "boulevard"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "okuma",
+    "title": {
+     "tr": "Okumayı geliştir",
+     "nl": "Beter lezen",
+     "en": "Better reading"
+    },
+    "desc": {
+     "tr": "Dörtlükten 6/8’e, aksan ve süslere. Her seviyeyi bir groove ya da şarkıda uygula.",
+     "nl": "Van kwarten tot 6/8, accenten en versieringen. Pas elk niveau toe in een groove of nummer.",
+     "en": "From quarter notes to 6/8, accents and ornaments. Apply each level in a groove or song."
+    },
+    "steps": [
+     {
+      "title": {
+       "tr": "Dörtlük, ikilik, birlik",
+       "nl": "Kwarten, halve en hele noten",
+       "en": "Quarter, half and whole notes"
+      },
+      "note": {
+       "tr": "Uzun notaları say, susları duy.",
+       "nl": "Tel de lange noten, hoor de rusten.",
+       "en": "Count the long notes, hear the rests."
+      },
+      "items": [
+       {
+        "t": "nota-degerleri"
+       },
+       {
+        "d": "okuma-1"
+       },
+       {
+        "d": "okuma-2"
+       },
+       {
+        "e": "oku-2-sinav"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Sekizlikler ve sekizlik sus",
+       "nl": "Achtsten en achtste rusten",
+       "en": "Eighths and eighth rests"
+      },
+      "note": {
+       "tr": "“1 ve 2 ve”: vuruşlar ve araları. Sonra bir trampet atağında kullan.",
+       "nl": "“1 en 2 en”: tellen en ertussen. Gebruik het daarna in een snarefill.",
+       "en": "“1 and 2 and”: the beats and between them. Then use it in a snare fill."
+      },
+      "items": [
+       {
+        "d": "okuma-3"
+       },
+       {
+        "d": "okuma-4"
+       },
+       {
+        "e": "oku-4-sinav"
+       },
+       {
+        "e": "fill-8"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Noktalı dörtlük ve senkop",
+       "nl": "Gepunteerde kwarten en syncope",
+       "en": "Dotted quarters and syncopation"
+      },
+      "note": {
+       "tr": "Vuruşun arasında başlayan notalar. Aynı ritmi kick’e taşı.",
+       "nl": "Noten die tussen de tellen beginnen. Zet hetzelfde ritme op de kick.",
+       "en": "Notes that start between the beats. Move the same rhythm to the kick."
+      },
+      "items": [
+       {
+        "t": "sus-noktali"
+       },
+       {
+        "d": "okuma-5"
+       },
+       {
+        "e": "beat-f"
+       },
+       {
+        "e": "oku-5-sinav"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Ölçüler: 2/4, 3/4, 4/4",
+       "nl": "Maatsoorten: 2/4, 3/4, 4/4",
+       "en": "Time signatures: 2/4, 3/4, 4/4"
+      },
+      "note": {
+       "tr": "Bir ölçüde kaç vuruş var? Yapı taşlarıyla 2/4’ten 4/4’e.",
+       "nl": "Hoeveel tellen in een maat? Met bouwstenen van 2/4 naar 4/4.",
+       "en": "How many beats in a bar? From 2/4 to 4/4 with building blocks."
+      },
+      "items": [
+       {
+        "t": "yapi-taslari"
+       },
+       {
+        "d": "okuma-6"
+       },
+       {
+        "e": "g24-3"
+       },
+       {
+        "e": "oku-6-sinav"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Onaltılıklar",
+       "nl": "Zestienden",
+       "en": "Sixteenth notes"
+      },
+      "note": {
+       "tr": "“1 e ve a”. Sekizlik ve onaltılık karışık. Hi-hat’te de dene.",
+       "nl": "“1 e en a”. Achtsten en zestienden door elkaar. Probeer het ook op de hi-hat.",
+       "en": "“1 e and a”. Eighths and sixteenths mixed. Try it on the hi-hat too."
+      },
+      "items": [
+       {
+        "d": "okuma-7"
+       },
+       {
+        "d": "okuma-8"
+       },
+       {
+        "e": "hh16-1"
+       },
+       {
+        "e": "oku-8-sinav"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Noktalı sekizlik ve onaltılık suslar",
+       "nl": "Gepunteerde achtsten en zestiende rusten",
+       "en": "Dotted eighths and sixteenth rests"
+      },
+      "note": {
+       "tr": "Onaltılık ızgarada boşluklar. Aynısı kick’te: “a”ya kick.",
+       "nl": "Gaten in het zestiendenraster. Hetzelfde op de kick: kick op de “a”.",
+       "en": "Gaps in the sixteenth grid. The same on the kick: kick on the “a”."
+      },
+      "items": [
+       {
+        "d": "okuma-9"
+       },
+       {
+        "d": "okuma-10"
+       },
+       {
+        "e": "kick16-3"
+       },
+       {
+        "e": "oku-10-sinav"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Triole",
+       "nl": "Triolen",
+       "en": "Triplets"
+      },
+      "note": {
+       "tr": "Vuruşu üçe böl. Sekizlik ve onaltılık triole, bir şarkıda triole atak.",
+       "nl": "Verdeel de tel in drieën. Achtste en zestiende triolen, triolenfills in een nummer.",
+       "en": "Split the beat into three. Eighth and sixteenth triplets, triplet fills in a song."
+      },
+      "items": [
+       {
+        "d": "okuma-11"
+       },
+       {
+        "d": "okuma-12"
+       },
+       {
+        "e": "livin-on-a-prayer"
+       },
+       {
+        "e": "oku-12-sinav"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "6/8",
+       "nl": "6/8",
+       "en": "6/8"
+      },
+      "note": {
+       "tr": "İkiye sayılan, üçe bölünen ölçü.",
+       "nl": "Een maat die je in twee telt en in drieën verdeelt.",
+       "en": "A bar counted in two and divided in three."
+      },
+      "items": [
+       {
+        "d": "okuma-13"
+       },
+       {
+        "e": "oku-13-sinav"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Aksan ve süsler",
+       "nl": "Accenten en versieringen",
+       "en": "Accents and ornaments"
+      },
+      "note": {
+       "tr": "Aksanlı okuma, sonra flam, drag ve rulo okuma. Flam’i ayrı çalış.",
+       "nl": "Lezen met accenten, daarna flams, drags en roffels lezen. Oefen de flam apart.",
+       "en": "Reading with accents, then reading flams, drags and rolls. Practise the flam on its own."
+      },
+      "items": [
+       {
+        "d": "okuma-14"
+       },
+       {
+        "e": "rud-flam"
+       },
+       {
+        "d": "okuma-15"
+       },
+       {
+        "e": "oku-15-sinav"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Bir şarkının tamamını okumak",
+       "nl": "Een heel nummer lezen",
+       "en": "Reading a whole song"
+      },
+      "note": {
+       "tr": "Tekrar, volta, D.S. al Coda: şarkı haritasını takip et.",
+       "nl": "Herhaling, volta, D.S. al Coda: volg de kaart van het nummer.",
+       "en": "Repeats, voltas, D.S. al Coda: follow the map of the song."
+      },
+      "items": [
+       {
+        "d": "isaretler"
+       },
+       {
+        "e": "isaret-ds-coda"
+       },
+       {
+        "e": "boulevard"
+       },
+       {
+        "e": "the-reason"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "groove",
+    "title": {
+     "tr": "Groove’u geliştir",
+     "nl": "Betere grooves",
+     "en": "Better grooves"
+    },
+    "desc": {
+     "tr": "Parçalarla groove kurmaktan 16’lık kick’lere, ghost notalara ve stillere.",
+     "nl": "Van grooves bouwen met stukken tot zestiende kicks, ghostnotes en stijlen.",
+     "en": "From building grooves with pieces to sixteenth kicks, ghost notes and styles."
+    },
+    "steps": [
+     {
+      "title": {
+       "tr": "Parçalarla düşün",
+       "nl": "Denken in stukken",
+       "en": "Thinking in pieces"
+      },
+      "note": {
+       "tr": "Her 4/4 groove iki tane iki vuruşluk parçadan oluşur. İlk parçaları öğren.",
+       "nl": "Elke 4/4-groove bestaat uit twee stukken van twee tellen. Leer de eerste stukken.",
+       "en": "Every 4/4 groove is made of two two-beat pieces. Learn the first pieces."
+      },
+      "items": [
+       {
+        "d": "groove24"
+       },
+       {
+        "e": "g24-1"
+       },
+       {
+        "e": "g24-2"
+       },
+       {
+        "e": "g24-3"
+       },
+       {
+        "e": "g44-1-1"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Kendi groove’unu kur",
+       "nl": "Bouw je eigen groove",
+       "en": "Build your own groove"
+      },
+      "note": {
+       "tr": "Kalan parçalar ve birleştirmeler. Sonra karıştır ve yenilerini bul.",
+       "nl": "De andere stukken en combinaties. Hussel daarna en vind nieuwe.",
+       "en": "The other pieces and combinations. Then shuffle and find new ones."
+      },
+      "items": [
+       {
+        "e": "g24-4"
+       },
+       {
+        "e": "g24-6"
+       },
+       {
+        "e": "g44-1-3"
+       },
+       {
+        "e": "g44-4-3"
+       },
+       {
+        "e": "groove-builder"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Sekizlik kick varyasyonları",
+       "nl": "Achtste kickvariaties",
+       "en": "Eighth-note kick variations"
+      },
+      "note": {
+       "tr": "Kick “ve”lere taşınıyor: yedi klasik varyasyon.",
+       "nl": "De kick schuift naar de “en”: zeven klassieke variaties.",
+       "en": "The kick moves to the “ands”: seven classic variations."
+      },
+      "items": [
+       {
+        "d": "temel-beat"
+       },
+       {
+        "e": "beat-c"
+       },
+       {
+        "e": "beat-e"
+       },
+       {
+        "e": "kick-and-2"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Hi-hat’le oynamak",
+       "nl": "Spelen met de hi-hat",
+       "en": "Playing with the hi-hat"
+      },
+      "note": {
+       "tr": "Açık hi-hat ve hi-hat ayağı. Groove’u şarkıda kullan.",
+       "nl": "Open hi-hat en de hi-hatvoet. Gebruik de groove in een nummer.",
+       "en": "Open hi-hat and the hi-hat foot. Use the groove in a song."
+      },
+      "items": [
+       {
+        "e": "open-hh"
+       },
+       {
+        "e": "rock-8"
+       },
+       {
+        "e": "radioactive"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "16’lık hi-hat",
+       "nl": "Zestienden op de hi-hat",
+       "en": "Sixteenth-note hi-hat"
+      },
+      "note": {
+       "tr": "Tek elle Moeller ya da iki elle sırayla.",
+       "nl": "Met één hand met moeller of om de beurt met twee handen.",
+       "en": "One hand with Moeller or alternating with both hands."
+      },
+      "items": [
+       {
+        "d": "hh16"
+       },
+       {
+        "e": "hh16-1"
+       },
+       {
+        "e": "hh16-2"
+       },
+       {
+        "e": "hh16-3"
+       },
+       {
+        "e": "hh16-4"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "16’lık kick",
+       "nl": "Zestiende kicks",
+       "en": "Sixteenth-note kicks"
+      },
+      "note": {
+       "tr": "Kick “e” ve “a”lara iniyor.",
+       "nl": "De kick komt op de “e” en de “a”.",
+       "en": "The kick lands on the “e” and the “a”."
+      },
+      "items": [
+       {
+        "d": "kick16"
+       },
+       {
+        "e": "kick16-3"
+       },
+       {
+        "e": "kick16-a2"
+       },
+       {
+        "e": "kick16-4"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "16’lık kick, ileri",
+       "nl": "Zestiende kicks, verder",
+       "en": "Sixteenth-note kicks, further"
+      },
+      "note": {
+       "tr": "Art arda kick’ler ve onaltılık hi-hat ile kick.",
+       "nl": "Kicks achter elkaar en kicks met zestienden op de hi-hat.",
+       "en": "Kicks in a row and kicks under sixteenth-note hi-hat."
+      },
+      "items": [
+       {
+        "e": "kick16-5"
+       },
+       {
+        "e": "kick16-6"
+       },
+       {
+        "e": "kick16-7"
+       },
+       {
+        "e": "kick-pop"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Ghost notalar ve paradiddle groove",
+       "nl": "Ghostnotes en paradiddlegroove",
+       "en": "Ghost notes and paradiddle groove"
+      },
+      "note": {
+       "tr": "Trampette çok hafif notalar ve rudiment’ten groove.",
+       "nl": "Heel zachte noten op de snare en een groove uit een rudiment.",
+       "en": "Very soft notes on the snare and a groove made from a rudiment."
+      },
+      "items": [
+       {
+        "e": "paradiddle"
+       },
+       {
+        "e": "u-para-groove"
+       },
+       {
+        "e": "kick-funk"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Stiller",
+       "nl": "Stijlen",
+       "en": "Styles"
+      },
+      "note": {
+       "tr": "Rock, hip-hop ve marşın temel groove’ları.",
+       "nl": "De basisgrooves van rock, hiphop en mars.",
+       "en": "The core grooves of rock, hip-hop and march."
+      },
+      "items": [
+       {
+        "d": "stiller"
+       },
+       {
+        "e": "kick-rock"
+       },
+       {
+        "e": "kick-hiphop"
+       },
+       {
+        "e": "u-marsch"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Şarkılarda groove",
+       "nl": "Grooves in nummers",
+       "en": "Grooves in songs"
+      },
+      "note": {
+       "tr": "Öğrendiklerini bütün bir şarkıda kullan.",
+       "nl": "Gebruik wat je hebt geleerd in een heel nummer.",
+       "en": "Use what you have learned in a whole song."
+      },
+      "items": [
+       {
+        "e": "sunflower"
+       },
+       {
+        "e": "boulevard"
+       },
+       {
+        "e": "livin-on-a-prayer"
+       }
+      ]
+     }
+    ]
+   }
   ]
  },
  "topics": [
