@@ -30,6 +30,8 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - Çal düğmesi ekrandan çıkınca altta yüzen panel (`updFab`, `.fab`): çal/durdur ve tempo −/+ (şarkıyla çalarken sadece çal/durdur). Kullanıcı ekranı kaydırınca otomatik takip 6 saniye bekler (`UT`).
 - CSS sınıf adları çakışmasın: Minikler'de zil nota başı `.mnx` (`.nx` "Sonraki" kartının sınıfı), yol haritası şeridi `.rmap` (`.road` çocuk yolu).
 
+- Şarkıyla çalma: sayfanın üstünde "♪ Şarkıyla / Sadece davul" düğmesi (`modeBar`). Ölçü haritası olan şarkılar varsayılan olarak şarkıyla açılır (`songMode` cihazda hatırlanır); haritası olmayanlar (çocuk şarkıları) sadece davulla açılır. Senkron araçları videonun altında "Senkron ayarı" içinde kapalı durur (harita yoksa açık).
+
 ## Yollar (`paths.pro`)
 - Sıfırdan başlayanlar (14 adım), Okumayı geliştir (10 adım), Groove'u geliştir (11 adım; 8. adım Senkoplu beat'ler).
 - İlerleme adım numarasıyla saklanır: araya adım eklersen `index.html`'deki `pver` taşımasını güncelle.
@@ -62,6 +64,6 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 
 ## Yapılacaklar (senkron, Alper sonraya bıraktı)
 - **Boulevard of Broken Dreams**: video zaten resmi audio (hBvJyi3fbtA); haritası henüz sesle kontrol edilmedi.
-- **Livin' on a Prayer**: 11 Aralık 2026'da resmi albüm sesine (YBdyc1WDlBQ) ve sesten çıkarılan ayrıntılı haritaya geçti; köprüden sonraki geçiş ölçüsü sesle uyumlu olarak 3/4 yerine 2/4 (dörtlük triole). Giriş albüme göre düzeltildi (Alper kulakla onayladı): `Sayım` 8 ölçü sus + atak, `Giriş` 8 ölçü (her 2 ölçüde crash, son ölçü break). Alper'in denemesi (11 Aralık): 7 ölçü susla her yer 1 ölçü kayıktı, 8'e çıkınca bütün şarkı 1 ölçü geç çalıyor (toplam 132 ölçü, harita aynı). Onayını bekle; toplam ölçü sayısı aynı, harita değişmedi.
+- **Livin' on a Prayer**: 11 Aralık 2026'da resmi albüm sesine (YBdyc1WDlBQ) ve sesten çıkarılan ayrıntılı haritaya geçti; köprüden sonraki geçiş ölçüsü sesle uyumlu olarak 3/4 yerine 2/4 (dörtlük triole). Giriş Alper'in kulağıyla düzeltildi: müzik 14,57. saniyede başlıyor ve 4 ölçü sayıyor; nota 14,57'de başlar, `Sayım` 3 ölçü sus + 4. ölçünün sonunda atak, `Giriş` 10 ölçü (2 ölçülük cümleler, son ölçü break), kıta 14. ölçüde (0'dan). Harita eskisinin 3 ölçü geri kaydırılmışı (toplam 129 ölçü). 2/4'lük ölçü (107) civarındaki harita noktaları bu kaydırmayla tam oturmayabilir: Alper oradan bir şey derse o kısmı sese göre düzelt.
 - **Radioactive**: notadaki giriş esi 16 ölçü, albümde 8 (yarım-zaman). İstenirse `mr` 16 → 8 yap ve haritayı 8 ölçü kaydır (`[[0,0.137],[52,182.856]]`).
 - Öğrenciler "Dokunarak senkronla" ile kendi senkronlarını cihaza kaydedebilir (`ytmap.<id>.<videoId>`). "Senkron değerlerini kopyala" ile aldıkları değerler bu haritaya eklenebilir.
