@@ -11222,6 +11222,686 @@
      ]
     }
    ]
+  },
+  {
+   "id": "hh16-1",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 90,
+   "title": {
+    "tr": "Tek elle onaltılık hi-hat",
+    "nl": "Zestienden met één hand",
+    "en": "One-handed sixteenths"
+   },
+   "tip": {
+    "tr": "Tek elle onaltılık, Moeller tekniğiyle: her vuruşta (1, 2, 3, 4) bagetin yan tarafı (omzu) hi-hat’in kenarına iner ve aksanlı, dolgun bir ses çıkar; aradaki “e, an, a” notalarında bagetin ucu hi-hat’in üstüne hafifçe dokunur. Kol aşağı iner, bilek takip eder; dört nota tek bir dalga gibi akar. Sol el 2 ve 4’te trampette.",
+    "nl": "Zestienden met één hand, met de moellertechniek: op elke tel (1, 2, 3, 4) komt de zijkant (de schouder) van de stok op de rand van de hi-hat, een vol geaccentueerd geluid; op de “e, en, a” ertussen tikt de punt van de stok licht op de hi-hat. De arm gaat omlaag, de pols volgt; vier noten in één golf. Links speelt op 2 en 4 de snare.",
+    "en": "One-handed sixteenths with the Moeller technique: on every beat (1, 2, 3, 4) the side (shoulder) of the stick strikes the edge of the hi-hat for a full, accented sound; on the “e, and, a” in between the tip of the stick lightly taps the top of the hi-hat. The arm drops, the wrist follows; four notes in one wave. The left hand plays the snare on 2 and 4."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "XxxxXxxxXxxxXxxx",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      }
+     ],
+     "st": "RRRRRRRRRRRRRRRR"
+    }
+   ]
+  },
+  {
+   "id": "hh16-2",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 90,
+   "title": {
+    "tr": "Tek elle, kick 3 ve “an”",
+    "nl": "Eén hand, kick op 3 en “en”",
+    "en": "One hand, kick on 3 and “and”"
+   },
+   "tip": {
+    "tr": "Aynı Moeller hi-hat; kick 1’de, 3’te ve 3’ün “an”ında. Tek elle onaltılık, Moeller tekniğiyle: her vuruşta (1, 2, 3, 4) bagetin yan tarafı (omzu) hi-hat’in kenarına iner ve aksanlı, dolgun bir ses çıkar; aradaki “e, an, a” notalarında bagetin ucu hi-hat’in üstüne hafifçe dokunur. Kol aşağı iner, bilek takip eder; dört nota tek bir dalga gibi akar. Sol el 2 ve 4’te trampette.",
+    "nl": "Dezelfde moeller-hi-hat; kick op 1, op 3 en op 3-en. Zestienden met één hand, met de moellertechniek: op elke tel (1, 2, 3, 4) komt de zijkant (de schouder) van de stok op de rand van de hi-hat, een vol geaccentueerd geluid; op de “e, en, a” ertussen tikt de punt van de stok licht op de hi-hat. De arm gaat omlaag, de pols volgt; vier noten in één golf. Links speelt op 2 en 4 de snare.",
+    "en": "The same Moeller hi-hat; kick on 1, on 3 and on the “and” of 3. One-handed sixteenths with the Moeller technique: on every beat (1, 2, 3, 4) the side (shoulder) of the stick strikes the edge of the hi-hat for a full, accented sound; on the “e, and, a” in between the tip of the stick lightly taps the top of the hi-hat. The arm drops, the wrist follows; four notes in one wave. The left hand plays the snare on 2 and 4."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "XxxxXxxxXxxxXxxx",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      }
+     ],
+     "st": "RRRRRRRRRRRRRRRR"
+    }
+   ]
+  },
+  {
+   "id": "hh16-3",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 90,
+   "title": {
+    "tr": "Eller sırayla, sağ el trampette",
+    "nl": "Handen om de beurt, rechts naar de snare",
+    "en": "Alternating, right hand to the snare"
+   },
+   "tip": {
+    "tr": "Hi-hat’te eller sırayla: R L R L. 2 ve 4’te sağ el hi-hat’ten trampete geçer, o an hi-hat susar; sol el hi-hat’te devam eder. Sağ el hep vuruşlarda ve “an”larda, sol el “e” ve “a”larda.",
+    "nl": "Op de hi-hat om de beurt: R L R L. Op 2 en 4 gaat rechts van de hi-hat naar de snare, dan zwijgt de hi-hat; links speelt gewoon door op de hi-hat. Rechts speelt altijd op de tellen en de “en”, links op de “e” en de “a”.",
+    "en": "Alternating hands on the hi-hat: R L R L. On 2 and 4 the right hand moves from the hi-hat to the snare, so the hi-hat drops out there; the left hand carries on on the hi-hat. The right hand is always on the beats and the “and”, the left hand on the “e” and the “a”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx-xxxxxxx-xxx",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      }
+     ],
+     "st": "RLRLRLRLRLRLRLRL"
+    }
+   ]
+  },
+  {
+   "id": "hh16-4",
+   "cat": "temel",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 90,
+   "title": {
+    "tr": "Eller sırayla, kick 3 ve “an”",
+    "nl": "Om de beurt, kick op 3 en “en”",
+    "en": "Alternating, kick on 3 and “and”"
+   },
+   "tip": {
+    "tr": "Eller sırayla, 2 ve 4’te sağ el trampette; kick 1’de, 3’te ve 3’ün “an”ında.",
+    "nl": "Om de beurt, op 2 en 4 rechts op de snare; kick op 1, op 3 en op 3-en.",
+    "en": "Alternating hands, right hand on the snare on 2 and 4; kick on 1, on 3 and on the “and” of 3."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx-xxxxxxx-xxx",
+       "SN": "----x-------x---",
+       "BD": "x-------x-x-----"
+      }
+     ],
+     "st": "RLRLRLRLRLRLRLRL"
+    }
+   ]
+  },
+  {
+   "id": "g24-1",
+   "cat": "temel",
+   "level": 1,
+   "ts": "2/4",
+   "sub": 2,
+   "bpm": 70,
+   "goal": 110,
+   "title": {
+    "tr": "Parça 1: kick 1’de",
+    "nl": "Stuk 1: kick op 1",
+    "en": "Piece 1: kick on 1"
+   },
+   "tip": {
+    "tr": "İki vuruşluk (2/4) bir parça: hi-hat sekizlik, trampet 2’de, kick 1’de. Döngüde çal, sesli say: “1 & 2 &”.",
+    "nl": "Een stuk van twee tellen (2/4): hi-hat in achtsten, snare op 2, kick op 1. Speel het in een lus en tel hardop: “1 en 2 en”.",
+    "en": "A two-beat piece (2/4): eighth-note hi-hat, snare on 2, kick on 1. Loop it and count out loud: “1 and 2 and”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "x---"
+      },
+      {
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g24-2",
+   "cat": "temel",
+   "level": 1,
+   "ts": "2/4",
+   "sub": 2,
+   "bpm": 70,
+   "goal": 110,
+   "title": {
+    "tr": "Parça 2: kick 1 ve 1&",
+    "nl": "Stuk 2: kick op 1 en 1&",
+    "en": "Piece 2: kick on 1 and 1&"
+   },
+   "tip": {
+    "tr": "İki vuruşluk (2/4) bir parça: hi-hat sekizlik, trampet 2’de, kick 1 ve 1&. Döngüde çal, sesli say: “1 & 2 &”.",
+    "nl": "Een stuk van twee tellen (2/4): hi-hat in achtsten, snare op 2, kick op 1 en 1&. Speel het in een lus en tel hardop: “1 en 2 en”.",
+    "en": "A two-beat piece (2/4): eighth-note hi-hat, snare on 2, kick on 1 and 1&. Loop it and count out loud: “1 and 2 and”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "xx--"
+      },
+      {
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "xx--"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g24-3",
+   "cat": "temel",
+   "level": 1,
+   "ts": "2/4",
+   "sub": 2,
+   "bpm": 70,
+   "goal": 110,
+   "title": {
+    "tr": "Parça 3: kick 1 ve 2&",
+    "nl": "Stuk 3: kick op 1 en 2&",
+    "en": "Piece 3: kick on 1 and 2&"
+   },
+   "tip": {
+    "tr": "İki vuruşluk (2/4) bir parça: hi-hat sekizlik, trampet 2’de, kick 1 ve 2&. Döngüde çal, sesli say: “1 & 2 &”.",
+    "nl": "Een stuk van twee tellen (2/4): hi-hat in achtsten, snare op 2, kick op 1 en 2&. Speel het in een lus en tel hardop: “1 en 2 en”.",
+    "en": "A two-beat piece (2/4): eighth-note hi-hat, snare on 2, kick on 1 and 2&. Loop it and count out loud: “1 and 2 and”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "x--x"
+      },
+      {
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "x--x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g24-4",
+   "cat": "temel",
+   "level": 2,
+   "ts": "2/4",
+   "sub": 2,
+   "bpm": 70,
+   "goal": 110,
+   "title": {
+    "tr": "Parça 4: kick 1, 1& ve 2&",
+    "nl": "Stuk 4: kick op 1, 1& en 2&",
+    "en": "Piece 4: kick on 1, 1& and 2&"
+   },
+   "tip": {
+    "tr": "İki vuruşluk (2/4) bir parça: hi-hat sekizlik, trampet 2’de, kick 1, 1& ve 2&. Döngüde çal, sesli say: “1 & 2 &”.",
+    "nl": "Een stuk van twee tellen (2/4): hi-hat in achtsten, snare op 2, kick op 1, 1& en 2&. Speel het in een lus en tel hardop: “1 en 2 en”.",
+    "en": "A two-beat piece (2/4): eighth-note hi-hat, snare on 2, kick on 1, 1& and 2&. Loop it and count out loud: “1 and 2 and”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "xx-x"
+      },
+      {
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "xx-x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g24-5",
+   "cat": "temel",
+   "level": 2,
+   "ts": "2/4",
+   "sub": 2,
+   "bpm": 70,
+   "goal": 110,
+   "title": {
+    "tr": "Parça 5: kick sadece 1&",
+    "nl": "Stuk 5: kick alleen op 1&",
+    "en": "Piece 5: kick on 1& only"
+   },
+   "tip": {
+    "tr": "İki vuruşluk (2/4) bir parça: hi-hat sekizlik, trampet 2’de, kick sadece 1&. Döngüde çal, sesli say: “1 & 2 &”.",
+    "nl": "Een stuk van twee tellen (2/4): hi-hat in achtsten, snare op 2, kick alleen op 1&. Speel het in een lus en tel hardop: “1 en 2 en”.",
+    "en": "A two-beat piece (2/4): eighth-note hi-hat, snare on 2, kick on 1& only. Loop it and count out loud: “1 and 2 and”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "-x--"
+      },
+      {
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "-x--"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g24-6",
+   "cat": "temel",
+   "level": 2,
+   "ts": "2/4",
+   "sub": 2,
+   "bpm": 70,
+   "goal": 110,
+   "title": {
+    "tr": "Parça 6: kick sadece 2&",
+    "nl": "Stuk 6: kick alleen op 2&",
+    "en": "Piece 6: kick on 2& only"
+   },
+   "tip": {
+    "tr": "İki vuruşluk (2/4) bir parça: hi-hat sekizlik, trampet 2’de, kick sadece 2&. Döngüde çal, sesli say: “1 & 2 &”.",
+    "nl": "Een stuk van twee tellen (2/4): hi-hat in achtsten, snare op 2, kick alleen op 2&. Speel het in een lus en tel hardop: “1 en 2 en”.",
+    "en": "A two-beat piece (2/4): eighth-note hi-hat, snare on 2, kick on 2& only. Loop it and count out loud: “1 and 2 and”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "---x"
+      },
+      {
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "---x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g24-7",
+   "cat": "temel",
+   "level": 2,
+   "ts": "2/4",
+   "sub": 2,
+   "bpm": 70,
+   "goal": 110,
+   "title": {
+    "tr": "Parça 7: kick 1& ve 2&",
+    "nl": "Stuk 7: kick op 1& en 2&",
+    "en": "Piece 7: kick on 1& and 2&"
+   },
+   "tip": {
+    "tr": "İki vuruşluk (2/4) bir parça: hi-hat sekizlik, trampet 2’de, kick 1& ve 2&. Döngüde çal, sesli say: “1 & 2 &”.",
+    "nl": "Een stuk van twee tellen (2/4): hi-hat in achtsten, snare op 2, kick op 1& en 2&. Speel het in een lus en tel hardop: “1 en 2 en”.",
+    "en": "A two-beat piece (2/4): eighth-note hi-hat, snare on 2, kick on 1& and 2&. Loop it and count out loud: “1 and 2 and”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "-x-x"
+      },
+      {
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "-x-x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g24-8",
+   "cat": "temel",
+   "level": 2,
+   "ts": "2/4",
+   "sub": 2,
+   "bpm": 70,
+   "goal": 110,
+   "title": {
+    "tr": "Parça 8: kick yok",
+    "nl": "Stuk 8: geen kick",
+    "en": "Piece 8: no kick"
+   },
+   "tip": {
+    "tr": "İki vuruşluk (2/4) bir parça: hi-hat sekizlik, trampet 2’de, kick yok. Döngüde çal, sesli say: “1 & 2 &”.",
+    "nl": "Een stuk van twee tellen (2/4): hi-hat in achtsten, snare op 2, geen kick. Speel het in een lus en tel hardop: “1 en 2 en”.",
+    "en": "A two-beat piece (2/4): eighth-note hi-hat, snare on 2, no kick. Loop it and count out loud: “1 and 2 and”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "----"
+      },
+      {
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "----"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g44-1-1",
+   "cat": "temel",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "title": {
+    "tr": "Parça 1 + parça 1",
+    "nl": "Stuk 1 + stuk 1",
+    "en": "Piece 1 + piece 1"
+   },
+   "tip": {
+    "tr": "1–2’de parça 1, 3–4’te parça 1: kick 1 · 3. Önce iki parçayı ayrı ayrı döngüde çal, sonra birleştir.",
+    "nl": "Op 1–2 stuk 1, op 3–4 stuk 1: kick op 1 · 3. Speel eerst beide stukken los in een lus, dan samen.",
+    "en": "Piece 1 on 1–2, piece 1 on 3–4: kick on 1 · 3. First loop each piece on its own, then join them."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g44-1-3",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "title": {
+    "tr": "Parça 1 + parça 3",
+    "nl": "Stuk 1 + stuk 3",
+    "en": "Piece 1 + piece 3"
+   },
+   "tip": {
+    "tr": "1–2’de parça 1, 3–4’te parça 3: kick 1 · 3 · 4&. Önce iki parçayı ayrı ayrı döngüde çal, sonra birleştir.",
+    "nl": "Op 1–2 stuk 1, op 3–4 stuk 3: kick op 1 · 3 · 4&. Speel eerst beide stukken los in een lus, dan samen.",
+    "en": "Piece 1 on 1–2, piece 3 on 3–4: kick on 1 · 3 · 4&. First loop each piece on its own, then join them."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x--x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g44-3-1",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "title": {
+    "tr": "Parça 3 + parça 1",
+    "nl": "Stuk 3 + stuk 1",
+    "en": "Piece 3 + piece 1"
+   },
+   "tip": {
+    "tr": "1–2’de parça 3, 3–4’te parça 1: kick 1 · 2& · 3. Önce iki parçayı ayrı ayrı döngüde çal, sonra birleştir.",
+    "nl": "Op 1–2 stuk 3, op 3–4 stuk 1: kick op 1 · 2& · 3. Speel eerst beide stukken los in een lus, dan samen.",
+    "en": "Piece 3 on 1–2, piece 1 on 3–4: kick on 1 · 2& · 3. First loop each piece on its own, then join them."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx---"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g44-2-1",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "title": {
+    "tr": "Parça 2 + parça 1",
+    "nl": "Stuk 2 + stuk 1",
+    "en": "Piece 2 + piece 1"
+   },
+   "tip": {
+    "tr": "1–2’de parça 2, 3–4’te parça 1: kick 1 · 1& · 3. Önce iki parçayı ayrı ayrı döngüde çal, sonra birleştir.",
+    "nl": "Op 1–2 stuk 2, op 3–4 stuk 1: kick op 1 · 1& · 3. Speel eerst beide stukken los in een lus, dan samen.",
+    "en": "Piece 2 on 1–2, piece 1 on 3–4: kick on 1 · 1& · 3. First loop each piece on its own, then join them."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "xx--x---"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "xx--x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g44-1-5",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "title": {
+    "tr": "Parça 1 + parça 5",
+    "nl": "Stuk 1 + stuk 5",
+    "en": "Piece 1 + piece 5"
+   },
+   "tip": {
+    "tr": "1–2’de parça 1, 3–4’te parça 5: kick 1 · 3&. Önce iki parçayı ayrı ayrı döngüde çal, sonra birleştir.",
+    "nl": "Op 1–2 stuk 1, op 3–4 stuk 5: kick op 1 · 3&. Speel eerst beide stukken los in een lus, dan samen.",
+    "en": "Piece 1 on 1–2, piece 5 on 3–4: kick on 1 · 3&. First loop each piece on its own, then join them."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x----x--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x----x--"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g44-4-3",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "title": {
+    "tr": "Parça 4 + parça 3",
+    "nl": "Stuk 4 + stuk 3",
+    "en": "Piece 4 + piece 3"
+   },
+   "tip": {
+    "tr": "1–2’de parça 4, 3–4’te parça 3: kick 1 · 1& · 2& · 3 · 4&. Önce iki parçayı ayrı ayrı döngüde çal, sonra birleştir.",
+    "nl": "Op 1–2 stuk 4, op 3–4 stuk 3: kick op 1 · 1& · 2& · 3 · 4&. Speel eerst beide stukken los in een lus, dan samen.",
+    "en": "Piece 4 on 1–2, piece 3 on 3–4: kick on 1 · 1& · 2& · 3 · 4&. First loop each piece on its own, then join them."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "xx-xx--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "xx-xx--x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g44-7-6",
+   "cat": "temel",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "title": {
+    "tr": "Parça 7 + parça 6",
+    "nl": "Stuk 7 + stuk 6",
+    "en": "Piece 7 + piece 6"
+   },
+   "tip": {
+    "tr": "1–2’de parça 7, 3–4’te parça 6: kick 1& · 2& · 4&. Önce iki parçayı ayrı ayrı döngüde çal, sonra birleştir.",
+    "nl": "Op 1–2 stuk 7, op 3–4 stuk 6: kick op 1& · 2& · 4&. Speel eerst beide stukken los in een lus, dan samen.",
+    "en": "Piece 7 on 1–2, piece 6 on 3–4: kick on 1& · 2& · 4&. First loop each piece on its own, then join them."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "-x-x---x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "-x-x---x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "groove-builder",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "builder": "groove",
+   "title": {
+    "tr": "Kendi groove’unu kur",
+    "nl": "Bouw je eigen groove",
+    "en": "Build your own groove"
+   },
+   "tip": {
+    "tr": "İki parça seç: biri 1–2’ye, biri 3–4’e. 8 × 8 = 64 farklı groove. “Karıştır”a bas, çıkan groove’u çal; beğendiklerinin numaralarını not et (ör. 3 + 6). Sonra kendin yeni bir parça uydur.",
+    "nl": "Kies twee stukken: één voor 1–2, één voor 3–4. 8 × 8 = 64 verschillende grooves. Druk op “Husselen” en speel de groove die eruit komt; noteer de nummers van je favorieten (bijv. 3 + 6). Verzin daarna zelf een nieuw stuk.",
+    "en": "Pick two pieces: one for beats 1–2, one for 3–4. 8 × 8 = 64 different grooves. Press “Shuffle” and play the groove you get; note down the numbers of your favourites (e.g. 3 + 6). Then invent a new piece yourself."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      }
+     ]
+    }
+   ]
   }
  ],
  "paths": {
@@ -12476,7 +13156,7 @@
   {
    "id": "kick16",
    "cat": "temel",
-   "no": 2,
+   "no": 4,
    "level": 2,
    "title": {
     "tr": "16’lık kick kombinasyonları",
@@ -12523,6 +13203,123 @@
     }
    ],
    "tags": "kick bas davul bass drum bassdrum 16 onaltılık sixteenth zestiende groove ayak voet foot"
+  },
+  {
+   "id": "hh16",
+   "cat": "temel",
+   "no": 3,
+   "level": 2,
+   "title": {
+    "tr": "16’lık hi-hat groove’ları",
+    "nl": "Grooves met zestienden op de hi-hat",
+    "en": "Sixteenth-note hi-hat grooves"
+   },
+   "intro": {
+    "tr": "Hi-hat’te onaltılık iki yoldan çalınır: tek elle Moeller tekniğiyle ya da iki elle sırayla (R L R L), sağ el 2 ve 4’te trampete geçerek. Önce 60’ta, sayarak: “1 e an a, 2 e an a…”.",
+    "nl": "Zestienden op de hi-hat speel je op twee manieren: met één hand met de moellertechniek, of met twee handen om de beurt (R L R L), waarbij rechts op 2 en 4 naar de snare gaat. Eerst op 60, hardop tellend: “1 e en a, 2 e en a…”.",
+    "en": "Sixteenths on the hi-hat can be played two ways: one hand with the Moeller technique, or both hands alternating (R L R L) with the right hand moving to the snare on 2 and 4. Start at 60, counting out loud: “1 e and a, 2 e and a…”."
+   },
+   "steps": [
+    {
+     "ex": "hh16-1"
+    },
+    {
+     "ex": "hh16-2"
+    },
+    {
+     "ex": "hh16-3"
+    },
+    {
+     "ex": "hh16-4"
+    }
+   ],
+   "use": [
+    {
+     "ex": "kick16-7"
+    },
+    {
+     "ex": "kick-funk"
+    }
+   ],
+   "tags": "16 onaltılık sixteenth zestienden hi-hat hihat moeller groove alternating sırayla"
+  },
+  {
+   "id": "groove24",
+   "cat": "temel",
+   "no": 2,
+   "level": 1,
+   "title": {
+    "tr": "Parçalarla groove kur (2/4 + 2/4)",
+    "nl": "Grooves bouwen met stukken (2/4 + 2/4)",
+    "en": "Building grooves from pieces (2/4 + 2/4)"
+   },
+   "intro": {
+    "tr": "Bir 4/4 groove’u iki yarıya böl: 1–2 ve 3–4. Her yarı iki vuruşluk bir parça (2/4): hi-hat sekizlik, trampet ikinci vuruşta, kick değişiyor. Önce 8 parçayı tek tek öğren, sonra ikisini yan yana koy: ortaya bir 4/4 groove çıkar. En sonda kendi groove’larını kur.",
+    "nl": "Deel een 4/4-groove in twee helften: 1–2 en 3–4. Elke helft is een stuk van twee tellen (2/4): hi-hat in achtsten, snare op de tweede tel, de kick verandert. Leer eerst de 8 stukken één voor één, zet er dan twee naast elkaar: er ontstaat een 4/4-groove. Tot slot bouw je je eigen grooves.",
+    "en": "Split a 4/4 groove into two halves: beats 1–2 and 3–4. Each half is a two-beat piece (2/4): eighth-note hi-hat, snare on the second beat, the kick changes. First learn the 8 pieces one by one, then put two side by side: you get a 4/4 groove. Finally build your own grooves."
+   },
+   "steps": [
+    {
+     "ex": "g24-1"
+    },
+    {
+     "ex": "g24-2"
+    },
+    {
+     "ex": "g24-3"
+    },
+    {
+     "ex": "g24-4"
+    },
+    {
+     "ex": "g24-5"
+    },
+    {
+     "ex": "g24-6"
+    },
+    {
+     "ex": "g24-7"
+    },
+    {
+     "ex": "g24-8"
+    },
+    {
+     "ex": "g44-1-1"
+    },
+    {
+     "ex": "g44-1-3"
+    },
+    {
+     "ex": "g44-3-1"
+    },
+    {
+     "ex": "g44-2-1"
+    },
+    {
+     "ex": "g44-1-5"
+    },
+    {
+     "ex": "g44-4-3"
+    },
+    {
+     "ex": "g44-7-6"
+    },
+    {
+     "ex": "groove-builder"
+    }
+   ],
+   "use": [
+    {
+     "ex": "beat-a"
+    },
+    {
+     "ex": "beat-c"
+    },
+    {
+     "ex": "rock-8"
+    }
+   ],
+   "tags": "groove kur builder bouwen 2/4 parça stuk piece kombinasyon combine kendi own eigen"
   },
   {
    "id": "stiller",
