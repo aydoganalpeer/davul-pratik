@@ -38,6 +38,13 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - Groove ve koordinasyon içindeki konular: temel beat'ler → off-beat hi-hat (`offbeat`, Alper'in el yazısı notalarından) → 2/4 parçalarla groove kurucu → 16'lık hi-hat (Moeller ve sırayla) → 16'lık kick → senkoplu beat'ler (`senkop`).
 - Konulardaki `use` listesi "Müzikte kullanımı" olarak görünür; Alper önemli beat'lere şarkı kesitleri ekleyecek.
 
+## Yol haritası (Müzik işaretleri konusu, `isaretler`)
+- Alper'in gösterdiği kitap videosundaki mantık (yöntem alındı, alıştırmalar bizim): volta, D.C. ve D.S. örneklerinde **aynı 10 ölçülük nota**, yalnızca işaretler değişir; her örnekte toplam çalınan ölçü sayısı yazar.
+- `road: true` olan ve `song` olmayan egzersizlerde çalma sırası işaretlerden otomatik hesaplanır (`roadOf`): tekrar (`beg`/`end: "repeat"`), volta (`volta: [n, ...]`, her ölçüde numara olmalı), `rep`: segno, coda, fine, tocoda, dc/dcfine/dccoda, ds/dsfine/dscoda. D.C./D.S. sonrası tekrarlar yapılmaz, son volta çalınır. Şarkılar (`the-reason`, `sunflower`, `boulevard`) elle yazılmış `road` dizisini kullanmaya devam eder.
+- Notanın altında "Yol haritası" şeridi (`roadRuns`, CSS `.rmap`): her tur bir renkli satır (mavi ilk tur, kırmızı geri dönüş, yeşil Coda), çalarken ölçü kutusu ve vurgu o turun renginde yanar. Ölçü numaraları notada gri yazar. `.road` sınıfı çocuk yolu için kullanılıyor, karıştırma.
+- `sim: true` = % (önceki ölçü), `sim2: true` = 2 ölçülük tekrar (bu ve sonraki ölçü, önceki iki ölçüyü çalar; sonraki ölçü `{}` boş yazılır).
+- Teori dersi `yol-haritasi` (theory.json): işaretlerin tanımları ve D.C. al Coda örneği; konu `theory` alanıyla buna bağlı.
+
 ## Gösterim videoları
 - Konulara, egzersizlere ve teori derslerine `demo: {yt: "VIDEO_ID", start?: saniye}` eklenebilir; video sayfanın içinde oynar.
 - Oturuş, baget tutuşu ve bas davul tekniği dersleri henüz yazılmadı (`soon`); Alper'in kendi videoları bunlara gelecek.

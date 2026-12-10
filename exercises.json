@@ -9415,14 +9415,14 @@
    "bpm": 72,
    "goal": 100,
    "title": {
-    "tr": "Tekrar işareti",
-    "nl": "Herhalingsteken",
-    "en": "Repeat sign"
+    "tr": "Tekrar işaretleri",
+    "nl": "Herhalingstekens",
+    "en": "Repeat signs"
    },
    "tip": {
-    "tr": "İki noktalı kalın çizgiler arası iki kez çalınır. Başta işaret yoksa parçanın başına dönülür. Çalış sırası (ölçü numaraları): 1 2 1 2 3 4.",
-    "nl": "Wat tussen de dikke strepen met twee puntjes staat, speel je twee keer. Staat er aan het begin geen teken, dan ga je terug naar het begin van het stuk. Speelvolgorde (maatnummers): 1 2 1 2 3 4.",
-    "en": "What sits between the thick bar lines with two dots is played twice. If there is no sign at the start, you go back to the beginning of the piece. Playing order (bar numbers): 1 2 1 2 3 4."
+    "tr": "‖: ile :‖ arasındaki ölçüleri iki kez çal. Burada iki tekrar var: önce 1–4 iki kez, sonra 5–8 iki kez, sonra 9 ve 10. Çalmadan önce yolu parmağınla takip et ve kaç ölçü çalacağını say; sonra Yol haritası’na bak.",
+    "nl": "Speel de maten tussen ‖: en :‖ twee keer. Hier staan twee herhalingen: eerst 1–4 twee keer, dan 5–8 twee keer, dan 9 en 10. Volg voor het spelen de route met je vinger en tel hoeveel maten je speelt; kijk daarna naar de routekaart.",
+    "en": "Play the bars between ‖: and :‖ twice. There are two repeats here: first bars 1–4 twice, then 5–8 twice, then 9 and 10. Before you play, follow the route with your finger and count how many bars you will play; then check the road map."
    },
    "lines": [
     {
@@ -9436,27 +9436,117 @@
       {
        "HH": "xxxxxxxx",
        "SN": "--x---x-",
-       "BD": "xx--xx--",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      },
+      {
+       "HH": "xxxx----",
+       "SN": "--x-xxxx",
+       "BD": "x-------",
        "end": "repeat"
       },
       {
+       "CR": "x-------",
+       "RD": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x-x-",
+       "beg": "repeat"
+      },
+      {
+       "RD": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx---"
+      },
+      {
+       "CR": "x-------",
+       "RD": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x-x-"
+      },
+      {
+       "RD": "xxxx----",
+       "SN": "--x-----",
+       "CR": "----x---",
+       "BD": "x---x---",
+       "end": "repeat"
+      },
+      {
+       "T1": "xx------",
+       "T2": "--xx----",
+       "FT": "----xx--",
+       "SN": "------xx"
+      },
+      {
+       "CR": "x-------",
+       "BD": "x-------"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isaret-olcu-tekrari",
+   "cat": "teori",
+   "road": true,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 72,
+   "goal": 100,
+   "title": {
+    "tr": "Ölçü tekrarı (%)",
+    "nl": "Maatherhaling (%)",
+    "en": "Bar repeat (%)"
+   },
+   "tip": {
+    "tr": "% işareti: bir önceki ölçüyü aynen çal (2. ölçü = 1. ölçü). Üstünde 2 olan işaret iki ölçü kaplar: önceki iki ölçüyü aynen çal (7–8 = 5–6). Notayı tekrar tekrar yazmak yerine kullanılan bir kısaltma; şarkı notalarında çok sık görürsün. Yol haritasında kesik çizgili kutular bu ölçüler.",
+    "nl": "Het %-teken: speel de vorige maat precies zo (maat 2 = maat 1). Het teken met een 2 erboven beslaat twee maten: speel de vorige twee maten precies zo (7–8 = 5–6). Een afkorting in plaats van alles uit te schrijven; je ziet het heel vaak in songpartijen. Op de routekaart zijn dat de vakjes met een stippellijn.",
+    "en": "The % sign: play the previous bar exactly the same (bar 2 = bar 1). The sign with a 2 above it covers two bars: play the previous two bars exactly the same (7–8 = 5–6). A shortcut instead of writing everything out; very common in song charts. On the road map these are the boxes with a dashed border."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
        "HH": "xxxxxxxx",
        "SN": "--x---x-",
-       "BD": "x--xx--x"
+       "BD": "x---x---"
+      },
+      {
+       "sim": true
       },
       {
        "HH": "xxxxxxxx",
        "SN": "--x---x-",
-       "BD": "x---xx-x"
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxx----",
+       "SN": "--x-xxxx",
+       "BD": "x-------"
+      },
+      {
+       "CR": "x-------",
+       "RD": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x-x-"
+      },
+      {
+       "RD": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx---"
+      },
+      {
+       "sim2": true
+      },
+      {},
+      {
+       "CR": "x-------",
+       "BD": "x-------"
       }
-     ],
-     "road": [
-      0,
-      1,
-      0,
-      1,
-      2,
-      3
      ]
     }
    ]
@@ -9476,9 +9566,9 @@
     "en": "1st and 2nd endings (volta)"
    },
    "tip": {
-    "tr": "İlk seferde “1.” ayraçlı ölçüyü çal ve başa dön. İkinci seferde “1.”i atla, “2.”den devam et. Çalış sırası (ölçü numaraları): 1 2 3 1 2 4 5.",
-    "nl": "De eerste keer speel je de maat onder de “1.”-haak en ga je terug. De tweede keer sla je de “1.” over en ga je verder bij “2.”. Speelvolgorde (maatnummers): 1 2 3 1 2 4 5.",
-    "en": "The first time, play the bar under the “1.” bracket and go back. The second time, skip the “1.” and carry on at “2.”. Playing order (bar numbers): 1 2 3 1 2 4 5."
+    "tr": "1. tur: “1.” ayracının altındaki ölçüyü (8) çal ve :‖ ile başa dön. 2. tur: “1.”i atla, “2.”den (9) devam et. Bu örnekte ve sonraki dördünde ritim hep aynı; yalnızca işaretler değişiyor. Önce yolu parmağınla takip et ve kaç ölçü çalacağını say, sonra Yol haritası’na bak.",
+    "nl": "1e keer: speel de maat onder de “1.”-haak (8) en ga bij :‖ terug naar het begin. 2e keer: sla de “1.” over en ga verder bij de “2.” (9). In dit en de volgende vier voorbeelden blijft het ritme hetzelfde; alleen de tekens veranderen. Volg eerst de route met je vinger en tel hoeveel maten je speelt, kijk daarna naar de routekaart.",
+    "en": "1st time: play the bar under the “1.” bracket (8) and go back to the start at :‖. 2nd time: skip the “1.” and carry on at the “2.” (9). In this and the next four examples the rhythm stays the same; only the signs change. First follow the route with your finger and count how many bars you will play, then check the road map."
    },
    "lines": [
     {
@@ -9492,12 +9582,40 @@
       {
        "HH": "xxxxxxxx",
        "SN": "--x---x-",
-       "BD": "xx--xx--"
+       "BD": "x---xx--"
       },
       {
        "HH": "xxxxxxxx",
        "SN": "--x---x-",
-       "BD": "x--xx--x",
+       "BD": "x---x---"
+      },
+      {
+       "HH": "xxxx----",
+       "SN": "--x-xxxx",
+       "BD": "x-------"
+      },
+      {
+       "CR": "x-------",
+       "RD": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x-x-"
+      },
+      {
+       "RD": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx---"
+      },
+      {
+       "CR": "x-------",
+       "RD": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x-x-"
+      },
+      {
+       "RD": "xxxx----",
+       "SN": "--x-----",
+       "CR": "----x---",
+       "BD": "x---x---",
        "volta": [
         1,
         "both"
@@ -9505,28 +9623,19 @@
        "end": "repeat"
       },
       {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x---xx-x",
+       "T1": "xx------",
+       "T2": "--xx----",
+       "FT": "----xx--",
+       "SN": "------xx",
        "volta": [
         2,
         "both"
        ]
       },
       {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "-x-x-x-x"
+       "CR": "x-------",
+       "BD": "x-------"
       }
-     ],
-     "road": [
-      0,
-      1,
-      2,
-      0,
-      1,
-      3,
-      4
      ]
     }
    ]
@@ -9546,9 +9655,9 @@
     "en": "D.C. al Fine"
    },
    "tip": {
-    "tr": "D.C. (Da Capo) = baştan. “D.C. al Fine”: parçanın başına dön ve “Fine” yazan yerde bitir. Çalış sırası (ölçü numaraları): 1 2 3 4 1 2.",
-    "nl": "D.C. (da capo) = vanaf het begin. “D.C. al Fine”: ga terug naar het begin en stop bij “Fine”. Speelvolgorde (maatnummers): 1 2 3 4 1 2.",
-    "en": "D.C. (da capo) = from the top. “D.C. al Fine”: go back to the beginning and stop at “Fine”. Playing order (bar numbers): 1 2 3 4 1 2."
+    "tr": "D.C. (Da Capo) = baştan. Sona kadar çal; “D.C. al Fine”da başa dön ve bu kez “Fine”da (8. ölçü) bitir. İlk turda Fine’ı görmezden gel.",
+    "nl": "D.C. (da capo) = vanaf het begin. Speel tot het eind; ga bij “D.C. al Fine” terug naar het begin en stop deze keer bij “Fine” (maat 8). De eerste keer sla je Fine gewoon over.",
+    "en": "D.C. (da capo) = from the top. Play to the end; at “D.C. al Fine” go back to the start and this time stop at “Fine” (bar 8). The first time through, ignore Fine."
    },
    "lines": [
     {
@@ -9561,29 +9670,54 @@
       {
        "HH": "xxxxxxxx",
        "SN": "--x---x-",
-       "BD": "xx--xx--",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      },
+      {
+       "HH": "xxxx----",
+       "SN": "--x-xxxx",
+       "BD": "x-------"
+      },
+      {
+       "CR": "x-------",
+       "RD": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x-x-"
+      },
+      {
+       "RD": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx---"
+      },
+      {
+       "CR": "x-------",
+       "RD": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x-x-"
+      },
+      {
+       "RD": "xxxx----",
+       "SN": "--x-----",
+       "CR": "----x---",
+       "BD": "x---x---",
        "rep": "fine",
-       "end": "end"
+       "end": "double"
       },
       {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x--xx--x"
+       "T1": "xx------",
+       "T2": "--xx----",
+       "FT": "----xx--",
+       "SN": "------xx"
       },
       {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x---xx-x",
+       "CR": "x-------",
+       "BD": "x-------",
        "rep": "dcfine"
       }
-     ],
-     "road": [
-      0,
-      1,
-      2,
-      3,
-      0,
-      1
      ]
     }
    ]
@@ -9603,9 +9737,9 @@
     "en": "D.S. al Fine (segno)"
    },
    "tip": {
-    "tr": "D.S. (Dal Segno) = işaretten. Segno 𝄋 işaretine dön, oradan çal ve “Fine”da bitir. Çalış sırası (ölçü numaraları): 1 2 3 4 2 3.",
-    "nl": "D.S. (dal segno) = vanaf het teken. Ga terug naar het segno-teken 𝄋, speel vanaf daar en stop bij “Fine”. Speelvolgorde (maatnummers): 1 2 3 4 2 3.",
-    "en": "D.S. (dal segno) = from the sign. Go back to the segno sign 𝄋, play from there and stop at “Fine”. Playing order (bar numbers): 1 2 3 4 2 3."
+    "tr": "D.S. (Dal Segno) = işaretten. Sona kadar çal; “D.S. al Fine”da 𝄋 işaretine (5. ölçü) dön ve “Fine”da (8. ölçü) bitir. D.C.’den tek farkı: başa değil, işarete dönersin.",
+    "nl": "D.S. (dal segno) = vanaf het teken. Speel tot het eind; ga bij “D.S. al Fine” terug naar het teken 𝄋 (maat 5) en stop bij “Fine” (maat 8). Het enige verschil met D.C.: je gaat niet naar het begin, maar naar het teken.",
+    "en": "D.S. (dal segno) = from the sign. Play to the end; at “D.S. al Fine” go back to the sign 𝄋 (bar 5) and stop at “Fine” (bar 8). The only difference from D.C.: you go back to the sign, not to the start."
    },
    "lines": [
     {
@@ -9618,30 +9752,55 @@
       {
        "HH": "xxxxxxxx",
        "SN": "--x---x-",
-       "BD": "xx--xx--",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      },
+      {
+       "HH": "xxxx----",
+       "SN": "--x-xxxx",
+       "BD": "x-------"
+      },
+      {
+       "CR": "x-------",
+       "RD": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x-x-",
        "rep": "segno"
       },
       {
-       "HH": "xxxxxxxx",
+       "RD": "xxxxxxxx",
        "SN": "--x---x-",
-       "BD": "x--xx--x",
-       "rep": "fine",
-       "end": "end"
+       "BD": "x--xx---"
       },
       {
-       "HH": "xxxxxxxx",
+       "CR": "x-------",
+       "RD": "-xxxxxxx",
        "SN": "--x---x-",
-       "BD": "x---xx-x",
+       "BD": "x---x-x-"
+      },
+      {
+       "RD": "xxxx----",
+       "SN": "--x-----",
+       "CR": "----x---",
+       "BD": "x---x---",
+       "rep": "fine",
+       "end": "double"
+      },
+      {
+       "T1": "xx------",
+       "T2": "--xx----",
+       "FT": "----xx--",
+       "SN": "------xx"
+      },
+      {
+       "CR": "x-------",
+       "BD": "x-------",
        "rep": "dsfine"
       }
-     ],
-     "road": [
-      0,
-      1,
-      2,
-      3,
-      1,
-      2
      ]
     }
    ]
@@ -9661,9 +9820,9 @@
     "en": "D.C. al Coda"
    },
    "tip": {
-    "tr": "Başa dön; “To Coda” yazan yere gelince Coda 𝄌 işaretli bölüme atla ve parçayı orada bitir. Çalış sırası (ölçü numaraları): 1 2 3 1 2 4.",
-    "nl": "Ga terug naar het begin; kom je bij “To Coda”, spring dan naar het deel met het coda-teken 𝄌 en speel het stuk daar uit. Speelvolgorde (maatnummers): 1 2 3 1 2 4.",
-    "en": "Go back to the top; when you reach “To Coda”, jump to the section marked with the coda sign 𝄌 and finish the piece there. Playing order (bar numbers): 1 2 3 1 2 4."
+    "tr": "Coda (𝄌) = kuyruk, parçanın son bölümü. 8. ölçüdeki “D.C. al Coda”da başa dön; “To Coda”ya (4. ölçü) gelince Coda’ya (9. ölçü) atla ve bitir. İlk turda To Coda’yı görmezden gel. Kısaca: baştan kuyruğa.",
+    "nl": "Coda (𝄌) = staart, het slotdeel van het stuk. Ga bij “D.C. al Coda” in maat 8 terug naar het begin; kom je bij “To Coda” (maat 4), spring dan naar de coda (maat 9) en speel uit. De eerste keer sla je To Coda over. Kort gezegd: van de kop naar de staart.",
+    "en": "Coda (𝄌) = tail, the closing part of the piece. At “D.C. al Coda” in bar 8 go back to the start; when you reach “To Coda” (bar 4), jump to the coda (bar 9) and finish. The first time through, ignore To Coda. In short: from the head to the tail."
    },
    "lines": [
     {
@@ -9676,30 +9835,55 @@
       {
        "HH": "xxxxxxxx",
        "SN": "--x---x-",
-       "BD": "xx--xx--",
-       "rep": "tocoda"
+       "BD": "x---xx--"
       },
       {
        "HH": "xxxxxxxx",
        "SN": "--x---x-",
-       "BD": "x--xx--x",
+       "BD": "x---x---"
+      },
+      {
+       "HH": "xxxx----",
+       "SN": "--x-xxxx",
+       "BD": "x-------",
+       "rep": "tocoda"
+      },
+      {
+       "CR": "x-------",
+       "RD": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x-x-"
+      },
+      {
+       "RD": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx---"
+      },
+      {
+       "CR": "x-------",
+       "RD": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x-x-"
+      },
+      {
+       "RD": "xxxx----",
+       "SN": "--x-----",
+       "CR": "----x---",
+       "BD": "x---x---",
        "rep": "dccoda",
        "end": "double"
       },
       {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x---xx-x",
+       "T1": "xx------",
+       "T2": "--xx----",
+       "FT": "----xx--",
+       "SN": "------xx",
        "rep": "coda"
+      },
+      {
+       "CR": "x-------",
+       "BD": "x-------"
       }
-     ],
-     "road": [
-      0,
-      1,
-      2,
-      0,
-      1,
-      3
      ]
     }
    ]
@@ -9719,9 +9903,9 @@
     "en": "D.S. al Coda"
    },
    "tip": {
-    "tr": "Segno 𝄋’ya dön, “To Coda”ya kadar çal, sonra Coda 𝄌’ya atla. Pop ve rock şarkı formlarının çoğu böyle yazılır. Çalış sırası (ölçü numaraları): 1 2 3 4 2 3 5.",
-    "nl": "Ga terug naar het segno 𝄋, speel tot “To Coda” en spring dan naar de coda 𝄌. De meeste pop- en rocknummers worden zo genoteerd. Speelvolgorde (maatnummers): 1 2 3 4 2 3 5.",
-    "en": "Go back to the segno 𝄋, play up to “To Coda”, then jump to the coda 𝄌. Most pop and rock song charts are written like this. Playing order (bar numbers): 1 2 3 4 2 3 5."
+    "tr": "“D.S. al Coda”da 𝄋 işaretine (5. ölçü) dön, “To Coda”ya (7. ölçü) kadar çal, sonra Coda’ya (9. ölçü) atla. Pop ve rock şarkılarının çoğu böyle yazılır: kıta, nakarat, tekrar nakarat, bitiş.",
+    "nl": "Ga bij “D.S. al Coda” terug naar het teken 𝄋 (maat 5), speel tot “To Coda” (maat 7) en spring dan naar de coda (maat 9). De meeste pop- en rocknummers worden zo genoteerd: couplet, refrein, nog een refrein, slot.",
+    "en": "At “D.S. al Coda” go back to the sign 𝄋 (bar 5), play up to “To Coda” (bar 7), then jump to the coda (bar 9). Most pop and rock songs are written like this: verse, chorus, chorus again, ending."
    },
    "lines": [
     {
@@ -9734,37 +9918,56 @@
       {
        "HH": "xxxxxxxx",
        "SN": "--x---x-",
-       "BD": "xx--xx--",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      },
+      {
+       "HH": "xxxx----",
+       "SN": "--x-xxxx",
+       "BD": "x-------"
+      },
+      {
+       "CR": "x-------",
+       "RD": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x-x-",
        "rep": "segno"
       },
       {
-       "HH": "xxxxxxxx",
+       "RD": "xxxxxxxx",
        "SN": "--x---x-",
-       "BD": "x--xx--x",
+       "BD": "x--xx---"
+      },
+      {
+       "CR": "x-------",
+       "RD": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x-x-",
        "rep": "tocoda"
       },
       {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x---xx-x",
+       "RD": "xxxx----",
+       "SN": "--x-----",
+       "CR": "----x---",
+       "BD": "x---x---",
        "rep": "dscoda",
        "end": "double"
       },
       {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "-x-x-x-x",
+       "T1": "xx------",
+       "T2": "--xx----",
+       "FT": "----xx--",
+       "SN": "------xx",
        "rep": "coda"
+      },
+      {
+       "CR": "x-------",
+       "BD": "x-------"
       }
-     ],
-     "road": [
-      0,
-      1,
-      2,
-      3,
-      1,
-      2,
-      4
      ]
     }
    ]
@@ -12932,6 +13135,9 @@
         "e": "isaret-tekrar"
        },
        {
+        "e": "isaret-olcu-tekrari"
+       },
+       {
         "e": "isaret-volta"
        },
        {
@@ -14163,13 +14369,16 @@
     "en": "Music signs: repeats, endings, D.C., D.S., coda"
    },
    "intro": {
-    "tr": "Bir şarkının notası her ölçüyü baştan sona yazmaz; tekrar eden bölümler işaretlerle gösterilir, nota bir yol haritası gibi okunur. Tekrar işareti iki kez çal demek; 1. ve 2. son tekrarın sonunu değiştirir. D.C. (Da Capo) baştan, D.S. (Dal Segno) 𝄋 işaretinden demek; “al Fine” Fine’da bitir, “al Coda” To Coda’dan Coda 𝄌 bölümüne atla demek. Dinamikler (p, mf, f) ne kadar güçlü çalacağını söyler.\nHer örnekte çalma sırası ipucunda ölçü numaralarıyla yazıyor; çalarken ışık o sırayla ilerler.",
-    "nl": "Een songpartij schrijft niet elke maat van begin tot eind uit; herhalingen worden met tekens aangegeven en je leest de partij als een routekaart. Een herhalingsteken betekent twee keer spelen; het 1e en 2e eind veranderen het slot van de herhaling. D.C. (da capo) betekent vanaf het begin, D.S. (dal segno) vanaf het teken 𝄋; “al Fine” stop bij Fine, “al Coda” spring bij To Coda naar de coda 𝄌. Dynamiek (p, mf, f) zegt hoe luid je speelt.\nBij elk voorbeeld staat de speelvolgorde in maatnummers bij de tip; tijdens het spelen loopt het licht in die volgorde mee.",
-    "en": "A song chart doesn’t write out every bar from start to end; repeated parts are shown with signs and you read the chart like a road map. A repeat sign means play it twice; 1st and 2nd endings change the end of the repeat. D.C. (da capo) means from the top, D.S. (dal segno) from the sign 𝄋; “al Fine” means stop at Fine, “al Coda” means jump from To Coda to the coda 𝄌. Dynamics (p, mf, f) tell you how loud to play.\nFor every example the playing order is given in bar numbers in the tip; while playing, the highlight follows that order."
+    "tr": "Şarkı notaları her ölçüyü baştan sona yazmaz: tekrar eden yerler işaretlerle gösterilir ve nota bir yol haritası gibi okunur. İşaretlerin listesi “Önce oku” dersinde.\nVolta, D.C. ve D.S. örneklerinde ritim hep aynı, yalnızca işaretler değişiyor; böylece her işaretin yolu nasıl değiştirdiğini görürsün. Her örneğin altındaki Yol haritası ölçüleri çalınacağı sırayla gösterir: mavi ilk tur, kırmızı geri dönüş, yeşil Coda’ya atlama. Çalarken ışık bu yolu takip eder.",
+    "nl": "Een songpartij schrijft niet elke maat van begin tot eind uit: herhalingen worden met tekens aangegeven en je leest de partij als een routekaart. De lijst met tekens staat in de les “Lees eerst”.\nIn de voorbeelden met volta, D.C. en D.S. blijft het ritme hetzelfde; alleen de tekens veranderen. Zo zie je hoe elk teken de route verandert. De routekaart onder elk voorbeeld toont de maten in de volgorde waarin je ze speelt: blauw de eerste keer, rood terug, groen de sprong naar de coda. Tijdens het spelen volgt het licht die route.",
+    "en": "A song chart doesn’t write out every bar from start to end: repeated parts are shown with signs and you read the chart like a road map. The list of signs is in the “Read first” lesson.\nIn the volta, D.C. and D.S. examples the rhythm stays the same; only the signs change, so you see how each sign changes the route. The road map under each example shows the bars in the order you play them: blue the first time, red going back, green the jump to the coda. While playing, the highlight follows that route."
    },
    "steps": [
     {
      "ex": "isaret-tekrar"
+    },
+    {
+     "ex": "isaret-olcu-tekrari"
     },
     {
      "ex": "isaret-volta"
@@ -14204,7 +14413,8 @@
      "ex": "boulevard"
     }
    ],
-   "tags": "işaret isaret sign teken coda segno dc ds da capo dal segno fine volta tekrar repeat herhaling dinamik dynamics forte piano yol haritası road map"
+   "tags": "işaret isaret sign teken coda segno dc ds da capo dal segno fine volta tekrar repeat herhaling dinamik dynamics forte piano yol haritası road map ölçü tekrarı % simile maatherhaling bar repeat to coda kuyruk routekaart",
+   "theory": "yol-haritasi"
   },
   {
    "id": "temel-beat",

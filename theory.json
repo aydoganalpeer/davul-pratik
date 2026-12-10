@@ -408,6 +408,176 @@
    ]
   },
   {
+   "id": "yol-haritasi",
+   "title": {
+    "tr": "Yol haritası: tekrar ve atlama işaretleri",
+    "nl": "Routekaart: herhaal- en sprongtekens",
+    "en": "Road map: repeat and jump signs"
+   },
+   "intro": {
+    "tr": "Önce yolu bul, sonra çal.",
+    "nl": "Eerst de route vinden, dan spelen.",
+    "en": "Find the route first, then play."
+   },
+   "blocks": [
+    {
+     "t": "p",
+     "text": {
+      "tr": "Bir şarkının notasında aynı ölçüler tekrar tekrar yazılmaz. Onun yerine işaretler sana nereye döneceğini, neyi atlayacağını ve nerede biteceğini söyler. Çalmaya başlamadan önce yolu parmağınla takip et ve kaç ölçü çalacağını say.",
+      "nl": "In een songpartij worden dezelfde maten niet steeds opnieuw uitgeschreven. Tekens vertellen je waar je naartoe teruggaat, wat je overslaat en waar je stopt. Volg voor het spelen de route met je vinger en tel hoeveel maten je speelt.",
+      "en": "A song chart doesn’t write the same bars out again and again. Instead, signs tell you where to go back to, what to skip and where to stop. Before you play, follow the route with your finger and count how many bars you will play."
+     }
+    },
+    {
+     "t": "h",
+     "text": {
+      "tr": "Tekrarlar",
+      "nl": "Herhalingen",
+      "en": "Repeats"
+     }
+    },
+    {
+     "t": "ul",
+     "items": {
+      "tr": [
+       "‖: … :‖ Tekrar işareti: aradaki ölçüleri iki kez çal. Başta ‖: yoksa parçanın başına dön.",
+       "% Ölçü tekrarı: önceki ölçüyü aynen çal. Üstünde 2 varsa önceki iki ölçüyü çal.",
+       "1. ve 2. son (volta): ilk turda 1. sonu çal ve geri dön; ikinci turda 1. sonu atla, 2. sondan devam et."
+      ],
+      "nl": [
+       "‖: … :‖ Herhalingsteken: speel de maten ertussen twee keer. Staat er aan het begin geen ‖:, ga dan terug naar het begin van het stuk.",
+       "% Maatherhaling: speel de vorige maat nog eens. Staat er een 2 boven, speel dan de vorige twee maten nog eens.",
+       "1e en 2e eind (volta): de eerste keer speel je het 1e eind en ga je terug; de tweede keer sla je het 1e eind over en ga je verder bij het 2e eind."
+      ],
+      "en": [
+       "‖: … :‖ Repeat sign: play the bars in between twice. If there is no ‖: at the start, go back to the beginning of the piece.",
+       "% Bar repeat: play the previous bar again. With a 2 above it, play the previous two bars again.",
+       "1st and 2nd endings (volta): the first time, play the 1st ending and go back; the second time, skip the 1st ending and carry on at the 2nd."
+      ]
+     }
+    },
+    {
+     "t": "h",
+     "text": {
+      "tr": "Atlamalar",
+      "nl": "Sprongen",
+      "en": "Jumps"
+     }
+    },
+    {
+     "t": "ul",
+     "items": {
+      "tr": [
+       "D.C. (Da Capo, “baştan”): parçanın başına dön.",
+       "D.S. (Dal Segno, “işaretten”): 𝄋 işaretine dön.",
+       "Fine (“son”): geri döndükten sonra burada bitir.",
+       "To Coda: geri döndükten sonra buraya gelince Coda’ya atla.",
+       "𝄌 Coda (“kuyruk”): parçanın son bölümü."
+      ],
+      "nl": [
+       "D.C. (da capo, “vanaf de kop”): ga terug naar het begin.",
+       "D.S. (dal segno, “vanaf het teken”): ga terug naar het teken 𝄋.",
+       "Fine (“einde”): na het teruggaan stop je hier.",
+       "To Coda: na het teruggaan spring je hier naar de coda.",
+       "𝄌 Coda (“staart”): het slotdeel van het stuk."
+      ],
+      "en": [
+       "D.C. (da capo, “from the head”): go back to the beginning.",
+       "D.S. (dal segno, “from the sign”): go back to the sign 𝄋.",
+       "Fine (“end”): after going back, stop here.",
+       "To Coda: after going back, jump to the coda from here.",
+       "𝄌 Coda (“tail”): the closing part of the piece."
+      ]
+     }
+    },
+    {
+     "t": "p",
+     "text": {
+      "tr": "Bunlar birleşir. “D.C. al Fine”: baştan çal, Fine’da bitir. “D.C. al Coda”: baştan çal, To Coda’da kuyruğa atla. “D.S. al Fine” ve “D.S. al Coda” aynısı, yalnız başa değil 𝄋 işaretine dönersin. Fine ve To Coda ilk turda geçerli değildir, sadece geri döndükten sonra. Geri döndükten sonra tekrar işaretleri genelde bir daha yapılmaz ve 2. son çalınır.",
+      "nl": "Ze worden gecombineerd. “D.C. al Fine”: speel vanaf het begin en stop bij Fine. “D.C. al Coda”: speel vanaf het begin en spring bij To Coda naar de staart. “D.S. al Fine” en “D.S. al Coda” werken hetzelfde, alleen ga je niet naar het begin maar naar het teken 𝄋. Fine en To Coda tellen de eerste keer niet mee, pas na het teruggaan. Na het teruggaan speel je herhalingen meestal niet nog eens en neem je het 2e eind.",
+      "en": "They combine. “D.C. al Fine”: play from the top and stop at Fine. “D.C. al Coda”: play from the top and jump to the tail at To Coda. “D.S. al Fine” and “D.S. al Coda” work the same way, but you go back to the sign 𝄋 instead of the start. Fine and To Coda don’t count the first time through, only after going back. After going back, repeats are usually not played again and you take the 2nd ending."
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "D.C. al Coda. Notanın altındaki Yol haritası çalma sırasını gösterir: mavi ilk tur, kırmızı başa dönüş, yeşil Coda’ya atlama. Çal tuşuna bas, ışık yolu takip eder.",
+      "nl": "D.C. al Coda. De routekaart onder de noten toont de speelvolgorde: blauw de eerste keer, rood terug naar het begin, groen de sprong naar de coda. Druk op play en het licht volgt de route.",
+      "en": "D.C. al Coda. The road map under the notes shows the playing order: blue the first time, red back to the start, green the jump to the coda. Press play and the highlight follows the route."
+     },
+     "ex": {
+      "road": true,
+      "ts": "4/4",
+      "sub": 2,
+      "bpm": 72,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "xxxxxxxx",
+          "SN": "--x---x-",
+          "BD": "x---x---"
+         },
+         {
+          "HH": "xxxxxxxx",
+          "SN": "--x---x-",
+          "BD": "x---xx--"
+         },
+         {
+          "HH": "xxxxxxxx",
+          "SN": "--x---x-",
+          "BD": "x---x---"
+         },
+         {
+          "HH": "xxxx----",
+          "SN": "--x-xxxx",
+          "BD": "x-------",
+          "rep": "tocoda"
+         },
+         {
+          "CR": "x-------",
+          "RD": "-xxxxxxx",
+          "SN": "--x---x-",
+          "BD": "x---x-x-"
+         },
+         {
+          "RD": "xxxxxxxx",
+          "SN": "--x---x-",
+          "BD": "x--xx---"
+         },
+         {
+          "CR": "x-------",
+          "RD": "-xxxxxxx",
+          "SN": "--x---x-",
+          "BD": "x---x-x-"
+         },
+         {
+          "RD": "xxxx----",
+          "SN": "--x-----",
+          "CR": "----x---",
+          "BD": "x---x---",
+          "rep": "dccoda",
+          "end": "double"
+         },
+         {
+          "T1": "xx------",
+          "T2": "--xx----",
+          "FT": "----xx--",
+          "SN": "------xx",
+          "rep": "coda"
+         },
+         {
+          "CR": "x-------",
+          "BD": "x-------"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "id": "baget-tutusu",
    "soon": true,
    "title": {
