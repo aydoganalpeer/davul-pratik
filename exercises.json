@@ -331,9 +331,9 @@
     "en": "Green Day – 21 Guns (simplified)"
    },
    "tip": {
-    "tr": "Nakaratta iki el tom 2 ve yer tomunu bas davulla aynı anda vurur; 2 ve 4'te trampette flam. Köprü ve soloda hi-hat açık, soloda 2'nin 'a'sında ekstra trampet var. Önce zor bölümü 'Bölümü tekrarla' ile yavaş çalış, sonra baştan sona çal.",
-    "nl": "In het refrein slaan beide handen tom 2 en de floortom samen met de bassdrum; op 2 en 4 een flam op de snare. In de brug en de solo staat de hi-hat open, in de solo komt er een extra snare op de 'a' van 2. Oefen eerst het lastige deel langzaam met 'Deel herhalen', speel daarna het hele nummer.",
-    "en": "In the chorus both hands hit tom 2 and the floor tom together with the bass drum; flams on the snare on 2 and 4. Open hi-hat in the bridge and solo, and the solo adds an extra snare on the 'a' of 2. Practise the hard section slowly with 'Repeat section' first, then play the whole song."
+    "tr": "Nakaratta iki el tom 2 ve yer tomunu bas davulla aynı anda vurur; 2 ve 4'te trampette flam. Aradaki groove ölçülerinde sekizlikleri hi-hat yerine crash'te çal. Köprü ve soloda hi-hat açık, soloda 2'nin 'a'sında ekstra trampet var. Önce zor bölümü 'Bölümü tekrarla' ile yavaş çalış, sonra baştan sona çal.",
+    "nl": "In het refrein slaan beide handen tom 2 en de floortom samen met de bassdrum; op 2 en 4 een flam op de snare. In de groovematen daartussen speel je de achtsten op de crash in plaats van de hi-hat. In de brug en de solo staat de hi-hat open, in de solo komt er een extra snare op de 'a' van 2. Oefen eerst het lastige deel langzaam met 'Deel herhalen', speel daarna het hele nummer.",
+    "en": "In the chorus both hands hit tom 2 and the floor tom together with the bass drum; flams on the snare on 2 and 4. In the groove bars in between, play the eighths on the crash instead of the hi-hat. Open hi-hat in the bridge and solo, and the solo adds an extra snare on the 'a' of 2. Practise the hard section slowly with 'Repeat section' first, then play the whole song."
    },
    "yt": {
     "id": "U0XcqF7rqHk",
@@ -617,14 +617,14 @@
        "SN": "----f-------x-xx"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       },
       {
        "T2": "x-x-----x-x-----",
@@ -639,19 +639,19 @@
        "SN": "----f-------x-xx"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       },
       {
-       "HH": "x-x-x-x-x-x-----",
        "SN": "----x-------f---",
-       "BD": "x-x-----x-x---x-"
+       "BD": "x-x-----x-x---x-",
+       "CR": "x-x-x-x-x-x-----"
       },
       {
        "CR": "x---------------",
@@ -773,14 +773,14 @@
        "SN": "----f-------x-xx"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       },
       {
        "T2": "x-x-----x-x-----",
@@ -795,24 +795,24 @@
        "SN": "----f-------x-xx"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       },
       {
-       "HH": "x-x-x-x---------",
        "SN": "----x---xxxxxxxx",
-       "BD": "x-x-------------"
+       "BD": "x-x-------------",
+       "CR": "x-x-x-x---------"
       }
      ]
     },
@@ -962,14 +962,14 @@
        "SN": "----f-------x-xx"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       },
       {
        "T2": "x-x-----x-x-----",
@@ -984,14 +984,14 @@
        "SN": "----f-------x-xx"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       },
       {
        "T2": "x-x-----x-x-----",
@@ -1006,14 +1006,14 @@
        "SN": "----f-------x-xx"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       },
       {
        "T2": "x-x-----x-x-----",
@@ -1028,14 +1028,14 @@
        "SN": "----f-------x-xx"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       },
       {
-       "HH": "x-x-x-x-x-x-x-x-",
        "SN": "----x-------x---",
-       "BD": "x-x-----x-x-----"
+       "BD": "x-x-----x-x-----",
+       "CR": "x-x-x-x-x-x-x-x-"
       }
      ]
     },
@@ -6734,23 +6734,243 @@
    "goal": 123,
    "ytq": "Bon Jovi Livin' on a Prayer",
    "yt": {
-    "id": "CuUefy9bT9U",
+    "id": "YBdyc1WDlBQ",
     "map": [
      [
       0,
-      11.9
+      8.74
      ],
      [
-      107,
-      220.68
+      3,
+      14.57
      ],
      [
-      108,
-      222.15
+      7,
+      22.345
+     ],
+     [
+      16,
+      40.109
+     ],
+     [
+      19,
+      45.964
+     ],
+     [
+      20,
+      47.943
+     ],
+     [
+      21,
+      49.9
+     ],
+     [
+      24,
+      55.824
+     ],
+     [
+      27,
+      61.714
+     ],
+     [
+      29,
+      65.677
+     ],
+     [
+      30,
+      67.704
+     ],
+     [
+      32,
+      71.599
+     ],
+     [
+      33,
+      73.577
+     ],
+     [
+      34,
+      75.531
+     ],
+     [
+      37,
+      81.446
+     ],
+     [
+      38,
+      83.405
+     ],
+     [
+      40,
+      87.294
+     ],
+     [
+      41,
+      89.328
+     ],
+     [
+      44,
+      95.141
+     ],
+     [
+      47,
+      100.977
+     ],
+     [
+      48,
+      102.875
+     ],
+     [
+      51,
+      108.712
+     ],
+     [
+      53,
+      112.622
+     ],
+     [
+      56,
+      118.509
+     ],
+     [
+      58,
+      122.413
+     ],
+     [
+      61,
+      128.286
+     ],
+     [
+      62,
+      130.227
+     ],
+     [
+      63,
+      132.192
+     ],
+     [
+      67,
+      139.96
+     ],
+     [
+      68,
+      141.936
+     ],
+     [
+      69,
+      143.887
+     ],
+     [
+      71,
+      147.816
+     ],
+     [
+      72,
+      149.77
+     ],
+     [
+      75,
+      155.726
+     ],
+     [
+      82,
+      169.293
+     ],
+     [
+      85,
+      175.093
+     ],
+     [
+      86,
+      177.092
+     ],
+     [
+      87,
+      179.045
+     ],
+     [
+      88,
+      180.962
+     ],
+     [
+      89,
+      182.927
+     ],
+     [
+      90,
+      184.878
+     ],
+     [
+      91,
+      186.865
+     ],
+     [
+      95,
+      194.516
+     ],
+     [
+      97,
+      198.468
+     ],
+     [
+      104,
+      212.603
+     ],
+     [
+      105,
+      214.553
+     ],
+     [
+      106,
+      216.48
+     ],
+     [
+      109,
+      222.2
+     ],
+     [
+      110,
+      223.163
+     ],
+     [
+      111,
+      225.1
+     ],
+     [
+      112,
+      227.053
+     ],
+     [
+      113,
+      228.963
+     ],
+     [
+      115,
+      232.811
+     ],
+     [
+      116,
+      234.72
+     ],
+     [
+      119,
+      240.503
+     ],
+     [
+      120,
+      242.422
+     ],
+     [
+      121,
+      244.361
+     ],
+     [
+      122,
+      246.256
      ],
      [
       131,
-      267.03
+      263.547
      ]
     ]
    },
@@ -6760,9 +6980,9 @@
     "en": "Livin' on a Prayer"
    },
    "tip": {
-    "tr": "Kıtalarda hi-hat sekizlik, nakaratta dörtlük. Ön nakaratın sonunda dörtlük triole: iki vuruşa üç eşit vuruş, trampet ve yer tomu birlikte. Köprüden sonra bir ölçü 3/4: üç vuruş say, sonra nakarata gir. Şarkı burada çalma sırasıyla yazıldı (D.C. al Coda açılmış hali); bölüm düğmeleriyle istediğin yere atla.",
-    "nl": "In de coupletten achtsten op de hi-hat, in het refrein kwarten. Aan het eind van de pre-chorus een kwarttriool: drie gelijke slagen over twee tellen, snare en floortom samen. Na de bridge één maat 3/4: tel drie tellen en ga dan het refrein in. Het nummer staat hier in speelvolgorde (D.C. al Coda uitgeschreven); spring met de deelknoppen naar waar je wilt.",
-    "en": "Eighths on the hi-hat in the verses, quarters in the chorus. At the end of the pre-chorus a quarter-note triplet: three even hits over two beats, snare and floor tom together. After the bridge one bar of 3/4: count three, then go into the chorus. The song is written here in playing order (D.C. al Coda written out); jump anywhere with the section buttons."
+    "tr": "Kıtalarda hi-hat sekizlik, nakaratta dörtlük. Ön nakaratın sonunda dörtlük triole: iki vuruşa üç eşit vuruş, trampet ve yer tomu birlikte. Köprüden sonra bir ölçü 2/4: iki vuruşa üç eşit vuruş (dörtlük triole), sonra nakarata gir. Şarkı burada çalma sırasıyla yazıldı (D.C. al Coda açılmış hali); bölüm düğmeleriyle istediğin yere atla.",
+    "nl": "In de coupletten achtsten op de hi-hat, in het refrein kwarten. Aan het eind van de pre-chorus een kwarttriool: drie gelijke slagen over twee tellen, snare en floortom samen. Na de bridge één maat 2/4: drie gelijke slagen over twee tellen (kwarttriool), dan het refrein in. Het nummer staat hier in speelvolgorde (D.C. al Coda uitgeschreven); spring met de deelknoppen naar waar je wilt.",
+    "en": "Eighths on the hi-hat in the verses, quarters in the chorus. At the end of the pre-chorus a quarter-note triplet: three even hits over two beats, snare and floor tom together. After the bridge one bar of 2/4: three even hits over two beats (quarter-note triplet), then into the chorus. The song is written here in playing order (D.C. al Coda written out); jump anywhere with the section buttons."
    },
    "lines": [
     {
@@ -7467,17 +7687,17 @@
     },
     {
      "name": {
-      "tr": "Ön nakarat 3: 3/4",
-      "nl": "Pre-chorus 3: 3/4",
-      "en": "Pre-chorus 3: 3/4"
+      "tr": "Ön nakarat 3: 2/4",
+      "nl": "Pre-chorus 3: 2/4",
+      "en": "Pre-chorus 3: 2/4"
      },
      "bars": [
       {
-       "SN": "x-x-x-x--",
-       "FT": "x-x-x-x--"
+       "SN": "x-x-x-",
+       "FT": "x-x-x-"
       }
      ],
-     "ts": "3/4",
+     "ts": "2/4",
      "sub": 3
     },
     {
