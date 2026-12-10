@@ -62,6 +62,6 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 
 ## Yapılacaklar (senkron, Alper sonraya bıraktı)
 - **Boulevard of Broken Dreams**: video zaten resmi audio (hBvJyi3fbtA); haritası henüz sesle kontrol edilmedi.
-- **Livin' on a Prayer**: 11 Aralık 2026'da resmi albüm sesine (YBdyc1WDlBQ) ve sesten çıkarılan ayrıntılı haritaya geçti; köprüden sonraki geçiş ölçüsü sesle uyumlu olarak 3/4 yerine 2/4 (dörtlük triole). Giriş albüme göre düzeltildi (Alper kulakla onayladı): `Sayım` 7 ölçü sus + atak (atak 8. ölçüde, haritadaki [7, 22.345] noktası), `Giriş` 8 ölçü (her 2 ölçüde crash, son ölçü break); toplam ölçü sayısı aynı, harita değişmedi.
+- **Livin' on a Prayer**: 11 Aralık 2026'da resmi albüm sesine (YBdyc1WDlBQ) ve sesten çıkarılan ayrıntılı haritaya geçti; köprüden sonraki geçiş ölçüsü sesle uyumlu olarak 3/4 yerine 2/4 (dörtlük triole). Giriş albüme göre düzeltildi (Alper kulakla onayladı): `Sayım` 8 ölçü sus + atak, `Giriş` 8 ölçü (her 2 ölçüde crash, son ölçü break). Alper'in denemesi (11 Aralık): 7 ölçü susla her yer 1 ölçü kayıktı, 8'e çıkınca bütün şarkı 1 ölçü geç çalıyor (toplam 132 ölçü, harita aynı). Onayını bekle; toplam ölçü sayısı aynı, harita değişmedi.
 - **Radioactive**: notadaki giriş esi 16 ölçü, albümde 8 (yarım-zaman). İstenirse `mr` 16 → 8 yap ve haritayı 8 ölçü kaydır (`[[0,0.137],[52,182.856]]`).
 - Öğrenciler "Dokunarak senkronla" ile kendi senkronlarını cihaza kaydedebilir (`ytmap.<id>.<videoId>`). "Senkron değerlerini kopyala" ile aldıkları değerler bu haritaya eklenebilir.
