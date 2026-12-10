@@ -43,6 +43,13 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - Bölümler: Teori, Nota okuma (15 seviye), Teknik ve rudimentler (26 NARD dahil), Groove ve koordinasyon, Stiller, Ataklar, Şarkılar.
 - Groove ve koordinasyon içindeki konular: temel beat'ler → off-beat hi-hat (`offbeat`, Alper'in el yazısı notalarından) → 2/4 parçalarla groove kurucu → 16'lık hi-hat (Moeller ve sırayla) → 16'lık kick → senkoplu beat'ler (`senkop`).
 - Konulardaki `use` listesi "Müzikte kullanımı" olarak görünür; Alper önemli beat'lere şarkı kesitleri ekleyecek.
+- 16'lık hi-hat Moeller (`hh16-1`, `hh16-2`): aksan her sekizlikte (1 ve an) = shank, aradaki e ve a = tip (Alper'in notu).
+- **Stiller ve Ataklar bölümleri tamamen değişecek**: Alper notaları tek tek gönderecek; gelene kadar bu bölümlere yeni içerik ekleme.
+
+## Şarkı kesitleri (`clip`)
+- `clip: N` olan egzersiz: kısa bir groove (1–2 ölçü), şarkının bir bölümünde N ölçü boyunca döngüde çalınır, sonra durur. `yt.map` şarkının haritasından kesilir: 0. ölçü bölümün başı (`cmap`, betik `lessons_clips.py` mantığı). Şarkıya 2 saniye önceden girer.
+- Şimdiki kesitler `blok-…` (The Reason 1+1, 21 Guns 1+2 ve 2+2, Radioactive 3+3|1+3, Livin' 3+1, Sunflower 3+8): "Parçalarla groove kur" konusunun `use` listesinde ve "Yapı taşları" dersinin sonunda. Parça numaraları groove kurucudaki `G24` ile aynı.
+- Teori derslerinde `{"t":"songs","items":[…]}` bloğu egzersiz kartları listeler.
 
 ## Yol haritası (Müzik işaretleri konusu, `isaretler`)
 - Alper'in gösterdiği kitap videosundaki mantık (yöntem alındı, alıştırmalar bizim): volta, D.C. ve D.S. örneklerinde **aynı 10 ölçülük nota**, yalnızca işaretler değişir; her örnekte toplam çalınan ölçü sayısı yazar.
@@ -52,6 +59,7 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - Teori dersi `yol-haritasi` (theory.json): işaretlerin tanımları ve D.C. al Coda örneği; konu `theory` alanıyla buna bağlı.
 - Konunun son adımı `isaret-sarki`: bütün işaretleri kullanan basit ritimli parça. Seviye sınavı `isaret-sinav`: yol haritası kapalı başlar, egzersizdeki `quiz` soruları (`q`, `o` seçenekler, `a` doğru sıra) doğru cevaplanınca açılır. "Müzikte kullanımı" bu konuda yok (Alper istemedi: şarkılarda yol haritası şeridi yok).
 - İşaret yükseklikleri: sağdaki yazılar (To Coda, D.S./D.C.…) ve Coda −30, segno −12, volta −10; notalarla ve sayım satırıyla çakışmasın diye. Değiştirirsen ekran görüntüsüyle kontrol et.
+- Yol notanın üstüne de çiziliyor (`roadBuild`/`roadAt`, SVG `.rdraw`): her tur kendi renginde porteden geçen yarı saydam çizgi, atlamalar kesik çizgili ok (geri dönüş sol kenardan, ileri atlama sağ kenardan). Dururken bütün yol, çalarken ölçü ölçü çizilir. "✎ Yolu notada çiz" düğmesi (`rdraw`, cihazda hatırlanır); sınavda sorular bitene kadar kapalı.
 
 ## Gösterim videoları
 - Konulara, egzersizlere ve teori derslerine `demo: {yt: "VIDEO_ID", start?: saniye}` eklenebilir; video sayfanın içinde oynar.

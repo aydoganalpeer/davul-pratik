@@ -235,25 +235,33 @@
     "en": "Rests and dotted notes"
    },
    "intro": {
-    "tr": "Çalmadığın yerlerde de saymaya devam et.",
-    "nl": "Blijf ook tellen als je niet speelt.",
-    "en": "Keep counting, even when you are not playing."
+    "tr": "Önce sususlar, sonra noktalı notalar: adım adım.",
+    "nl": "Eerst rusten, dan gepunteerde noten: stap voor stap.",
+    "en": "First rests, then dotted notes: step by step."
    },
    "blocks": [
     {
      "t": "p",
      "text": {
-      "tr": "Sus işareti, o süre boyunca çalmayacağın anlamına gelir. Ama saymayı bırakmazsın: sususlar da notalar kadar önemlidir.",
-      "nl": "Een rust betekent dat je die tijd niet speelt. Maar je blijft wel tellen: rusten zijn net zo belangrijk als noten.",
-      "en": "A rest means you don't play for that length of time. But you keep counting: rests matter as much as notes."
+      "tr": "Her nota değerinin bir de susu var: o süre boyunca çalmazsın ama saymaya devam edersin. Önce sususları, sonra noktalı notaları tek tek ve sadece trampette öğren; en sonda bir groove’da kullan.",
+      "nl": "Elke nootwaarde heeft ook een rust: zo lang speel je niet, maar je blijft tellen. Leer eerst de rusten en dan de gepunteerde noten, één voor één en alleen op de snare; aan het eind gebruik je ze in een groove.",
+      "en": "Every note value also has a rest: for that long you don’t play, but you keep counting. First learn the rests, then the dotted notes, one at a time and only on the snare; at the end you use them in a groove."
+     }
+    },
+    {
+     "t": "h",
+     "text": {
+      "tr": "Sususlar",
+      "nl": "Rusten",
+      "en": "Rests"
      }
     },
     {
      "t": "ex",
      "cap": {
-      "tr": "Dörtlük nota ve dörtlük sus: 1 ve 3'te çal, 2 ve 4'te sus ama say.",
-      "nl": "Kwartnoten en kwartrusten: speel op 1 en 3, rust op 2 en 4 maar blijf tellen.",
-      "en": "Quarter notes and quarter rests: play on 1 and 3, rest on 2 and 4 but keep counting."
+      "tr": "Dörtlük sus: 1 ve 3’te çal, 2 ve 4’te sus. Sustuğun vuruşları da yüksek sesle say.",
+      "nl": "Kwartrust: speel op 1 en 3, rust op 2 en 4. Tel de tellen waarop je rust ook hardop.",
+      "en": "Quarter rest: play on 1 and 3, rest on 2 and 4. Count the beats you rest on out loud too."
      },
      "ex": {
       "ts": "4/4",
@@ -271,19 +279,186 @@
      }
     },
     {
-     "t": "p",
-     "text": {
-      "tr": "Nota başının yanındaki nokta, notanın süresine kendi yarısını ekler. Noktalı sekizlik = sekizlik + on altılık, yani üç on altılık sürer.",
-      "nl": "Een punt naast een noot maakt hem de helft langer. Een gepunteerde achtste = een achtste + een zestiende, dus drie zestienden lang.",
-      "en": "A dot next to a note makes it half as long again. A dotted eighth = an eighth + a sixteenth, so it lasts three sixteenths."
+     "t": "ex",
+     "cap": {
+      "tr": "Bu kez tersi: 1 ve 3’te sus, 2 ve 4’te çal.",
+      "nl": "Nu andersom: rust op 1 en 3, speel op 2 en 4.",
+      "en": "Now the other way round: rest on 1 and 3, play on 2 and 4."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 1,
+      "bpm": 60,
+      "lines": [
+       {
+        "bars": [
+         {
+          "SN": "-x-x"
+         }
+        ]
+       }
+      ]
      }
     },
     {
      "t": "ex",
      "cap": {
-      "tr": "Bas davulda noktalı sekizlik + on altılık: 1 … a, 3 … a.",
-      "nl": "Gepunteerde achtste + zestiende op de bassdrum: 1 … a, 3 … a.",
-      "en": "Dotted eighth + sixteenth on the bass drum: 1 … a, 3 … a."
+      "tr": "Sekizlik sus: vuruşlarda (1 2 3 4) çal, &’lerde sus. Say: 1 & 2 & 3 & 4 &.",
+      "nl": "Achtste rust: speel op de tellen (1 2 3 4), rust op de en’s. Tel: 1 en 2 en 3 en 4 en.",
+      "en": "Eighth rest: play on the beats (1 2 3 4), rest on the ands. Count: 1 & 2 & 3 & 4 &."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 2,
+      "bpm": 60,
+      "lines": [
+       {
+        "bars": [
+         {
+          "SN": "x-x-x-x-"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Tersi: sadece &’lerde çal. “1” derken bekle, “&” derken vur.",
+      "nl": "Andersom: speel alleen op de en’s. Wacht bij “1”, sla bij “en”.",
+      "en": "The other way round: play only on the ands. Wait on “1”, hit on “&”."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 2,
+      "bpm": 60,
+      "lines": [
+       {
+        "bars": [
+         {
+          "SN": "-x-x-x-x"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "On altılık sus: vuruşta (1, 2, 3, 4) sus, “e & a” çal.",
+      "nl": "Zestiende rust: rust op de tel (1, 2, 3, 4), speel “e en a”.",
+      "en": "Sixteenth rest: rest on the beat (1, 2, 3, 4), play “e & a”."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 4,
+      "bpm": 60,
+      "lines": [
+       {
+        "bars": [
+         {
+          "SN": "-xxx-xxx-xxx-xxx"
+         }
+        ],
+        "st": " LRL LRL LRL LRL"
+       }
+      ]
+     }
+    },
+    {
+     "t": "h",
+     "text": {
+      "tr": "Noktalı notalar",
+      "nl": "Gepunteerde noten",
+      "en": "Dotted notes"
+     }
+    },
+    {
+     "t": "p",
+     "text": {
+      "tr": "Notanın yanındaki nokta, notayı kendi yarısı kadar uzatır. İkilik 2 vuruş, noktalı ikilik 3 vuruş. Dörtlük 1 vuruş, noktalı dörtlük 1,5 vuruş. Sekizlik yarım vuruş, noktalı sekizlik üç on altılık.",
+      "nl": "Een punt naast een noot maakt hem de helft langer. Een halve noot duurt 2 tellen, een gepunteerde halve 3. Een kwart duurt 1 tel, een gepunteerde kwart 1,5. Een achtste duurt een halve tel, een gepunteerde achtste drie zestienden.",
+      "en": "A dot next to a note makes it half as long again. A half note lasts 2 beats, a dotted half 3. A quarter lasts 1 beat, a dotted quarter 1.5. An eighth lasts half a beat, a dotted eighth three sixteenths."
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Noktalı ikilik + dörtlük: 1’de çal, 2 ve 3’ü say, 4’te çal.",
+      "nl": "Gepunteerde halve + kwart: speel op 1, tel 2 en 3, speel op 4.",
+      "en": "Dotted half + quarter: play on 1, count 2 and 3, play on 4."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 1,
+      "bpm": 60,
+      "lines": [
+       {
+        "bars": [
+         {
+          "SN": "x--x"
+         }
+        ]
+       }
+      ],
+      "sustain": true
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Noktalı dörtlük + sekizlik: 1’de çal, 2’nin &’inde çal; 3’te ve 4’ün &’inde yine. Say: 1 & 2 & 3 & 4 &.",
+      "nl": "Gepunteerde kwart + achtste: speel op 1 en op 2-en; dan op 3 en 4-en. Tel: 1 en 2 en 3 en 4 en.",
+      "en": "Dotted quarter + eighth: play on 1 and on the & of 2; then on 3 and the & of 4. Count: 1 & 2 & 3 & 4 &."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 2,
+      "bpm": 60,
+      "lines": [
+       {
+        "bars": [
+         {
+          "SN": "x--xx--x"
+         }
+        ]
+       }
+      ],
+      "sustain": true
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Noktalı sekizlik + on altılık: her vuruşta ve “a”da çal: 1 … a, 2 … a.",
+      "nl": "Gepunteerde achtste + zestiende: speel op elke tel en op “a”: 1 … a, 2 … a.",
+      "en": "Dotted eighth + sixteenth: play on every beat and on “a”: 1 … a, 2 … a."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 4,
+      "bpm": 60,
+      "lines": [
+       {
+        "bars": [
+         {
+          "SN": "x--xx--xx--xx--x"
+         }
+        ],
+        "st": "R  LR  LR  LR  L"
+       }
+      ],
+      "sustain": true
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Groove’da: bas davulda noktalı sekizlik + on altılık, 1 … a ve 3 … a.",
+      "nl": "In een groove: gepunteerde achtste + zestiende op de bassdrum, 1 … a en 3 … a.",
+      "en": "In a groove: dotted eighth + sixteenth on the bass drum, 1 … a and 3 … a."
      },
      "ex": {
       "ts": "4/4",
@@ -320,17 +495,25 @@
     {
      "t": "p",
      "text": {
-      "tr": "2/4'lük bir ölçü sadece iki vuruştur. Önce bu kısa parçaları ayrı ayrı çal. İki tanesini arka arkaya koyduğunda tam bir 4/4'lük ölçü olur.",
-      "nl": "Een 2/4-maat heeft maar twee tellen. Speel deze korte stukjes eerst los. Zet je er twee achter elkaar, dan heb je een hele 4/4-maat.",
-      "en": "A 2/4 bar is only two beats. Play these short pieces on their own first. Put two of them back to back and you have a full 4/4 bar."
+      "tr": "2/4’lük bir ölçü sadece iki vuruştur: hi-hat sekizlik, trampet ikinci vuruşta, bas davul değişir. Bu kısa parçaları önce tek tek çal. İkisini yan yana koyunca bir 4/4 ölçü olur. Numaralar “Parçalarla groove kur” konusundaki ve groove kurucudaki numaralarla aynı.",
+      "nl": "Een maat 2/4 is maar twee tellen: hi-hat in achtsten, snare op de tweede tel, de bassdrum verandert. Speel deze korte stukken eerst één voor één. Twee naast elkaar vormen een maat 4/4. De nummers zijn dezelfde als in het onderwerp “Grooves bouwen met stukken” en in de groovebouwer.",
+      "en": "A bar of 2/4 is just two beats: eighth-note hi-hat, snare on the second beat, the bass drum changes. Play these short pieces one at a time first. Two side by side make a bar of 4/4. The numbers are the same as in the “Building grooves from pieces” topic and the groove builder."
+     }
+    },
+    {
+     "t": "h",
+     "text": {
+      "tr": "Parçalar",
+      "nl": "Stukken",
+      "en": "Pieces"
      }
     },
     {
      "t": "ex",
      "cap": {
-      "tr": "Parça A: bas davul 1'de.",
-      "nl": "Stukje A: bassdrum op 1.",
-      "en": "Piece A: bass drum on 1."
+      "tr": "Parça 1: bas davul 1’de.",
+      "nl": "Stuk 1: bassdrum op 1.",
+      "en": "Piece 1: bass drum on 1."
      },
      "ex": {
       "ts": "2/4",
@@ -352,9 +535,9 @@
     {
      "t": "ex",
      "cap": {
-      "tr": "Parça B: bas davul 1'de ve 1'in &'inde.",
-      "nl": "Stukje B: bassdrum op 1 en op de 'en' van 1.",
-      "en": "Piece B: bass drum on 1 and on the 'and' of 1."
+      "tr": "Parça 2: bas davul 1’de ve 1’in &’inde.",
+      "nl": "Stuk 2: bassdrum op 1 en 1-en.",
+      "en": "Piece 2: bass drum on 1 and the & of 1."
      },
      "ex": {
       "ts": "2/4",
@@ -376,9 +559,89 @@
     {
      "t": "ex",
      "cap": {
-      "tr": "A + B = bir ölçü 4/4.",
-      "nl": "A + B = één maat 4/4.",
-      "en": "A + B = one bar of 4/4."
+      "tr": "Parça 3: bas davul 1’de ve 2’nin &’inde.",
+      "nl": "Stuk 3: bassdrum op 1 en 2-en.",
+      "en": "Piece 3: bass drum on 1 and the & of 2."
+     },
+     "ex": {
+      "ts": "2/4",
+      "sub": 2,
+      "bpm": 70,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "xxxx",
+          "SN": "--x-",
+          "BD": "x--x"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Parça 8: bas davul yok, sadece hi-hat ve trampet.",
+      "nl": "Stuk 8: geen bassdrum, alleen hi-hat en snare.",
+      "en": "Piece 8: no bass drum, just hi-hat and snare."
+     },
+     "ex": {
+      "ts": "2/4",
+      "sub": 2,
+      "bpm": 70,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "xxxx",
+          "SN": "--x-",
+          "BD": "----"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "h",
+     "text": {
+      "tr": "Birleştir",
+      "nl": "Combineren",
+      "en": "Combine"
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Parça 1 + parça 1: en temel rock beat’i.",
+      "nl": "Stuk 1 + stuk 1: de basis-rockbeat.",
+      "en": "Piece 1 + piece 1: the basic rock beat."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 2,
+      "bpm": 70,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "xxxxxxxx",
+          "SN": "--x---x-",
+          "BD": "x---x---"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Parça 1 + parça 2: 3’ün &’inde de bas davul.",
+      "nl": "Stuk 1 + stuk 2: ook bassdrum op 3-en.",
+      "en": "Piece 1 + piece 2: bass drum on the & of 3 too."
      },
      "ex": {
       "ts": "4/4",
@@ -398,12 +661,165 @@
      }
     },
     {
+     "t": "ex",
+     "cap": {
+      "tr": "Parça 2 + parça 2: iki yarı da aynı: 1 & ve 3 &.",
+      "nl": "Stuk 2 + stuk 2: twee gelijke helften: 1 en en 3 en.",
+      "en": "Piece 2 + piece 2: both halves the same: 1 & and 3 &."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 2,
+      "bpm": 70,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "xxxxxxxx",
+          "SN": "--x---x-",
+          "BD": "xx--xx--"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Parça 1 + parça 3: 4’ün &’i bir sonraki 1’e bağlanır.",
+      "nl": "Stuk 1 + stuk 3: 4-en leidt naar de volgende 1.",
+      "en": "Piece 1 + piece 3: the & of 4 leads into the next 1."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 2,
+      "bpm": 70,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "xxxxxxxx",
+          "SN": "--x---x-",
+          "BD": "x---x--x"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Parça 3 + parça 1: 2’nin &’i, 3’e bağlanır.",
+      "nl": "Stuk 3 + stuk 1: 2-en leidt naar 3.",
+      "en": "Piece 3 + piece 1: the & of 2 leads into 3."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 2,
+      "bpm": 70,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "xxxxxxxx",
+          "SN": "--x---x-",
+          "BD": "x--xx---"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Parça 3 + parça 3: iki yarı da parça 3.",
+      "nl": "Stuk 3 + stuk 3: beide helften stuk 3.",
+      "en": "Piece 3 + piece 3: both halves piece 3."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 2,
+      "bpm": 70,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "xxxxxxxx",
+          "SN": "--x---x-",
+          "BD": "x--xx--x"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Parça 3 + parça 8: ikinci yarıda bas davul yok.",
+      "nl": "Stuk 3 + stuk 8: in de tweede helft geen bassdrum.",
+      "en": "Piece 3 + piece 8: no bass drum in the second half."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 2,
+      "bpm": 70,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "xxxxxxxx",
+          "SN": "--x---x-",
+          "BD": "x--x----"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
      "t": "p",
      "text": {
-      "tr": "Aynı yöntemle farklı parçaları birleştirerek kendi groove'larını kurabilirsin.",
-      "nl": "Zo kun je met verschillende stukjes je eigen grooves bouwen.",
-      "en": "In the same way you can combine different pieces into your own grooves."
+      "tr": "8 parçanın hepsi ve daha çok birleşim “Parçalarla groove kur” konusunda. Kendi birleşimini groove kurucuda dene:",
+      "nl": "Alle 8 stukken en meer combinaties vind je in het onderwerp “Grooves bouwen met stukken”. Probeer je eigen combinatie in de groovebouwer:",
+      "en": "All 8 pieces and more combinations are in the “Building grooves from pieces” topic. Try your own combination in the groove builder:"
      }
+    },
+    {
+     "t": "songs",
+     "items": [
+      "groove-builder"
+     ]
+    },
+    {
+     "t": "h",
+     "text": {
+      "tr": "Şarkılarda",
+      "nl": "In nummers",
+      "en": "In songs"
+     }
+    },
+    {
+     "t": "p",
+     "text": {
+      "tr": "Bu groove’lar şarkılarda da var. Birini aç; “♪ Şarkıyla” modunda şarkının o bölümü çalar, sen de groove’u onunla birlikte çalarsın.",
+      "nl": "Deze grooves zitten ook in nummers. Open er een; in de modus “♪ Met het nummer” speelt dat deel van het nummer en speel jij de groove mee.",
+      "en": "These grooves are in songs too. Open one; in “♪ With the song” mode that part of the song plays and you play the groove along with it."
+     }
+    },
+    {
+     "t": "songs",
+     "items": [
+      "blok-the-reason-11",
+      "blok-21-guns-12",
+      "blok-21-guns-22",
+      "blok-radioactive-3313",
+      "blok-livin-on-a-prayer-31",
+      "blok-sunflower-38"
+     ]
     }
    ]
   },

@@ -13075,6 +13075,327 @@
      ]
     }
    ]
+  },
+  {
+   "id": "blok-the-reason-11",
+   "cat": "temel",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 82,
+   "goal": 82,
+   "clip": 16,
+   "title": {
+    "tr": "Hoobastank – The Reason: parça 1 + 1",
+    "nl": "Hoobastank – The Reason: stuk 1 + 1",
+    "en": "Hoobastank – The Reason: piece 1 + 1"
+   },
+   "tip": {
+    "tr": "Şarkının kıta bölümünde davul parça 1 + parça 1 çalıyor. “♪ Şarkıyla” modunda şarkı bu bölümden 16 ölçü çalar, sen groove’u döngüde çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
+    "nl": "In het couplet speelt de drummer stuk 1 + stuk 1. In de modus “♪ Met het nummer” speelt het nummer 16 maten van dit deel en speel jij de groove in een loop. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
+    "en": "In the verse the drummer plays piece 1 + piece 1. In “♪ With the song” mode the song plays 16 bars of this section while you loop the groove. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
+   },
+   "yt": {
+    "id": "qQ0zxuWFxrY",
+    "map": [
+     [
+      0,
+      3.125
+     ],
+     [
+      16,
+      49.405
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blok-21-guns-12",
+   "cat": "temel",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 80,
+   "clip": 13,
+   "title": {
+    "tr": "Green Day – 21 Guns: parça 1 + 2",
+    "nl": "Green Day – 21 Guns: stuk 1 + 2",
+    "en": "Green Day – 21 Guns: piece 1 + 2"
+   },
+   "tip": {
+    "tr": "Şarkının kıta bölümünde davul parça 1 + parça 2 çalıyor. “♪ Şarkıyla” modunda şarkı bu bölümden 13 ölçü çalar, sen groove’u döngüde çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
+    "nl": "In het couplet speelt de drummer stuk 1 + stuk 2. In de modus “♪ Met het nummer” speelt het nummer 13 maten van dit deel en speel jij de groove in een loop. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
+    "en": "In the verse the drummer plays piece 1 + piece 2. In “♪ With the song” mode the song plays 13 bars of this section while you loop the groove. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
+   },
+   "yt": {
+    "id": "U0XcqF7rqHk",
+    "map": [
+     [
+      0,
+      94.838
+     ],
+     [
+      1,
+      97.855
+     ],
+     [
+      3,
+      103.928
+     ],
+     [
+      13,
+      134.314
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blok-21-guns-22",
+   "cat": "temel",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 80,
+   "clip": 7,
+   "title": {
+    "tr": "Green Day – 21 Guns: parça 2 + 2",
+    "nl": "Green Day – 21 Guns: stuk 2 + 2",
+    "en": "Green Day – 21 Guns: piece 2 + 2"
+   },
+   "tip": {
+    "tr": "Şarkının köprü bölümünde davul parça 2 + parça 2 çalıyor, hi-hat açık. “♪ Şarkıyla” modunda şarkı bu bölümden 7 ölçü çalar, sen groove’u döngüde çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
+    "nl": "In het brug speelt de drummer stuk 2 + stuk 2, hi-hat open. In de modus “♪ Met het nummer” speelt het nummer 7 maten van dit deel en speel jij de groove in een loop. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
+    "en": "In the bridge the drummer plays piece 2 + piece 2, open hi-hat. In “♪ With the song” mode the song plays 7 bars of this section while you loop the groove. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
+   },
+   "yt": {
+    "id": "U0XcqF7rqHk",
+    "map": [
+     [
+      0,
+      172.796
+     ],
+     [
+      1,
+      175.696
+     ],
+     [
+      5,
+      187.268
+     ],
+     [
+      7,
+      193.043
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "oooooooo",
+       "SN": "--x---x-",
+       "BD": "xx--xx--"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blok-radioactive-3313",
+   "cat": "temel",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 68,
+   "goal": 68,
+   "clip": 16,
+   "title": {
+    "tr": "Imagine Dragons – Radioactive: parça 3 + 3 | 1 + 3",
+    "nl": "Imagine Dragons – Radioactive: stuk 3 + 3 | 1 + 3",
+    "en": "Imagine Dragons – Radioactive: piece 3 + 3 | 1 + 3"
+   },
+   "tip": {
+    "tr": "Şarkının kıta bölümünde davul iki ölçülük bir kalıp çalıyor: parça 3 + 3, sonra 1 + 3. “♪ Şarkıyla” modunda şarkı bu bölümden 16 ölçü çalar, sen groove’u döngüde çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
+    "nl": "In het couplet speelt de drummer een patroon van twee maten: stuk 3 + 3, dan 1 + 3. In de modus “♪ Met het nummer” speelt het nummer 16 maten van dit deel en speel jij de groove in een loop. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
+    "en": "In the verse the drummer plays a two-bar pattern: piece 3 + 3, then 1 + 3. In “♪ With the song” mode the song plays 16 bars of this section while you loop the groove. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
+   },
+   "yt": {
+    "id": "sudXI02WdPM",
+    "map": [
+     [
+      0,
+      28.247
+     ],
+     [
+      16,
+      84.469
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--xx--x"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x--x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blok-livin-on-a-prayer-31",
+   "cat": "temel",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 123,
+   "goal": 123,
+   "clip": 16,
+   "title": {
+    "tr": "Bon Jovi – Livin' on a Prayer: parça 3 + 1",
+    "nl": "Bon Jovi – Livin' on a Prayer: stuk 3 + 1",
+    "en": "Bon Jovi – Livin' on a Prayer: piece 3 + 1"
+   },
+   "tip": {
+    "tr": "Şarkının nakarat bölümünde davul parça 3 + parça 1 çalıyor, hi-hat dörtlük. “♪ Şarkıyla” modunda şarkı bu bölümden 16 ölçü çalar, sen groove’u döngüde çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
+    "nl": "In het refrein speelt de drummer stuk 3 + stuk 1, hi-hat in kwarten. In de modus “♪ Met het nummer” speelt het nummer 16 maten van dit deel en speel jij de groove in een loop. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
+    "en": "In the chorus the drummer plays piece 3 + piece 1, quarter-note hi-hat. In “♪ With the song” mode the song plays 16 bars of this section while you loop the groove. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
+   },
+   "yt": {
+    "id": "YBdyc1WDlBQ",
+    "map": [
+     [
+      0,
+      225.1
+     ],
+     [
+      1,
+      227.053
+     ],
+     [
+      2,
+      228.963
+     ],
+     [
+      4,
+      232.811
+     ],
+     [
+      5,
+      234.72
+     ],
+     [
+      8,
+      240.503
+     ],
+     [
+      9,
+      242.422
+     ],
+     [
+      10,
+      244.361
+     ],
+     [
+      11,
+      246.256
+     ],
+     [
+      16,
+      255.862
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-",
+       "SN": "--x---x-",
+       "BD": "x--xx---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blok-sunflower-38",
+   "cat": "temel",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 90,
+   "goal": 90,
+   "clip": 16,
+   "title": {
+    "tr": "Post Malone & Swae Lee – Sunflower: parça 3 + 8",
+    "nl": "Post Malone & Swae Lee – Sunflower: stuk 3 + 8",
+    "en": "Post Malone & Swae Lee – Sunflower: piece 3 + 8"
+   },
+   "tip": {
+    "tr": "Şarkının kıta bölümünde davul parça 3 + parça 8 çalıyor. “♪ Şarkıyla” modunda şarkı bu bölümden 16 ölçü çalar, sen groove’u döngüde çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
+    "nl": "In het couplet speelt de drummer stuk 3 + stuk 8. In de modus “♪ Met het nummer” speelt het nummer 16 maten van dit deel en speel jij de groove in een loop. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
+    "en": "In the verse the drummer plays piece 3 + piece 8. In “♪ With the song” mode the song plays 16 bars of this section while you loop the groove. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
+   },
+   "yt": {
+    "id": "r7Rn4ryE_w8",
+    "map": [
+     [
+      0,
+      0.476
+     ],
+     [
+      15,
+      40.477
+     ],
+     [
+      16,
+      43.145
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x--x----"
+      }
+     ]
+    }
+   ]
   }
  ],
  "paths": {
@@ -15530,6 +15851,24 @@
     },
     {
      "ex": "rock-8"
+    },
+    {
+     "ex": "blok-the-reason-11"
+    },
+    {
+     "ex": "blok-21-guns-12"
+    },
+    {
+     "ex": "blok-21-guns-22"
+    },
+    {
+     "ex": "blok-radioactive-3313"
+    },
+    {
+     "ex": "blok-livin-on-a-prayer-31"
+    },
+    {
+     "ex": "blok-sunflower-38"
     }
    ],
    "tags": "groove kur builder bouwen 2/4 parça stuk piece kombinasyon combine kendi own eigen"

@@ -975,7 +975,7 @@ function makePlayer(ex,full,style,hooks){
   const M0=[];ex.L.reduce((m,l)=>{M0.push(m);return m+l.meas},0);
   const TOT=M0[M0.length-1]+ex.L[ex.L.length-1].meas;
   // a kid song is a short beat that repeats through the whole song: global bar numbers wrap around the beat
-  const loopSong=!!(yt&&ex.kidSong);
+  const loopSong=!!(yt&&(ex.kidSong||ex.clip)),CEND=loopSong?(ex.clip||Infinity):TOT;
   const Y={mode:false,player:null,ready:false,rate:1,fine:true,asked:0,off:yt?+LS.get('sync.'+ex.id,yt.off??YT_OFF)||0:0,raw:null,t0:0,at:0,sec:0};
   // beats from the start of the song to each bar (a 3/4 bar is shorter)
   const BA=[0];ex.L.forEach(l=>{const X=l.x||ex;for(let k=0;k<l.meas;k++)BA.push(BA[BA.length-1]+X.TN*(X.TD===8?.5:1))});
@@ -1176,7 +1176,7 @@ function makePlayer(ex,full,style,hooks){
       onPlaybackRateChange:e=>{const r=+e.data;if(!r)return;if(Math.abs(r-Y.rate)>.001&&performance.now()-(Y.asked||0)<1500)Y.fine=false;Y.rate=r;Y.raw=null;showRate()},
       onStateChange:e=>{if(!Y.mode)return;if(e.data===1&&!S.on)beginSong(false);else if((e.data===2||e.data===0)&&S.on)stop(true)}}});
   }
-  function seekSec(i){const m=M0[i];Y.player.seekTo(i===0||!YM?0:Math.max(0,m2t(m)-2-Y.off),true);Y.raw=null;Y.lastG=-1e9}
+  function seekSec(i){const m=M0[i];Y.player.seekTo((i===0&&!ex.clip)||!YM?0:Math.max(0,m2t(m)-2-Y.off),true);Y.raw=null;Y.lastG=-1e9}
   function beginSong(seek){
     if(!Y.ready)return;
     if(ACTIVE&&ACTIVE!==api)ACTIVE.stop();ACTIVE=api;
@@ -1196,7 +1196,7 @@ function makePlayer(ex,full,style,hooks){
     if(!YM||!ctx||!(OPTS.sDrums||OPTS.sClick)||Y.player.getPlayerState()!==1)return;
     const now=ctx.currentTime,fNow=t2m(vt),fEnd=t2m(vt+.15*Y.rate);
     if(fNow<Y.lastG-.5)Y.lastG=fNow-1e-6;
-    for(let gm=Math.max(0,Math.floor(fNow));gm<=Math.floor(fEnd)&&(loopSong||gm<TOT);gm++){
+    for(let gm=Math.max(0,Math.floor(fNow));gm<=Math.floor(fEnd)&&gm<CEND;gm++){
       const gl=loopSong?gm%TOT:gm;let li=0;while(li<M0.length-1&&gl>=M0[li+1])li++;
       const ln=ex.L[li],X=ln.x||ex,bar=ln.bars[ln.map[gl-M0[li]]];
       for(let s=0;s<X.res;s++){
@@ -1215,7 +1215,7 @@ function makePlayer(ex,full,style,hooks){
     schedY(vt);
     if(LP.r&&!loopSong&&mf>=M0[LP.r.li]+LP.r.m1+1){if(performance.now()>(Y.hold||0))seekLoop()}
     else if(OPTS.loopSec&&song&&mf>=M0[Y.sec]+ex.L[Y.sec].meas){if(performance.now()>(Y.hold||0)){seekSec(Y.sec);Y.hold=performance.now()+800}}
-    else if(mf>=TOT&&!loopSong){stop(true);S.cur=first;showLine(first);return}
+    else if(mf>=CEND){stop(!ex.clip);S.cur=first;showLine(first);return}
     else if(mf>=0){
       const gm=Math.floor(mf),gl=loopSong?gm%TOT:gm;let li=0;while(li<M0.length-1&&gl>=M0[li+1])li++;
       const l=ex.L[li],m=gl-M0[li];
@@ -1786,6 +1786,7 @@ function viewLesson(ls){
     if(b.t==='p')doc.append(h('p',{text:tx(b.text)}));
     else if(b.t==='h')doc.append(h('h2',{text:tx(b.text)}));
     else if(b.t==='ul')doc.append(h('ul',{},(b.items&&(b.items[lang]||b.items.tr||b.items.en)||[]).map(s=>h('li',{text:s}))));
+    else if(b.t==='songs'){const es=(b.items||[]).map(exById).filter(Boolean);if(es.length)doc.append(h('ol',{class:'tsteps'},es.map(e=>stepCard(e,e.yt?'♪':'→',null,tx(e.title)))))}
     else if(b.t==='key'||b.t==='symbols'){const f=h('div',{class:'keyfig'});doc.append(f);keys.push([f,b.t])}
     else if(b.t==='ex'&&b.ex){const ex=prep(b.ex);if(!ex.L.length)return;const pl=makePlayer(ex,false);doc.append(h('figure',{class:'fig'},b.cap&&h('figcaption',{text:tx(b.cap)}),pl.sheet,pl.tp))}
   });
