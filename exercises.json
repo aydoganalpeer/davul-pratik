@@ -5809,6 +5809,27 @@
    "bpm": 123,
    "goal": 123,
    "ytq": "Bon Jovi Livin' on a Prayer",
+   "yt": {
+    "id": "lDK9QqIzhwk",
+    "map": [
+     [
+      0,
+      11.9
+     ],
+     [
+      107,
+      220.68
+     ],
+     [
+      108,
+      222.15
+     ],
+     [
+      131,
+      267.03
+     ]
+    ]
+   },
    "title": {
     "tr": "Livin' on a Prayer",
     "nl": "Livin' on a Prayer",
@@ -7113,7 +7134,10 @@
       62
      ]
     }
-   ]
+   ],
+   "yt": {
+    "id": "fV4DiAyExN0"
+   }
   },
   {
    "id": "radioactive",
@@ -7402,7 +7426,10 @@
       42
      ]
     }
-   ]
+   ],
+   "yt": {
+    "id": "ktvTqknDobU"
+   }
   },
   {
    "id": "sunflower",
@@ -7685,7 +7712,10 @@
      ],
      "st": "RLRLR                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           "
     }
-   ]
+   ],
+   "yt": {
+    "id": "ApXoWvfEYVU"
+   }
   },
   {
    "id": "boulevard",
@@ -8149,7 +8179,20 @@
       53
      ]
     }
-   ]
+   ],
+   "yt": {
+    "id": "Soa3gO7tL-c",
+    "map": [
+     [
+      0,
+      26.3
+     ],
+     [
+      88,
+      279.23
+     ]
+    ]
+   }
   },
   {
    "id": "beat-a",
