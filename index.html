@@ -492,7 +492,7 @@ const tx=v=>v==null?'':typeof v==='string'?v:(v[lang]||v.tr||v.en||Object.values
 function h(tag,a,...kids){const e=document.createElement(tag);if(a)for(const k in a){const v=a[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k==='text')e.textContent=v;else if(k.slice(0,2)==='on')e.addEventListener(k.slice(2),v);else e.setAttribute(k,v===true?'':v)}for(const c of kids.flat()){if(c==null||c===false)continue;e.append(c.nodeType?c:String(c))}return e}
 const svgEl=(vb,inner)=>{const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox',vb);s.setAttribute('aria-hidden','true');s.innerHTML=inner;return s};
 const playSvg=()=>svgEl('0 0 24 24','<path fill="currentColor" d="M7 4.5v15l12.5-7.5z"/>');
-const noteIcon=dotted=>svgEl('0 0 16 26','<ellipse cx="5.4" cy="20.5" rx="4.9" ry="3.5" transform="rotate(-22 5.4 20.5)"/><rect x="8.9" y="1.5" width="1.4" height="19"/>'+(dotted?'<circle cx="13.6" cy="20.6" r="1.6"/>':''));
+const noteIcon=(dotted,eighth)=>svgEl('0 0 16 26','<ellipse cx="5.4" cy="20.5" rx="4.9" ry="3.5" transform="rotate(-22 5.4 20.5)"/><rect x="8.9" y="1.5" width="1.4" height="19"/>'+(dotted?'<circle cx="13.6" cy="20.6" r="1.6"/>':'')+(eighth?'<path d="M10.3 1.5c.4 3 4.9 4.6 4.3 10.2-.4-3.4-2.4-4.9-4.3-5.4z"/>':''));
 const view=document.getElementById('view');
 
 /* ---------- instruments and data ---------- */
@@ -611,11 +611,13 @@ function formControls(state,onChange){
   render();return box;
 }
 // grid of a time signature: beats per bar, cells per beat, cells per bar
-function grid(ts,want){
+// beat number inside its group (odd meters), else the beat number
+function grpCount(ex,b){if(!Array.isArray(ex.grp))return b+1;for(const n of ex.grp){if(b<n)return b+1;b-=n}return b+1}
+function grid(ts,want,grp){
   const [TN,TD]=String(ts||'4/4').split('/').map(Number);
-  const compound=TD===8&&TN%3===0;
+  const compound=TD===8&&TN%3===0&&!grp;
   const sub=compound?3:([1,2,3,4,6].includes(want)?want:2),tup=!compound&&(sub===3||sub===6);
-  const beats=compound?TN/3:TN,res=beats*sub,six=compound?2:tup?0:4/sub;
+  const beats=compound?TN/3:TN,res=beats*sub,six=compound?2:tup?0:(TD===8?2:4)/sub;
   return {ts:String(ts||'4/4'),TN,TD,compound,tup,sub,beats,res,six};
 }
 // road map: the playing order worked out from the signs, as a player reads a chart:
@@ -659,12 +661,12 @@ function roadRuns(l){
   return runs;
 }
 function prep(ex){
-  const G0=grid(ex.ts,ex.sub),{res}=G0;
+  const G0=grid(ex.ts,ex.sub,ex.grp),{res}=G0;
   // a bar may be a multi-bar rest {mr:n}: drawn once, played as n silent bars;
   // a line may have its own time signature or grid (a 3/4 bar, a triplet bar inside a song)
   let prevTs=G0.ts;
   const L=(ex.lines||[]).map((l,li)=>{
-    const G=(l.ts||l.sub)?grid(l.ts||ex.ts,l.sub||ex.sub):null,R=G?G.res:res;
+    const G=(l.ts||l.sub)?grid(l.ts||ex.ts,l.sub||ex.sub,l.ts?null:ex.grp):null,R=G?G.res:res;
     let dg=1;const bars=(l.bars||[]).map(b=>{const mr=b.mr>0,o={mr,n:mr?Math.round(b.mr):1,silent:!!b.silent,beg:b.beg,end:b.end,volta:b.volta,rep:b.rep,dyn:b.dyn,sim:!!b.sim,sim2:!!b.sim2,sec:b.sec,txt:b.txt};if(b.dyn&&DYN[b.dyn])dg=DYN[b.dyn];o.dg=dg;INST.forEach(i=>{o[i.k]=mr?Array(R).fill(0):[...String(b[i.k]||'').padEnd(R,'-')].slice(0,R).map(c=>CODE[c]||0)});return o});
     bars.forEach((b,bi)=>{if(b.sim&&bi){const p=bars[bi-1];INST.forEach(i=>{b[i.k]=p[i.k].slice()});b.dg=p.dg}});
     // 2-bar repeat: this bar and the next play the two bars before them
@@ -855,7 +857,7 @@ function drawLine(VF,ex,line,li,host,showTs){
         geo.push({xs,hl,cnt:[],stk:[],row,x0:(j?x:st.getNoteStartX()-8)*sc,x1:(x+w)*sc});continue;
       }
       const vs=groups.map(gp=>{const notes=voiceNotes(VF,ex,bar,gp.ins,gp.dir,two);
-        const beams=VF.Beam.generateBeams(notes,{groups:[ex.tup?new VF.Fraction(1,4):new VF.Fraction(ex.sub*ex.six,16)],stem_direction:gp.dir});
+        const beams=VF.Beam.generateBeams(notes,{groups:Array.isArray(ex.grp)?ex.grp.map(n=>new VF.Fraction(n,8)):[ex.tup?new VF.Fraction(1,4):new VF.Fraction(ex.sub*ex.six,16)],stem_direction:gp.dir});
         return {notes,beams,tup:notes.tuplets||[],v:new VF.Voice({num_beats:ex.TN,beat_value:ex.TD}).addTickables(notes)}});
       new VF.Formatter().joinVoices(vs.map(o=>o.v)).formatToStave(vs.map(o=>o.v),st);
       vs.forEach(o=>{o.v.draw(c,st);o.beams.forEach(b=>b.setContext(c).draw());o.tup.forEach(t=>t.setContext(c).draw())});
@@ -867,7 +869,7 @@ function drawLine(VF,ex,line,li,host,showTs){
       const cnt=[],stk=[],hitAt=new Set();vs.forEach(o=>o.notes.forEach(nn=>{if(!nn.isRest())hitAt.add(nn._s)}));
       for(let s=0;s<ex.res;s++){
         const gap=Math.min(s?xs[s]-xs[s-1]:99,xs[s+1]-xs[s]),quiet=s%ex.sub&&!hitAt.has(s)&&(gap<15||(ex.sub===4&&s%2===1));
-        const t=h('span',{class:'cnt'+(s%ex.sub?'':' b'),text:quiet?'':s%ex.sub?LB[s%ex.sub]:String(s/ex.sub+1)});t.style.left=xs[s]+'px';row.append(t);cnt.push(t);
+        const t=h('span',{class:'cnt'+(s%ex.sub?'':' b'),text:quiet?'':s%ex.sub?LB[s%ex.sub]:String(grpCount(ex,s/ex.sub))});t.style.left=xs[s]+'px';row.append(t);cnt.push(t);
         const ch=(line.st[bi*ex.res+s]||' ').trim();
         if(ch){const k=h('span',{class:'stk',text:ch.toUpperCase()});k.style.left=xs[s]+'px';k.style.top=stY*sc+'px';row.append(k);stk.push(k)}else stk.push(null);
       }
@@ -1100,7 +1102,7 @@ function makePlayer(ex,full,style,hooks){
   buildDots(S.cur);
   const sheet=h('div',{class:'sheet'+(full?'':' mini')},
     full&&h('h1',{text:tx(ex.title)}),
-    h('div',{class:'shmeta'},h('span',{class:'tm'},noteIcon(ex.compound),' = ',tm),loopEl,
+    h('div',{class:'shmeta'},h('span',{class:'tm'},noteIcon(ex.compound,ex.TD===8&&!ex.compound),' = ',tm),loopEl,
       full&&h('span',{class:'meta'},lvl(ex.level),ex.goal&&h('span',{text:T('goal')+' '+ex.goal}),ex.sample&&h('span',{class:'tag',text:T('sample')}))),
     chips,lpHint,dots,score,rd&&rd.quiz,rd&&rd.btn,rd&&rd.el,legend,ci);
   showLine(S.cur);
@@ -1653,7 +1655,7 @@ function topicCard(t,i){const n=t.steps.length+(t.use||[]).length;return h('li',
 function viewCat(c){
   if(c.id==='sarki')return viewLib(c);
   document.title=tx(c.name)+' · '+T('app');
-  const tops=catTopics(c.id),inT=new Set(tops.flatMap(tItems)),list=inCat(c.id).filter(e=>!inT.has(e.id));
+  const tops=catTopics(c.id),inT=new Set(tops.flatMap(tItems)),list=inCat(c.id).filter(e=>!inT.has(e.id)&&!e.clip);
   view.replaceChildren(hero(['#',T('home')],tx(c.name),tx(c.desc)),
     h('section',{class:'band'},h('div',{class:'wrap'},
       tops.length?h('ol',{class:'tops'},tops.map(topicCard)):null,

@@ -37,9 +37,9 @@
     "en": "Groove and coordination"
    },
    "desc": {
-    "tr": "Temel beat’ler, kick kombinasyonları, senkoplu beat’ler, el–ayak bağımsızlığı.",
-    "nl": "Basisbeats, kickcombinaties, gesyncopeerde beats, onafhankelijkheid van handen en voeten.",
-    "en": "Basic beats, kick combinations, syncopated beats, hand–foot independence."
+    "tr": "Temel beat’ler, kick kombinasyonları, bilinen beat’ler, aksak ölçüler, el–ayak bağımsızlığı.",
+    "nl": "Basisbeats, kickcombinaties, bekende beats, oneven maatsoorten, onafhankelijkheid van handen en voeten.",
+    "en": "Basic beats, kick combinations, common beats, odd time signatures, hand–foot independence."
    },
    "mode": "pro"
   },
@@ -12984,6 +12984,559 @@
    ]
   },
   {
+   "id": "bb-128",
+   "cat": "temel",
+   "level": 1,
+   "ts": "12/8",
+   "sub": 3,
+   "bpm": 50,
+   "goal": 80,
+   "title": {
+    "tr": "12/8 groove",
+    "nl": "12/8-groove",
+    "en": "12/8 groove"
+   },
+   "tip": {
+    "tr": "Hi-hat’te 12 sekizlik, her vuruşta üç: “1 2 3, 2 2 3, 3 2 3, 4 2 3”. Kick 1 ve 3’te, trampet 2 ve 4’te. Blues ve yavaş rock baladlarında çok sık.",
+    "nl": "Twaalf achtsten op de hi-hat, drie per tel: “1 2 3, 2 2 3, 3 2 3, 4 2 3”. Kick op 1 en 3, snare op 2 en 4. Heel gewoon in blues en trage rockballads.",
+    "en": "Twelve eighths on the hi-hat, three per beat: “1 2 3, 2 2 3, 3 2 3, 4 2 3”. Kick on 1 and 3, snare on 2 and 4. Very common in blues and slow rock ballads."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxxxxxx",
+       "SN": "---x-----x--",
+       "BD": "x-----x-----"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bb-shuffle",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 70,
+   "goal": 110,
+   "title": {
+    "tr": "Shuffle",
+    "nl": "Shuffle",
+    "en": "Shuffle"
+   },
+   "tip": {
+    "tr": "Her vuruş üçe bölünür (triole); hi-hat ortadaki notayı atlar: “1 – li, 2 – li”. Uzun–kısa, sallanan bir his. Kick 1 ve 3’te, trampet 2 ve 4’te.",
+    "nl": "Elke tel wordt in drieën verdeeld (triool); de hi-hat slaat de middelste noot over: “1 – li, 2 – li”. Een swingend lang–kort gevoel. Kick op 1 en 3, snare op 2 en 4.",
+    "en": "Every beat is split in three (triplets); the hi-hat skips the middle note: “1 – let, 2 – let”. A swinging long–short feel. Kick on 1 and 3, snare on 2 and 4."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-xx-xx-xx-x",
+       "SN": "---x-----x--",
+       "BD": "x-----x-----"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bb-16-1",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Kick 1’in “a”sında",
+    "nl": "Kick op 1-a",
+    "en": "Kick on the “a” of 1"
+   },
+   "tip": {
+    "tr": "Hi-hat sekizlik, trampet 2 ve 4’te (aksanlı). Kick 1’de, 1’in “a”sında, 3’ün “an”ında ve 4’ün “an”ında. “a” bir sonraki vuruştan hemen önce gelir.",
+    "nl": "Hi-hat in achtsten, snare op 2 en 4 (met accent). Kick op 1, 1-a, 3-en en 4-en. De “a” komt vlak voor de volgende tel.",
+    "en": "Eighth-note hi-hat, snare on 2 and 4 (accented). Kick on 1, the “a” of 1, the “and” of 3 and the “and” of 4. The “a” comes just before the next beat."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----X-------X---",
+       "BD": "x--x------x---x-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bb-16-2",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Kick 2’nin “a”sında",
+    "nl": "Kick op 2-a",
+    "en": "Kick on the “a” of 2"
+   },
+   "tip": {
+    "tr": "Hi-hat sekizlik, trampet 2 ve 4’te. Kick 1’de, 2’nin “a”sında, 3’ün “an”ında ve 4’ün “an”ında. 2’nin “a”sındaki kick, trampetten hemen sonra gelir; 3’e doğru iter.",
+    "nl": "Hi-hat in achtsten, snare op 2 en 4. Kick op 1, 2-a, 3-en en 4-en. De kick op 2-a komt vlak na de snare en duwt naar 3.",
+    "en": "Eighth-note hi-hat, snare on 2 and 4. Kick on 1, the “a” of 2, the “and” of 3 and the “and” of 4. The kick on the “a” of 2 comes right after the snare and pushes into 3."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----X-------X---",
+       "BD": "x------x--x---x-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bb-16-3",
+   "cat": "temel",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Onaltılık kick’ler",
+    "nl": "Kicks in zestienden",
+    "en": "Sixteenth-note kicks"
+   },
+   "tip": {
+    "tr": "Hi-hat sekizlik, trampet 2 ve 4’te. Kick 1’de, 1’in “a”sında, 2’nin “a”sında, 3’ün “e”sinde ve 3’ün “an”ında. 3’te iki kick arka arkaya: “3 e an”.",
+    "nl": "Hi-hat in achtsten, snare op 2 en 4. Kick op 1, 1-a, 2-a, 3-e en 3-en. Op 3 twee kicks achter elkaar: “3 e en”.",
+    "en": "Eighth-note hi-hat, snare on 2 and 4. Kick on 1, the “a” of 1, the “a” of 2, the “e” of 3 and the “and” of 3. On 3, two kicks in a row: “3 e and”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----X-------X---",
+       "BD": "x--x---x-xx-----"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bb-16-4",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Ghost nota 2’nin “a”sında",
+    "nl": "Ghostnoot op 2-a",
+    "en": "Ghost note on the “a” of 2"
+   },
+   "tip": {
+    "tr": "Kick 1’de, 3’te, 3’ün “an”ında ve 4’ün “an”ında; trampet 2 ve 4’te, 2’nin “a”sında bir ghost nota. Parantezli notalar ghost: baget trampete 2–3 cm’den, çok hafif düşer. Aksanlı trampet (2 ve 4) güçlü.",
+    "nl": "Kick op 1, 3, 3-en en 4-en; snare op 2 en 4, met een ghostnoot op 2-a. De noten tussen haakjes zijn ghostnoten: de stok valt van 2–3 cm heel zacht op de snare. De snare met accent (2 en 4) is luid.",
+    "en": "Kick on 1, 3, the “and” of 3 and the “and” of 4; snare on 2 and 4, with a ghost note on the “a” of 2. The notes in brackets are ghost notes: the stick drops very softly onto the snare from 2–3 cm. The accented snare (2 and 4) is loud."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----X--g----X---",
+       "BD": "x-------x-x---x-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bb-16-5",
+   "cat": "temel",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "İki ghost nota: 2a ve 3e",
+    "nl": "Twee ghostnoten: 2-a en 3-e",
+    "en": "Two ghost notes: 2a and 3e"
+   },
+   "tip": {
+    "tr": "Önceki groove’a bir ghost daha: 3’ün “e”sinde, iki kick’in arasında. Kick 1, 3, 3& ve 4&. Parantezli notalar ghost: baget trampete 2–3 cm’den, çok hafif düşer. Aksanlı trampet (2 ve 4) güçlü.",
+    "nl": "Een ghostnoot erbij: op 3-e, tussen de twee kicks. Kick op 1, 3, 3-en en 4-en. De noten tussen haakjes zijn ghostnoten: de stok valt van 2–3 cm heel zacht op de snare. De snare met accent (2 en 4) is luid.",
+    "en": "One more ghost note: on the “e” of 3, between the two kicks. Kick on 1, 3, 3& and 4&. The notes in brackets are ghost notes: the stick drops very softly onto the snare from 2–3 cm. The accented snare (2 and 4) is loud."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----X--g-g--X---",
+       "BD": "x-------x-x---x-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bb-16-6",
+   "cat": "temel",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Ghost notalar, kick 1 ve 1&",
+    "nl": "Ghostnoten, kick op 1 en 1-en",
+    "en": "Ghost notes, kick on 1 and 1&"
+   },
+   "tip": {
+    "tr": "Kick 1’de, 1’in “an”ında, 3’te ve 3’ün “an”ında; ghost notalar 2’nin “a”sında ve 3’ün “e”sinde. Parantezli notalar ghost: baget trampete 2–3 cm’den, çok hafif düşer. Aksanlı trampet (2 ve 4) güçlü.",
+    "nl": "Kick op 1, 1-en, 3 en 3-en; ghostnoten op 2-a en 3-e. De noten tussen haakjes zijn ghostnoten: de stok valt van 2–3 cm heel zacht op de snare. De snare met accent (2 en 4) is luid.",
+    "en": "Kick on 1, the “and” of 1, 3 and the “and” of 3; ghost notes on the “a” of 2 and the “e” of 3. The notes in brackets are ghost notes: the stick drops very softly onto the snare from 2–3 cm. The accented snare (2 and 4) is loud."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----X--g-g--X---",
+       "BD": "x-x-----x-x-----"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bb-16-7",
+   "cat": "temel",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Ghost notalar ve onaltılık kick’ler",
+    "nl": "Ghostnoten en kicks in zestienden",
+    "en": "Ghost notes and sixteenth kicks"
+   },
+   "tip": {
+    "tr": "Kick 1’de, 1’in “an”ında, 2’nin “e”sinde ve 3’ün “a”sında; ghost notalar 2a, 3e ve 4a’da. 2’de sıra: trampet (aksan), kick, hi-hat, ghost. Parantezli notalar ghost: baget trampete 2–3 cm’den, çok hafif düşer. Aksanlı trampet (2 ve 4) güçlü.",
+    "nl": "Kick op 1, 1-en, 2-e en 3-a; ghostnoten op 2-a, 3-e en 4-a. Op 2 is de volgorde: snare (accent), kick, hi-hat, ghost. De noten tussen haakjes zijn ghostnoten: de stok valt van 2–3 cm heel zacht op de snare. De snare met accent (2 en 4) is luid.",
+    "en": "Kick on 1, the “and” of 1, the “e” of 2 and the “a” of 3; ghost notes on 2a, 3e and 4a. On 2 the order is: snare (accent), kick, hi-hat, ghost. The notes in brackets are ghost notes: the stick drops very softly onto the snare from 2–3 cm. The accented snare (2 and 4) is loud."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----X--g-g--X--g",
+       "BD": "x-x--x-----x----"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bb-16-8",
+   "cat": "temel",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Trampet 1’in “a”sında, çift ghost",
+    "nl": "Snare op 1-a, dubbele ghost",
+    "en": "Snare on the “a” of 1, double ghost"
+   },
+   "tip": {
+    "tr": "Trampet 2’de değil, 1’in “a”sında ve 4’te; 3’te iki ghost nota (“3 e”). Kick 1’de, 2’nin “an”ında ve 3’ün “an”ında. Hi-hat sekizlik, 4’ün “a”sında bir hi-hat daha. Parantezli notalar ghost: baget trampete 2–3 cm’den, çok hafif düşer. Aksanlı trampet (2 ve 4) güçlü.",
+    "nl": "De snare zit niet op 2 maar op 1-a en 4; op 3 twee ghostnoten (“3 e”). Kick op 1, 2-en en 3-en. Hi-hat in achtsten, met een extra hi-hat op 4-a. De noten tussen haakjes zijn ghostnoten: de stok valt van 2–3 cm heel zacht op de snare. De snare met accent (2 en 4) is luid.",
+    "en": "The snare is not on 2 but on the “a” of 1 and on 4; two ghost notes on 3 (“3 e”). Kick on 1, the “and” of 2 and the “and” of 3. Eighth-note hi-hat, plus one more hi-hat on the “a” of 4. The notes in brackets are ghost notes: the stick drops very softly onto the snare from 2–3 cm. The accented snare (2 and 4) is loud."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-xx",
+       "SN": "---x----gg--x---",
+       "BD": "x-----x---x-----"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aksak-5-1",
+   "cat": "temel",
+   "level": 2,
+   "ts": "5/8",
+   "sub": 2,
+   "bpm": 120,
+   "goal": 200,
+   "title": {
+    "tr": "5/8: 3 + 2",
+    "nl": "5/8: 3 + 2",
+    "en": "5/8: 3 + 2"
+   },
+   "tip": {
+    "tr": "5/8: ölçüde beş sekizlik, iki grup: 3 + 2. Say: “1 2 3, 1 2”. Kick 1’de, trampet 3. sekizlikte (birinci grubun sonunda); ikinci ölçüde son sekizlikte bir kick daha.",
+    "nl": "5/8: vijf achtsten per maat in twee groepen: 3 + 2. Tel: “1 2 3, 1 2”. Kick op 1, snare op de derde achtste (einde van de eerste groep); in de tweede maat nog een kick op de laatste achtste.",
+    "en": "5/8: five eighths per bar in two groups: 3 + 2. Count: “1 2 3, 1 2”. Kick on 1, snare on the third eighth (end of the first group); in the second bar one more kick on the last eighth."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-",
+       "SN": "----x-----",
+       "BD": "x---------"
+      },
+      {
+       "HH": "x-x-x-x-x-",
+       "SN": "----x-----",
+       "BD": "x-------x-"
+      }
+     ]
+    }
+   ],
+   "grp": [
+    3,
+    2
+   ]
+  },
+  {
+   "id": "aksak-5-2",
+   "cat": "temel",
+   "level": 2,
+   "ts": "5/8",
+   "sub": 2,
+   "bpm": 120,
+   "goal": 200,
+   "title": {
+    "tr": "5/8: 3 + 2, ikinci grupta trampet",
+    "nl": "5/8: 3 + 2, snare in de tweede groep",
+    "en": "5/8: 3 + 2, snare in the second group"
+   },
+   "tip": {
+    "tr": "Kick grup başlarında değil, 1’de ve 3. sekizlikte; trampet ikinci grubun ikinci sekizliğinde. İkinci ölçüde trampet ikinci grubun iki sekizliğinde de. Say: “1 2 3, 1 2”.",
+    "nl": "Kick op 1 en op de derde achtste; snare op de tweede achtste van de tweede groep. In de tweede maat speelt de snare op beide achtsten van de tweede groep. Tel: “1 2 3, 1 2”.",
+    "en": "Kick on 1 and on the third eighth; snare on the second eighth of the second group. In the second bar the snare plays both eighths of the second group. Count: “1 2 3, 1 2”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-",
+       "SN": "--------x-",
+       "BD": "x---x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-",
+       "SN": "------x-x-",
+       "BD": "x---x-----"
+      }
+     ]
+    }
+   ],
+   "grp": [
+    3,
+    2
+   ]
+  },
+  {
+   "id": "aksak-7-1",
+   "cat": "temel",
+   "level": 2,
+   "ts": "7/8",
+   "sub": 2,
+   "bpm": 120,
+   "goal": 200,
+   "title": {
+    "tr": "7/8: 2 + 2 + 3",
+    "nl": "7/8: 2 + 2 + 3",
+    "en": "7/8: 2 + 2 + 3"
+   },
+   "tip": {
+    "tr": "7/8: ölçüde yedi sekizlik, üç grup: 2 + 2 + 3. Say: “1 2, 1 2, 1 2 3”. Kick birinci ve üçüncü grubun başında, trampet ikinci grubun başında ve son sekizlikte.",
+    "nl": "7/8: zeven achtsten per maat in drie groepen: 2 + 2 + 3. Tel: “1 2, 1 2, 1 2 3”. Kick aan het begin van de eerste en derde groep, snare aan het begin van de tweede groep en op de laatste achtste.",
+    "en": "7/8: seven eighths per bar in three groups: 2 + 2 + 3. Count: “1 2, 1 2, 1 2 3”. Kick at the start of the first and third groups, snare at the start of the second group and on the last eighth."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-",
+       "SN": "----x-------x-",
+       "BD": "x-------x-----"
+      }
+     ]
+    }
+   ],
+   "grp": [
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "aksak-9-1",
+   "cat": "temel",
+   "level": 3,
+   "ts": "9/8",
+   "sub": 2,
+   "bpm": 120,
+   "goal": 200,
+   "title": {
+    "tr": "9/8: 2 + 2 + 2 + 3",
+    "nl": "9/8: 2 + 2 + 2 + 3",
+    "en": "9/8: 2 + 2 + 2 + 3"
+   },
+   "tip": {
+    "tr": "9/8’in burada dört grubu var: 2 + 2 + 2 + 3. Say: “1 2, 1 2, 1 2, 1 2 3”. Kick 1. ve 3. grubun başında, trampet 2. ve 4. grubun başında ve son sekizlikte; son trampetten hemen önce onaltılık bir kick.",
+    "nl": "Deze 9/8 heeft vier groepen: 2 + 2 + 2 + 3. Tel: “1 2, 1 2, 1 2, 1 2 3”. Kick aan het begin van groep 1 en 3, snare aan het begin van groep 2 en 4 en op de laatste achtste; vlak voor de laatste snare een zestiende kick.",
+    "en": "This 9/8 has four groups: 2 + 2 + 2 + 3. Count: “1 2, 1 2, 1 2, 1 2 3”. Kick at the start of groups 1 and 3, snare at the start of groups 2 and 4 and on the last eighth; a sixteenth kick just before the last snare."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---x-",
+       "BD": "x-------x------x--"
+      }
+     ]
+    }
+   ],
+   "grp": [
+    2,
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "aksak-7-2",
+   "cat": "temel",
+   "level": 3,
+   "ts": "7/8",
+   "sub": 2,
+   "bpm": 120,
+   "goal": 200,
+   "title": {
+    "tr": "7/8: 2 + 2 + 3, onaltılık kick’ler",
+    "nl": "7/8: 2 + 2 + 3, kicks in zestienden",
+    "en": "7/8: 2 + 2 + 3, sixteenth kicks"
+   },
+   "tip": {
+    "tr": "Aynı 2 + 2 + 3; kick 1. ve 3. grupta başta ve gruptaki ikinci sekizlikten sonraki onaltılıkta. Trampet 2. grubun başında ve son sekizlikte. Say: 1 2, 1 2, 1 2 3.",
+    "nl": "Dezelfde 2 + 2 + 3; kick in groep 1 en 3 op de eerste achtste en op de zestiende na de tweede achtste. Snare aan het begin van groep 2 en op de laatste achtste. Tel: 1 2, 1 2, 1 2 3.",
+    "en": "The same 2 + 2 + 3; kick in groups 1 and 3 on the first eighth and on the sixteenth after the second eighth. Snare at the start of group 2 and on the last eighth. Count: 1 2, 1 2, 1 2 3."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-",
+       "SN": "----x-------x-",
+       "BD": "x--x----x--x--"
+      }
+     ]
+    }
+   ],
+   "grp": [
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "aksak-5-3",
+   "cat": "temel",
+   "level": 3,
+   "ts": "5/8",
+   "sub": 2,
+   "bpm": 120,
+   "goal": 200,
+   "title": {
+    "tr": "5/8: 2 + 3, onaltılıklar",
+    "nl": "5/8: 2 + 3, zestienden",
+    "en": "5/8: 2 + 3, sixteenths"
+   },
+   "tip": {
+    "tr": "Bu 5/8 ters gruplanır: 2 + 3. Say: “1 2, 1 2 3”. Kick 1’de, birinci grubun sonundaki onaltılıkta ve en sondaki onaltılıkta; trampet ikinci grubun başında ve o grubun ikinci sekizliğinden sonraki onaltılıkta.",
+    "nl": "Deze 5/8 is andersom gegroepeerd: 2 + 3. Tel: “1 2, 1 2 3”. Kick op 1, op de zestiende aan het eind van de eerste groep en op de allerlaatste zestiende; snare aan het begin van de tweede groep en op de zestiende na de tweede achtste van die groep.",
+    "en": "This 5/8 is grouped the other way: 2 + 3. Count: “1 2, 1 2 3”. Kick on 1, on the sixteenth at the end of the first group and on the very last sixteenth; snare at the start of the second group and on the sixteenth after that group’s second eighth."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-",
+       "SN": "----x--x--",
+       "BD": "x--x-----x"
+      }
+     ]
+    }
+   ],
+   "grp": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "aksak-7-3",
+   "cat": "temel",
+   "level": 3,
+   "ts": "7/8",
+   "sub": 2,
+   "bpm": 100,
+   "goal": 180,
+   "title": {
+    "tr": "7/8: 2 + 2 + 3, trampet onaltılıkta",
+    "nl": "7/8: 2 + 2 + 3, snare op een zestiende",
+    "en": "7/8: 2 + 2 + 3, snare on a sixteenth"
+   },
+   "tip": {
+    "tr": "En zoru: trampet 1’den hemen sonraki onaltılıkta da var. Kick 1’de ve 1. grubun sonunda, 3. grubun başında ve ortasında; trampet 1’in onaltılığında, 2. grubun başında ve sonunda, son sekizlikte. Önce çok yavaş, sayarak.",
+    "nl": "De moeilijkste: de snare speelt ook op de zestiende direct na 1. Kick op 1 en aan het eind van groep 1, aan het begin en in het midden van groep 3; snare op de zestiende na 1, aan het begin en eind van groep 2, en op de laatste achtste. Eerst heel langzaam, hardop tellend.",
+    "en": "The hardest one: the snare also plays on the sixteenth right after 1. Kick on 1 and at the end of group 1, at the start and in the middle of group 3; snare on the sixteenth after 1, at the start and end of group 2, and on the last eighth. Very slowly first, counting out loud."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-",
+       "SN": "-x--x--x----x-",
+       "BD": "x--x----x--x--"
+      }
+     ]
+    }
+   ],
+   "grp": [
+    2,
+    2,
+    3
+   ]
+  },
+  {
    "id": "offbeat-1",
    "cat": "temel",
    "level": 1,
@@ -14600,7 +15153,7 @@
       },
       "items": [
        {
-        "d": "senkop"
+        "d": "bilinen"
        },
        {
         "e": "senkop-1"
@@ -15653,34 +16206,6 @@
    "tags": "kick bas davul bass drum bassdrum 16 onaltılık sixteenth zestiende groove ayak voet foot"
   },
   {
-   "id": "senkop",
-   "cat": "temel",
-   "no": 6,
-   "level": 2,
-   "title": {
-    "tr": "Senkoplu beat’ler",
-    "nl": "Gesyncopeerde beats",
-    "en": "Syncopated beats"
-   },
-   "intro": {
-    "tr": "Senkopta vurgu beklenmedik bir yere, vuruşların arasına kayar. Bu beat’lerde trampet sadece 2 ve 4’te kalmıyor: 2’nin “a”sında da geliyor (noktalı sekizlik + onaltılık), sonra kick ve trampet başka onaltılık yerlere kayıyor. Hi-hat hep sekizlik. Her beat’i önce 70 BPM’de dört kez temiz çal, sonra 5’er BPM artır. Noktalı sekizliği okumakta zorlanırsan önce Nota okuma 9. seviyeye bak.",
-    "nl": "Bij syncope valt de nadruk op een onverwachte plek, tussen de tellen in. In deze beats blijft de snare niet alleen op 2 en 4: hij komt ook op 2-a (gepunteerde achtste + zestiende), daarna schuiven kick en snare naar andere zestiende plekken. De hi-hat speelt steeds achtsten. Speel elke beat eerst vier keer netjes op 70 BPM en ga dan in stappen van 5 BPM omhoog. Is de gepunteerde achtste lastig om te lezen, kijk dan eerst bij Noten lezen, niveau 9.",
-    "en": "In syncopation the accent moves to an unexpected spot, between the beats. In these beats the snare doesn’t stay only on 2 and 4: it also comes on the “a” of 2 (dotted eighth + sixteenth), then the kick and snare move to other sixteenth spots. The hi-hat stays in eighths. Play each beat cleanly four times at 70 BPM first, then go up in steps of 5 BPM. If the dotted eighth is hard to read, look at Reading level 9 first."
-   },
-   "steps": [
-    {
-     "ex": "senkop-1"
-    },
-    {
-     "ex": "senkop-2"
-    },
-    {
-     "ex": "senkop-cumle"
-    }
-   ],
-   "tags": "senkop senkoplu syncope syncopation syncopated gesyncopeerd groove trampet snare noktalı gepunteerd dotted 16 onaltılık zestiende sixteenth"
-  },
-  {
    "id": "hh16",
    "cat": "temel",
    "no": 4,
@@ -15818,7 +16343,7 @@
   {
    "id": "bilinen",
    "cat": "temel",
-   "no": 7,
+   "no": 6,
    "level": 2,
    "title": {
     "tr": "Bilinen beat’ler",
@@ -15826,19 +16351,98 @@
     "en": "Common beats"
    },
    "intro": {
-    "tr": "Şarkılardan bilinen beat’ler; her birinin adı çalındığı şarkıdan geliyor. Önce yavaş, notaya bakarak çal; oturunca şarkıyı aç ve onunla birlikte çal.",
-    "nl": "Bekende beats uit nummers; elke beat is genoemd naar het nummer waarin hij zit. Speel eerst langzaam van de noten; zit hij goed, zet dan het nummer op en speel mee.",
-    "en": "Well-known beats from songs; each one is named after the song it comes from. First play it slowly from the notes; once it sits, put the song on and play along."
+    "tr": "Şarkılarda çok kullanılan beat’ler, kolaydan zora: 12/8 ve shuffle, onaltılık kick’ler, senkoplu trampet, sonra ghost notalı funk groove’ları. Önce yavaş, notaya bakarak çal; oturunca tempoyu artır. Bazılarının adı çalındığı şarkıdan geliyor; diğerlerine de şarkılar eklenecek.",
+    "nl": "Beats die veel in nummers voorkomen, van makkelijk naar moeilijk: 12/8 en shuffle, kicks in zestienden, gesyncopeerde snare, daarna funkgrooves met ghostnoten. Speel eerst langzaam van de noten; zit het goed, verhoog dan het tempo. Sommige zijn genoemd naar het nummer waarin ze zitten; bij de andere komen nog nummers.",
+    "en": "Beats that show up in lots of songs, easy to hard: 12/8 and shuffle, sixteenth-note kicks, syncopated snare, then funk grooves with ghost notes. Play slowly from the notes first; once it sits, raise the tempo. Some are named after the song they come from; songs for the others are coming."
    },
    "steps": [
+    {
+     "ex": "bb-128"
+    },
+    {
+     "ex": "bb-shuffle"
+    },
+    {
+     "ex": "bb-16-1"
+    },
+    {
+     "ex": "bb-16-2"
+    },
+    {
+     "ex": "bb-16-3"
+    },
+    {
+     "ex": "senkop-1"
+    },
+    {
+     "ex": "senkop-2"
+    },
+    {
+     "ex": "senkop-3"
+    },
     {
      "ex": "senkop-4"
     },
     {
-     "ex": "senkop-3"
+     "ex": "senkop-cumle"
+    },
+    {
+     "ex": "bb-16-4"
+    },
+    {
+     "ex": "bb-16-5"
+    },
+    {
+     "ex": "bb-16-6"
+    },
+    {
+     "ex": "bb-16-7"
+    },
+    {
+     "ex": "bb-16-8"
     }
    ],
-   "tags": "common beats bilinen beat bekende beats şarkı song nummer red hot chili peppers rhcp californication scar tissue"
+   "tags": "common beats bilinen beat bekende beats şarkı song nummer red hot chili peppers rhcp californication scar tissue funk ghost ghostnoot shuffle 12/8 blues senkop syncope syncopation gesyncopeerd"
+  },
+  {
+   "id": "aksak",
+   "cat": "temel",
+   "no": 7,
+   "level": 3,
+   "title": {
+    "tr": "Aksak ölçüler (odd time)",
+    "nl": "Oneven maatsoorten (odd time)",
+    "en": "Odd time signatures"
+   },
+   "intro": {
+    "tr": "5/8, 7/8 ve 9/8 gibi ölçülerde vuruşlar eşit gruplara bölünmez: sekizlikler 2’li ve 3’lü gruplanır (ör. 7/8 = 2 + 2 + 3). Notadaki sayım her grubun başında 1’den başlar; grupları yüksek sesle say. Tempo sekizlik notaya göre. Kolaydan zora sıralı.",
+    "nl": "In maatsoorten als 5/8, 7/8 en 9/8 zijn de tellen niet gelijk verdeeld: de achtsten worden in groepen van 2 en 3 gezet (bv. 7/8 = 2 + 2 + 3). De telling in de noten begint bij elke groep opnieuw bij 1; tel de groepen hardop. Het tempo is per achtste noot. Van makkelijk naar moeilijk.",
+    "en": "In meters like 5/8, 7/8 and 9/8 the beats aren’t evenly split: the eighths are grouped in 2s and 3s (e.g. 7/8 = 2 + 2 + 3). The count in the notes starts again at 1 for every group; count the groups out loud. The tempo is per eighth note. Ordered easy to hard."
+   },
+   "steps": [
+    {
+     "ex": "aksak-5-1"
+    },
+    {
+     "ex": "aksak-5-2"
+    },
+    {
+     "ex": "aksak-7-1"
+    },
+    {
+     "ex": "aksak-9-1"
+    },
+    {
+     "ex": "aksak-7-2"
+    },
+    {
+     "ex": "aksak-5-3"
+    },
+    {
+     "ex": "aksak-7-3"
+    }
+   ],
+   "tags": "odd time aksak oneven maatsoort 5/8 7/8 9/8 tek ölçü"
   }
  ]
 }

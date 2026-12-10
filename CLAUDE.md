@@ -41,7 +41,10 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 
 ## Kütüphane
 - Bölümler: Teori, Nota okuma (15 seviye), Teknik ve rudimentler (26 NARD dahil), Groove ve koordinasyon, Stiller, Ataklar, Şarkılar.
-- Groove ve koordinasyon içindeki konular: temel beat'ler → off-beat hi-hat (`offbeat`, Alper'in el yazısı notalarından) → 2/4 parçalarla groove kurucu → 16'lık hi-hat (Moeller ve sırayla) → 16'lık kick → senkoplu beat'ler (`senkop`). → bilinen beat'ler (`bilinen`, "Common beats": şarkılardan bilinen beat'ler, adları şarkıdan; şimdilik Californication = `senkop-4`, Scar Tissue = `senkop-3`, ikisi de RHCP; Senkoplu beat'ler konusundan taşındı, id'ler aynı).
+- Groove ve koordinasyon içindeki konular: temel beat'ler → off-beat hi-hat (`offbeat`, Alper'in el yazısı notalarından) → 2/4 parçalarla groove kurucu → 16'lık hi-hat (Moeller ve sırayla) → 16'lık kick → bilinen beat'ler (`bilinen`, "Common beats") → aksak ölçüler (`aksak`, "Odd time signatures").
+- Bilinen beat'ler (11 Aralık): Alper'in gönderdiği beat'ler, kolaydan zora: 12/8, shuffle, 16'lık kick'ler (`bb-16-1..3`), senkoplu beat'ler (`senkop-1..4`, `senkop-cumle`; eski "Senkoplu beat'ler" konusu kaldırıldı, id'ler aynı), ghost notalı funk (`bb-16-4..8`). Californication = `senkop-4`, Scar Tissue = `senkop-3` (RHCP). Alper diğerlerine şarkıları sonra bulacak; o zaman egzersiz adları şarkı adı olabilir. Kaynak videoların adı/numarası sitede geçmesin.
+- Aksak ölçüler (`aksak-*`): 5/8, 7/8, 9/8, kolaydan zora. `grp` alanı sekizlik grupları ([2,2,3] gibi): bağlama gruplarını ve sayımı belirler (her grup 1'den), 9/8'i bileşik değil gruplu sayar. Tempo sekizlik nota başına (simge ♪).
+- `clip` egzersizleri kategori listesinde "Diğer egzersizler"de görünmez.
 - "Müzikte kullanımı" (`use`) bölümleri 11 Aralık'ta bütün konulardan kaldırıldı (Alper istedi). Yerine: her ritim egzersizinin altına, o ritmin çalındığı şarkılardan kısa bir kesit gelecek, sadece o egzersizde. Biçimini Alper söyleyecek.
 - 16'lık hi-hat Moeller (`hh16-1`, `hh16-2`): aksan her sekizlikte (1 ve an) = shank, aradaki e ve a = tip (Alper'in notu).
 - **Stiller ve Ataklar bölümleri tamamen değişecek**: Alper notaları tek tek gönderecek; gelene kadar bu bölümlere yeni içerik ekleme.
