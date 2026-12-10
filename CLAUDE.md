@@ -41,7 +41,7 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 
 ## Kütüphane
 - Bölümler: Teori, Nota okuma (15 seviye), Teknik ve rudimentler (26 NARD dahil), Groove ve koordinasyon, Stiller, Ataklar, Şarkılar.
-- Groove ve koordinasyon içindeki konular: temel beat'ler → off-beat hi-hat (`offbeat`, Alper'in el yazısı notalarından) → 2/4 parçalarla groove kurucu → 16'lık hi-hat (Moeller ve sırayla) → 16'lık kick → senkoplu beat'ler (`senkop`).
+- Groove ve koordinasyon içindeki konular: temel beat'ler → off-beat hi-hat (`offbeat`, Alper'in el yazısı notalarından) → 2/4 parçalarla groove kurucu → 16'lık hi-hat (Moeller ve sırayla) → 16'lık kick → senkoplu beat'ler (`senkop`). → bilinen beat'ler (`bilinen`, "Common beats": şarkılardan bilinen beat'ler, adları şarkıdan; şimdilik Californication = `senkop-4`, Scar Tissue = `senkop-3`, ikisi de RHCP; Senkoplu beat'ler konusundan taşındı, id'ler aynı).
 - "Müzikte kullanımı" (`use`) bölümleri 11 Aralık'ta bütün konulardan kaldırıldı (Alper istedi). Yerine: her ritim egzersizinin altına, o ritmin çalındığı şarkılardan kısa bir kesit gelecek, sadece o egzersizde. Biçimini Alper söyleyecek.
 - 16'lık hi-hat Moeller (`hh16-1`, `hh16-2`): aksan her sekizlikte (1 ve an) = shank, aradaki e ve a = tip (Alper'in notu).
 - **Stiller ve Ataklar bölümleri tamamen değişecek**: Alper notaları tek tek gönderecek; gelene kadar bu bölümlere yeni içerik ekleme.

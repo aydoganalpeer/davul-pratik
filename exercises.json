@@ -12885,14 +12885,14 @@
    "bpm": 70,
    "goal": 100,
    "title": {
-    "tr": "Kick 3’ün “ve”sine kayıyor",
-    "nl": "De kick schuift naar 3-en",
-    "en": "The kick moves to the “and” of 3"
+    "tr": "Scar Tissue (Red Hot Chili Peppers)",
+    "nl": "Scar Tissue (Red Hot Chili Peppers)",
+    "en": "Scar Tissue (Red Hot Chili Peppers)"
    },
    "tip": {
-    "tr": "3’teki kick kalkıyor ve 3’ün “ve”sine kayıyor. 3. vuruşta sadece hi-hat var; o boşluğu sayarak hisset, kick’i erken çalma.",
-    "nl": "De kick op 3 verdwijnt en schuift naar 3-en. Op tel 3 speelt alleen de hi-hat; voel die ruimte door te tellen en speel de kick niet te vroeg.",
-    "en": "The kick on 3 goes away and moves to the “and” of 3. On beat 3 only the hi-hat plays; feel that space by counting and don’t rush the kick."
+    "tr": "Red Hot Chili Peppers’ın “Scar Tissue” şarkısındaki ritim. Hi-hat sekizlik; kick 1’de ve 3’ün “an”ında; trampet 2’de, 2’nin “a”sında ve 4’te. 3’te kick hi-hat’in arasına, “an”a kayıyor: 3’ü say ama kick’i bekle.",
+    "nl": "Het ritme van “Scar Tissue” van Red Hot Chili Peppers. Hi-hat in achtsten; kick op 1 en 3-en; snare op 2, 2-a en 4. Op 3 schuift de kick tussen de hi-hats, naar “en”: tel 3, maar wacht met de kick.",
+    "en": "The beat from Red Hot Chili Peppers’ “Scar Tissue”. Eighth-note hi-hat; kick on 1 and the “and” of 3; snare on 2, the “a” of 2 and 4. On 3 the kick slides between the hi-hats, to the “and”: count 3, but wait with the kick."
    },
    "lines": [
     {
@@ -12904,7 +12904,8 @@
       }
      ]
     }
-   ]
+   ],
+   "ytq": "Red Hot Chili Peppers Scar Tissue"
   },
   {
    "id": "senkop-4",
@@ -12915,14 +12916,14 @@
    "bpm": 70,
    "goal": 100,
    "title": {
-    "tr": "Trampet 3’ün “e”sinde ve 4’ün “a”sında",
-    "nl": "Snare op 3-e en 4-a",
-    "en": "Snare on the “e” of 3 and the “a” of 4"
+    "tr": "Californication (Red Hot Chili Peppers)",
+    "nl": "Californication (Red Hot Chili Peppers)",
+    "en": "Californication (Red Hot Chili Peppers)"
    },
    "tip": {
-    "tr": "Önceki beat’e iki trampet daha: 3’ün “e”si ve 4’ün “a”sı. 3’te sıra hi-hat, trampet, hi-hat ile kick; 4’te 2’deki figürün aynısı. Yavaş başla, “a”ları kısa ve net çal.",
-    "nl": "Twee snares erbij: 3-e en 4-a. Op 3 is de volgorde hi-hat, snare, hi-hat met kick; op 4 dezelfde figuur als op 2. Begin langzaam en speel de “a”’s kort en duidelijk.",
-    "en": "Two more snares: the “e” of 3 and the “a” of 4. On 3 the order is hi-hat, snare, hi-hat with kick; on 4 the same figure as on 2. Start slowly and keep the “a”s short and clear."
+    "tr": "Red Hot Chili Peppers’ın “Californication” şarkısının ana ritmi. Hi-hat sekizlik; kick 1’de ve 3’ün “an”ında; trampet 2’de, 2’nin “a”sında, 3’ün “e”sinde, 4’te ve 4’ün “a”sında. Yavaş başla, “e” ve “a”ları kısa ve net çal.",
+    "nl": "Het hoofdritme van “Californication” van Red Hot Chili Peppers. Hi-hat in achtsten; kick op 1 en 3-en; snare op 2, 2-a, 3-e, 4 en 4-a. Begin langzaam en speel de “e”’s en “a”’s kort en duidelijk.",
+    "en": "The main beat of Red Hot Chili Peppers’ “Californication”. Eighth-note hi-hat; kick on 1 and the “and” of 3; snare on 2, the “a” of 2, the “e” of 3, 4 and the “a” of 4. Start slowly and keep the “e”s and “a”s short and clear."
    },
    "lines": [
     {
@@ -12934,7 +12935,8 @@
       }
      ]
     }
-   ]
+   ],
+   "ytq": "Red Hot Chili Peppers Californication"
   },
   {
    "id": "senkop-cumle",
@@ -15673,12 +15675,6 @@
      "ex": "senkop-2"
     },
     {
-     "ex": "senkop-3"
-    },
-    {
-     "ex": "senkop-4"
-    },
-    {
      "ex": "senkop-cumle"
     }
    ],
@@ -15818,6 +15814,31 @@
     }
    ],
    "tags": "stil style stijl rock pop funk hiphop hip-hop marş march groove"
+  },
+  {
+   "id": "bilinen",
+   "cat": "temel",
+   "no": 7,
+   "level": 2,
+   "title": {
+    "tr": "Bilinen beat’ler",
+    "nl": "Bekende beats",
+    "en": "Common beats"
+   },
+   "intro": {
+    "tr": "Şarkılardan bilinen beat’ler; her birinin adı çalındığı şarkıdan geliyor. Önce yavaş, notaya bakarak çal; oturunca şarkıyı aç ve onunla birlikte çal.",
+    "nl": "Bekende beats uit nummers; elke beat is genoemd naar het nummer waarin hij zit. Speel eerst langzaam van de noten; zit hij goed, zet dan het nummer op en speel mee.",
+    "en": "Well-known beats from songs; each one is named after the song it comes from. First play it slowly from the notes; once it sits, put the song on and play along."
+   },
+   "steps": [
+    {
+     "ex": "senkop-4"
+    },
+    {
+     "ex": "senkop-3"
+    }
+   ],
+   "tags": "common beats bilinen beat bekende beats şarkı song nummer red hot chili peppers rhcp californication scar tissue"
   }
  ]
 }
