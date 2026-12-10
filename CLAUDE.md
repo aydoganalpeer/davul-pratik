@@ -20,8 +20,8 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - `sw.js`, `manifest.webmanifest`, `icons/`: telefona kurulabilir uygulama (PWA). `sounds/`: davul sesleri.
 
 ## Modlar
-- **Minikler** (`#minik`): her davul kendi renkli satırında. 4 seviye: eller (tomlar ve trampet) → hi-hat → ayak → tomlu ritimler. El satırında `B` iki eli birlikte gösterir.
-- **Çocuklar** (`#cocuk`): duraklar ve şarkı seviyeleri.
+- **Minikler** (`#minik`): Alper'in kullandığı çocuk play-along videoları gibi resimli dizek (`drawMini`, `miniIcon`): her davulun bir çizgisi, solunda davulun renkli resmi, büyük siyah nota başları (zillerde ×), ortak sap, sekizliklerde bağlayıcı çizgi. 4 seviye: eller (tomlar ve trampet) → hi-hat → ayak → tomlu ritimler. El satırında `B` iki eli birlikte gösterir.
+- **Çocuklar** (`#cocuk`): duraklar ve şarkı seviyeleri. Çocuk şarkıları (`kidSong`) kısa döngüler; `yt.id` (resmi albüm sesi) ile "Şarkıyla çal" açılır ve döngü şarkı boyunca tekrar eder (`loopSong`). Haritaları yok: Alper uygulamada "Dokunarak senkronla" ile ayarlayıp "Senkron değerlerini kopyala" ile gönderecek, değerler `yt.map`'e girecek.
 - **Genç ve yetişkin** (ana sayfa): Yollar ve kütüphane.
 
 ## Yollar (`paths.pro`)
@@ -33,7 +33,7 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 
 ## Kütüphane
 - Bölümler: Teori, Nota okuma (15 seviye), Teknik ve rudimentler (26 NARD dahil), Groove ve koordinasyon, Stiller, Ataklar, Şarkılar.
-- Groove ve koordinasyon içindeki konular: temel beat'ler → 2/4 parçalarla groove kurucu → 16'lık hi-hat (Moeller ve sırayla) → 16'lık kick → senkoplu beat'ler (`senkop`).
+- Groove ve koordinasyon içindeki konular: temel beat'ler → off-beat hi-hat (`offbeat`, Alper'in el yazısı notalarından) → 2/4 parçalarla groove kurucu → 16'lık hi-hat (Moeller ve sırayla) → 16'lık kick → senkoplu beat'ler (`senkop`).
 - Konulardaki `use` listesi "Müzikte kullanımı" olarak görünür; Alper önemli beat'lere şarkı kesitleri ekleyecek.
 
 ## Gösterim videoları

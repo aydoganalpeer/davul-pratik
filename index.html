@@ -202,26 +202,33 @@ a.cat.theory:hover{border-color:#fff}
 .mrow{position:relative;display:flex;gap:0;padding:10px clamp(6px,1.6vw,12px) 8px;border-radius:18px;background:#fff;border:2px solid #f3dc8a;margin:10px 0}
 .mrow.you{background:#f2f9ff;border-color:transparent;outline:3px dashed #7dbbea;outline-offset:-3px;padding-top:34px}
 .yt{position:absolute;top:8px;left:50%;transform:translateX(-50%);font:800 17px/1 'Baloo 2',sans-serif;color:#1b6fb3;white-space:nowrap}
-.mlab,.mc{display:flex;flex-direction:column;gap:4px}
-.mlab{flex:0 0 auto;width:clamp(66px,17vw,104px)}
+.mrow{--nw:clamp(22px,6.4vw,42px);--lh:clamp(44px,10.5vw,66px)}
+.mrow.e8{--nw:clamp(16px,4.4vw,30px)}
+.mlab,.mc{display:flex;flex-direction:column;gap:2px}
+.mlab{flex:0 0 auto;width:clamp(52px,13vw,84px)}
 .mc{flex:1 1 0;min-width:0;align-items:stretch;border-radius:10px;padding:0 0 4px;transition:background .08s}
-.mc:not(.off) .lane{box-shadow:inset 2px 0 0 rgba(255,255,255,.9)}
-.mc.on{background:#ffd84a}
+.mc.on{background:#ffe680}
 .mrow.you .mc.on{background:#b9defa}
 .mn,.mlab .sp{height:clamp(26px,6vw,40px);display:flex;align-items:center;justify-content:center}
 .mn{font:800 clamp(20px,5vw,34px)/1 'Baloo 2',sans-serif;color:#2b2100}
 .mc.off .mn{font-size:clamp(14px,3.4vw,20px);color:#b39a4a}
 .mc.on .mn{color:#e5322d}
-.lane{height:clamp(34px,8.4vw,54px);display:flex;align-items:center;justify-content:center}
-.mlab .lane{justify-content:flex-start;gap:5px;padding:0 4px 0 6px;border-radius:10px 0 0 10px;font:700 clamp(10px,2.6vw,15px)/1.05 Archivo,sans-serif;color:#2b2100}
-.mc:last-child .lane{border-radius:0 10px 10px 0}
-.mlab .lane i{flex:none;width:clamp(12px,3vw,18px);height:clamp(12px,3vw,18px);border-radius:50%}
-.dot{display:block;width:clamp(24px,6.6vw,44px);aspect-ratio:1;border-radius:50%;box-shadow:inset 0 -4px 0 rgba(0,0,0,.18);transition:transform .08s}
-.mc.off .dot{width:clamp(18px,5vw,34px)}
-.mc.on .dot{transform:scale(1.15)}
-.dot.rest{width:7px;background:rgba(43,33,0,.18);box-shadow:none}
-.mc.off .dot.rest{width:5px}
-.mrow.you .dot{opacity:.45}
+.mls{position:relative}
+.lane{position:relative;height:var(--lh);display:flex;align-items:center;justify-content:center}
+.mc .lane::before,.mlab .lane::before{content:'';position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:#2b2100;opacity:.45}
+.mlab .lane{justify-content:flex-start}.mlab .lane::before{left:55%}
+.mico{position:relative;z-index:1;display:block;width:calc(var(--lh)*.92);height:calc(var(--lh)*.92);max-width:100%}
+.mico svg{width:100%;height:100%;display:block}
+.nh{position:relative;z-index:1;display:block;width:var(--nw);height:calc(var(--nw)*.74);border-radius:50%;background:#161616;transform:rotate(-22deg)}
+.nx{position:relative;z-index:1;display:block;width:calc(var(--nw)*.84);height:calc(var(--nw)*.84)}
+.nx::before,.nx::after{content:'';position:absolute;left:-10%;right:-10%;top:39%;height:22%;background:#161616;border-radius:2px;transform:rotate(45deg)}
+.nx::after{transform:rotate(-45deg)}
+.stm,.bm,.flg{position:absolute;z-index:1;pointer-events:none}
+.stm{left:calc(50% + var(--nw)/2 - 3px);width:3px;background:#161616;border-radius:2px}
+.bm{left:calc(50% + var(--nw)/2 - 3px);width:calc(100% + 3px);height:clamp(6px,1.6vw,9px);background:#161616}
+.flg{left:calc(50% + var(--nw)/2 - 1px);width:clamp(8px,2.2vw,13px);height:clamp(16px,4vw,26px);border-top-right-radius:100% 60%;border-right:3px solid #161616;border-top:3px solid #161616}
+.mc.on .nh,.mc.on .nx::before,.mc.on .nx::after{background:#e5322d}
+.mrow.you .nh,.mrow.you .nx,.mrow.you .stm,.mrow.you .bm,.mrow.you .flg{opacity:.4}
 .d-SN{background:#e5322d}.d-FT{background:#127a8a}.d-BD{background:#2456d6}.d-HH{background:#d9a000}.d-T1,.d-T2{background:#1f9e5a}.d-CR,.d-RD{background:#8b3fd9}.d-HF{background:#d9a000}
 .hcell{height:clamp(26px,6vw,38px);display:flex;align-items:center;justify-content:center}
 .hcell .hand+.hand{margin-left:-2px}.hcell:has(.hand+.hand) .hand{width:clamp(16px,4.2vw,26px);height:clamp(16px,4.2vw,26px)}
@@ -785,20 +792,41 @@ const HANDSVG='<svg viewBox="0 0 24 24"><path fill="currentColor" d="M6 13V7.5a1
 const HANDC={R:'#ff7a1a',L:'#2bb673'};
 function handEl(c){const e=h('span',{class:'hand '+c,title:T(c==='R'?'hR':'hL')});e.innerHTML=HANDSVG;e.style.color=HANDC[c];return e}
 // minik: no staff; each bar is a row of big coloured circles with the count and the hand
+// little ones: like a big printed play-along chart: one line per drum with its picture at the start, big notes on the lines
+function miniIcon(k){
+  const c=COL[k]||'#555',g='#f6c534',o='#3a2a12';
+  const cym=(y,rx)=>'<ellipse cx="24" cy="'+y+'" rx="'+rx+'" ry="3.8" fill="'+g+'" stroke="#7a5a00" stroke-width="1.6"/>';
+  const drum=(x,y,w,hh,col)=>'<path d="M'+x+' '+y+'v'+hh+'a'+w/2+' 5 0 0 0 '+w+' 0v'+(-hh)+'z" fill="'+col+'" stroke="'+o+'" stroke-width="1.4"/><ellipse cx="'+(x+w/2)+'" cy="'+y+'" rx="'+w/2+'" ry="5" fill="#fbfaf5" stroke="'+o+'" stroke-width="1.4"/>';
+  let s;
+  if(k==='HH'||k==='HF')s='<path d="M24 16V45M17 45h14" stroke="#666" stroke-width="2.4" fill="none" stroke-linecap="round"/>'+cym(19,19)+cym(14,19)+'<path d="M4 6q-3 5 0 10M44 6q3 5 0 10" stroke="'+c+'" stroke-width="2.2" fill="none" stroke-linecap="round"/>';
+  else if(k==='CR'||k==='RD')s='<path d="M24 16V45M17 45h14" stroke="#666" stroke-width="2.4" fill="none" stroke-linecap="round"/><ellipse cx="24" cy="13" rx="20" ry="5" transform="rotate(-12 24 13)" fill="'+g+'" stroke="#7a5a00" stroke-width="1.6"/><circle cx="24" cy="13" r="2.2" fill="'+c+'"/>';
+  else if(k==='BD')s='<path d="M13 39l-5 7M35 39l5 7" stroke="#666" stroke-width="2.6" stroke-linecap="round"/><circle cx="24" cy="23" r="20" fill="'+c+'"/><circle cx="24" cy="23" r="15.5" fill="#f4f4f0"/><circle cx="24" cy="23" r="5" fill="#d4d4cc"/><rect x="21" y="38" width="6" height="9" rx="2" fill="#555"/>';
+  else if(k==='SN')s=drum(6,17,36,15,c)+'<path d="M13 21v13M24 22v14M35 21v13" stroke="#fbe8b0" stroke-width="3" stroke-linecap="round"/>';
+  else if(k==='FT')s=drum(9,11,30,24,c)+'<path d="M12 37l-3 9M36 37l3 9" stroke="#666" stroke-width="2.4" stroke-linecap="round"/>';
+  else s=drum(10,15,28,17,c);
+  const el=h('span',{class:'mico',role:'img','aria-label':T('ins')[k],title:T('ins')[k]});el.innerHTML='<svg viewBox="0 0 48 48" aria-hidden="true">'+s+'</svg>';return el;
+}
 function drawMini(ex,line,li,host){
   host.textContent='';const geo=[];
-  // one lane per drum the exercise uses, high (cymbals) to low (bass drum)
-  const lanes=ex.used.slice().sort((a,b)=>b.ln-a.ln),hands=/[RLB]/i.test(line.st||'');
-  const tint=k=>COL[k]+'24';
+  // one line per drum the exercise uses, high (cymbals) to low (bass drum)
+  const lanes=ex.used.slice().sort((a,b)=>b.ln-a.ln),n=lanes.length,hands=/[RLB]/i.test(line.st||''),e8=ex.sub>1;
+  const cym=k=>/^(HH|CR|RD|HF)$/.test(k);
   line.bars.forEach((bar,bi)=>{
-    const lab=h('div',{class:'mlab','aria-hidden':'true'},h('span',{class:'sp'}),
-      ...lanes.map(i=>h('div',{class:'lane',style:'background:'+tint(i.k)},h('i',{class:'d-'+i.k}),T('ins')[i.k])),hands&&h('span',{class:'hcell'}));
-    const row=h('div',{class:'mrow'+(bar.silent?' you':'')},bar.silent&&h('span',{class:'yt',text:T('yourTurn')}),lab);host.append(row);
-    const cells=[];
+    const has=s=>s>=0&&s<ex.res&&lanes.some(i=>bar[i.k][s]);
+    const lab=h('div',{class:'mlab','aria-hidden':'true'},h('span',{class:'sp'}),h('div',{class:'mls'},...lanes.map(i=>h('div',{class:'lane'},miniIcon(i.k)))),hands&&h('span',{class:'hcell'}));
+    const row=h('div',{class:'mrow'+(e8?' e8':'')+(bar.silent?' you':'')},bar.silent&&h('span',{class:'yt',text:T('yourTurn')}),lab);host.append(row);
+    const cells=[],top=(-0.05/n*100)+'%';
     for(let s=0;s<ex.res;s++){
-      const ch=(line.st[bi*ex.res+s]||' ').trim().toUpperCase();
-      const c=h('div',{class:'mc'+(s%ex.sub?' off':'')},h('b',{class:'mn',text:s%ex.sub?'&':String(s/ex.sub+1)}),
-        ...lanes.map(i=>h('div',{class:'lane',style:'background:'+tint(i.k)},h('i',{class:'dot '+(bar[i.k][s]?'d-'+i.k:'rest')}))),
+      const ch=(line.st[bi*ex.res+s]||' ').trim().toUpperCase(),off=s%ex.sub!==0;
+      const on=lanes.map((i,j)=>bar[i.k][s]?j:-1).filter(j=>j>=0);
+      const ls=h('div',{class:'mls'},...lanes.map(i=>h('div',{class:'lane'},bar[i.k][s]?h('i',{class:cym(i.k)?'nx':'nh'}):null)));
+      if(on.length){
+        // one stem for everything played together; an eighth pair gets a beam, a lone off-beat eighth a flag
+        ls.append(h('i',{class:'stm',style:'top:'+top+';height:'+((Math.max(...on)+0.55)/n*100)+'%'}));
+        if(e8&&!off&&has(s+1))ls.append(h('i',{class:'bm',style:'top:'+top}));
+        else if(e8&&off&&!has(s-1))ls.append(h('i',{class:'flg',style:'top:'+top}));
+      }
+      const c=h('div',{class:'mc'+(off?' off':'')},h('b',{class:'mn',text:off?'&':String(s/ex.sub+1)}),ls,
         hands&&h('span',{class:'hcell'},ch==='R'||ch==='L'?handEl(ch):ch==='B'?[handEl('R'),handEl('L')]:null));
       row.append(c);cells.push(c);
     }
@@ -856,9 +884,12 @@ function makePlayer(ex,full,style,hooks){
   if(yt){const own=LS.get('ytmap.'+ex.id+'.'+yt.id,null);YM=Array.isArray(own)&&own.length>1?own:Array.isArray(yt.map)&&yt.map.length>1?yt.map:null}
   const M0=[];ex.L.reduce((m,l)=>{M0.push(m);return m+l.meas},0);
   const TOT=M0[M0.length-1]+ex.L[ex.L.length-1].meas;
+  // a kid song is a short beat that repeats through the whole song: global bar numbers wrap around the beat
+  const loopSong=!!(yt&&ex.kidSong);
   const Y={mode:false,player:null,ready:false,rate:1,fine:true,asked:0,off:yt?+LS.get('sync.'+ex.id,yt.off??YT_OFF)||0:0,raw:null,t0:0,at:0,sec:0};
   // beats from the start of the song to each bar (a 3/4 bar is shorter)
   const BA=[0];ex.L.forEach(l=>{const X=l.x||ex;for(let k=0;k<l.meas;k++)BA.push(BA[BA.length-1]+X.TN*(X.TD===8?.5:1))});
+  const BAx=m=>loopSong?BA[TOT]*Math.floor(m/TOT)+BA[m%TOT]:BA[Math.min(m,TOT)];
   const segAt=(x,k)=>{let i=0;while(i<YM.length-2&&x>YM[i+1][k])i++;return i};
   const m2t=m=>{const i=segAt(m,0),a=YM[i],b=YM[i+1];return a[1]+(m-a[0])*(b[1]-a[1])/(b[0]-a[0])};
   const t2m=t=>{const i=segAt(t,1),a=YM[i],b=YM[i+1];return a[0]+(t-a[1])*(b[0]-a[0])/(b[1]-a[1])};
@@ -947,7 +978,7 @@ function makePlayer(ex,full,style,hooks){
   const tapN=h('span',{class:'tapn'}),tapMsg=h('p',{class:'tapmsg'});
   const tapBtn=h('button',{class:'tapbig',type:'button',text:T('tapBtn'),onpointerdown:e=>{e.preventDefault();if(!Y.ready)return;TAP.t.push(vtime());tapN.textContent=T('tapN')(TAP.t.length);tapSave.disabled=TAP.t.length<4}});
   const tapSave=h('button',{class:'tapsm',type:'button',text:T('tapSave'),disabled:true,onclick:()=>{
-    const m0=firstDrum(S.cur),xs=TAP.t.map((_,i)=>BA[Math.min(m0+i,TOT)]),n=xs.length;
+    const m0=firstDrum(S.cur),xs=TAP.t.map((_,i)=>BAx(m0+i)),n=xs.length;
     let c=60/ex.bpm,a;
     const c0=c;if(n>=6){const mx=xs.reduce((p,q)=>p+q,0)/n,my=TAP.t.reduce((p,q)=>p+q,0)/n;let sxy=0,sxx=0;xs.forEach((x,i)=>{sxy+=(x-mx)*(TAP.t[i]-my);sxx+=(x-mx)**2});if(sxx>0&&sxy>0)c=sxy/sxx;if(Math.abs(c/c0-1)>.15)c=c0;a=my-c*mx}
     else a=TAP.t.reduce((p,t,i)=>p+t-c*xs[i],0)/n;
@@ -1020,9 +1051,9 @@ function makePlayer(ex,full,style,hooks){
     if(!YM||!ctx||!(OPTS.sDrums||OPTS.sClick)||Y.player.getPlayerState()!==1)return;
     const now=ctx.currentTime,fNow=t2m(vt),fEnd=t2m(vt+.15*Y.rate);
     if(fNow<Y.lastG-.5)Y.lastG=fNow-1e-6;
-    for(let gm=Math.max(0,Math.floor(fNow));gm<=Math.floor(fEnd)&&gm<TOT;gm++){
-      let li=0;while(li<M0.length-1&&gm>=M0[li+1])li++;
-      const ln=ex.L[li],X=ln.x||ex,bar=ln.bars[ln.map[gm-M0[li]]];
+    for(let gm=Math.max(0,Math.floor(fNow));gm<=Math.floor(fEnd)&&(loopSong||gm<TOT);gm++){
+      const gl=loopSong?gm%TOT:gm;let li=0;while(li<M0.length-1&&gl>=M0[li+1])li++;
+      const ln=ex.L[li],X=ln.x||ex,bar=ln.bars[ln.map[gl-M0[li]]];
       for(let s=0;s<X.res;s++){
         const f=gm+s/X.res;if(f<=Y.lastG+1e-9||f<fNow-1e-9||f>=fEnd)continue;Y.lastG=f;
         const at=now+(m2t(f)-vt)/Y.rate;if(at<now)continue;
@@ -1037,12 +1068,12 @@ function makePlayer(ex,full,style,hooks){
     if(TAP.on||!YM){S.raf=requestAnimationFrame(frameY);return}
     const mf=t2m(vt);
     schedY(vt);
-    if(LP.r&&mf>=M0[LP.r.li]+LP.r.m1+1){if(performance.now()>(Y.hold||0))seekLoop()}
-    else if(OPTS.loopSec&&mf>=M0[Y.sec]+ex.L[Y.sec].meas){if(performance.now()>(Y.hold||0)){seekSec(Y.sec);Y.hold=performance.now()+800}}
-    else if(mf>=TOT){stop(true);S.cur=first;showLine(first);return}
+    if(LP.r&&!loopSong&&mf>=M0[LP.r.li]+LP.r.m1+1){if(performance.now()>(Y.hold||0))seekLoop()}
+    else if(OPTS.loopSec&&song&&mf>=M0[Y.sec]+ex.L[Y.sec].meas){if(performance.now()>(Y.hold||0)){seekSec(Y.sec);Y.hold=performance.now()+800}}
+    else if(mf>=TOT&&!loopSong){stop(true);S.cur=first;showLine(first);return}
     else if(mf>=0){
-      const gm=Math.floor(mf);let li=0;while(li<M0.length-1&&gm>=M0[li+1])li++;
-      const l=ex.L[li],m=gm-M0[li];
+      const gm=Math.floor(mf),gl=loopSong?gm%TOT:gm;let li=0;while(li<M0.length-1&&gl>=M0[li+1])li++;
+      const l=ex.L[li],m=gl-M0[li];
       const X=l.x||ex;if(m<l.meas)show({line:li,bi:l.map[m],m,s:Math.min(X.res-1,Math.floor((mf-gm)*X.res)),loop:0});
       if(gm!==Y.lastM){if(Y.lastM!=null&&gm===Y.lastM+1&&++Y.bars%4===0&&hooks.onLoop)hooks.onLoop();Y.lastM=gm}
     }

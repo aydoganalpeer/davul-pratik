@@ -2241,6 +2241,9 @@
     "tr": "Bum bum ta! Şarkı boyunca hep aynı ritim. Önce ellerle, sonra ayak ve elle.",
     "nl": "Boem boem tak! Het hele nummer hetzelfde ritme. Eerst met de handen, dan met voet en hand.",
     "en": "Boom boom clap! The same beat through the whole song. Hands first, then foot and hand."
+   },
+   "yt": {
+    "id": "6eCIQSHY8UI"
    }
   },
   {
@@ -2378,7 +2381,10 @@
       }
      ]
     }
-   ]
+   ],
+   "yt": {
+    "id": "KxKV_E-wB10"
+   }
   },
   {
    "id": "seven-nation",
@@ -2515,7 +2521,10 @@
       }
      ]
     }
-   ]
+   ],
+   "yt": {
+    "id": "D_QLxj8jCF0"
+   }
   },
   {
    "id": "another-one",
@@ -2692,6 +2701,9 @@
     "tr": "Seviye 4'te bas davul her vuruşta: 1, 2, 3, 4.",
     "nl": "In level 4 speelt de bassdrum op elke tel: 1, 2, 3, 4.",
     "en": "In level 4 the bass drum plays every beat: 1, 2, 3, 4."
+   },
+   "yt": {
+    "id": "b72gdhV_rXM"
    }
   },
   {
@@ -2864,7 +2876,10 @@
       }
      ]
     }
-   ]
+   ],
+   "yt": {
+    "id": "Kr4EQDVETuA"
+   }
   },
   {
    "id": "uptown-funk",
@@ -3001,7 +3016,10 @@
       }
      ]
     }
-   ]
+   ],
+   "yt": {
+    "id": "tYvFa2ARD24"
+   }
   },
   {
    "id": "believer",
@@ -3138,7 +3156,10 @@
       }
      ]
     }
-   ]
+   ],
+   "yt": {
+    "id": "Kx7B-XvmFtE"
+   }
   },
   {
    "id": "golden",
@@ -3275,7 +3296,10 @@
       }
      ]
     }
-   ]
+   ],
+   "yt": {
+    "id": "9_bTl2vvYQg"
+   }
   },
   {
    "id": "oku-1-1",
@@ -12251,6 +12275,101 @@
      ]
     }
    ]
+  },
+  {
+   "id": "offbeat-1",
+   "cat": "temel",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 70,
+   "goal": 110,
+   "title": {
+    "tr": "Hi-hat sadece “ve”lerde",
+    "nl": "Hi-hat alleen op de “en”",
+    "en": "Hi-hat only on the “and”s"
+   },
+   "tip": {
+    "tr": "Vuruşlarda kick ve trampet, aralarda (“ve”lerde) aksanlı hi-hat: ayak ya da sol el, sonra sağ el; ikisi hiç aynı anda çalmıyor. Yüksek sesle “1 ve 2 ve” say, hi-hat’i “ve”lerde vur.",
+    "nl": "Op de tellen kick en snare, ertussen (op de “en”) een geaccentueerde hi-hat: voet of linkerhand, dan rechterhand; ze spelen nooit tegelijk. Tel hardop “1 en 2 en” en sla de hi-hat op de “en”.",
+    "en": "Kick and snare on the beats, an accented hi-hat in between (on the “and”s): foot or left hand, then right hand; they never play together. Count “1 and 2 and” out loud and hit the hi-hat on the “and”s."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "-X-X-X-X",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "offbeat-2",
+   "cat": "temel",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 70,
+   "goal": 110,
+   "title": {
+    "tr": "3’ün “ve”sine ikinci kick",
+    "nl": "Een tweede kick op 3-en",
+    "en": "A second kick on the “and” of 3"
+   },
+   "tip": {
+    "tr": "Aynı off-beat hi-hat, ama 3’ün “ve”sinde kick de var: orada hi-hat ile kick birlikte. Önce ilk ölçüyü, sonra ikinciyi tekrarla, sonra ikisini art arda çal.",
+    "nl": "Dezelfde off-beat hi-hat, maar op 3-en speelt ook de kick: daar klinken hi-hat en kick samen. Herhaal eerst de eerste maat, dan de tweede, en speel ze daarna achter elkaar.",
+    "en": "The same off-beat hi-hat, but the kick also plays on the “and” of 3: there the hi-hat and kick sound together. Loop the first bar, then the second, then play them in a row."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "-X-X-X-X",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      },
+      {
+       "HH": "-X-X-X-X",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "offbeat-3",
+   "cat": "temel",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 70,
+   "goal": 110,
+   "title": {
+    "tr": "Sekizlik hi-hat, aksan “ve”lerde",
+    "nl": "Achtsten op de hi-hat, accent op de “en”",
+    "en": "Eighth-note hi-hat, accents on the “and”s"
+   },
+   "tip": {
+    "tr": "Hi-hat artık bütün sekizliklerde, ama vurgu “ve”lerde: vuruşlarda hafif, “ve”lerde güçlü. Kick ve trampet önceki beat’le aynı.",
+    "nl": "De hi-hat speelt nu alle achtsten, met de nadruk op de “en”: licht op de tellen, sterk op de “en”. Kick en snare blijven zoals in de vorige beat.",
+    "en": "The hi-hat now plays every eighth, with the accent on the “and”s: light on the beats, strong on the “and”s. Kick and snare stay as in the previous beat."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xXxXxXxX",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      }
+     ]
+    }
+   ]
   }
  ],
  "paths": {
@@ -13340,6 +13459,12 @@
       },
       "items": [
        {
+        "d": "offbeat"
+       },
+       {
+        "e": "offbeat-1"
+       },
+       {
         "e": "open-hh"
        },
        {
@@ -14131,6 +14256,34 @@
     }
    ],
    "tags": "beat rock temel basic basis groove kick 8 sekizlik achtsten eighth"
+  },
+  {
+   "id": "offbeat",
+   "cat": "temel",
+   "no": 1.5,
+   "level": 1,
+   "title": {
+    "tr": "Off-beat hi-hat",
+    "nl": "Off-beat hi-hat",
+    "en": "Off-beat hi-hat"
+   },
+   "intro": {
+    "tr": "Hi-hat vuruşların arasına, “ve”lere geçiyor; kick ve trampet vuruşlarda kalıyor. Disko ve dans müziğinin tipik sesi. Eller ve ayak sırayla çalıştığı için koordinasyonu güzel geliştirir. Her beat’i önce 70 BPM’de dört kez temiz çal, sonra 5’er BPM artır.",
+    "nl": "De hi-hat schuift naar tussen de tellen, op de “en”; kick en snare blijven op de tellen. Het typische geluid van disco en dance. Omdat handen en voet om de beurt spelen, is het goed voor je coördinatie. Speel elke beat eerst vier keer netjes op 70 BPM en ga dan in stappen van 5 BPM omhoog.",
+    "en": "The hi-hat moves between the beats, onto the “and”s; kick and snare stay on the beats. The typical sound of disco and dance music. Since hands and foot take turns, it’s great for coordination. Play each beat cleanly four times at 70 BPM first, then go up in steps of 5 BPM."
+   },
+   "steps": [
+    {
+     "ex": "offbeat-1"
+    },
+    {
+     "ex": "offbeat-2"
+    },
+    {
+     "ex": "offbeat-3"
+    }
+   ],
+   "tags": "off-beat offbeat hi-hat hihat ve en and disko disco dance aksan accent sekizlik achtsten eighth"
   },
   {
    "id": "rud-tek",
