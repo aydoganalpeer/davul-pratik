@@ -1,7 +1,7 @@
 {
-  "name": "Davul Pratik",
-  "short_name": "Davul Pratik",
-  "description": "Alper Aydoğan — davul pratik uygulaması",
+  "name": "Drum Lab",
+  "short_name": "Drum Lab",
+  "description": "Drum Lab — Alper Aydoğan'ın davul pratik uygulaması",
   "lang": "tr",
   "start_url": "./",
   "scope": "./",

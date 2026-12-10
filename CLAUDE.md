@@ -1,7 +1,8 @@
-# Davul Pratik: çalışma notları
+# Drum Lab (eski adı Davul Pratik): çalışma notları
 
 Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygulaması. Arayüz Türkçe, Hollandaca ve İngilizce. Alper Türkçe yazar, ona Türkçe cevap ver.
 
+- Uygulamanın adı **Drum Lab** (10 Aralık 2026'da Alper seçti; üç dilde de aynı). Repo ve site adresi şimdilik `davul-pratik` olarak kalıyor.
 - Canlı site: https://aydoganalpeer.github.io/davul-pratik/ (GitHub Pages, bu repo)
 - Claude artifact kopyası: slug 0a845aa6-41df-43a9-9895-dfd31b05b301. Her yayında repo ile birlikte o da güncellenir.
 
