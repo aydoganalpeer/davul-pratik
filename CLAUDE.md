@@ -7,6 +7,7 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 
 ## Kurallar (Alper'in istekleri)
 - Mesaj ya da e-posta göndermeden önce mutlaka Alper'e sor.
+- El renkleri: sağ el turuncu, sol el pembe. Davul renkleri (`COL`) ile çakışan renk kullanma.
 - YouTube senkronunun varsayılanı **0** (`YT_OFF`). −0.10 s sadece ilk şarkıda tutmuştu, genel değil. Senkronu ofsetle değil, ölçü haritasını (`yt.map`) sese göre doğru kurarak sağla; olmazsa Alper uygulamadan kendisi ayarlar.
 - Şarkılarda klip değil, **resmi audio / albüm sesi** kullan.
 - 21 Guns notasyonunun alındığı videodaki kişinin adı asla geçmeyecek.
@@ -20,7 +21,7 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - `sw.js`, `manifest.webmanifest`, `icons/`: telefona kurulabilir uygulama (PWA). `sounds/`: davul sesleri.
 
 ## Modlar
-- **Minikler** (`#minik`): Alper'in kullandığı çocuk play-along videoları gibi resimli dizek (`drawMini`, `miniIcon`): her davulun bir çizgisi, solunda davulun renkli resmi, büyük siyah nota başları (zillerde ×), ortak sap, sekizliklerde bağlayıcı çizgi. 4 seviye: eller (tomlar ve trampet) → hi-hat → ayak → tomlu ritimler. El satırında `B` iki eli birlikte gösterir.
+- **Minikler** (`#minik`): Alper'in kullandığı çocuk play-along videoları gibi resimli dizek (`drawMini`, `miniIcon`): her davulun bir çizgisi, solunda davulun renkli resmi, davulun renginde büyük nota başları (zillerde ×; çalan nota büyür), siyah saplar, ortak sap, sekizliklerde bağlayıcı çizgi. 4 seviye: eller (tomlar ve trampet) → hi-hat → ayak → tomlu ritimler. El satırında `B` iki eli birlikte gösterir.
 - **Çocuklar** (`#cocuk`): duraklar ve şarkı seviyeleri. Çocuk şarkıları (`kidSong`) kısa döngüler; `yt.id` (resmi albüm sesi) ile "Şarkıyla çal" açılır ve döngü şarkı boyunca tekrar eder (`loopSong`). Haritaları yok: Alper uygulamada "Dokunarak senkronla" ile ayarlayıp "Senkron değerlerini kopyala" ile gönderecek, değerler `yt.map`'e girecek.
 - **Genç ve yetişkin** (ana sayfa): Yollar ve kütüphane.
 

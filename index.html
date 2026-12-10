@@ -219,15 +219,15 @@ a.cat.theory:hover{border-color:#fff}
 .mlab .lane{justify-content:flex-start}.mlab .lane::before{left:55%}
 .mico{position:relative;z-index:1;display:block;width:calc(var(--lh)*.92);height:calc(var(--lh)*.92);max-width:100%}
 .mico svg{width:100%;height:100%;display:block}
-.nh{position:relative;z-index:1;display:block;width:var(--nw);height:calc(var(--nw)*.74);border-radius:50%;background:#161616;transform:rotate(-22deg)}
-.nx{position:relative;z-index:1;display:block;width:calc(var(--nw)*.84);height:calc(var(--nw)*.84)}
-.nx::before,.nx::after{content:'';position:absolute;left:-10%;right:-10%;top:39%;height:22%;background:#161616;border-radius:2px;transform:rotate(45deg)}
+.nh{position:relative;z-index:1;display:block;width:var(--nw);height:calc(var(--nw)*.74);border-radius:50%;background:var(--c,#161616);transform:rotate(-22deg);transition:transform .08s}
+.nx{position:relative;z-index:1;display:block;width:calc(var(--nw)*.84);height:calc(var(--nw)*.84);transition:transform .08s}
+.nx::before,.nx::after{content:'';position:absolute;left:-10%;right:-10%;top:39%;height:22%;background:var(--c,#161616);border-radius:2px;transform:rotate(45deg)}
 .nx::after{transform:rotate(-45deg)}
 .stm,.bm,.flg{position:absolute;z-index:1;pointer-events:none}
 .stm{left:calc(50% + var(--nw)/2 - 3px);width:3px;background:#161616;border-radius:2px}
 .bm{left:calc(50% + var(--nw)/2 - 3px);width:calc(100% + 3px);height:clamp(6px,1.6vw,9px);background:#161616}
 .flg{left:calc(50% + var(--nw)/2 - 1px);width:clamp(8px,2.2vw,13px);height:clamp(16px,4vw,26px);border-top-right-radius:100% 60%;border-right:3px solid #161616;border-top:3px solid #161616}
-.mc.on .nh,.mc.on .nx::before,.mc.on .nx::after{background:#e5322d}
+.mc.on .nh{transform:rotate(-22deg) scale(1.2)}.mc.on .nx{transform:scale(1.2)}
 .mrow.you .nh,.mrow.you .nx,.mrow.you .stm,.mrow.you .bm,.mrow.you .flg{opacity:.4}
 .d-SN{background:#e5322d}.d-FT{background:#127a8a}.d-BD{background:#2456d6}.d-HH{background:#d9a000}.d-T1,.d-T2{background:#1f9e5a}.d-CR,.d-RD{background:#8b3fd9}.d-HF{background:#d9a000}
 .hcell{height:clamp(26px,6vw,38px);display:flex;align-items:center;justify-content:center}
@@ -819,7 +819,7 @@ function drawMini(ex,line,li,host){
     for(let s=0;s<ex.res;s++){
       const ch=(line.st[bi*ex.res+s]||' ').trim().toUpperCase(),off=s%ex.sub!==0;
       const on=lanes.map((i,j)=>bar[i.k][s]?j:-1).filter(j=>j>=0);
-      const ls=h('div',{class:'mls'},...lanes.map(i=>h('div',{class:'lane'},bar[i.k][s]?h('i',{class:cym(i.k)?'nx':'nh'}):null)));
+      const ls=h('div',{class:'mls'},...lanes.map(i=>h('div',{class:'lane'},bar[i.k][s]?h('i',{class:cym(i.k)?'nx':'nh',style:'--c:'+COL[i.k]}):null)));
       if(on.length){
         // one stem for everything played together; an eighth pair gets a beam, a lone off-beat eighth a flag
         ls.append(h('i',{class:'stm',style:'top:'+top+';height:'+((Math.max(...on)+0.55)/n*100)+'%'}));
