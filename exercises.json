@@ -14260,12 +14260,12 @@
   {
    "id": "offbeat",
    "cat": "temel",
-   "no": 1.5,
+   "no": 2,
    "level": 1,
    "title": {
-    "tr": "Off-beat hi-hat",
-    "nl": "Off-beat hi-hat",
-    "en": "Off-beat hi-hat"
+    "tr": "Off-beat hi-hat groove’ları",
+    "nl": "Off-beat hi-hat grooves",
+    "en": "Off-beat hi-hat grooves"
    },
    "intro": {
     "tr": "Hi-hat vuruşların arasına, “ve”lere geçiyor; kick ve trampet vuruşlarda kalıyor. Disko ve dans müziğinin tipik sesi. Eller ve ayak sırayla çalıştığı için koordinasyonu güzel geliştirir. Her beat’i önce 70 BPM’de dört kez temiz çal, sonra 5’er BPM artır.",
@@ -14283,7 +14283,7 @@
      "ex": "offbeat-3"
     }
    ],
-   "tags": "off-beat offbeat hi-hat hihat ve en and disko disco dance aksan accent sekizlik achtsten eighth"
+   "tags": "offbeat off-beat off beat hi-hat hihat hh groove groovelar grooves ve en and disko disco dance aksan accent sekizlik achtsten eighth"
   },
   {
    "id": "rud-tek",
@@ -14630,7 +14630,7 @@
   {
    "id": "kick16",
    "cat": "temel",
-   "no": 4,
+   "no": 5,
    "level": 2,
    "title": {
     "tr": "16’lık kick kombinasyonları",
@@ -14681,7 +14681,7 @@
   {
    "id": "senkop",
    "cat": "temel",
-   "no": 5,
+   "no": 6,
    "level": 2,
    "title": {
     "tr": "Senkoplu beat’ler",
@@ -14715,7 +14715,7 @@
   {
    "id": "hh16",
    "cat": "temel",
-   "no": 3,
+   "no": 4,
    "level": 2,
    "title": {
     "tr": "16’lık hi-hat groove’ları",
@@ -14754,7 +14754,7 @@
   {
    "id": "groove24",
    "cat": "temel",
-   "no": 2,
+   "no": 3,
    "level": 1,
    "title": {
     "tr": "Parçalarla groove kur (2/4 + 2/4)",
