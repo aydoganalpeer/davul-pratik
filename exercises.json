@@ -5810,7 +5810,7 @@
    "goal": 123,
    "ytq": "Bon Jovi Livin' on a Prayer",
    "yt": {
-    "id": "lDK9QqIzhwk",
+    "id": "CuUefy9bT9U",
     "map": [
      [
       0,
@@ -7136,7 +7136,17 @@
     }
    ],
    "yt": {
-    "id": "fV4DiAyExN0"
+    "id": "2kB3JxcZUUM",
+    "map": [
+     [
+      0,
+      2.7
+     ],
+     [
+      77,
+      225.35
+     ]
+    ]
    }
   },
   {
@@ -7428,7 +7438,17 @@
     }
    ],
    "yt": {
-    "id": "ktvTqknDobU"
+    "id": "w3viBe2Q0P8",
+    "map": [
+     [
+      0,
+      -27.7
+     ],
+     [
+      60,
+      183.2
+     ]
+    ]
    }
   },
   {
@@ -7714,7 +7734,17 @@
     }
    ],
    "yt": {
-    "id": "ApXoWvfEYVU"
+    "id": "2xRfeHRVF1I",
+    "map": [
+     [
+      0,
+      1.0
+     ],
+     [
+      54,
+      145.0
+     ]
+    ]
    }
   },
   {
@@ -8181,15 +8211,15 @@
     }
    ],
    "yt": {
-    "id": "Soa3gO7tL-c",
+    "id": "hBvJyi3fbtA",
     "map": [
      [
       0,
-      26.3
+      0.36
      ],
      [
       88,
-      279.23
+      253.29
      ]
     ]
    }

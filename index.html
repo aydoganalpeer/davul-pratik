@@ -792,7 +792,7 @@ function makePlayer(ex,full,style,hooks){
   // song + video: global bar numbers, and a map bar <-> video seconds
   // a song may have a video without a bar map yet: then the map is set by tapping along (saved on this device)
   const yt=ex.yt&&ex.yt.id?ex.yt:null;let YM=null;
-  if(yt){const own=LS.get('ytmap.'+ex.id,null);YM=Array.isArray(own)&&own.length>1?own:Array.isArray(yt.map)&&yt.map.length>1?yt.map:null}
+  if(yt){const own=LS.get('ytmap.'+ex.id+'.'+yt.id,null);YM=Array.isArray(own)&&own.length>1?own:Array.isArray(yt.map)&&yt.map.length>1?yt.map:null}
   const M0=[];ex.L.reduce((m,l)=>{M0.push(m);return m+l.meas},0);
   const TOT=M0[M0.length-1]+ex.L[ex.L.length-1].meas;
   const Y={mode:false,player:null,ready:false,rate:1,fine:true,asked:0,off:yt?+LS.get('sync.'+ex.id,yt.off??YT_OFF)||0:0,raw:null,t0:0,at:0,sec:0};
@@ -891,17 +891,17 @@ function makePlayer(ex,full,style,hooks){
     const c0=c;if(n>=6){const mx=xs.reduce((p,q)=>p+q,0)/n,my=TAP.t.reduce((p,q)=>p+q,0)/n;let sxy=0,sxx=0;xs.forEach((x,i)=>{sxy+=(x-mx)*(TAP.t[i]-my);sxx+=(x-mx)**2});if(sxx>0&&sxy>0)c=sxy/sxx;if(Math.abs(c/c0-1)>.15)c=c0;a=my-c*mx}
     else a=TAP.t.reduce((p,t,i)=>p+t-c*xs[i],0)/n;
     const pts=[0];for(let m=1;m<TOT;m++)if(BA[m+1]-BA[m]!==BA[m]-BA[m-1])pts.push(m);pts.push(TOT);
-    YM=[...new Set(pts)].map(m=>[m,Math.round((a+c*BA[m])*1000)/1000]);LS.set('ytmap.'+ex.id,YM);
-    Y.off=0;LS.set('sync.'+ex.id,0);syncV.textContent=fmtOff();
+    YM=[...new Set(pts)].map(m=>[m,Math.round((a+c*BA[m])*1000)/1000]);LS.set('ytmap.'+ex.id+'.'+yt.id,YM);
+    Y.off=YT_OFF;LS.set('sync.'+ex.id,YT_OFF);syncV.textContent=fmtOff();
     tapMsg.textContent=T('tapDone')(Math.round(60/c*10)/10);tapEnd()}});
   const tapCopy=h('button',{class:'tapsm',type:'button',text:T('tapCopy'),onclick:()=>{const v=ex.id+' '+JSON.stringify(YM);try{navigator.clipboard.writeText(v).then(()=>{tapCopy.textContent=T('copied')},()=>prompt('',v))}catch(e){}}});
-  const tapReset=h('button',{class:'tapsm',type:'button',text:T('tapReset'),onclick:()=>{LS.set('ytmap.'+ex.id,null);YM=Array.isArray(yt.map)&&yt.map.length>1?yt.map:null;tapMsg.textContent='';paintTap()}});
+  const tapReset=h('button',{class:'tapsm',type:'button',text:T('tapReset'),onclick:()=>{LS.set('ytmap.'+ex.id+'.'+yt.id,null);YM=Array.isArray(yt.map)&&yt.map.length>1?yt.map:null;tapMsg.textContent='';paintTap()}});
   const tapPanel=h('div',{class:'tapp',hidden:true},h('p',{text:T('tapHelp')}),tapBtn,tapN,h('div',{class:'tapr'},tapSave,h('button',{class:'tapsm',type:'button',text:T('cancel'),onclick:()=>tapEnd()})));
   const tapOpen=h('button',{class:'tapsm',type:'button',text:T('tapOpen'),onclick:()=>{TAP.on=true;TAP.t=[];tapN.textContent=T('tapN')(0);tapSave.disabled=true;tapPanel.hidden=false;tapOpen.hidden=true;tapMsg.textContent='';markTap();if(Y.ready)seekSec(S.cur)}});
   // mark the bar to start tapping on
   function markTap(){const m=firstDrum(S.cur);let li=0;while(li<M0.length-1&&m>=M0[li+1])li++;const l=ex.L[li],k=m-M0[li];if(k<l.meas){if(li!==S.cur){S.cur=li;showLine(li)}show({line:li,bi:l.map[k],m:k,s:0,loop:0})}}
   function tapEnd(){TAP.on=false;tapPanel.hidden=true;tapOpen.hidden=false;paintTap()}
-  function paintTap(){tapCopy.hidden=!YM;tapReset.hidden=!LS.get('ytmap.'+ex.id,null);if(!YM&&!TAP.on&&!tapMsg.textContent)tapMsg.textContent=T('tapNeed')}
+  function paintTap(){tapCopy.hidden=!YM;tapReset.hidden=!LS.get('ytmap.'+ex.id+'.'+yt.id,null);if(!YM&&!TAP.on&&!tapMsg.textContent)tapMsg.textContent=T('tapNeed')}
   const video=yt&&full?h('div',{class:'vbox',hidden:true},h('div',{class:'vfr'},vtarget),
     h('div',{class:'tapw'},tapMsg,tapPanel,h('div',{class:'tapr'},tapOpen,tapCopy,tapReset)),
     h('div',{class:'sync'},h('span',{text:T('syncH')}),h('button',{'aria-label':'−0.05 s',onclick:()=>nudge(-.05),text:'−'}),syncV,h('button',{'aria-label':'+0.05 s',onclick:()=>nudge(.05),text:'+'}),h('small',{text:T('syncHelp')}))):null;
