@@ -12150,15 +12150,15 @@
     "en": "One-handed sixteenths"
    },
    "tip": {
-    "tr": "Tek elle onaltılık, Moeller tekniğiyle: her vuruşta (1, 2, 3, 4) bagetin yan tarafı (omzu) hi-hat’in kenarına iner ve aksanlı, dolgun bir ses çıkar; aradaki “e, an, a” notalarında bagetin ucu hi-hat’in üstüne hafifçe dokunur. Kol aşağı iner, bilek takip eder; dört nota tek bir dalga gibi akar. Sol el 2 ve 4’te trampette.",
-    "nl": "Zestienden met één hand, met de moellertechniek: op elke tel (1, 2, 3, 4) komt de zijkant (de schouder) van de stok op de rand van de hi-hat, een vol geaccentueerd geluid; op de “e, en, a” ertussen tikt de punt van de stok licht op de hi-hat. De arm gaat omlaag, de pols volgt; vier noten in één golf. Links speelt op 2 en 4 de snare.",
-    "en": "One-handed sixteenths with the Moeller technique: on every beat (1, 2, 3, 4) the side (shoulder) of the stick strikes the edge of the hi-hat for a full, accented sound; on the “e, and, a” in between the tip of the stick lightly taps the top of the hi-hat. The arm drops, the wrist follows; four notes in one wave. The left hand plays the snare on 2 and 4."
+    "tr": "Tek elle onaltılık, Moeller tekniğiyle: “1” ve “an”da (her sekizlikte) aksan var; bagetin gövdesi (shank) hi-hat’in kenarına iner, dolgun bir ses çıkar. Aradaki “e” ve “a”da aksan yok; bagetin ucu (tip) hi-hat’in üstüne hafifçe dokunur. Kısaca: aksan = shank, aksansız = tip. Kol aşağı iner, bilek takip eder; iki nota tek bir dalga gibi akar: aşağı (shank), yukarı (tip). Sol el 2 ve 4’te trampette.",
+    "nl": "Zestienden met één hand, met de moellertechniek: op “1” en “en” (elke achtste) een accent; de schacht (shank) van de stok komt op de rand van de hi-hat, een vol geluid. Op de “e” en “a” ertussen geen accent; de punt (tip) van de stok tikt licht op de hi-hat. Kort gezegd: accent = shank, geen accent = tip. De arm gaat omlaag, de pols volgt; twee noten in één golf: omlaag (shank), omhoog (tip). Links speelt op 2 en 4 de snare.",
+    "en": "One-handed sixteenths with the Moeller technique: accents on “1” and “and” (every eighth note); the shank of the stick strikes the edge of the hi-hat for a full sound. On the “e” and “a” in between, no accent; the tip of the stick lightly taps the top of the hi-hat. In short: accent = shank, no accent = tip. The arm drops, the wrist follows; two notes in one wave: down (shank), up (tip). The left hand plays the snare on 2 and 4."
    },
    "lines": [
     {
      "bars": [
       {
-       "HH": "XxxxXxxxXxxxXxxx",
+       "HH": "XxXxXxXxXxXxXxXx",
        "SN": "----x-------x---",
        "BD": "x-------x-------"
       }
@@ -12181,15 +12181,15 @@
     "en": "One hand, kick on 3 and “and”"
    },
    "tip": {
-    "tr": "Aynı Moeller hi-hat; kick 1’de, 3’te ve 3’ün “an”ında. Tek elle onaltılık, Moeller tekniğiyle: her vuruşta (1, 2, 3, 4) bagetin yan tarafı (omzu) hi-hat’in kenarına iner ve aksanlı, dolgun bir ses çıkar; aradaki “e, an, a” notalarında bagetin ucu hi-hat’in üstüne hafifçe dokunur. Kol aşağı iner, bilek takip eder; dört nota tek bir dalga gibi akar. Sol el 2 ve 4’te trampette.",
-    "nl": "Dezelfde moeller-hi-hat; kick op 1, op 3 en op 3-en. Zestienden met één hand, met de moellertechniek: op elke tel (1, 2, 3, 4) komt de zijkant (de schouder) van de stok op de rand van de hi-hat, een vol geaccentueerd geluid; op de “e, en, a” ertussen tikt de punt van de stok licht op de hi-hat. De arm gaat omlaag, de pols volgt; vier noten in één golf. Links speelt op 2 en 4 de snare.",
-    "en": "The same Moeller hi-hat; kick on 1, on 3 and on the “and” of 3. One-handed sixteenths with the Moeller technique: on every beat (1, 2, 3, 4) the side (shoulder) of the stick strikes the edge of the hi-hat for a full, accented sound; on the “e, and, a” in between the tip of the stick lightly taps the top of the hi-hat. The arm drops, the wrist follows; four notes in one wave. The left hand plays the snare on 2 and 4."
+    "tr": "Aynı Moeller hi-hat; kick 1’de, 3’te ve 3’ün “an”ında. Tek elle onaltılık, Moeller tekniğiyle: “1” ve “an”da (her sekizlikte) aksan var; bagetin gövdesi (shank) hi-hat’in kenarına iner, dolgun bir ses çıkar. Aradaki “e” ve “a”da aksan yok; bagetin ucu (tip) hi-hat’in üstüne hafifçe dokunur. Kısaca: aksan = shank, aksansız = tip. Kol aşağı iner, bilek takip eder; iki nota tek bir dalga gibi akar: aşağı (shank), yukarı (tip). Sol el 2 ve 4’te trampette.",
+    "nl": "Dezelfde moeller-hi-hat; kick op 1, op 3 en op 3-en. Zestienden met één hand, met de moellertechniek: op “1” en “en” (elke achtste) een accent; de schacht (shank) van de stok komt op de rand van de hi-hat, een vol geluid. Op de “e” en “a” ertussen geen accent; de punt (tip) van de stok tikt licht op de hi-hat. Kort gezegd: accent = shank, geen accent = tip. De arm gaat omlaag, de pols volgt; twee noten in één golf: omlaag (shank), omhoog (tip). Links speelt op 2 en 4 de snare.",
+    "en": "The same Moeller hi-hat; kick on 1, on 3 and on the “and” of 3. One-handed sixteenths with the Moeller technique: accents on “1” and “and” (every eighth note); the shank of the stick strikes the edge of the hi-hat for a full sound. On the “e” and “a” in between, no accent; the tip of the stick lightly taps the top of the hi-hat. In short: accent = shank, no accent = tip. The arm drops, the wrist follows; two notes in one wave: down (shank), up (tip). The left hand plays the snare on 2 and 4."
    },
    "lines": [
     {
      "bars": [
       {
-       "HH": "XxxxXxxxXxxxXxxx",
+       "HH": "XxXxXxXxXxXxXxXx",
        "SN": "----x-------x---",
        "BD": "x-------x-x-----"
       }
