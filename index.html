@@ -179,7 +179,7 @@ a.cat.theory:hover{border-color:#fff}
 .tapn{color:#ddd;font-weight:600}
 .syncv{font-variant-numeric:tabular-nums;min-width:7ch;text-align:center;font-weight:600;color:#fff}
 .sync small{flex-basis:100%;text-align:center;color:#8e8e93;font-size:13px}
-.opt.sopt{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
+.opt.sopt{background:var(--red);border-color:var(--red);color:#fff;font-weight:600;text-decoration:none}
 .opt.sopt input{accent-color:#fff}
 .m-mini .opt,.m-mini .bpm button,.m-mini .seg{background:#ffe28a;border-color:#e8b800;color:#2b2100}.m-mini .seg button{color:#5a4600}.m-mini .seg button[aria-pressed=true]{background:#2b2100;color:#ffcd3c}
 .m-mini .bv small{color:#5a4600}
@@ -1021,7 +1021,8 @@ function makePlayer(ex,full,style,hooks){
   const sOpt=k=>h('label',{class:'opt',hidden:true},h('input',{type:'checkbox',checked:OPTS[k]?true:null,onchange:e=>{OPTS[k]=e.target.checked;LS.set('opts',OPTS);if(k==='sSong')applyVol();Y.lastG=-1e9}}),T(k));
   const songOpts=video?[sOpt('sSong'),sOpt('sDrums'),sOpt('sClick')]:[];
   function applyVol(){if(Y.ready)try{OPTS.sSong?Y.player.unMute():Y.player.mute()}catch(e){}}
-  if(songOpt)ytApi().then(ok=>{if(ok)songOpt.hidden=false});
+  // the Claude copy cannot load YouTube: instead of hiding the option, link to the same page on the site
+  if(songOpt)ytApi().then(ok=>{if(ok)songOpt.hidden=false;else if(!/\.github\.io$/.test(location.hostname))songOpt.replaceWith(h('a',{class:'opt sopt',href:APP_URL+location.hash,target:'_blank',rel:'noopener',text:'▶ '+T('withSong')+' ↗'}))});
   updLp();
   const tp=h('div',{class:'tp'+(full?'':' mini')},playBtn,bpmBox,spd,lpBtn,
     full&&!mini&&h('div',{class:'opts'},songOpt,...songOpts,...drumOpts,pick&&opt('chain'),song&&opt('loopSec'),!song&&opt('ramp')));
