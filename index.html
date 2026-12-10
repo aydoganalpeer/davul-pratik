@@ -224,6 +224,7 @@ a.cat.theory:hover{border-color:#fff}
 .mrow.you .dot{opacity:.45}
 .d-SN{background:#e5322d}.d-FT{background:#127a8a}.d-BD{background:#2456d6}.d-HH{background:#d9a000}.d-T1,.d-T2{background:#1f9e5a}.d-CR,.d-RD{background:#8b3fd9}.d-HF{background:#d9a000}
 .hcell{height:clamp(26px,6vw,38px);display:flex;align-items:center;justify-content:center}
+.hcell .hand+.hand{margin-left:-2px}.hcell:has(.hand+.hand) .hand{width:clamp(16px,4.2vw,26px);height:clamp(16px,4.2vw,26px)}
 .hand{width:clamp(20px,5vw,30px);height:clamp(20px,5vw,30px);display:block}
 .hand.L{transform:scaleX(-1)}
 .mleg{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 18px;margin:12px 0 2px;font-size:15px;color:#555}
@@ -337,7 +338,8 @@ a.cat.theory:hover{border-color:#fff}
 .mt{display:flex;flex-direction:column;gap:12px;height:100%;padding:18px;border-radius:20px;background:#fff6d6;border:2px solid #ffe28a;text-decoration:none;color:#2b2100;transition:transform .15s,border-color .15s}
 .mt:hover{transform:translateY(-2px);border-color:#f0b700}
 .mt h3{margin:0;font-size:24px;line-height:1.1}
-.mp{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.mp i{width:22px;height:22px;border-radius:50%}.mp i.s{width:14px;height:14px}.mp i.rest{border:2px dashed #e3c96a}
+.mp{display:flex;flex-direction:column;gap:3px}.mpl{display:flex;align-items:center;justify-content:space-around;height:24px;border-radius:7px;padding:0 4px}.mp i{width:16px;height:16px;border-radius:50%;flex:none}.mp i.s{width:11px;height:11px}.mp i.rest{width:4px;height:4px;background:rgba(43,33,0,.2)}
+.mlv{margin:30px 0 12px}.mlv:first-of-type{margin-top:8px}.mlv h2{margin:0;font-size:clamp(22px,4vw,28px);color:#2b2100}.mlv p{margin:4px 0 0;color:#5a4600}
 /* çocuk: level road */
 .road{list-style:none;margin:0;padding:0;position:relative;max-width:760px}
 .road::before{content:'';position:absolute;left:33px;top:30px;bottom:30px;border-left:5px dotted #9fb3e8}
@@ -743,7 +745,7 @@ function handEl(c){const e=h('span',{class:'hand '+c,title:T(c==='R'?'hR':'hL')}
 function drawMini(ex,line,li,host){
   host.textContent='';const geo=[];
   // one lane per drum the exercise uses, high (cymbals) to low (bass drum)
-  const lanes=ex.used.slice().sort((a,b)=>b.ln-a.ln),hands=/[RL]/i.test(line.st||'');
+  const lanes=ex.used.slice().sort((a,b)=>b.ln-a.ln),hands=/[RLB]/i.test(line.st||'');
   const tint=k=>COL[k]+'24';
   line.bars.forEach((bar,bi)=>{
     const lab=h('div',{class:'mlab','aria-hidden':'true'},h('span',{class:'sp'}),
@@ -754,7 +756,7 @@ function drawMini(ex,line,li,host){
       const ch=(line.st[bi*ex.res+s]||' ').trim().toUpperCase();
       const c=h('div',{class:'mc'+(s%ex.sub?' off':'')},h('b',{class:'mn',text:s%ex.sub?'&':String(s/ex.sub+1)}),
         ...lanes.map(i=>h('div',{class:'lane',style:'background:'+tint(i.k)},h('i',{class:'dot '+(bar[i.k][s]?'d-'+i.k:'rest')}))),
-        hands&&h('span',{class:'hcell'},ch==='R'||ch==='L'?handEl(ch):null));
+        hands&&h('span',{class:'hcell'},ch==='R'||ch==='L'?handEl(ch):ch==='B'?[handEl('R'),handEl('L')]:null));
       row.append(c);cells.push(c);
     }
     geo.push({mini:true,cells,row,cnt:[],stk:[]});
@@ -762,7 +764,7 @@ function drawMini(ex,line,li,host){
   return geo;
 }
 function miniKey(host,ex){
-  const used=ex.used.slice().sort((a,b)=>b.ln-a.ln),st=ex.L.some(l=>/[RL]/i.test(l.st));
+  const used=ex.used.slice().sort((a,b)=>b.ln-a.ln),st=ex.L.some(l=>/[RLB]/i.test(l.st));
   host.replaceChildren(...(st?[h('span',{},handEl('R'),T('hR')),h('span',{},handEl('L'),T('hL'))]:[]));
 }
 function drawKey(host,items){
@@ -1238,12 +1240,15 @@ function viewKit(){
 }
 const readCard=()=>{const a=h('a',{class:'kcard',href:'#k-okuma'},h('span'),h('div',{},h('h2',{text:T('readH')}),h('p',{text:T('readP')})));a.style.background='#e6efff';a.style.borderColor='#a9c2f5';a.style.color='#0f2a66';a.firstChild.innerHTML='<svg viewBox="0 0 110 96" aria-hidden="true"><g stroke="#0f2a66" stroke-width="2"><path d="M6 30h98M6 42h98M6 54h98M6 66h98M6 78h98" opacity=".35"/></g><g fill="#e5322d"><ellipse cx="26" cy="60" rx="8" ry="6"/><ellipse cx="52" cy="60" rx="8" ry="6"/><ellipse cx="78" cy="60" rx="8" ry="6"/></g><path d="M33 60V22M59 60V22M85 60V22M59 22h26" stroke="#0f2a66" stroke-width="3"/></svg>';return a};
 const kitCard=()=>{const a=h('a',{class:'kcard',href:'#davul'},h('span'),h('div',{},h('h2',{text:T('kitH')}),h('p',{text:T('kitP')})));a.firstChild.innerHTML=ART.kid;return a};
-function miniPrev(ex){const b=ex.L[0].bars[0],out=[];for(let s=0;s<ex.res;s++){const hit=INST.find(i=>b[i.k][s]);out.push(h('i',{class:(hit?'d-'+hit.k:'rest')+(s%ex.sub?' s':'')}))}return h('div',{class:'mp','aria-hidden':'true'},out)}
+function miniPrev(ex){const b=ex.L[0].bars[0],lanes=ex.used.slice().sort((a,c)=>c.ln-a.ln);
+  return h('div',{class:'mp','aria-hidden':'true'},lanes.map(i=>h('div',{class:'mpl',style:'background:'+COL[i.k]+'1f'},Array.from({length:ex.res},(_,s)=>h('i',{class:(b[i.k][s]?'d-'+i.k:'rest')+(s%ex.sub?' s':'')})))))}
 function viewMini(){
   document.title=T('md').mini+' · '+T('app');
   const list=(DB.paths.mini||[]).map(exById).filter(Boolean);
+  const tiles=items=>h('ul',{class:'mts'},items.map(e=>{const n=starsOf(starKey(e.id));return h('li',{},h('a',{class:'mt',href:'#e-'+e.id},miniPrev(e),h('h3',{text:tx(e.title)}),n?starRow(n):null))}));
+  const LV=DB.paths.miniLv||[],groups=LV.length?LV.map(g=>({title:g.title,desc:g.desc,items:g.items.map(exById).filter(Boolean)})):[{items:list}];
   view.replaceChildren(hero(null,T('miniHero'),T('miniIntro')),
-    h('section',{class:'band'},h('div',{class:'wrap'},kitCard(),h('ul',{class:'mts'},list.map(e=>{const n=starsOf(starKey(e.id));return h('li',{},h('a',{class:'mt',href:'#e-'+e.id},miniPrev(e),h('h3',{text:tx(e.title)}),n?starRow(n):null))})))));
+    h('section',{class:'band'},h('div',{class:'wrap'},kitCard(),...groups.map(g=>[g.title&&h('div',{class:'mlv'},h('h2',{text:tx(g.title)}),g.desc&&h('p',{text:tx(g.desc)})),tiles(g.items)]).flat())));
 }
 const STOPC=['#ff7a1a','#e5322d','#1f9e5a','#8b3fd9','#1f6fd9','#c98a00'];
 function viewKid(){

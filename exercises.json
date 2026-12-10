@@ -916,7 +916,72 @@
     "tr": "Sağ el, sol el, sırayla. Her daire bir vuruş. Saymayı birlikte yapın: 1, 2, 3, 4.",
     "nl": "Rechts, links, om de beurt. Elke cirkel is één slag. Tel samen: 1, 2, 3, 4.",
     "en": "Right, left, taking turns. Each circle is one hit. Count together: 1, 2, 3, 4."
-   }
+   },
+   "mlv": 1
+  },
+  {
+   "id": "m-yavas-hizli",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 66,
+   "title": {
+    "tr": "Yavaş, hızlı",
+    "nl": "Langzaam, snel",
+    "en": "Slow, fast"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-"
+      },
+      {
+       "SN": "xxxxxxxx"
+      }
+     ],
+     "st": "R L R L RLRLRLRL"
+    }
+   ],
+   "tip": {
+    "tr": "Önce yürüyoruz, sonra koşuyoruz. Küçük daireler arada çalınır.",
+    "nl": "Eerst lopen we, dan rennen we. De kleine cirkels speel je ertussen.",
+    "en": "First we walk, then we run. The small circles go in between."
+   },
+   "mlv": 1
+  },
+  {
+   "id": "m-cal-dur",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 70,
+   "title": {
+    "tr": "Çal ve dur",
+    "nl": "Spelen en stoppen",
+    "en": "Play and stop"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xx--"
+      },
+      {
+       "SN": "xx--"
+      }
+     ],
+     "st": "RL  RL  "
+    }
+   ],
+   "tip": {
+    "tr": "İki vuruş, sonra eller havada iki vuruş bekle.",
+    "nl": "Twee slagen, dan handen omhoog en twee tellen wachten.",
+    "en": "Two hits, then hands up and wait for two beats."
+   },
+   "mlv": 1
   },
   {
    "id": "m-buyuk-kucuk",
@@ -949,7 +1014,114 @@
     "tr": "Mavi daire büyük davul (sağ el), kırmızı daire küçük davul (sol el).",
     "nl": "Blauwe cirkel is de grote trom (rechterhand), rode cirkel de kleine trom (linkerhand).",
     "en": "Blue circle is the big drum (right hand), red circle the small drum (left hand)."
-   }
+   },
+   "mlv": 1
+  },
+  {
+   "id": "m-tom-trampet",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 70,
+   "title": {
+    "tr": "Tom 1, trampet",
+    "nl": "Tom 1, snare",
+    "en": "Tom 1, snare"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "T1": "x-x-",
+       "SN": "-x-x"
+      },
+      {
+       "T1": "x-x-",
+       "SN": "-x-x"
+      }
+     ],
+     "st": "RLRLRLRL"
+    }
+   ],
+   "tip": {
+    "tr": "Sağ el 1 ve 3'te yeşil tom 1'e, sol el 2 ve 4'te trampete.",
+    "nl": "Rechts op 1 en 3 op de groene tom 1, links op 2 en 4 op de snare.",
+    "en": "Right hand on the green tom 1 on 1 and 3, left hand on the snare on 2 and 4."
+   },
+   "mlv": 1
+  },
+  {
+   "id": "m-uc-davul",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 70,
+   "title": {
+    "tr": "Üç davul",
+    "nl": "Drie trommen",
+    "en": "Three drums"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "FT": "x---",
+       "SN": "-x-x",
+       "T1": "--x-"
+      },
+      {
+       "FT": "x---",
+       "SN": "-x-x",
+       "T1": "--x-"
+      }
+     ],
+     "st": "RLRLRLRL"
+    }
+   ],
+   "tip": {
+    "tr": "Yer tomu, trampet, tom 1, trampet. Sağ el tomlarda, sol el trampette.",
+    "nl": "Floortom, snare, tom 1, snare. Rechts op de toms, links op de snare.",
+    "en": "Floor tom, snare, tom 1, snare. Right hand on the toms, left hand on the snare."
+   },
+   "mlv": 1
+  },
+  {
+   "id": "m-merdiven",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 70,
+   "title": {
+    "tr": "Tom merdiveni",
+    "nl": "Tomtrap",
+    "en": "Tom stairs"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "T1": "x---",
+       "SN": "-x--",
+       "FT": "--x-"
+      },
+      {
+       "T1": "x---",
+       "SN": "-x--",
+       "FT": "--x-"
+      }
+     ],
+     "st": "RLR RLR "
+    }
+   ],
+   "tip": {
+    "tr": "Merdivenden in: üstteki tom 1, ortadaki trampet, alttaki yer tomu, sonra bir vuruş dinlen.",
+    "nl": "De trap af: bovenaan tom 1, in het midden de snare, onderaan de floortom, dan één tel rust.",
+    "en": "Walk down the stairs: tom 1 at the top, the snare in the middle, the floor tom at the bottom, then rest for one beat."
+   },
+   "mlv": 1
   },
   {
    "id": "m-iki-tom",
@@ -982,7 +1154,8 @@
     "tr": "1 ve 3'te yer tomuna sağ elle iki kez (1 ve), 2 ve 4'te trampete sol elle bir kez.",
     "nl": "Op 1 en 3 twee keer de floortom met rechts (1 en), op 2 en 4 één keer de snare met links.",
     "en": "On 1 and 3 hit the floor tom twice with the right hand (1 and), on 2 and 4 the snare once with the left."
-   }
+   },
+   "mlv": 1
   },
   {
    "id": "m-tom1",
@@ -1015,7 +1188,8 @@
     "tr": "Aynı ritim, bu sefer yeşil tom 1'de: iki kez tom, bir kez trampet.",
     "nl": "Hetzelfde ritme, nu op de groene tom 1: twee keer tom, één keer snare.",
     "en": "The same beat, now on the green tom 1: tom twice, snare once."
-   }
+   },
+   "mlv": 1
   },
   {
    "id": "m-tom-turu",
@@ -1050,7 +1224,8 @@
     "tr": "Önce yer tomu, sonra tom 1: iki yer tomu, trampet, iki tom 1, trampet. Her turda tom değişir.",
     "nl": "Eerst floortom, dan tom 1: twee keer floortom, snare, twee keer tom 1, snare. Elke ronde een andere tom.",
     "en": "Floor tom first, then tom 1: two floor toms, snare, two tom 1s, snare. Each round a different tom."
-   }
+   },
+   "mlv": 1
   },
   {
    "id": "m-tom-turu-2",
@@ -1091,69 +1266,8 @@
     "tr": "Bir ölçü yer tomu, bir ölçü tom 1. Trampet hep 2 ve 4'te.",
     "nl": "Eén maat floortom, één maat tom 1. De snare blijft op 2 en 4.",
     "en": "One bar floor tom, one bar tom 1. The snare stays on 2 and 4."
-   }
-  },
-  {
-   "id": "m-yavas-hizli",
-   "cat": "_mini",
-   "level": 1,
-   "ts": "4/4",
-   "sub": 2,
-   "bpm": 66,
-   "title": {
-    "tr": "Yavaş, hızlı",
-    "nl": "Langzaam, snel",
-    "en": "Slow, fast"
    },
-   "lines": [
-    {
-     "bars": [
-      {
-       "SN": "x-x-x-x-"
-      },
-      {
-       "SN": "xxxxxxxx"
-      }
-     ],
-     "st": "R L R L RLRLRLRL"
-    }
-   ],
-   "tip": {
-    "tr": "Önce yürüyoruz, sonra koşuyoruz. Küçük daireler arada çalınır.",
-    "nl": "Eerst lopen we, dan rennen we. De kleine cirkels speel je ertussen.",
-    "en": "First we walk, then we run. The small circles go in between."
-   }
-  },
-  {
-   "id": "m-cal-dur",
-   "cat": "_mini",
-   "level": 1,
-   "ts": "4/4",
-   "sub": 1,
-   "bpm": 70,
-   "title": {
-    "tr": "Çal ve dur",
-    "nl": "Spelen en stoppen",
-    "en": "Play and stop"
-   },
-   "lines": [
-    {
-     "bars": [
-      {
-       "SN": "xx--"
-      },
-      {
-       "SN": "xx--"
-      }
-     ],
-     "st": "RL  RL  "
-    }
-   ],
-   "tip": {
-    "tr": "İki vuruş, sonra eller havada iki vuruş bekle.",
-    "nl": "Twee slagen, dan handen omhoog en twee tellen wachten.",
-    "en": "Two hits, then hands up and wait for two beats."
-   }
+   "mlv": 1
   },
   {
    "id": "m-yanki",
@@ -1185,7 +1299,8 @@
     "tr": "Önce dinle, sonra aynısını sen çal. Mavi bölümde davul susar, sıra sende.",
     "nl": "Eerst luisteren, dan speel jij hetzelfde. In het blauwe deel zwijgt de drum: jouw beurt.",
     "en": "Listen first, then play the same. In the blue part the drum is quiet: your turn."
-   }
+   },
+   "mlv": 1
   },
   {
    "id": "m-wwry",
@@ -1218,7 +1333,252 @@
     "tr": "Queen şarkısı: büyük davula iki kez, küçük davula bir kez. Bum bum ta!",
     "nl": "Het nummer van Queen: twee keer op de grote trom, één keer op de kleine. Boem boem tak!",
     "en": "The Queen song: twice on the big drum, once on the small one. Boom boom clap!"
-   }
+   },
+   "mlv": 1
+  },
+  {
+   "id": "m-hh-saat",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 70,
+   "title": {
+    "tr": "Hi-hat saati",
+    "nl": "Hi-hat-klok",
+    "en": "Hi-hat clock"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx"
+      },
+      {
+       "HH": "xxxx"
+      }
+     ],
+     "st": "RRRRRRRR"
+    }
+   ],
+   "tip": {
+    "tr": "Sağ el hi-hat'te, her vuruşta bir kez: tik, tak, tik, tak. Saat gibi düzgün.",
+    "nl": "Rechterhand op de hi-hat, op elke tel één keer: tik, tak, tik, tak. Netjes als een klok.",
+    "en": "Right hand on the hi-hat, once on every beat: tick, tock, tick, tock. Steady like a clock."
+   },
+   "mlv": 2
+  },
+  {
+   "id": "m-hh-4",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 66,
+   "title": {
+    "tr": "Hi-hat ve 4'te trampet",
+    "nl": "Hi-hat en snare op 4",
+    "en": "Hi-hat and snare on 4"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx",
+       "SN": "---x"
+      },
+      {
+       "HH": "xxxx",
+       "SN": "---x"
+      }
+     ],
+     "st": "RRRBRRRB"
+    }
+   ],
+   "tip": {
+    "tr": "Hi-hat hep devam eder. Sadece 4'te sol el de trampete vurur: iki el birlikte.",
+    "nl": "De hi-hat loopt door. Alleen op 4 speelt links ook de snare: twee handen tegelijk.",
+    "en": "The hi-hat keeps going. Only on 4 the left hand hits the snare too: both hands together."
+   },
+   "mlv": 2
+  },
+  {
+   "id": "m-hh-24",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 66,
+   "title": {
+    "tr": "Hi-hat, 2 ve 4'te trampet",
+    "nl": "Hi-hat, snare op 2 en 4",
+    "en": "Hi-hat, snare on 2 and 4"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx",
+       "SN": "-x-x"
+      },
+      {
+       "HH": "xxxx",
+       "SN": "-x-x"
+      }
+     ],
+     "st": "RBRBRBRB"
+    }
+   ],
+   "tip": {
+    "tr": "Sağ el her vuruşta hi-hat, sol el 2 ve 4'te trampet.",
+    "nl": "Rechts op elke tel de hi-hat, links op 2 en 4 de snare.",
+    "en": "Right hand on the hi-hat every beat, left hand on the snare on 2 and 4."
+   },
+   "mlv": 2
+  },
+  {
+   "id": "m-hh-once-sonra",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 66,
+   "title": {
+    "tr": "Önce hi-hat, sonra trampet",
+    "nl": "Eerst hi-hat, dan snare",
+    "en": "Hi-hat first, then snare"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx"
+      },
+      {
+       "HH": "xxxx",
+       "SN": "-x-x"
+      },
+      {
+       "HH": "xxxx"
+      },
+      {
+       "HH": "xxxx",
+       "SN": "-x-x"
+      }
+     ],
+     "st": "RRRRRBRBRRRRRBRB"
+    }
+   ],
+   "tip": {
+    "tr": "Bir ölçü sadece hi-hat, bir ölçü trampet de katılır. Hi-hat hiç durmaz.",
+    "nl": "Eén maat alleen hi-hat, één maat doet de snare mee. De hi-hat stopt nooit.",
+    "en": "One bar hi-hat alone, one bar the snare joins in. The hi-hat never stops."
+   },
+   "mlv": 2
+  },
+  {
+   "id": "m-ayak-1-3",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 66,
+   "title": {
+    "tr": "Bum ... ta",
+    "nl": "Boem ... tak",
+    "en": "Boom ... tap"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "BD": "x---",
+       "SN": "--x-"
+      },
+      {
+       "BD": "x---",
+       "SN": "--x-"
+      }
+     ],
+     "st": "  L   L "
+    }
+   ],
+   "tip": {
+    "tr": "Ayakla 1'de bas davul, elle 3'te trampet. Arada bekle.",
+    "nl": "Met de voet de bassdrum op 1, met de hand de snare op 3. Daartussen wachten.",
+    "en": "Bass drum with the foot on 1, snare with the hand on 3. Wait in between."
+   },
+   "mlv": 3
+  },
+  {
+   "id": "m-ayak-hh",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 66,
+   "title": {
+    "tr": "Bum ... ta, hi-hat ile",
+    "nl": "Boem ... tak met hi-hat",
+    "en": "Boom ... tap with hi-hat"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx",
+       "BD": "x---",
+       "SN": "--x-"
+      },
+      {
+       "HH": "xxxx",
+       "BD": "x---",
+       "SN": "--x-"
+      }
+     ],
+     "st": "RRBRRRBR"
+    }
+   ],
+   "tip": {
+    "tr": "Hi-hat her vuruşta. 1'de ayak, 3'te trampet.",
+    "nl": "Hi-hat op elke tel. Voet op 1, snare op 3.",
+    "en": "Hi-hat on every beat. Foot on 1, snare on 3."
+   },
+   "mlv": 3
+  },
+  {
+   "id": "m-bum-ta",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 70,
+   "title": {
+    "tr": "Bum ta bum ta",
+    "nl": "Boem tak boem tak",
+    "en": "Boom tap boom tap"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "BD": "x-x-",
+       "SN": "-x-x"
+      },
+      {
+       "BD": "x-x-",
+       "SN": "-x-x"
+      }
+     ],
+     "st": " L L L L"
+    }
+   ],
+   "tip": {
+    "tr": "Ayak 1 ve 3'te, el 2 ve 4'te: sırayla ayak, el, ayak, el.",
+    "nl": "Voet op 1 en 3, hand op 2 en 4: om de beurt voet, hand, voet, hand.",
+    "en": "Foot on 1 and 3, hand on 2 and 4: foot, hand, foot, hand."
+   },
+   "mlv": 3
   },
   {
    "id": "m-ilk-ritim",
@@ -1253,7 +1613,198 @@
     "tr": "Üç satır, üç davul: sağ el her vuruşta hi-hat, sol el 2 ve 4'te trampet, ayak 1 ve 3'te bas davul. Önce tek tek, sonra birlikte.",
     "nl": "Drie rijen, drie drums: rechts op elke tel de hi-hat, links op 2 en 4 de snare, voet op 1 en 3 de bassdrum. Eerst los, dan samen.",
     "en": "Three rows, three drums: right hand on the hi-hat every beat, left hand on the snare on 2 and 4, foot on the bass drum on 1 and 3. One at a time first, then together."
-   }
+   },
+   "mlv": 3
+  },
+  {
+   "id": "m-orman",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 70,
+   "title": {
+    "tr": "Orman davulu",
+    "nl": "Jungletrom",
+    "en": "Jungle drum"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "BD": "x-x-",
+       "FT": "-x--",
+       "SN": "---x"
+      },
+      {
+       "BD": "x-x-",
+       "FT": "-x--",
+       "SN": "---x"
+      }
+     ],
+     "st": " R L R L"
+    }
+   ],
+   "tip": {
+    "tr": "Ayak, yer tomu, ayak, trampet. Ayak ve eller sırayla konuşur.",
+    "nl": "Voet, floortom, voet, snare. Voet en handen om de beurt.",
+    "en": "Foot, floor tom, foot, snare. Foot and hands take turns."
+   },
+   "mlv": 4
+  },
+  {
+   "id": "m-tom-ritmi",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 66,
+   "title": {
+    "tr": "Tom ritmi",
+    "nl": "Tomritme",
+    "en": "Tom beat"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "FT": "xxxx",
+       "SN": "-x-x",
+       "BD": "x-x-"
+      },
+      {
+       "FT": "xxxx",
+       "SN": "-x-x",
+       "BD": "x-x-"
+      }
+     ],
+     "st": "RBRBRBRB"
+    }
+   ],
+   "tip": {
+    "tr": "İlk ritmin aynısı, ama sağ el hi-hat yerine yer tomunda. Kocaman bir ses!",
+    "nl": "Hetzelfde als je eerste ritme, maar rechts speelt op de floortom in plaats van de hi-hat. Een groot geluid!",
+    "en": "The same as your first beat, but the right hand plays the floor tom instead of the hi-hat. A big sound!"
+   },
+   "mlv": 4
+  },
+  {
+   "id": "m-wwry-ayak",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 81,
+   "title": {
+    "tr": "Bum bum ta, ayakla",
+    "nl": "Boem boem tak met de voet",
+    "en": "Boom boom tap with the foot"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "BD": "xx--xx--",
+       "SN": "--x---x-"
+      },
+      {
+       "BD": "xx--xx--",
+       "SN": "--x---x-"
+      }
+     ],
+     "st": "  L   L   L   L "
+    }
+   ],
+   "tip": {
+    "tr": "We Will Rock You'nun ritmi: ayakla iki kez bas davul, elle bir kez trampet.",
+    "nl": "Het ritme van We Will Rock You: twee keer de bassdrum met de voet, één keer de snare met de hand.",
+    "en": "The We Will Rock You beat: bass drum twice with the foot, snare once with the hand."
+   },
+   "mlv": 4
+  },
+  {
+   "id": "m-tom-turu-ayak",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 66,
+   "title": {
+    "tr": "Ayaklı tom turu",
+    "nl": "Tomronde met voet",
+    "en": "Tom round with the foot"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "FT": "xx------",
+       "SN": "--x---x-",
+       "T1": "----xx--",
+       "BD": "x---x---"
+      },
+      {
+       "FT": "xx------",
+       "SN": "--x---x-",
+       "T1": "----xx--",
+       "BD": "x---x---"
+      }
+     ],
+     "st": "RRL RRL RRL RRL "
+    }
+   ],
+   "tip": {
+    "tr": "Tom turu, ama 1 ve 3'te ayak da vurur: yer tomuyla ve tom 1'le birlikte.",
+    "nl": "De tomronde, maar op 1 en 3 speelt de voet mee: samen met de floortom en tom 1.",
+    "en": "The tom round, but on 1 and 3 the foot plays too: together with the floor tom and tom 1."
+   },
+   "mlv": 4
+  },
+  {
+   "id": "m-hh-tom",
+   "cat": "_mini",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 66,
+   "title": {
+    "tr": "Hi-hat ve tomlar",
+    "nl": "Hi-hat en toms",
+    "en": "Hi-hat and toms"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxx",
+       "SN": "-x-x",
+       "BD": "x-x-"
+      },
+      {
+       "FT": "x-x-",
+       "T1": "-x-x",
+       "BD": "x-x-"
+      },
+      {
+       "HH": "xxxx",
+       "SN": "-x-x",
+       "BD": "x-x-"
+      },
+      {
+       "FT": "x-x-",
+       "T1": "-x-x",
+       "BD": "x-x-"
+      }
+     ],
+     "st": "RBRBRLRLRBRBRLRL"
+    }
+   ],
+   "tip": {
+    "tr": "Bir ölçü ilk ritmin, bir ölçü tomlar: yer tomu, tom 1, yer tomu, tom 1. Ayak hep 1 ve 3'te.",
+    "nl": "Eén maat je eerste ritme, één maat toms: floortom, tom 1, floortom, tom 1. De voet blijft op 1 en 3.",
+    "en": "One bar your first beat, one bar toms: floor tom, tom 1, floor tom, tom 1. The foot stays on 1 and 3."
+   },
+   "mlv": 4
   },
   {
    "id": "kid-1",
@@ -10676,16 +11227,119 @@
  "paths": {
   "mini": [
    "m-tek",
+   "m-yavas-hizli",
+   "m-cal-dur",
    "m-buyuk-kucuk",
+   "m-tom-trampet",
+   "m-uc-davul",
+   "m-merdiven",
    "m-iki-tom",
    "m-tom1",
    "m-tom-turu",
    "m-tom-turu-2",
-   "m-yavas-hizli",
-   "m-cal-dur",
    "m-yanki",
    "m-wwry",
-   "m-ilk-ritim"
+   "m-hh-saat",
+   "m-hh-4",
+   "m-hh-24",
+   "m-hh-once-sonra",
+   "m-ayak-1-3",
+   "m-ayak-hh",
+   "m-bum-ta",
+   "m-ilk-ritim",
+   "m-orman",
+   "m-tom-ritmi",
+   "m-wwry-ayak",
+   "m-tom-turu-ayak",
+   "m-hh-tom"
+  ],
+  "miniLv": [
+   {
+    "id": "m1",
+    "title": {
+     "tr": "1 · Eller: tomlar ve trampet",
+     "nl": "1 · Handen: toms en snare",
+     "en": "1 · Hands: toms and snare"
+    },
+    "desc": {
+     "tr": "Yer tomu, tom 1 ve trampetle sağ el, sol el.",
+     "nl": "Rechts en links op floortom, tom 1 en snare.",
+     "en": "Right and left on floor tom, tom 1 and snare."
+    },
+    "items": [
+     "m-tek",
+     "m-yavas-hizli",
+     "m-cal-dur",
+     "m-buyuk-kucuk",
+     "m-tom-trampet",
+     "m-uc-davul",
+     "m-merdiven",
+     "m-iki-tom",
+     "m-tom1",
+     "m-tom-turu",
+     "m-tom-turu-2",
+     "m-yanki",
+     "m-wwry"
+    ]
+   },
+   {
+    "id": "m2",
+    "title": {
+     "tr": "2 · Hi-hat geliyor",
+     "nl": "2 · De hi-hat komt erbij",
+     "en": "2 · Here comes the hi-hat"
+    },
+    "desc": {
+     "tr": "Hi-hat dörtlük gider, trampet 2 ve 4'te.",
+     "nl": "Hi-hat in kwarten, snare op 2 en 4.",
+     "en": "Hi-hat in quarter notes, snare on 2 and 4."
+    },
+    "items": [
+     "m-hh-saat",
+     "m-hh-4",
+     "m-hh-24",
+     "m-hh-once-sonra"
+    ]
+   },
+   {
+    "id": "m3",
+    "title": {
+     "tr": "3 · Ayak: bas davul",
+     "nl": "3 · De voet: bassdrum",
+     "en": "3 · The foot: bass drum"
+    },
+    "desc": {
+     "tr": "Önce 1'de ayak, 3'te trampet. Sonra ilk tam ritim.",
+     "nl": "Eerst voet op 1, snare op 3. Dan het eerste hele ritme.",
+     "en": "First the foot on 1, the snare on 3. Then the first full beat."
+    },
+    "items": [
+     "m-ayak-1-3",
+     "m-ayak-hh",
+     "m-bum-ta",
+     "m-ilk-ritim"
+    ]
+   },
+   {
+    "id": "m4",
+    "title": {
+     "tr": "4 · Tomlu ritimler",
+     "nl": "4 · Ritmes met toms",
+     "en": "4 · Beats with toms"
+    },
+    "desc": {
+     "tr": "Ayak, eller ve tomlar birlikte.",
+     "nl": "Voet, handen en toms samen.",
+     "en": "Foot, hands and toms together."
+    },
+    "items": [
+     "m-orman",
+     "m-tom-ritmi",
+     "m-wwry-ayak",
+     "m-tom-turu-ayak",
+     "m-hh-tom"
+    ]
+   }
   ],
   "kid": [
    {
