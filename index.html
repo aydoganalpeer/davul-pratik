@@ -711,12 +711,15 @@ function rhyControls(st,onChange,ex){
 }
 const formDesc=(o,len)=>T('everyBars')(parseInt(len,10))+' · '+T('fillH')+': '+cellLabel(o.cell,o.where)+(o.src==='toms'?' · '+T('toms'):'')+(o.hh==='e'?' · hi-hat '+T('he'):'');
 // "Your first fill": only the first step (eighths on 3 and 4), every 2 or 4 bars
-const fill1Len=()=>{const v=String(LS.get('form1','2'));return v==='4'?'4':'2'};
+const fill1State=()=>{const v=LS.get('form1','2'),o=v&&typeof v==='object'?v:{len:String(v)};return {len:o.len==='4'?'4':'2',hh:o.hh==='e'?'e':'q'}};
+const fill1Step=st=>Object.assign({},STEPS[0],{hh:st.hh});
 function fill1Controls(st,onChange){
   const box=h('div',{class:'fctl'});
+  const grp=(label,key,items)=>h('div',{class:'bg'},h('small',{text:label}),h('div',{class:'seg',role:'group','aria-label':label},items.map(([v,t])=>h('button',{'aria-pressed':String(st[key]===v),text:t,onclick:()=>{if(st[key]===v)return;st[key]=v;render();onChange()}}))));
   const render=()=>box.replaceChildren(h('div',{class:'steps'},
-    h('div',{class:'bg'},h('small',{text:T('everyH')}),h('div',{class:'seg',role:'group','aria-label':T('everyH')},[['2',T('bars')(2)],['4',T('bars')(4)]].map(([v,t])=>h('button',{'aria-pressed':String(st.len===v),text:t,onclick:()=>{if(st.len===v)return;st.len=v;render();onChange()}})))),
-    h('p',{class:'sdesc'},formDesc(STEPS[0],st.len))));
+    grp(T('everyH'),'len',[['2',T('bars')(2)],['4',T('bars')(4)]]),
+    grp(T('hhH'),'hh',[['q',T('hq')],['e',T('he')]]),
+    h('p',{class:'sdesc'},formDesc(fill1Step(st),st.len))));
   render();return box;
 }
 function formControls(state,onChange){
@@ -891,7 +894,7 @@ Promise.all([
   fetch('theory.json').then(r=>r.ok?r.json():null).catch(()=>null)
 ]).then(([d,t])=>{
   RAWX=Object.fromEntries((d.exercises||[]).map(e=>[e.id,e]));
-  DB={cats:d.categories||[],topics:d.topics||[],ex:(d.exercises||[]).map(e=>e.builder==='fills'?Object.assign({},e,makeFills(e,fillState(e))):e.builder==='form'?Object.assign({},e,(()=>{const f=formState();return makeForm(f.o,f.len)})()):e.builder==='form1'?Object.assign({},e,makeForm(STEPS[0],fill1Len())):e.builder==='groove'?Object.assign({},e,makeGroove(grooveState())):e.builder==='read'?Object.assign({},e,makeRead(e.gen,e.nb||8,hashStr(e.id))):e.builder==='rhythm'?Object.assign({},e,makeRhythm(rhyState(e),e)):e.variants?Object.assign({},e,e.variants[0],{variants:e.variants}):e).map(prep).filter(e=>e.L.length),paths:d.paths||{}};
+  DB={cats:d.categories||[],topics:d.topics||[],ex:(d.exercises||[]).map(e=>e.builder==='fills'?Object.assign({},e,makeFills(e,fillState(e))):e.builder==='form'?Object.assign({},e,(()=>{const f=formState();return makeForm(f.o,f.len)})()):e.builder==='form1'?Object.assign({},e,(()=>{const f=fill1State();return makeForm(fill1Step(f),f.len)})()):e.builder==='groove'?Object.assign({},e,makeGroove(grooveState())):e.builder==='read'?Object.assign({},e,makeRead(e.gen,e.nb||8,hashStr(e.id))):e.builder==='rhythm'?Object.assign({},e,makeRhythm(rhyState(e),e)):e.variants?Object.assign({},e,e.variants[0],{variants:e.variants}):e).map(prep).filter(e=>e.L.length),paths:d.paths||{}};
   TH=t&&Array.isArray(t.lessons)?t:{lessons:[]};
   route();
 }).catch(err=>{console.error(err);view.replaceChildren(h('section',{class:'band'},h('p',{class:'err',text:T('err')})))});
@@ -1962,7 +1965,7 @@ function viewEx(ex,lvWant,bpWant){
   const mount=x=>{if(ACTIVE)ACTIVE.stop();OBS.forEach(o=>o.disconnect());OBS=[];loops=0;
     pl=makePlayer(x,true,style,{bpm:bpWant||0,onLoop:()=>{if(loops<4){loops++;renderStars()}}});bpWant=0;ACTIVE=pl;renderStars();
     wrap.replaceChildren(...[pl.modeBar,pl.video,pl.sheet,pl.tp,starBox].filter(Boolean))};
-  if(ex.builder==='form1'){const st={len:fill1Len()},gen=()=>prep(Object.assign({},ex,makeForm(STEPS[0],st.len)));controls=fill1Controls(st,()=>{LS.set('form1',st.len);mount(gen())});mount(gen())}
+  if(ex.builder==='form1'){const st=fill1State(),gen=()=>prep(Object.assign({},ex,makeForm(fill1Step(st),st.len)));controls=fill1Controls(st,()=>{LS.set('form1',st);mount(gen())});mount(gen())}
   if(ex.builder==='form'){const st=formState(),gen=()=>prep(Object.assign({},ex,makeForm(st.o,st.len)));controls=formControls(st,()=>{LS.set('form3',st);mount(gen())});mount(gen())}
   else if(ex.builder==='fills'){const st=fillState(ex),gen=()=>prep(Object.assign({},ex,makeFills(ex,st)));controls=fillControls(ex,st,()=>{LS.set('fills',st);mount(gen())});mount(gen())}
   else if(ex.builder==='groove'){const o=grooveState(),gen=()=>prep(Object.assign({},ex,makeGroove(o)));controls=grooveControls(o,()=>{LS.set('groove24',o);mount(gen())});mount(gen())}
