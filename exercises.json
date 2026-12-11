@@ -2261,146 +2261,6 @@
    }
   },
   {
-   "id": "cant-stop",
-   "cat": "_kid",
-   "kidSong": true,
-   "level": 1,
-   "ts": "4/4",
-   "title": "Can't Stop the Feeling!",
-   "artist": "Justin Timberlake",
-   "songBpm": 113,
-   "bpm": 80,
-   "goal": 113,
-   "ytq": "Justin Timberlake Can't Stop the Feeling official video",
-   "variants": [
-    {
-     "lv": 1,
-     "name": {
-      "tr": "Kick + trampet",
-      "nl": "Kick + snare",
-      "en": "Kick + snare"
-     },
-     "sub": 1,
-     "lines": [
-      {
-       "bars": [
-        {
-         "BD": "x-x-",
-         "SN": "-x-x"
-        },
-        {
-         "BD": "x-x-",
-         "SN": "-x-x"
-        },
-        {
-         "BD": "x-x-",
-         "SN": "-x-x"
-        },
-        {
-         "BD": "x-x-",
-         "SN": "-x-x"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "lv": 2,
-     "name": {
-      "tr": "+ dörtlük hi-hat",
-      "nl": "+ hi-hat in kwarten",
-      "en": "+ quarter-note hi-hat"
-     },
-     "sub": 1,
-     "lines": [
-      {
-       "bars": [
-        {
-         "HH": "xxxx",
-         "BD": "x-x-",
-         "SN": "-x-x"
-        },
-        {
-         "HH": "xxxx",
-         "BD": "x-x-",
-         "SN": "-x-x"
-        },
-        {
-         "HH": "xxxx",
-         "BD": "x-x-",
-         "SN": "-x-x"
-        },
-        {
-         "HH": "xxxx",
-         "BD": "x-x-",
-         "SN": "-x-x"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "lv": 3,
-     "name": {
-      "tr": "+ sekizlik hi-hat, crash, atak",
-      "nl": "+ achtsten, crash, fill",
-      "en": "+ eighths, crash, fill"
-     },
-     "sub": 2,
-     "lines": [
-      {
-       "bars": [
-        {
-         "HH": "-xxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-",
-         "CR": "x-------"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxx--",
-         "BD": "x---x---",
-         "SN": "--x---xx"
-        }
-       ]
-      }
-     ]
-    }
-   ],
-   "yt": {
-    "id": "KxKV_E-wB10"
-   }
-  },
-  {
    "id": "seven-nation",
    "cat": "_kid",
    "kidSong": true,
@@ -9551,6 +9411,38 @@
     ]
    },
    "clip": 16
+  },
+  {
+   "id": "cant-stop",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 70,
+   "goal": 92,
+   "artist": "Red Hot Chili Peppers",
+   "title": {
+    "tr": "Can’t Stop (Red Hot Chili Peppers)",
+    "nl": "Can’t Stop (Red Hot Chili Peppers)",
+    "en": "Can’t Stop (Red Hot Chili Peppers)"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x--g-g--x---",
+       "BD": "x-x-------x-----"
+      }
+     ]
+    }
+   ],
+   "ytq": "Red Hot Chili Peppers Can't Stop",
+   "tip": {
+    "tr": "“Can’t Stop” kıtasındaki beat. Hi-hat sekizlik; kick 1’de, 1’in “an”ında ve 3’ün “an”ında; trampet 2 ve 4’te. İki ghost nota var: 2’nin “a”sında ve 3’ün “e”sinde, çok hafif. Önce ghost notalar olmadan çal, oturunca ekle; vurgulu trampetle ghost notalar arasındaki ses farkı büyük olsun.",
+    "nl": "De beat uit het couplet van “Can’t Stop”. Hi-hat in achtsten; kick op 1, 1-en en 3-en; snare op 2 en 4. Er zijn twee ghostnoten: op de a van 2 en de e van 3, heel zacht. Speel eerst zonder ghostnoten en voeg ze toe als het zit; maak het verschil tussen de snare en de ghostnoten groot.",
+    "en": "The beat from the verse of “Can’t Stop”. Eighth-note hi-hat; kick on 1, the & of 1 and the & of 3; snare on 2 and 4. There are two ghost notes: on the a of 2 and the e of 3, very soft. Play it without the ghost notes first and add them once it sits; keep a big difference in volume between the snare and the ghost notes."
+   }
   },
   {
    "id": "seven-nation-army",
@@ -17817,6 +17709,9 @@
     },
     {
      "ex": "senkop-4"
+    },
+    {
+     "ex": "cant-stop"
     },
     {
      "ex": "bb-16-4"
