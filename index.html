@@ -1416,7 +1416,9 @@ function makePlayer(ex,full,style,hooks){
     h('button',{'aria-label':T('speed')+' −5%',onclick:()=>stepRate(-1),text:'−'}),h('div',{class:'bv'},spV,spB),
     h('button',{'aria-label':T('speed')+' +5%',onclick:()=>stepRate(1),text:'+'}),spR):null;
   if(video){Y.rate=+LS.get('rate.'+ex.id,1)||1;showRate();paintTap()}
-  const mBtn=on=>h('button',{type:'button','aria-pressed':'false',text:on?'♪ '+T('songShort'):T('drumOnly'),onclick:()=>{if(Y.mode!==on){LS.set('songMode',on);setMode(on)}}});
+  // song or drums only, remembered on the device; the children's songs keep their own choice (default: with the song)
+  const SMK=style==='pro'?'songMode':'songModeKid';
+  const mBtn=on=>h('button',{type:'button','aria-pressed':'false',text:on?'♪ '+T('songShort'):T('drumOnly'),onclick:()=>{if(Y.mode!==on){LS.set(SMK,on);setMode(on)}}});
   const modeBar=video?h('div',{class:'seg msong',role:'group','aria-label':T('withSong'),hidden:true},mBtn(true),mBtn(false)):null;
   // with the song: hear the song, our drum part, the click, in any mix
   const sOpt=k=>h('label',{class:'opt',hidden:true},h('input',{type:'checkbox',checked:OPTS[k]?true:null,onchange:e=>{OPTS[k]=e.target.checked;LS.set('opts',OPTS);if(k==='sSong')applyVol();Y.lastG=-1e9}}),T(k));
@@ -1424,7 +1426,7 @@ function makePlayer(ex,full,style,hooks){
   function applyVol(){if(Y.ready)try{OPTS.sSong?Y.player.unMute():Y.player.mute()}catch(e){}}
   // the Claude copy cannot load YouTube: instead of hiding the option, link to the same page on the site
   if(modeBar)ytApi().then(ok=>{
-    if(ok){modeBar.hidden=false;if(YM&&LS.get('songMode',true))setMode(true);else paintMode()}
+    if(ok){modeBar.hidden=false;if(YM&&LS.get(SMK,true))setMode(true);else paintMode()}
     else if(!/\.github\.io$/.test(location.hostname)){modeBar.hidden=false;modeBar.replaceChildren(h('a',{class:'msl',href:APP_URL+location.hash,target:'_blank',rel:'noopener',text:'▶ '+T('withSong')+' ↗'}))}});
   function paintMode(){if(modeBar)modeBar.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(Y.mode===(i===0))))}
   updLp();
