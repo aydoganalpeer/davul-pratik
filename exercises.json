@@ -12201,6 +12201,1216 @@
    }
   },
   {
+   "id": "roxanne",
+   "cat": "sarki",
+   "artist": "The Police",
+   "genre": "rock",
+   "song": true,
+   "start": 0,
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 134,
+   "goal": 134,
+   "title": {
+    "tr": "Roxanne",
+    "nl": "Roxanne",
+    "en": "Roxanne"
+   },
+   "tip": {
+    "tr": "Kıtada kick 1'e değil 1'in “ve”sine gelir, trampet 2 ve 4'te, 4'ün “ve”sinde hi-hat açılır: groove 1'e basmadan, havada gibi akar (Displaced backbeat konusunda tek başına çalışabilirsin). Ön nakaratta hi-hat'te aksanlar (1, 2, 3, 3&, 4&) ve 4'te tomlar; nakaratta kick hareketlenir, 3& ve 4&'te hi-hat açılır. Son nakaratta karo nota başı yarı açık hi-hat. Bölüm düğmeleriyle istediğin yere atla.",
+    "nl": "In het couplet valt de kick niet op 1 maar op 1-en, snare op 2 en 4, op 4-en gaat de hi-hat open: de groove zweeft, zonder op de 1 te leunen (oefen hem los bij Displaced backbeat). In de pre-chorus accenten op de hi-hat (1, 2, 3, 3-en, 4-en) en toms op 4; in het refrein wordt de kick drukker en gaat de hi-hat open op 3-en en 4-en. In het slotrefrein is de ruitvormige noot een halfopen hi-hat. Spring met de knoppen naar elk deel.",
+    "en": "In the verse the kick lands on the “and” of 1, not on 1, snare on 2 and 4, and the hi-hat opens on the “and” of 4: the groove floats without leaning on the one (practise it on its own in Displaced backbeats). The pre-chorus has hi-hat accents (1, 2, 3, 3&, 4&) and toms on 4; in the chorus the kick gets busier and the hi-hat opens on 3& and 4&. In the outro chorus the diamond note head is a half-open hi-hat. Jump anywhere with the section buttons."
+   },
+   "ytq": "The Police Roxanne",
+   "yt": {
+    "id": "Cdu3a2arXdw",
+    "map": [
+     [
+      0,
+      -0.51
+     ],
+     [
+      1,
+      1.31
+     ],
+     [
+      2,
+      3.115
+     ],
+     [
+      3,
+      4.944
+     ],
+     [
+      4,
+      6.767
+     ],
+     [
+      5,
+      8.587
+     ],
+     [
+      6,
+      10.406
+     ],
+     [
+      7,
+      12.215
+     ],
+     [
+      8,
+      14.02
+     ],
+     [
+      9,
+      15.82
+     ],
+     [
+      10,
+      17.636
+     ],
+     [
+      11,
+      19.488
+     ],
+     [
+      12,
+      21.25
+     ],
+     [
+      13,
+      23.064
+     ],
+     [
+      14,
+      24.861
+     ],
+     [
+      15,
+      26.646
+     ],
+     [
+      16,
+      28.454
+     ],
+     [
+      17,
+      30.204
+     ],
+     [
+      18,
+      32.03
+     ],
+     [
+      19,
+      33.978
+     ],
+     [
+      20,
+      35.777
+     ],
+     [
+      21,
+      37.565
+     ],
+     [
+      22,
+      39.35
+     ],
+     [
+      23,
+      41.129
+     ],
+     [
+      24,
+      42.92
+     ],
+     [
+      25,
+      44.725
+     ],
+     [
+      26,
+      46.618
+     ],
+     [
+      27,
+      48.614
+     ],
+     [
+      28,
+      50.428
+     ],
+     [
+      29,
+      52.222
+     ],
+     [
+      30,
+      54.004
+     ],
+     [
+      31,
+      55.901
+     ],
+     [
+      32,
+      57.591
+     ],
+     [
+      33,
+      59.385
+     ],
+     [
+      34,
+      61.135
+     ],
+     [
+      35,
+      62.888
+     ],
+     [
+      36,
+      64.653
+     ],
+     [
+      37,
+      66.38
+     ],
+     [
+      38,
+      68.147
+     ],
+     [
+      39,
+      69.86
+     ],
+     [
+      40,
+      71.596
+     ],
+     [
+      41,
+      73.331
+     ],
+     [
+      42,
+      75.076
+     ],
+     [
+      43,
+      76.809
+     ],
+     [
+      44,
+      78.545
+     ],
+     [
+      45,
+      80.269
+     ],
+     [
+      46,
+      82.066
+     ],
+     [
+      47,
+      83.889
+     ],
+     [
+      48,
+      85.685
+     ],
+     [
+      49,
+      87.491
+     ],
+     [
+      50,
+      89.287
+     ],
+     [
+      51,
+      91.087
+     ],
+     [
+      52,
+      92.884
+     ],
+     [
+      53,
+      94.698
+     ],
+     [
+      54,
+      96.489
+     ],
+     [
+      55,
+      98.294
+     ],
+     [
+      56,
+      100.056
+     ],
+     [
+      57,
+      101.832
+     ],
+     [
+      58,
+      103.661
+     ],
+     [
+      59,
+      105.492
+     ],
+     [
+      60,
+      107.277
+     ],
+     [
+      61,
+      109.062
+     ],
+     [
+      62,
+      110.856
+     ],
+     [
+      63,
+      112.644
+     ],
+     [
+      64,
+      114.443
+     ],
+     [
+      65,
+      116.202
+     ],
+     [
+      66,
+      118.103
+     ],
+     [
+      67,
+      119.902
+     ],
+     [
+      68,
+      121.654
+     ],
+     [
+      69,
+      123.467
+     ],
+     [
+      70,
+      125.24
+     ],
+     [
+      71,
+      126.937
+     ],
+     [
+      72,
+      128.789
+     ],
+     [
+      73,
+      130.554
+     ],
+     [
+      74,
+      132.281
+     ],
+     [
+      75,
+      134.043
+     ],
+     [
+      76,
+      135.787
+     ],
+     [
+      77,
+      137.499
+     ],
+     [
+      78,
+      139.267
+     ],
+     [
+      79,
+      140.997
+     ],
+     [
+      80,
+      142.724
+     ],
+     [
+      81,
+      144.462
+     ],
+     [
+      82,
+      146.21
+     ],
+     [
+      83,
+      147.92
+     ],
+     [
+      84,
+      149.653
+     ],
+     [
+      85,
+      151.368
+     ],
+     [
+      86,
+      153.086
+     ],
+     [
+      87,
+      154.804
+     ],
+     [
+      88,
+      156.535
+     ],
+     [
+      89,
+      158.22
+     ],
+     [
+      90,
+      159.956
+     ],
+     [
+      91,
+      161.66
+     ],
+     [
+      92,
+      163.399
+     ],
+     [
+      93,
+      165.076
+     ],
+     [
+      94,
+      166.804
+     ],
+     [
+      95,
+      168.495
+     ],
+     [
+      96,
+      170.24
+     ],
+     [
+      97,
+      171.938
+     ],
+     [
+      98,
+      173.674
+     ],
+     [
+      99,
+      175.357
+     ],
+     [
+      100,
+      177.096
+     ],
+     [
+      101,
+      178.825
+     ],
+     [
+      102,
+      180.5
+     ],
+     [
+      103,
+      182.23
+     ],
+     [
+      104,
+      183.916
+     ],
+     [
+      105,
+      185.617
+     ],
+     [
+      106,
+      187.318
+     ],
+     [
+      107,
+      189.036
+     ],
+     [
+      108,
+      190.737
+     ],
+     [
+      109,
+      192.392
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "name": {
+      "tr": "Giriş",
+      "nl": "Intro",
+      "en": "Intro"
+     },
+     "bars": [
+      {
+       "HH": "--------------o-"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-----------",
+       "BD": "--x-------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-----------",
+       "BD": "--x-------------",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-----------",
+       "BD": "--x-------------",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-----------",
+       "BD": "--x-------------",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-----------",
+       "BD": "--x-------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-----",
+       "SN": "----x-------f---",
+       "BD": "--x-----------x-",
+       "CR": "--------------x-"
+      },
+      {
+       "CR": "t---------------",
+       "BD": "x---------------"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Giriş: triplet",
+      "nl": "Intro: triool",
+      "en": "Intro: triplet"
+     },
+     "bars": [
+      {
+       "HH": "---------------------xxx"
+      }
+     ],
+     "sub": 6
+    },
+    {
+     "name": {
+      "tr": "Kıta 1",
+      "nl": "Couplet 1",
+      "en": "Verse 1"
+     },
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------",
+       "sim": true
+      },
+      {
+       "HH": "x-o-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------"
+      },
+      {
+       "HH": "x-x-x-x-x-------",
+       "SN": "----x-----x-----",
+       "T1": "------------x---",
+       "BD": "--x-----------x-",
+       "CR": "--------------x-"
+      },
+      {
+       "CR": "t---------------",
+       "BD": "x---------------"
+      },
+      {
+       "HH": "--------------o-"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kıta 1 (tekrar)",
+      "nl": "Couplet 1 (herhaling)",
+      "en": "Verse 1 (repeat)"
+     },
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------"
+      },
+      {
+       "HH": "x-x-x-x-x-------",
+       "SN": "----x-----------",
+       "T2": "----------x-----",
+       "FT": "------------x---",
+       "BD": "--x-----------x-",
+       "CR": "--------------x-"
+      },
+      {
+       "CR": "t---------------",
+       "BD": "x---------------"
+      },
+      {
+       "HH": "--------------X-"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Ön nakarat 1",
+      "nl": "Pre-chorus 1",
+      "en": "Pre-chorus 1"
+     },
+     "bars": [
+      {
+       "HH": "X-x-X-x-X-X-x-X-",
+       "SN": "----x-----------",
+       "BD": "--x-------------",
+       "T2": "------------x-x-"
+      },
+      {
+       "HH": "X-x-X-x-X-X-x-X-",
+       "SN": "----x-----------",
+       "BD": "--x-------------",
+       "FT": "------------x-x-"
+      },
+      {
+       "HH": "X-x-X-x-X-X-x-X-",
+       "SN": "----x-----------",
+       "BD": "--x-------------",
+       "T2": "------------x-x-"
+      },
+      {
+       "HH": "X-x-X-x-X-X-x-X-",
+       "SN": "----x-----------",
+       "BD": "--x-------------",
+       "FT": "------------x-x-"
+      },
+      {
+       "HH": "X-x-X-x-X-X-x-X-",
+       "SN": "----x-----------",
+       "BD": "--x-------------",
+       "T2": "------------x-x-"
+      },
+      {
+       "HH": "X-x-X-x-X-------",
+       "SN": "----x-----------",
+       "BD": "--x-----------x-",
+       "T2": "----------x-----",
+       "FT": "------------x---",
+       "CR": "--------------x-"
+      },
+      {
+       "CR": "t---------------",
+       "BD": "x---------------",
+       "T1": "----------x-x-x-",
+       "FT": "----------x-x-x-"
+      },
+      {
+       "T1": "x-x-x-x---------",
+       "FT": "x-x-x-x---------",
+       "SN": "--------f-------",
+       "HH": "----------o-----",
+       "BD": "----------x---x-",
+       "HF": "------------x---",
+       "CR": "--------------x-"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Nakarat 1",
+      "nl": "Refrein 1",
+      "en": "Chorus 1"
+     },
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "--x-----x-x---x-"
+      },
+      {
+       "HH": "x-x-x-x-x-o-x-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "HH": "x-x-x-x-x-o-x-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "HH": "x-x-x-x-x-o-x-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "CR": "----x-----------",
+       "HH": "x-x---x-x-o-x-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "CR": "----x-----x---x-",
+       "HH": "x-x---x-x-------",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Ara",
+      "nl": "Tussenstuk",
+      "en": "Link"
+     },
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-xx",
+       "SN": "----x-------xx--"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Köprü",
+      "nl": "Brug",
+      "en": "Bridge"
+     },
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-----------",
+       "BD": "--x-------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------",
+       "sim": true
+      },
+      {
+       "HH": "x-o-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kıta 2",
+      "nl": "Couplet 2",
+      "en": "Verse 2"
+     },
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------",
+       "sim": true
+      },
+      {
+       "HH": "x-o-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------"
+      },
+      {
+       "HH": "x-x-x-x-x-------",
+       "SN": "----x-----x-----",
+       "T1": "------------x---",
+       "BD": "--x-----------x-",
+       "CR": "--------------x-"
+      },
+      {
+       "CR": "t---------------",
+       "BD": "x---------------"
+      },
+      {
+       "HH": "--------------o-"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kıta 2 (tekrar)",
+      "nl": "Couplet 2 (herhaling)",
+      "en": "Verse 2 (repeat)"
+     },
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------",
+       "sim": true
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "----x-------x---",
+       "BD": "--x-------------"
+      },
+      {
+       "HH": "x-x-x-x-x-------",
+       "SN": "----x-----------",
+       "T2": "----------x-----",
+       "FT": "------------x---",
+       "BD": "--x-----------x-",
+       "CR": "--------------x-"
+      },
+      {
+       "CR": "t---------------",
+       "BD": "x---------------"
+      },
+      {
+       "HH": "--------------X-"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Ön nakarat 2",
+      "nl": "Pre-chorus 2",
+      "en": "Pre-chorus 2"
+     },
+     "bars": [
+      {
+       "HH": "X-x-X-x-X-X-x-X-",
+       "SN": "----x-----------",
+       "BD": "--x-------------",
+       "T2": "------------x-x-"
+      },
+      {
+       "HH": "X-x-X-x-X-X-x-X-",
+       "SN": "----x-----------",
+       "BD": "--x-------------",
+       "FT": "------------x-x-"
+      },
+      {
+       "HH": "X-x-X-x-X-X-x-X-",
+       "SN": "----x-----------",
+       "BD": "--x-------------",
+       "T2": "------------x-x-"
+      },
+      {
+       "HH": "X-x-X-x-X-X-x-X-",
+       "SN": "----x-----------",
+       "BD": "--x-------------",
+       "FT": "------------x-x-"
+      },
+      {
+       "HH": "X-x-X-x-X-X-x-X-",
+       "SN": "----x-----------",
+       "BD": "--x-------------",
+       "T2": "------------x-x-"
+      },
+      {
+       "HH": "X-x-X-x-X-------",
+       "SN": "----x-----------",
+       "BD": "--x-----------x-",
+       "T2": "----------x-----",
+       "FT": "------------x---",
+       "CR": "--------------x-"
+      },
+      {
+       "CR": "t---------------",
+       "BD": "x---------------",
+       "T1": "----------x-x-x-",
+       "FT": "----------x-x-x-"
+      },
+      {
+       "T1": "x-x-x-x---------",
+       "FT": "x-x-x-x---------",
+       "SN": "--------f-------",
+       "HH": "----------o-----",
+       "BD": "----------x---x-",
+       "HF": "------------x---",
+       "CR": "--------------x-"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Son nakarat",
+      "nl": "Slotrefrein",
+      "en": "Outro chorus"
+     },
+     "bars": [
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "HH": "x-x-x-x-x-o-x-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "HH": "x-x-x-x-x-o-x-o-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "HH": "x-x-x-h-h-h-h-h-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--h-h-h-h-h-h-h-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "CR": "----------x---x-",
+       "HH": "h-h-h-h-h---h---",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "HH": "h-h-h-h-h-h-h-h-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "HH": "h-h-h-h-h-h-h-h-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-",
+       "sim": true
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--h-h-h-h-h-h-h-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "CR": "----------x---x-",
+       "HH": "h-h-h-h-h---h---",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "HH": "h-h-h-h-h-h-h-h-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "HH": "h-h-h-h-h-h-h-h-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-",
+       "sim": true
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--h-h-h-h-h-h-h-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "CR": "----------x---x-",
+       "HH": "h-h-h-h-h---h---",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "HH": "h-h-h-h-h-h-h-h-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "HH": "h-h-h-h-h-h-h-h-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-",
+       "sim": true
+      },
+      {
+       "CR": "x---------------",
+       "HH": "--h-h-h-h-h-h-h-",
+       "SN": "----x-------x---",
+       "BD": "x-x---x-x-x---x-"
+      },
+      {
+       "CR": "----------x---x-",
+       "HH": "h-h-h-h-h---h---",
+       "SN": "----x---x---x---",
+       "BD": "x-x---x---x---x-"
+      },
+      {
+       "CR": "x-x-x-x-x-x-x-x-",
+       "SN": "x---x---x---x---",
+       "BD": "--x---x---x---x-"
+      },
+      {
+       "CR": "x-x-x-x-x-x-x-x-",
+       "SN": "x---x---x---x---",
+       "BD": "--x---x---x---x-",
+       "sim": true
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Çıkış (ses kısılarak biter)",
+      "nl": "Outro (fade-out)",
+      "en": "Outro (fades out)"
+     },
+     "bars": [
+      {
+       "RD": "x-x-x-x-x-x-x-x-",
+       "T1": "x-------x-------",
+       "SN": "----x-------x---",
+       "BD": "--x---x---x---x-"
+      },
+      {
+       "RD": "x-x-x-x-x-x-x-x-",
+       "T1": "x-------x-------",
+       "SN": "----x-------x---",
+       "BD": "--x---x---x---x-",
+       "sim": true
+      },
+      {
+       "RD": "x-x-x-x-x-x-x-x-",
+       "T1": "x-------x-------",
+       "SN": "----x-------x---",
+       "BD": "--x---x---x---x-",
+       "sim": true
+      },
+      {
+       "RD": "x-x-x-x-x-x-x-x-",
+       "T1": "x-------x-------",
+       "SN": "----x-------x---",
+       "BD": "--x---x---x---x-",
+       "sim": true
+      },
+      {
+       "RD": "x-x-x-x-x-x-x-x-",
+       "T1": "x-------x-------",
+       "SN": "----x-------x---",
+       "BD": "--x---x---x---x-",
+       "sim": true
+      },
+      {
+       "RD": "x-x-x-x-x-x-x-x-",
+       "T1": "x-------x-------",
+       "SN": "----x-------x---",
+       "BD": "--x---x---x---x-",
+       "sim": true
+      },
+      {
+       "RD": "x-x-x-x-x-x-x-x-",
+       "T1": "x-------x-------",
+       "SN": "----x-------x---",
+       "BD": "--x---x---x---x-",
+       "sim": true
+      },
+      {
+       "RD": "x-x-x-x-x-x-x-x-",
+       "T1": "x-------x-------",
+       "SN": "----x-------x---",
+       "BD": "--x---x---x---x-",
+       "sim": true
+      },
+      {
+       "RD": "x-x-x-x-x-x-x-x-",
+       "T1": "x-------x-------",
+       "SN": "----x-------x---",
+       "BD": "--x---x---x---x-",
+       "sim": true
+      },
+      {
+       "RD": "x-x-x-x-x-x-x-x-",
+       "T1": "x-------x-------",
+       "SN": "----x-------x---",
+       "BD": "--x---x---x---x-",
+       "sim": true
+      },
+      {
+       "RD": "x-x-x-x-x-x-x-x-",
+       "T1": "x-------x-------",
+       "SN": "----x-------x---",
+       "BD": "--x---x---x---x-",
+       "sim": true
+      },
+      {
+       "RD": "x-x-x-x-x-x-x-x-",
+       "T1": "x-------x-------",
+       "SN": "----x-------x---",
+       "BD": "--x---x---x---x-",
+       "sim": true
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "beat-a",
    "cat": "temel",
    "level": 1,
@@ -17449,6 +18659,94 @@
        "HH": "xxxxxxxx",
        "SN": "--x---x-",
        "BD": "x--x----"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disp-1",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 70,
+   "goal": 134,
+   "title": {
+    "tr": "Kick 1'in “ve”sinde",
+    "nl": "Kick op 1-en",
+    "en": "Kick on the “and” of 1"
+   },
+   "tip": {
+    "tr": "Kick 1'den bir sekizlik sonraya, 1'in “ve”sine kayar; 1'de sadece hi-hat çalar. Saymak yardımcı olur: “bir VE iki ve”. Önce yavaş, kick'i hi-hat'in ikinci notasına tam oturt.",
+    "nl": "De kick schuift een achtste op, van 1 naar 1-en; op 1 speelt alleen de hi-hat. Tellen helpt: “een EN twee en”. Eerst langzaam, de kick precies op de tweede hi-hatnoot.",
+    "en": "The kick moves one eighth later, from 1 to the “and” of 1; on 1 only the hi-hat plays. Counting helps: “one AND two and”. Slowly first, with the kick right on the second hi-hat note."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "-x------"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disp-roxanne",
+   "cat": "temel",
+   "artist": "The Police",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 134,
+   "goal": 134,
+   "clip": 4,
+   "title": {
+    "tr": "The Police – Roxanne: kıta",
+    "nl": "The Police – Roxanne: couplet",
+    "en": "The Police – Roxanne: verse"
+   },
+   "tip": {
+    "tr": "Roxanne'nin kıta groove'u: kick 1'in “ve”sinde, trampet 2 ve 4'te, 4'ün “ve”sinde açık hi-hat, sonraki 1'de ayakla kapat. Kıtanın ilk dört ölçüsü şarkıyla döngüde çalar. Şarkının tamamı Şarkı kütüphanesinde.",
+    "nl": "De couplet-groove van Roxanne: kick op 1-en, snare op 2 en 4, open hi-hat op 4-en, op de volgende 1 met de voet dicht. De eerste vier maten van het couplet lopen in een loop mee met het nummer. Het hele nummer staat in de songbibliotheek.",
+    "en": "Roxanne's verse groove: kick on the “and” of 1, snare on 2 and 4, open hi-hat on the “and” of 4, closed with the foot on the next 1. The first four bars of the verse loop with the song. The full song is in the Song library."
+   },
+   "ytq": "The Police Roxanne",
+   "yt": {
+    "id": "Cdu3a2arXdw",
+    "map": [
+     [
+      0,
+      19.488
+     ],
+     [
+      1,
+      21.25
+     ],
+     [
+      2,
+      23.064
+     ],
+     [
+      3,
+      24.861
+     ],
+     [
+      4,
+      26.646
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxo",
+       "SN": "--x---x-",
+       "BD": "-x------"
       }
      ]
     }
@@ -25507,9 +26805,34 @@
    "tags": "common beats bilinen beat bekende beats şarkı song nummer red hot chili peppers rhcp californication scar tissue funk ghost ghostnoot shuffle 12/8 blues senkop syncope syncopation gesyncopeerd"
   },
   {
-   "id": "aksak",
+   "id": "displaced",
    "cat": "temel",
    "no": 9,
+   "level": 2,
+   "title": {
+    "tr": "Displaced backbeat",
+    "nl": "Displaced backbeat",
+    "en": "Displaced backbeats"
+   },
+   "intro": {
+    "tr": "Beat'in bir parçası alıştığın yerinden bir sekizlik kaydırılır. Groove aynı kalır ama ağırlığı değişir: 1'e basmadan, havada gibi akar. Roxanne'de (The Police) kick 1'den 1'in “ve”sine kayar.\nÖnce kapalı hi-hat'le çal, sonra 4'ün “ve”sinde hi-hat'i aç, en sonda şarkıyla.",
+    "nl": "Een deel van de beat schuift een achtste op van de plek die je gewend bent. De groove blijft dezelfde, maar het gewicht verandert: hij zweeft, zonder op de 1 te leunen. In Roxanne (The Police) schuift de kick van 1 naar 1-en.\nSpeel eerst met dichte hi-hat, open dan de hi-hat op 4-en, en speel ten slotte met het nummer.",
+    "en": "One part of the beat moves one eighth away from where you're used to it. The groove stays the same but its weight changes: it floats without leaning on the one. In Roxanne (The Police) the kick moves from 1 to the “and” of 1.\nPlay it with a closed hi-hat first, then open the hi-hat on the “and” of 4, and finally with the song."
+   },
+   "steps": [
+    {
+     "ex": "disp-1"
+    },
+    {
+     "ex": "disp-roxanne"
+    }
+   ],
+   "tags": "displaced verschoven kaydırılmış kayık backbeat roxanne police"
+  },
+  {
+   "id": "aksak",
+   "cat": "temel",
+   "no": 10,
    "level": 3,
    "title": {
     "tr": "Aksak ölçüler (odd time)",
