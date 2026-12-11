@@ -16767,10 +16767,6 @@
     {
      "e": "beat-a",
      "k": "step"
-    },
-    {
-     "e": "kick-pop",
-     "k": "prev"
     }
    ]
   },
@@ -16780,17 +16776,17 @@
    "level": 2,
    "ts": "4/4",
    "sub": 4,
-   "bpm": 96,
-   "goal": 116,
+   "bpm": 70,
+   "goal": 93,
    "title": {
-    "tr": "Pop: 3’ten önce “a”",
-    "nl": "Pop: de “a” voor 3",
-    "en": "Pop: the “a” before 3"
+    "tr": "Creep (Radiohead)",
+    "nl": "Creep (Radiohead)",
+    "en": "Creep (Radiohead)"
    },
    "tip": {
-    "tr": "Pop’ta en sevilen kick süsü: 2’nin “a”sı, 3’e iten küçük bir vuruş. İkinci ölçü cümleyi bir sonraki ölçüye bağlıyor.",
-    "nl": "De geliefdste kickversiering in pop: 2-a, een klein duwtje naar 3. De tweede maat verbindt de zin met de volgende.",
-    "en": "The favourite kick ornament in pop: the “a” of 2, a little push into 3. The second bar links the phrase to the next one."
+    "tr": "Radiohead’ın “Creep” şarkısındaki beat. Hi-hat sekizlik, trampet 2 ve 4’te; kick 1’de, 2’nin “a”sında (3’ten hemen önce, 3’e iten küçük vuruş) ve 3’te. İkinci ölçüde 3’ün ve 4’ün “ve”sinde de kick var. “♪ Şarkıyla” modunda şarkının ilk kıtası (16 ölçü) döngüde çalar.",
+    "nl": "De beat uit “Creep” van Radiohead. Hi-hat in achtsten, snare op 2 en 4; kick op 1, op 2-a (vlak voor 3, een duwtje naar 3) en op 3. In de tweede maat ook een kick op 3-en en 4-en. In de modus “♪ Met het nummer” loopt het eerste couplet (16 maten) mee.",
+    "en": "The beat from Radiohead’s “Creep”. Eighth-note hi-hat, snare on 2 and 4; kick on 1, on the “a” of 2 (just before 3, a little push into it) and on 3. In the second bar there’s also a kick on the “and” of 3 and of 4. In “♪ With the song” mode the first verse (16 bars) loops."
    },
    "lines": [
     {
@@ -16811,7 +16807,7 @@
    "easy": [
     {
      "e": "kick16-3",
-     "k": "step"
+     "k": "beat"
     },
     {
      "e": "beat-a",
@@ -16821,7 +16817,92 @@
      "e": "kick-rock",
      "k": "prev"
     }
-   ]
+   ],
+   "artist": "Radiohead",
+   "songBpm": 93,
+   "clip": 16,
+   "ytq": "Radiohead Creep",
+   "yt": {
+    "id": "9RfVp-GhKfs",
+    "map": [
+     [
+      -1,
+      16.162
+     ],
+     [
+      0,
+      18.71
+     ],
+     [
+      1,
+      21.27
+     ],
+     [
+      2,
+      23.833
+     ],
+     [
+      3,
+      26.399
+     ],
+     [
+      4,
+      28.962
+     ],
+     [
+      5,
+      31.531
+     ],
+     [
+      6,
+      34.073
+     ],
+     [
+      7,
+      36.662
+     ],
+     [
+      8,
+      39.231
+     ],
+     [
+      9,
+      41.823
+     ],
+     [
+      10,
+      44.4
+     ],
+     [
+      11,
+      46.984
+     ],
+     [
+      12,
+      49.587
+     ],
+     [
+      13,
+      52.185
+     ],
+     [
+      14,
+      54.809
+     ],
+     [
+      15,
+      57.421
+     ],
+     [
+      16,
+      60.016
+     ],
+     [
+      17,
+      62.593
+     ]
+    ]
+   }
   },
   {
    "id": "hh16-1",
