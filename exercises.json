@@ -10,7 +10,7 @@
     "en": "Reading (snare)"
    },
    "desc": {
-    "tr": "16 seviye: dörtlükten bağlı notalara, triole, 6/8, aksan ve süslere. Her seviyede iki etüt ve sınav, her seferinde yeni nota. Sonunda karışık okuma ve büyük sınavlar.",
+    "tr": "16 seviye: dörtlükten bağlı notalara, triplet, 6/8, aksan ve süslere. Her seviyede iki etüt ve sınav, her seferinde yeni nota. Sonunda karışık okuma ve büyük sınavlar.",
     "nl": "16 niveaus: van kwartnoten tot overgebonden noten, triolen, 6/8, accenten en versieringen. Per niveau twee etudes en een toets, steeds nieuwe noten. Aan het eind gemengd lezen en grote toetsen.",
     "en": "16 levels: from quarter notes to ties, triplets, 6/8, accents and ornaments. Each level has two etudes and a test, new notes every time. At the end mixed reading and big tests."
    }
@@ -24,7 +24,7 @@
     "en": "Rhythmic solfège"
    },
    "desc": {
-    "tr": "Çalmadan önce saymayı öğren: ritmi alkışla ve sayarak söyle. Dörtlükten triole 13 seviye, her seferinde yeni ritim; figürleri kendin de seçebilirsin.",
+    "tr": "Çalmadan önce saymayı öğren: ritmi alkışla ve sayarak söyle. Dörtlükten triplete 13 seviye, her seferinde yeni ritim; figürleri kendin de seçebilirsin.",
     "nl": "Leer tellen voordat je speelt: klap het ritme en tel hardop. 13 niveaus van kwartnoot tot triool, steeds een nieuw ritme; je kunt de figuren ook zelf kiezen.",
     "en": "Learn to count before you play: clap the rhythm and count out loud. 13 levels from quarter notes to triplets, a new rhythm every time; you can pick the figures yourself too."
    }
@@ -609,7 +609,7 @@
     }
    ],
    "tip": {
-    "tr": "Dörtlük nota groove’unu en iyi anlatan şarkı. Kıtada bas davul ve yer tomu birlikte, her vuruşta çalar; kıtanın ikinci yarısında 2 ve 4’e trampet eklenir. Köprüde 1’de crash, 2, 3 ve 4’te trampet. Nakaratta her vuruşta crash; 3. ölçünün sonunda dörtlük triole var. Bir bölüm seç, “Bölümü tekrarla”yı aç: o bölüm şarkıyla birlikte döngüde çalar. Nota ilk nakaratın sonuna kadar.",
+    "tr": "Dörtlük nota groove’unu en iyi anlatan şarkı. Kıtada bas davul ve yer tomu birlikte, her vuruşta çalar; kıtanın ikinci yarısında 2 ve 4’e trampet eklenir. Köprüde 1’de crash, 2, 3 ve 4’te trampet. Nakaratta her vuruşta crash; 3. ölçünün sonunda dörtlük triplet var. Bir bölüm seç, “Bölümü tekrarla”yı aç: o bölüm şarkıyla birlikte döngüde çalar. Nota ilk nakaratın sonuna kadar.",
     "nl": "Het nummer dat de groove in kwartnoten het best laat horen. In het couplet spelen bassdrum en floor tom samen op elke tel; in de tweede helft van het couplet komt de snare op 2 en 4 erbij. In de brug een crash op 1 en snare op 2, 3 en 4. In het refrein een crash op elke tel; aan het eind van maat 3 zit een kwartnoottriool. Kies een deel en zet “Deel herhalen” aan: dat deel loopt dan mee met het nummer. De notatie gaat tot het eind van het eerste refrein.",
     "en": "The song that shows the quarter-note groove best. In the verse the bass drum and floor tom play together on every beat; in the second half of the verse the snare joins on 2 and 4. In the bridge, a crash on 1 and snare on 2, 3 and 4. In the chorus, a crash on every beat; at the end of bar 3 there is a quarter-note triplet. Pick a section and turn on “Repeat section”: that section loops along with the song. The notation runs to the end of the first chorus."
    }
@@ -4101,7 +4101,7 @@
     "en": "Livin' on a Prayer"
    },
    "tip": {
-    "tr": "Kıtalarda hi-hat sekizlik, nakaratta dörtlük. Ön nakaratın sonunda dörtlük triole: iki vuruşa üç eşit vuruş, trampet ve yer tomu birlikte. Köprüden sonra bir ölçü 2/4: iki vuruşa üç eşit vuruş (dörtlük triole), sonra nakarata gir. Şarkı burada çalma sırasıyla yazıldı (D.C. al Coda açılmış hali); bölüm düğmeleriyle istediğin yere atla.",
+    "tr": "Kıtalarda hi-hat sekizlik, nakaratta dörtlük. Ön nakaratın sonunda dörtlük triplet: iki vuruşa üç eşit vuruş, trampet ve yer tomu birlikte. Köprüden sonra bir ölçü 2/4: iki vuruşa üç eşit vuruş (dörtlük triplet), sonra nakarata gir. Şarkı burada çalma sırasıyla yazıldı (D.C. al Coda açılmış hali); bölüm düğmeleriyle istediğin yere atla.",
     "nl": "In de coupletten achtsten op de hi-hat, in het refrein kwarten. Aan het eind van de pre-chorus een kwarttriool: drie gelijke slagen over twee tellen, snare en floortom samen. Na de bridge één maat 2/4: drie gelijke slagen over twee tellen (kwarttriool), dan het refrein in. Het nummer staat hier in speelvolgorde (D.C. al Coda uitgeschreven); spring met de deelknoppen naar waar je wilt.",
     "en": "Eighths on the hi-hat in the verses, quarters in the chorus. At the end of the pre-chorus a quarter-note triplet: three even hits over two beats, snare and floor tom together. After the bridge one bar of 2/4: three even hits over two beats (quarter-note triplet), then into the chorus. The song is written here in playing order (D.C. al Coda written out); jump anywhere with the section buttons."
    },
@@ -4326,7 +4326,7 @@
     },
     {
      "name": {
-      "tr": "Ön nakarat 1: triole",
+      "tr": "Ön nakarat 1: triplet",
       "nl": "Pre-chorus 1: triool",
       "en": "Pre-chorus 1: triplets"
      },
@@ -4629,7 +4629,7 @@
     },
     {
      "name": {
-      "tr": "Ön nakarat 2: triole",
+      "tr": "Ön nakarat 2: triplet",
       "nl": "Pre-chorus 2: triool",
       "en": "Pre-chorus 2: triplets"
      },
@@ -8150,7 +8150,7 @@
     "en": "Double paradiddle"
    },
    "tip": {
-    "tr": "RLRLRR LRLRLL: dört tek + bir çift. Burada sekizlik triole ile yazıldı, aksan her altılı grubun başında.",
+    "tr": "RLRLRR LRLRLL: dört tek + bir çift. Burada sekizlik triplet ile yazıldı, aksan her altılı grubun başında.",
     "nl": "RLRLRR LRLRLL: vier enkele + één dubbele. Hier in achtste triolen geschreven, met het accent aan het begin van elke zesgroep.",
     "en": "RLRLRR LRLRLL: four singles + one double. Written in eighth-note triplets here, with the accent at the start of each group of six."
    },
@@ -8182,7 +8182,7 @@
     "en": "Paradiddle-diddle"
    },
    "tip": {
-    "tr": "RLRRLL: iki tek + iki çift, hep aynı elle başlar. Onaltılık triolelerde akıcı bir figür; flam paradiddle-diddle’ın hazırlığı.",
+    "tr": "RLRRLL: iki tek + iki çift, hep aynı elle başlar. Onaltılık tripletlerde akıcı bir figür; flam paradiddle-diddle’ın hazırlığı.",
     "nl": "RLRRLL: twee enkele + twee dubbele, begint steeds met dezelfde hand. Loopt soepel in zestiende triolen; de voorbereiding op de flam paradiddle-diddle.",
     "en": "RLRRLL: two singles + two doubles, always starting with the same hand. It flows in sixteenth triplets; the preparation for the flam paradiddle-diddle."
    },
@@ -8304,7 +8304,7 @@
     "en": "Flam accent"
    },
    "tip": {
-    "tr": "lR L R – rL R L: triole başında aksanlı flam, sonra iki alçak nota. Eller her grupta yer değiştirir.",
+    "tr": "lR L R – rL R L: triplet başında aksanlı flam, sonra iki alçak nota. Eller her grupta yer değiştirir.",
     "nl": "lR L R – rL R L: een geaccentueerde flam aan het begin van de triool, dan twee lage noten. De handen wisselen elke groep.",
     "en": "lR L R – rL R L: an accented flam at the start of the triplet, then two low notes. The hands swap every group."
    },
@@ -8394,7 +8394,7 @@
     "en": "Flam paradiddle-diddle"
    },
    "tip": {
-    "tr": "lR L R R L L – rL R L L R R: paradiddle-diddle’ın ilk notası flam. Onaltılık triolelerde, her grup diğer elle.",
+    "tr": "lR L R R L L – rL R L L R R: paradiddle-diddle’ın ilk notası flam. Onaltılık tripletlerde, her grup diğer elle.",
     "nl": "lR L R R L L – rL R L L R R: de eerste noot van de paradiddle-diddle is een flam. In zestiende triolen, elke groep met de andere hand.",
     "en": "lR L R R L L – rL R L L R R: the first note of the paradiddle-diddle is a flam. In sixteenth triplets, each group with the other hand."
    },
@@ -8632,7 +8632,7 @@
     "en": "Ratamacue preparation"
    },
    "tip": {
-    "tr": "Drag’siz: onaltılık triole + aksanlı sekizlik. “1 la li ve”, aksan “ve”de. Bunu rahat çalınca ilk notaya drag ekle.",
+    "tr": "Drag’siz: onaltılık triplet + aksanlı sekizlik. “1 la li ve”, aksan “ve”de. Bunu rahat çalınca ilk notaya drag ekle.",
     "nl": "Zonder drag: zestiende triool + achtste met accent. “1 la li en”, het accent op “en”. Gaat dit makkelijk, zet dan een drag op de eerste noot.",
     "en": "Without the drag: sixteenth triplet + accented eighth. “1 la li and”, accent on “and”. When this feels easy, add a drag to the first note."
    },
@@ -8661,7 +8661,7 @@
     "en": "Single ratamacue"
    },
    "tip": {
-    "tr": "llR L R L>: drag’li triole ve aksanlı son nota. Sonra diğer elle: rrL R L R>.",
+    "tr": "llR L R L>: drag’li triplet ve aksanlı son nota. Sonra diğer elle: rrL R L R>.",
     "nl": "llR L R L>: een triool met drag en een laatste noot met accent. Dan met de andere hand: rrL R L R>.",
     "en": "llR L R L>: a triplet with a drag and an accented last note. Then with the other hand: rrL R L R>."
    },
@@ -10496,7 +10496,7 @@
     "en": "Shuffle"
    },
    "tip": {
-    "tr": "Her vuruş üçe bölünür (triole); hi-hat ortadaki notayı atlar: “1 – li, 2 – li”. Uzun–kısa, sallanan bir his. Kick 1 ve 3’te, trampet 2 ve 4’te.",
+    "tr": "Her vuruş üçe bölünür (triplet); hi-hat ortadaki notayı atlar: “1 – li, 2 – li”. Uzun–kısa, sallanan bir his. Kick 1 ve 3’te, trampet 2 ve 4’te.",
     "nl": "Elke tel wordt in drieën verdeeld (triool); de hi-hat slaat de middelste noot over: “1 – li, 2 – li”. Een swingend lang–kort gevoel. Kick op 1 en 3, snare op 2 en 4.",
     "en": "Every beat is split in three (triplets); the hi-hat skips the middle note: “1 – let, 2 – let”. A swinging long–short feel. Kick on 1 and 3, snare on 2 and 4."
    },
@@ -11681,7 +11681,7 @@
     "en": "Half-time shuffle"
    },
    "tip": {
-    "tr": "Her vuruş üçe bölünür. Hi-hat 1. ve 3. triolede, trampet ortadaki triolede çok kısık ghost nota. Backbeat sadece 3'te (yarım zaman). Kick 1'de ve 2 ile 4'ün son triolesinde. Ghost notalar duyulmalı ama öne çıkmamalı; backbeat dolu olsun.",
+    "tr": "Her vuruş üçe bölünür. Hi-hat 1. ve 3. triplette, trampet ortadaki triplette çok kısık ghost nota. Backbeat sadece 3'te (yarım zaman). Kick 1'de ve 2 ile 4'ün son tripletinde. Ghost notalar duyulmalı ama öne çıkmamalı; backbeat dolu olsun.",
     "nl": "Elke tel wordt in drieën verdeeld. Hi-hat op de 1e en 3e triool, op de middelste triool een heel zachte ghostnote op de snare. De backbeat alleen op 3 (half-time). Kick op 1 en op de laatste triool van 2 en 4. De ghostnotes moet je horen maar ze mogen niet opvallen; de backbeat is vol.",
     "en": "Every beat is split in three. Hi-hat on the 1st and 3rd triplet, a very soft ghost note on the snare on the middle one. The backbeat only on 3 (half time). Kick on 1 and on the last triplet of 2 and 4. You should hear the ghost notes without them standing out; the backbeat is full."
    },
@@ -14086,7 +14086,7 @@
     "st": "alt"
    },
    "title": {
-    "tr": "Sekizlik triole · Etüt 1",
+    "tr": "Sekizlik triplet · Etüt 1",
     "nl": "Achtste triolen · Etude 1",
     "en": "Eighth-note triplets · Etude 1"
    },
@@ -14150,7 +14150,7 @@
     "dyn": true
    },
    "title": {
-    "tr": "Sekizlik triole · Etüt 2",
+    "tr": "Sekizlik triplet · Etüt 2",
     "nl": "Achtste triolen · Etude 2",
     "en": "Eighth-note triplets · Etude 2"
    },
@@ -14214,7 +14214,7 @@
     "dyn": true
    },
    "title": {
-    "tr": "Sekizlik triole · Seviye sınavı",
+    "tr": "Sekizlik triplet · Seviye sınavı",
     "nl": "Achtste triolen · Niveautoets",
     "en": "Eighth-note triplets · Level test"
    },
@@ -14278,7 +14278,7 @@
     "st": "alt"
    },
    "title": {
-    "tr": "Onaltılık triole · Etüt 1",
+    "tr": "Onaltılık triplet · Etüt 1",
     "nl": "Zestiende triolen · Etude 1",
     "en": "Sixteenth-note triplets · Etude 1"
    },
@@ -14341,7 +14341,7 @@
     "dyn": true
    },
    "title": {
-    "tr": "Onaltılık triole · Etüt 2",
+    "tr": "Onaltılık triplet · Etüt 2",
     "nl": "Zestiende triolen · Etude 2",
     "en": "Sixteenth-note triplets · Etude 2"
    },
@@ -14404,7 +14404,7 @@
     "dyn": true
    },
    "title": {
-    "tr": "Onaltılık triole · Seviye sınavı",
+    "tr": "Onaltılık triplet · Seviye sınavı",
     "nl": "Zestiende triolen · Niveautoets",
     "en": "Sixteenth-note triplets · Level test"
    },
@@ -15395,7 +15395,7 @@
     "dyn": true
    },
    "title": {
-    "tr": "Karışık 3: triole",
+    "tr": "Karışık 3: triplet",
     "nl": "Gemengd 3: triolen",
     "en": "Mixed 3: triplets"
    },
@@ -16305,7 +16305,7 @@
    ],
    "nb": 4,
    "title": {
-    "tr": "12 · Triole",
+    "tr": "12 · Triplet",
     "nl": "12 · Triolen",
     "en": "12 · Triplets"
    },
@@ -17291,12 +17291,12 @@
      },
      {
       "title": {
-       "tr": "Triole",
+       "tr": "Triplet",
        "nl": "Triolen",
        "en": "Triplets"
       },
       "note": {
-       "tr": "Vuruşu üçe böl. Sekizlik ve onaltılık triole, bir şarkıda triole atak.",
+       "tr": "Vuruşu üçe böl. Sekizlik ve onaltılık triplet, bir şarkıda triplet atak.",
        "nl": "Verdeel de tel in drieën. Achtste en zestiende triolen, triolenfills in een nummer.",
        "en": "Split the beat into three. Eighth and sixteenth triplets, triplet fills in a song."
       },
@@ -18040,7 +18040,7 @@
     "en": "Ratamacues"
    },
    "intro": {
-    "tr": "Ratamacue: drag ile başlayan üç nota (onaltılık triole) ve aksanlı bir son nota: llR L R L>. Double ratamacue başına bir drag, triple iki drag ekler. Aksan hep en sonda.",
+    "tr": "Ratamacue: drag ile başlayan üç nota (onaltılık triplet) ve aksanlı bir son nota: llR L R L>. Double ratamacue başına bir drag, triple iki drag ekler. Aksan hep en sonda.",
     "nl": "Ratamacue: drie noten (zestiende triool) die met een drag beginnen, en een laatste noot met accent: llR L R L>. Double ratamacue zet er één drag voor, triple twee. Het accent zit altijd aan het eind.",
     "en": "Ratamacue: three notes (a sixteenth triplet) starting with a drag, and an accented last note: llR L R L>. The double ratamacue adds one drag in front, the triple two. The accent is always at the end."
    },
@@ -18742,7 +18742,7 @@
    "no": 12,
    "level": 3,
    "title": {
-    "tr": "Sekizlik triole",
+    "tr": "Sekizlik triplet",
     "nl": "Achtste triolen",
     "en": "Eighth-note triplets"
    },
@@ -18769,7 +18769,7 @@
    "no": 13,
    "level": 3,
    "title": {
-    "tr": "Onaltılık triole",
+    "tr": "Onaltılık triplet",
     "nl": "Zestiende triolen",
     "en": "Sixteenth-note triplets"
    },

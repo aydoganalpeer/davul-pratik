@@ -37,8 +37,8 @@ lvl(T('Onaltılıklar','Zestiende noten','Sixteenth notes'),[[Q,2],[E,2],[S4,4],
 lvl(T('Sekizlik ve onaltılık','Achtsten en zestienden','Eighths and sixteenths'),[[Q,1],[E,2],[S4,2],[ESS,4],[SSE,4],[QR,1]],[ESS,SSE])
 lvl(T('Noktalı sekizlik','Gepunteerde achtste','Dotted eighth'),[[DES,4],[SDE,2],[SES,3],[E,1],[S4,1],[ESS,1],[SSE,1],[Q,1],[QR,.6]],[DES,SDE,SES])
 lvl(T('Onaltılık suslar','Zestiende rusten','Sixteenth rests'),[[SR[0],3],[SR[1],2],[SR[2],2],[SR[3],2],[SR[4],2],[S4,1],[ESS,1],[SSE,1],[Q,1],[QR,.6],[ERE,1]],SR)
-lvl(T('Sekizlik triole','Achtste triolen','Eighth-note triplets'),[['xxx',4],['x--',2],['...',1],['x-x',2],['xx-',1],['.xx',1]],['xxx','x-x','xx-','.xx'],sub=3,st='alt')
-lvl(T('Onaltılık triole','Zestiende triolen','Sixteenth-note triplets'),[['xxxx--',4],['x--xxx',3],['xxxxxx',2],['x--x--',2],['x-----',1],['......',.6]],['xxxx--','x--xxx','xxxxxx'],sub=6,st='alt')
+lvl(T('Sekizlik triplet','Achtste triolen','Eighth-note triplets'),[['xxx',4],['x--',2],['...',1],['x-x',2],['xx-',1],['.xx',1]],['xxx','x-x','xx-','.xx'],sub=3,st='alt')
+lvl(T('Onaltılık triplet','Zestiende triolen','Sixteenth-note triplets'),[['xxxx--',4],['x--xxx',3],['xxxxxx',2],['x--x--',2],['x-----',1],['......',.6]],['xxxx--','x--xxx','xxxxxx'],sub=6,st='alt')
 lvl(T('6/8 ölçü','6/8-maat','6/8 time'),[['x-x',3],['xxx',2],['x--',2],['xx-',1],['.xx',1],['...',1],['x-----',1]],['x-x','xxx'],sub=3,ts='6/8',half=True)
 lvl(T('Aksan ve dinamik','Accenten en dynamiek','Accents and dynamics'),[[ACC[0],4],[ACC[1],2],[ACC[2],2],[ACC[3],2],[ACC[4],1],[ACC[5],2],[ACC[6],1],[ACC[7],1],[QR,.5]],ACC,st='alt',dyn1=True)
 lvl(T('Süslemeli okuma: flam, drag, rulo','Lezen met versieringen: flam, drag, roffel','Reading with ornaments: flam, drag, roll'),[['f---',2,'R   '],['f-x-',2,'R L '],['d---',2,'R   '],['d-x-',1,'R L '],[E,2],[S4,1],['xxxxX---',2,'RRLLR   '],['FxFx',1,'RRLL'],[Q,1],[QR,.5]],['f---','f-x-','d---','d-x-','xxxxX---','FxFx'],st='alt')
@@ -135,7 +135,7 @@ K3=[[up(c[0]),c[1]] for c in L[11]['cells']]+[list(c) for c in L[12]['cells']]
 K4,S4_=down(union(list(range(7,11))+[14,15]))
 MIX=[("oku-k-1",T('Karışık 1: dörtlükten senkoba','Gemengd 1: van kwart tot syncope','Mixed 1: quarters to syncopation'),{"ts":"4/4","sub":S1,"cells":K1,"half":True,"tie":.25,"dyn":True},(60,100),1),
      ("oku-k-2",T('Karışık 2: onaltılıklar','Gemengd 2: zestienden','Mixed 2: sixteenths'),{"ts":"4/4","sub":S2,"cells":K2,"half":True,"tie":.2,"dyn":True},(50,84),2),
-     ("oku-k-3",T('Karışık 3: triole','Gemengd 3: triolen','Mixed 3: triplets'),{"ts":"4/4","sub":6,"cells":K3,"st":"alt","dyn":True},(50,80),3),
+     ("oku-k-3",T('Karışık 3: triplet','Gemengd 3: triolen','Mixed 3: triplets'),{"ts":"4/4","sub":6,"cells":K3,"st":"alt","dyn":True},(50,80),3),
      ("oku-k-4",T('Karışık 4: aksan ve süslerle','Gemengd 4: met accenten en versieringen','Mixed 4: with accents and ornaments'),{"ts":"4/4","sub":S4_,"cells":K4,"st":"alt","tie":.1,"dyn":True},(50,80),3)]
 TIPK=T('Bütün seviyelerin figürleri karışık geliyor. Her basışta yeni bir parça: her gün bir tane oku. Önce alkışla ya da say, sonra çal.',
  'De figuren van alle niveaus door elkaar. Elke keer een nieuw stuk: lees er elke dag één. Klap of tel eerst, speel dan.',
@@ -174,7 +174,7 @@ SOL=[(T('Dörtlük nota ve dörtlük sus','Kwartnoten en kwartrusten','Quarter n
      (T('Noktalı sekizlik','Gepunteerde achtste','Dotted eighth'),['q','e','s','ess','sse','des'],['des'],0),
      (T('Onaltılık sus','Zestiende rusten','Sixteenth rests'),['q','e','s','ess','sse','sr'],['sr'],0),
      (T('Bağlı notalar','Overgebonden noten','Tied notes'),['q','qr','e','er','s','ess','sse','dq'],[],1),
-     (T('Triole','Triolen','Triplets'),['q','qr','tri'],['tri'],0),
+     (T('Triplet','Triolen','Triplets'),['q','qr','tri'],['tri'],0),
      (T('Hepsi karışık','Alles door elkaar','Everything mixed'),['q','qr','h','e','er','dq','syn','s','ess','sse','ses','des','sr'],[],1)]
 steps=[]
 for k,(title,figs,fnew,tie) in enumerate(SOL):
@@ -234,11 +234,11 @@ d['categories']=[c for c in d['categories'] if c['id']!='solfej']
 if True:
     i=[c['id'] for c in d['categories']].index('okuma')
     d['categories'].insert(i+1,{"id":"solfej","mode":"pro","name":T('Ritmik solfej','Ritmische solfège','Rhythmic solfège'),
-      "desc":T('Çalmadan önce saymayı öğren: ritmi alkışla ve sayarak söyle. Dörtlükten triole 13 seviye, her seferinde yeni ritim; figürleri kendin de seçebilirsin.',
+      "desc":T('Çalmadan önce saymayı öğren: ritmi alkışla ve sayarak söyle. Dörtlükten triplete 13 seviye, her seferinde yeni ritim; figürleri kendin de seçebilirsin.',
                'Leer tellen voordat je speelt: klap het ritme en tel hardop. 13 niveaus van kwartnoot tot triool, steeds een nieuw ritme; je kunt de figuren ook zelf kiezen.',
                'Learn to count before you play: clap the rhythm and count out loud. 13 levels from quarter notes to triplets, a new rhythm every time; you can pick the figures yourself too.')})
 c=[c for c in d['categories'] if c['id']=='okuma'][0]
-c['desc']=T('16 seviye: dörtlükten bağlı notalara, triole, 6/8, aksan ve süslere. Her seviyede iki etüt ve sınav, her seferinde yeni nota. Sonunda karışık okuma ve büyük sınavlar.',
+c['desc']=T('16 seviye: dörtlükten bağlı notalara, triplet, 6/8, aksan ve süslere. Her seviyede iki etüt ve sınav, her seferinde yeni nota. Sonunda karışık okuma ve büyük sınavlar.',
  '16 niveaus: van kwartnoten tot overgebonden noten, triolen, 6/8, accenten en versieringen. Per niveau twee etudes en een toets, steeds nieuwe noten. Aan het eind gemengd lezen en grote toetsen.',
  '16 levels: from quarter notes to ties, triplets, 6/8, accents and ornaments. Each level has two etudes and a test, new notes every time. At the end mixed reading and big tests.')
 open(P,'w').write(json.dumps(d,indent=1,ensure_ascii=False))
