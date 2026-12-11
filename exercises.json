@@ -7705,91 +7705,91 @@
      ],
      [
       97,
-      204.369
+      203.853
      ],
      [
       98,
-      206.332
+      205.853
      ],
      [
       99,
-      208.276
+      207.786
      ],
      [
       100,
-      210.215
+      209.733
      ],
      [
       101,
-      212.139
+      211.649
      ],
      [
       102,
-      214.075
+      213.565
      ],
      [
       103,
-      216.006
+      215.521
      ],
      [
       104,
-      217.933
+      217.457
      ],
      [
       105,
-      219.843
+      219.352
      ],
      [
       106,
-      221.77
+      221.291
      ],
      [
       107,
-      223.686
+      223.198
      ],
      [
       108,
-      225.616
+      225.134
      ],
      [
       109,
-      227.563
+      227.052
      ],
      [
       110,
-      229.467
+      228.986
      ],
      [
       111,
-      231.397
+      230.91
      ],
      [
       112,
-      233.313
+      232.837
      ],
      [
       113,
-      235.223
+      234.741
      ],
      [
       114,
-      237.153
+      236.668
      ],
      [
       115,
-      239.063
+      238.59
      ],
      [
       116,
-      241.005
+      240.532
      ],
      [
       117,
-      242.926
+      242.439
      ],
      [
       118,
-      244.863
+      244.382
      ]
     ]
    },
@@ -7799,9 +7799,9 @@
     "en": "Livin' on a Prayer"
    },
    "tip": {
-    "tr": "Kıtalarda hi-hat sekizlik, nakaratta dörtlük. Ön nakaratın sonunda dörtlük triplet: iki vuruşa üç eşit vuruş, trampet ve yer tomu birlikte. Köprüden sonraki ön nakarat da aynı triplet ölçüsüyle biter, sonra son nakarata gir. Şarkı burada albümdeki çalma sırasıyla yazıldı; bölüm düğmeleriyle istediğin yere atla.",
-    "nl": "In de coupletten achtsten op de hi-hat, in het refrein kwarten. Aan het eind van de pre-chorus een kwarttriool: drie gelijke slagen over twee tellen, snare en floortom samen. De pre-chorus na de bridge eindigt met dezelfde triool-maat, dan het laatste refrein in. Het nummer staat hier in de speelvolgorde van het album; spring met de deelknoppen naar waar je wilt.",
-    "en": "Eighths on the hi-hat in the verses, quarters in the chorus. At the end of the pre-chorus a quarter-note triplet: three even hits over two beats, snare and floor tom together. The pre-chorus after the bridge ends with the same triplet bar, then into the last chorus. The song is written here in the album’s playing order; jump anywhere with the section buttons."
+    "tr": "Kıtalarda hi-hat sekizlik, nakaratta dörtlük. Ön nakaratın sonunda dörtlük triplet: iki vuruşa üç eşit vuruş, trampet ve yer tomu birlikte. Köprüden sonraki ön nakaratın son ölçüsü 3/4: dörtlük triplet ve 3'te bir vuruş, sonra son nakarata gir. Şarkı burada albümdeki çalma sırasıyla yazıldı; bölüm düğmeleriyle istediğin yere atla.",
+    "nl": "In de coupletten achtsten op de hi-hat, in het refrein kwarten. Aan het eind van de pre-chorus een kwarttriool: drie gelijke slagen over twee tellen, snare en floortom samen. De laatste maat van de pre-chorus na de bridge is 3/4: een kwarttriool en een slag op 3, dan het laatste refrein in. Het nummer staat hier in de speelvolgorde van het album; spring met de deelknoppen naar waar je wilt.",
+    "en": "Eighths on the hi-hat in the verses, quarters in the chorus. At the end of the pre-chorus a quarter-note triplet: three even hits over two beats, snare and floor tom together. The last bar of the pre-chorus after the bridge is 3/4: a quarter-note triplet and a hit on 3, then into the last chorus. The song is written here in the album’s playing order; jump anywhere with the section buttons."
    },
    "lines": [
     {
@@ -8428,16 +8428,17 @@
     },
     {
      "name": {
-      "tr": "Ön nakarat 3: triplet",
-      "nl": "Pre-chorus 3: triool",
-      "en": "Pre-chorus 3: triplets"
+      "tr": "Ön nakarat 3: 3/4",
+      "nl": "Pre-chorus 3: 3/4",
+      "en": "Pre-chorus 3: 3/4"
      },
      "bars": [
       {
-       "SN": "x-x-x-x--f--",
-       "FT": "x-x-x-x-----"
+       "SN": "x-x-x-x--",
+       "FT": "x-x-x-x--"
       }
      ],
+     "ts": "3/4",
      "sub": 3
     },
     {
