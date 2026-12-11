@@ -14552,6 +14552,247 @@
    ]
   },
   {
+   "id": "shuf-intro",
+   "cat": "temel",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Üçlemelerden shuffle’a",
+    "nl": "Van triolen naar shuffle",
+    "en": "From triplets to shuffle"
+   },
+   "tip": {
+    "tr": "1. ölçüde hi-hat’te bütün üçlemeler: her vuruşa üç eşit nota, “1 la li, 2 la li…”. 2. ölçüde ortadaki notayı boş bırak (sus): “1 – li, 2 – li…”. İşte shuffle: uzun–kısa, sallanan bir his. Sadece sağ elle hi-hat.",
+    "nl": "In maat 1 alle triolen op de hi-hat: drie gelijke noten per tel, “1 la li, 2 la li…”. In maat 2 laat je de middelste noot weg (rust): “1 – li, 2 – li…”. Dat is de shuffle: een swingend lang–kort gevoel. Alleen de rechterhand op de hi-hat.",
+    "en": "In bar 1, all the triplets on the hi-hat: three even notes per beat, “1 la li, 2 la li…”. In bar 2, leave the middle note out (a rest): “1 – li, 2 – li…”. That is the shuffle: a swinging long–short feel. Right hand only, on the hi-hat."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxxxxxx"
+      },
+      {
+       "HH": "x-xx-xx-xx-x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shuf-kick-3",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 60,
+   "goal": 120,
+   "title": {
+    "tr": "Shuffle: 3’ün son tripletinde kick",
+    "nl": "Shuffle: kick op de laatste triool van 3",
+    "en": "Shuffle: kick on the last triplet of 3"
+   },
+   "tip": {
+    "tr": "Temel shuffle’a bir kick eklenir: 1, 3 ve 3’ün son tripleti (hi-hat’le birlikte). Trampet 2 ve 4’te.",
+    "nl": "Bij de basisshuffle komt één kick: op 1, 3 en de laatste triool van 3 (samen met de hi-hat). Snare op 2 en 4.",
+    "en": "One kick is added to the basic shuffle: on 1, 3 and the last triplet of 3 (together with the hi-hat). Snare on 2 and 4."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-xx-xx-xx-x",
+       "SN": "---x-----x--",
+       "BD": "x-----x-x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shuf-kick-2",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 60,
+   "goal": 110,
+   "title": {
+    "tr": "Shuffle: 2’nin son tripletinde kick",
+    "nl": "Shuffle: kick op de laatste triool van 2",
+    "en": "Shuffle: kick on the last triplet of 2"
+   },
+   "tip": {
+    "tr": "Kick 1’de, 2’nin son tripletinde ve 3’te: kick 3’e küçük bir ön vuruşla gelir. Trampet 2 ve 4’te.",
+    "nl": "Kick op 1, op de laatste triool van 2 en op 3: de kick komt met een kleine aanloop naar 3. Snare op 2 en 4.",
+    "en": "Kick on 1, on the last triplet of 2 and on 3: the kick leads into 3. Snare on 2 and 4."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-xx-xx-xx-x",
+       "SN": "---x-----x--",
+       "BD": "x----xx-----"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shuf-kick-23",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 60,
+   "goal": 110,
+   "title": {
+    "tr": "Shuffle: 2 ve 3’ün son tripletinde kick",
+    "nl": "Shuffle: kick op de laatste triool van 2 en 3",
+    "en": "Shuffle: kick on the last triplet of 2 and 3"
+   },
+   "tip": {
+    "tr": "Kick 1’de, sonra 2’nin ve 3’ün son tripletinde; 3’te kick yok. Trampet 2 ve 4’te.",
+    "nl": "Kick op 1, daarna op de laatste triool van 2 en van 3; op 3 zelf geen kick. Snare op 2 en 4.",
+    "en": "Kick on 1, then on the last triplet of 2 and of 3; no kick on 3 itself. Snare on 2 and 4."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-xx-xx-xx-x",
+       "SN": "---x-----x--",
+       "BD": "x----x--x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shuf-half",
+   "cat": "temel",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 60,
+   "goal": 110,
+   "title": {
+    "tr": "Half-time shuffle: trampet 3’te",
+    "nl": "Half-time shuffle: snare op 3",
+    "en": "Half-time shuffle: snare on 3"
+   },
+   "tip": {
+    "tr": "Yarım zaman: trampet sadece 3’te. Kick 1’de ve 4’ün son tripletinde, bir sonraki 1’e ön vuruş. Hi-hat aynı.",
+    "nl": "Half-time: de snare alleen op 3. Kick op 1 en op de laatste triool van 4, als aanloop naar de volgende 1. Hi-hat hetzelfde.",
+    "en": "Half time: the snare only on 3. Kick on 1 and on the last triplet of 4, leading into the next 1. Same hi-hat."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-xx-xx-xx-x",
+       "SN": "------x-----",
+       "BD": "x----------x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shuf-ghost-1",
+   "cat": "temel",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Shuffle: ghost notalar ve aksanlar",
+    "nl": "Shuffle: ghostnoten en accenten",
+    "en": "Shuffle: ghost notes and accents"
+   },
+   "tip": {
+    "tr": "1 ve 2’nin ortadaki tripletinde ghost nota; 3’te, 4’te ve 4’ün son tripletinde aksanlı trampet. Kick 1’de, 2’nin ve 3’ün son tripletinde. Parantezli notalar ghost: baget trampete çok alçaktan, çok hafif düşer. Aksanlı trampet güçlü.",
+    "nl": "Ghostnoten op de middelste triool van 1 en 2; snare met accent op 3, 4 en de laatste triool van 4. Kick op 1 en op de laatste triool van 2 en 3. De noten tussen haakjes zijn ghostnoten: de stok valt van heel laag en heel zacht op de snare. De snare met accent is luid.",
+    "en": "Ghost notes on the middle triplet of 1 and 2; accented snare on 3, 4 and the last triplet of 4. Kick on 1 and on the last triplet of 2 and 3. The notes in brackets are ghost notes: the stick drops onto the snare from very low, very softly. The accented snare is loud."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-xx-xx-xx-x",
+       "SN": "-g--g-X--X-X",
+       "BD": "x----x--x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shuf-half-kick",
+   "cat": "temel",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 60,
+   "goal": 120,
+   "title": {
+    "tr": "Half-time shuffle: her son triplette kick",
+    "nl": "Half-time shuffle: kick op elke laatste triool",
+    "en": "Half-time shuffle: kick on every last triplet"
+   },
+   "tip": {
+    "tr": "Aksanlı trampet sadece 3’te; 1, 2 ve 4’ün ortadaki tripletinde ghost nota. Kick 1’de ve her vuruşun son tripletinde. Parantezli notalar ghost: baget trampete çok alçaktan, çok hafif düşer. Aksanlı trampet güçlü.",
+    "nl": "Snare met accent alleen op 3; ghostnoten op de middelste triool van 1, 2 en 4. Kick op 1 en op de laatste triool van elke tel. De noten tussen haakjes zijn ghostnoten: de stok valt van heel laag en heel zacht op de snare. De snare met accent is luid.",
+    "en": "Accented snare only on 3; ghost notes on the middle triplet of 1, 2 and 4. Kick on 1 and on the last triplet of every beat. The notes in brackets are ghost notes: the stick drops onto the snare from very low, very softly. The accented snare is loud."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-xx-xx-xx-x",
+       "SN": "-g--g-X---g-",
+       "BD": "x-x--x--x--x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shuf-ghost-24",
+   "cat": "temel",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 60,
+   "goal": 100,
+   "title": {
+    "tr": "Shuffle: ghost notalar, trampet 2 ve 4’te",
+    "nl": "Shuffle: ghostnoten, snare op 2 en 4",
+    "en": "Shuffle: ghost notes, snare on 2 and 4"
+   },
+   "tip": {
+    "tr": "Aksanlı trampet 2 ve 4’te, her vuruşun ortadaki tripletinde ghost nota. Kick 1’de, 1’in ve 2’nin son tripletinde ve 3’te. Parantezli notalar ghost: baget trampete çok alçaktan, çok hafif düşer. Aksanlı trampet güçlü.",
+    "nl": "Snare met accent op 2 en 4, op de middelste triool van elke tel een ghostnoot. Kick op 1, op de laatste triool van 1 en 2, en op 3. De noten tussen haakjes zijn ghostnoten: de stok valt van heel laag en heel zacht op de snare. De snare met accent is luid.",
+    "en": "Accented snare on 2 and 4, a ghost note on the middle triplet of every beat. Kick on 1, on the last triplet of 1 and 2, and on 3. The notes in brackets are ghost notes: the stick drops onto the snare from very low, very softly. The accented snare is loud."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-xx-xx-xx-x",
+       "SN": "-g-Xg--g-Xg-",
+       "BD": "x-x--xx-----"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "bb-16-1",
    "cat": "temel",
    "level": 2,
@@ -15761,9 +16002,9 @@
    "bpm": 90,
    "goal": 140,
    "title": {
-    "tr": "Half-time shuffle",
-    "nl": "Half-time shuffle",
-    "en": "Half-time shuffle"
+    "tr": "Half-time shuffle (Purdie)",
+    "nl": "Half-time shuffle (Purdie)",
+    "en": "Half-time shuffle (Purdie)"
    },
    "tip": {
     "tr": "Her vuruş üçe bölünür. Hi-hat 1. ve 3. triplette, trampet ortadaki triplette çok kısık ghost nota. Backbeat sadece 3'te (yarım zaman). Kick 1'de ve 2 ile 4'ün son tripletinde. Ghost notalar duyulmalı ama öne çıkmamalı; backbeat dolu olsun.",
@@ -15775,12 +16016,13 @@
      "bars": [
       {
        "HH": "x-xx-xx-xx-x",
-       "SN": "-g--g-xg--g-",
+       "SN": "-g--g-Xg--g-",
        "BD": "x----x-----x"
       }
      ]
     }
-   ]
+   ],
+   "easier": "shuffle"
   },
   {
    "id": "oku-1-1",
@@ -23380,9 +23622,59 @@
    "tags": "stil style stijl disko disco motown reggaeton soca dembow shuffle half-time halftime dörtlük kwarten quarter senkop groove"
   },
   {
-   "id": "bilinen",
+   "id": "shuffle",
    "cat": "temel",
    "no": 6,
+   "level": 2,
+   "title": {
+    "tr": "Shuffle",
+    "nl": "Shuffle",
+    "en": "Shuffle"
+   },
+   "intro": {
+    "tr": "Shuffle üçlemelerden (triplet) oluşur: her vuruş üç eşit parçaya bölünür. Ama üçlemenin hepsini çalmayız: hi-hat’te ortadaki notayı boş bırakırız, orada bir sus var. Geriye uzun–kısa, sallanan bir his kalır.\nÖnce üçlemelerden shuffle’a geç, sonra normal shuffle (trampet 2 ve 4’te), en sonda half-time shuffle (trampet sadece 3’te). Ghost notalı groove’lar her bölümün sonunda. 60’ta başla, oturunca tempoyu artır.",
+    "nl": "Een shuffle bestaat uit triolen: elke tel wordt in drie gelijke delen verdeeld. Maar we spelen niet alle drie: op de hi-hat laten we de middelste noot weg, daar staat een rust. Wat overblijft is een swingend lang–kort gevoel.\nGa eerst van triolen naar de shuffle, dan de gewone shuffle (snare op 2 en 4) en tot slot de half-time shuffle (snare alleen op 3). De grooves met ghostnoten komen aan het eind van elk deel. Begin op 60 en verhoog het tempo als het goed zit.",
+    "en": "A shuffle is built from triplets: every beat is split into three even parts. But we don’t play all three: on the hi-hat we leave the middle note out, there’s a rest there. What’s left is a swinging long–short feel.\nFirst go from triplets to the shuffle, then the normal shuffle (snare on 2 and 4), and finally the half-time shuffle (snare only on 3). The grooves with ghost notes come at the end of each part. Start at 60 and raise the tempo once it sits."
+   },
+   "theory": "shuffle",
+   "steps": [
+    {
+     "ex": "shuf-intro"
+    },
+    {
+     "ex": "bb-shuffle"
+    },
+    {
+     "ex": "shuf-kick-3"
+    },
+    {
+     "ex": "shuf-kick-2"
+    },
+    {
+     "ex": "shuf-kick-23"
+    },
+    {
+     "ex": "shuf-ghost-24"
+    },
+    {
+     "ex": "shuf-half"
+    },
+    {
+     "ex": "shuf-ghost-1"
+    },
+    {
+     "ex": "shuf-half-kick"
+    },
+    {
+     "ex": "stil-halftime-shuffle"
+    }
+   ],
+   "tags": "shuffle triplet triool half-time purdie ghost blues"
+  },
+  {
+   "id": "bilinen",
+   "cat": "temel",
+   "no": 7,
    "level": 2,
    "title": {
     "tr": "Bilinen beat’ler",
@@ -23452,7 +23744,7 @@
   {
    "id": "aksak",
    "cat": "temel",
-   "no": 7,
+   "no": 8,
    "level": 3,
    "title": {
     "tr": "Aksak ölçüler (odd time)",

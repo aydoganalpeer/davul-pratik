@@ -850,6 +850,186 @@
    ]
   },
   {
+   "id": "shuffle",
+   "title": {
+    "tr": "Üçlemeler ve shuffle",
+    "nl": "Triolen en shuffle",
+    "en": "Triplets and the shuffle"
+   },
+   "intro": {
+    "tr": "Üç eşit nota, ortadaki boş: shuffle.",
+    "nl": "Drie gelijke noten, de middelste weg: shuffle.",
+    "en": "Three even notes, the middle one left out: shuffle."
+   },
+   "blocks": [
+    {
+     "t": "p",
+     "text": {
+      "tr": "Shuffle üçlemelerden (triplet) oluşur. Üçleme: bir vuruşa üç eşit nota. Sayarken her vuruşu üçe böl: “1 la li, 2 la li, 3 la li, 4 la li”.",
+      "nl": "Een shuffle bestaat uit triolen. Een triool: drie gelijke noten op één tel. Verdeel bij het tellen elke tel in drieën: “1 la li, 2 la li, 3 la li, 4 la li”.",
+      "en": "A shuffle is built from triplets. A triplet: three even notes on one beat. When you count, split every beat in three: “1 la li, 2 la li, 3 la li, 4 la li”."
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Önce bütün üçlemeler: hi-hat’te her vuruşa üç nota.",
+      "nl": "Eerst alle triolen: drie noten per tel op de hi-hat.",
+      "en": "First all the triplets: three notes per beat on the hi-hat."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 3,
+      "bpm": 60,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "xxxxxxxxxxxx"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "p",
+     "text": {
+      "tr": "Shuffle’da üçlemenin hepsini çalmayız: hi-hat’te ortadaki notayı boş bırakırız. Orada bir sus var. “1 – li, 2 – li…”: geriye uzun–kısa, sallanan bir his kalır.",
+      "nl": "In een shuffle spelen we niet de hele triool: op de hi-hat laten we de middelste noot weg. Daar staat een rust. “1 – li, 2 – li…”: wat overblijft is een swingend lang–kort gevoel.",
+      "en": "In a shuffle we don’t play the whole triplet: on the hi-hat we leave the middle note out. There’s a rest there. “1 – li, 2 – li…”: what’s left is a swinging long–short feel."
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Ortadaki nota sus: işte shuffle.",
+      "nl": "De middelste noot is een rust: dat is de shuffle.",
+      "en": "The middle note is a rest: that’s the shuffle."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 3,
+      "bpm": 60,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "x-xx-xx-xx-x"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "h",
+     "text": {
+      "tr": "Normal shuffle",
+      "nl": "Gewone shuffle",
+      "en": "Normal shuffle"
+     }
+    },
+    {
+     "t": "p",
+     "text": {
+      "tr": "Hi-hat aynı kalır; kick 1 ve 3’te, trampet 2 ve 4’te.",
+      "nl": "De hi-hat blijft hetzelfde; kick op 1 en 3, snare op 2 en 4.",
+      "en": "The hi-hat stays the same; kick on 1 and 3, snare on 2 and 4."
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Normal shuffle.",
+      "nl": "Gewone shuffle.",
+      "en": "Normal shuffle."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 3,
+      "bpm": 60,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "x-xx-xx-xx-x",
+          "SN": "---x-----x--",
+          "BD": "x-----x-----"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "h",
+     "text": {
+      "tr": "Half-time shuffle",
+      "nl": "Half-time shuffle",
+      "en": "Half-time shuffle"
+     }
+    },
+    {
+     "t": "p",
+     "text": {
+      "tr": "Hi-hat yine aynı, ama trampet sadece 3’te: ölçü yarı hızda gibi hissedilir. Kick 1’de ve 4’ün son notasında, bir sonraki 1’e ön vuruş.",
+      "nl": "De hi-hat is weer hetzelfde, maar de snare komt alleen op 3: de maat voelt half zo snel. Kick op 1 en op de laatste noot van 4, als aanloop naar de volgende 1.",
+      "en": "The hi-hat is the same again, but the snare only comes on 3: the bar feels half as fast. Kick on 1 and on the last note of 4, leading into the next 1."
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Half-time shuffle.",
+      "nl": "Half-time shuffle.",
+      "en": "Half-time shuffle."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 3,
+      "bpm": 60,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "x-xx-xx-xx-x",
+          "SN": "------x-----",
+          "BD": "x----------x"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "p",
+     "text": {
+      "tr": "Sonraki adım: hi-hat’in boş bıraktığı ortadaki yere trampette çok hafif bir nota, ghost nota. En ünlüsü half-time shuffle’ın bu hali (Purdie shuffle). Bütün groove’lar kolaydan zora “Groove ve koordinasyon → Shuffle” konusunda.",
+      "nl": "De volgende stap: op de lege middelste plek van de hi-hat een heel zachte noot op de snare, een ghostnoot. De bekendste is deze versie van de half-time shuffle (Purdie shuffle). Alle grooves van makkelijk naar moeilijk staan in het onderwerp “Groove en coördinatie → Shuffle”.",
+      "en": "The next step: on the empty middle spot of the hi-hat, a very soft note on the snare, a ghost note. The best known is this version of the half-time shuffle (the Purdie shuffle). All the grooves, easy to hard, are in the “Groove and coordination → Shuffle” topic."
+     }
+    },
+    {
+     "t": "h",
+     "text": {
+      "tr": "Çalmaya başla",
+      "nl": "Begin met spelen",
+      "en": "Start playing"
+     }
+    },
+    {
+     "t": "songs",
+     "items": [
+      "shuf-intro",
+      "bb-shuffle",
+      "shuf-half",
+      "stil-halftime-shuffle"
+     ]
+    }
+   ]
+  },
+  {
    "id": "yol-haritasi",
    "title": {
     "tr": "Yol haritası: tekrar ve atlama işaretleri",
