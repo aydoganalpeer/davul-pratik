@@ -3256,6 +3256,586 @@
    }
   },
   {
+   "id": "eye-tiger",
+   "cat": "_kid",
+   "kidSong": true,
+   "level": 1,
+   "ts": "4/4",
+   "title": "Eye of the Tiger",
+   "artist": "Survivor",
+   "songBpm": 109,
+   "bpm": 80,
+   "goal": 109,
+   "ytq": "Survivor Eye of the Tiger official audio",
+   "variants": [
+    {
+     "lv": 1,
+     "name": {
+      "tr": "Kick + trampet",
+      "nl": "Kick + snare",
+      "en": "Kick + snare"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 2,
+     "name": {
+      "tr": "+ dörtlük hi-hat",
+      "nl": "+ hi-hat in kwarten",
+      "en": "+ quarter-note hi-hat"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 3,
+     "name": {
+      "tr": "Half-time: kick 1'de, trampet 3'te",
+      "nl": "Half-time: kick op 1, snare op 3",
+      "en": "Half-time: kick on 1, snare on 3"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "back-in-black",
+   "cat": "_kid",
+   "kidSong": true,
+   "level": 1,
+   "ts": "4/4",
+   "title": "Back in Black",
+   "artist": "AC/DC",
+   "songBpm": 94,
+   "bpm": 80,
+   "goal": 94,
+   "ytq": "AC/DC Back in Black official audio",
+   "variants": [
+    {
+     "lv": 1,
+     "name": {
+      "tr": "Kick + trampet",
+      "nl": "Kick + snare",
+      "en": "Kick + snare"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 2,
+     "name": {
+      "tr": "+ dörtlük hi-hat",
+      "nl": "+ hi-hat in kwarten",
+      "en": "+ quarter-note hi-hat"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 3,
+     "name": {
+      "tr": "Half-time: kick 1'de, trampet 3'te",
+      "nl": "Half-time: kick op 1, snare op 3",
+      "en": "Half-time: kick on 1, snare on 3"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dance-monkey",
+   "cat": "_kid",
+   "kidSong": true,
+   "level": 1,
+   "ts": "4/4",
+   "title": "Dance Monkey",
+   "artist": "Tones and I",
+   "songBpm": 98,
+   "bpm": 80,
+   "goal": 98,
+   "ytq": "Tones and I Dance Monkey official audio",
+   "variants": [
+    {
+     "lv": 1,
+     "name": {
+      "tr": "Kick + trampet",
+      "nl": "Kick + snare",
+      "en": "Kick + snare"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 2,
+     "name": {
+      "tr": "+ dörtlük hi-hat",
+      "nl": "+ hi-hat in kwarten",
+      "en": "+ quarter-note hi-hat"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 3,
+     "name": {
+      "tr": "Half-time: kick 1'de, trampet 3'te",
+      "nl": "Half-time: kick op 1, snare op 3",
+      "en": "Half-time: kick on 1, snare on 3"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roar",
+   "cat": "_kid",
+   "kidSong": true,
+   "level": 1,
+   "ts": "4/4",
+   "title": "Roar",
+   "artist": "Katy Perry",
+   "songBpm": 90,
+   "bpm": 80,
+   "goal": 90,
+   "ytq": "Katy Perry Roar official audio",
+   "variants": [
+    {
+     "lv": 1,
+     "name": {
+      "tr": "Kick + trampet",
+      "nl": "Kick + snare",
+      "en": "Kick + snare"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 2,
+     "name": {
+      "tr": "+ dörtlük hi-hat",
+      "nl": "+ hi-hat in kwarten",
+      "en": "+ quarter-note hi-hat"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 3,
+     "name": {
+      "tr": "Half-time: kick 1'de, trampet 3'te",
+      "nl": "Half-time: kick op 1, snare op 3",
+      "en": "Half-time: kick on 1, snare on 3"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soda-pop",
+   "cat": "_kid",
+   "kidSong": true,
+   "level": 1,
+   "ts": "4/4",
+   "title": "Soda Pop",
+   "artist": "Saja Boys (KPop Demon Hunters)",
+   "songBpm": 126,
+   "bpm": 80,
+   "goal": 126,
+   "ytq": "Saja Boys Soda Pop KPop Demon Hunters official audio",
+   "variants": [
+    {
+     "lv": 1,
+     "name": {
+      "tr": "Kick + trampet",
+      "nl": "Kick + snare",
+      "en": "Kick + snare"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 2,
+     "name": {
+      "tr": "+ dörtlük hi-hat",
+      "nl": "+ hi-hat in kwarten",
+      "en": "+ quarter-note hi-hat"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 3,
+     "name": {
+      "tr": "Half-time: kick 1'de, trampet 3'te",
+      "nl": "Half-time: kick op 1, snare op 3",
+      "en": "Half-time: kick on 1, snare on 3"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "livin-on-a-prayer",
    "cat": "sarki",
    "genre": "rock",
@@ -15921,6 +16501,26 @@
      {
       "ex": "golden",
       "lv": 1
+     },
+     {
+      "ex": "eye-tiger",
+      "lv": 1
+     },
+     {
+      "ex": "back-in-black",
+      "lv": 1
+     },
+     {
+      "ex": "dance-monkey",
+      "lv": 1
+     },
+     {
+      "ex": "roar",
+      "lv": 1
+     },
+     {
+      "ex": "soda-pop",
+      "lv": 1
      }
     ]
    },
@@ -15967,6 +16567,26 @@
      {
       "ex": "golden",
       "lv": 2
+     },
+     {
+      "ex": "eye-tiger",
+      "lv": 2
+     },
+     {
+      "ex": "back-in-black",
+      "lv": 2
+     },
+     {
+      "ex": "dance-monkey",
+      "lv": 2
+     },
+     {
+      "ex": "roar",
+      "lv": 2
+     },
+     {
+      "ex": "soda-pop",
+      "lv": 2
      }
     ]
    },
@@ -16012,6 +16632,26 @@
      },
      {
       "ex": "golden",
+      "lv": 3
+     },
+     {
+      "ex": "eye-tiger",
+      "lv": 3
+     },
+     {
+      "ex": "back-in-black",
+      "lv": 3
+     },
+     {
+      "ex": "dance-monkey",
+      "lv": 3
+     },
+     {
+      "ex": "roar",
+      "lv": 3
+     },
+     {
+      "ex": "soda-pop",
       "lv": 3
      }
     ]
