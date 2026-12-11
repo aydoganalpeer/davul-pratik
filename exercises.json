@@ -267,43 +267,6 @@
    }
   },
   {
-   "id": "fill-8",
-   "cat": "atak",
-   "sample": true,
-   "level": 1,
-   "ts": "4/4",
-   "sub": 2,
-   "bpm": 70,
-   "title": {
-    "tr": "Sekizlik trampet atağı",
-    "nl": "Fill met achtsten op de snare",
-    "en": "Eighth-note snare fill"
-   },
-   "tip": {
-    "tr": "Atak 3. vuruşta başlar. Sonunda crash ile 1'e dön.",
-    "nl": "De fill begint op tel 3. Kom met de crash terug op 1.",
-    "en": "The fill starts on beat 3. Land back on 1 with the crash."
-   },
-   "lines": [
-    {
-     "bars": [
-      {
-       "CR": "x-------",
-       "HH": "-xxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x---x---"
-      },
-      {
-       "HH": "xxxx----",
-       "SN": "--x-xxxx",
-       "BD": "x-------"
-      }
-     ],
-     "st": "            RLRL"
-    }
-   ]
-  },
-  {
    "id": "fill-16-toms",
    "cat": "atak",
    "sample": true,
@@ -16197,9 +16160,6 @@
       },
       "items": [
        {
-        "e": "fill-8"
-       },
-       {
         "e": "first-fill"
        },
        {
@@ -16465,9 +16425,6 @@
        },
        {
         "e": "oku-4-sinav"
-       },
-       {
-        "e": "fill-8"
        }
       ]
      },
