@@ -52,9 +52,9 @@
     "en": "Styles"
    },
    "desc": {
-    "tr": "Rock, pop, funk, hip-hop ve marşın temel groove’ları.",
-    "nl": "De basisgrooves van rock, pop, funk, hiphop en mars.",
-    "en": "The core grooves of rock, pop, funk, hip-hop and march."
+    "tr": "Stillerin temel groove'ları: disko, Motown, reggaeton, shuffle ve daha fazlası. Bölüm büyüyor.",
+    "nl": "De basisgrooves van stijlen: disco, Motown, reggaeton, shuffle en meer. Dit deel groeit.",
+    "en": "The core grooves of styles: disco, Motown, reggaeton, shuffle and more. This section is growing."
    }
   },
   {
@@ -13394,15 +13394,15 @@
     "en": "Hi-hat only on the “and”s"
    },
    "tip": {
-    "tr": "Vuruşlarda kick ve trampet, aralarda (“ve”lerde) aksanlı hi-hat: ayak ya da sol el, sonra sağ el; ikisi hiç aynı anda çalmıyor. Yüksek sesle “1 ve 2 ve” say, hi-hat’i “ve”lerde vur.",
-    "nl": "Op de tellen kick en snare, ertussen (op de “en”) een geaccentueerde hi-hat: voet of linkerhand, dan rechterhand; ze spelen nooit tegelijk. Tel hardop “1 en 2 en” en sla de hi-hat op de “en”.",
-    "en": "Kick and snare on the beats, an accented hi-hat in between (on the “and”s): foot or left hand, then right hand; they never play together. Count “1 and 2 and” out loud and hit the hi-hat on the “and”s."
+    "tr": "Vuruşlarda kick ve trampet, aralarda (“ve”lerde) hi-hat: ayak ya da sol el, sonra sağ el; ikisi hiç aynı anda çalmıyor. Yüksek sesle “1 ve 2 ve” say, hi-hat’i “ve”lerde vur.",
+    "nl": "Op de tellen kick en snare, ertussen (op de “en”) de hi-hat: voet of linkerhand, dan rechterhand; ze spelen nooit tegelijk. Tel hardop “1 en 2 en” en sla de hi-hat op de “en”.",
+    "en": "Kick and snare on the beats, the hi-hat in between (on the “and”s): foot or left hand, then right hand; they never play together. Count “1 and 2 and” out loud and hit the hi-hat on the “and”s."
    },
    "lines": [
     {
      "bars": [
       {
-       "HH": "-X-X-X-X",
+       "HH": "-x-x-x-x",
        "SN": "--x---x-",
        "BD": "x---x---"
       }
@@ -13952,6 +13952,168 @@
     },
     {
      "ex": "bb-16-4"
+    },
+    {
+     "ex": "stil-disko"
+    },
+    {
+     "ex": "stil-motown"
+    },
+    {
+     "ex": "stil-dortluk-senkop"
+    },
+    {
+     "ex": "stil-reggaeton"
+    }
+   ]
+  },
+  {
+   "id": "stil-disko",
+   "cat": "stil",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 115,
+   "title": {
+    "tr": "Disko",
+    "nl": "Disco",
+    "en": "Disco"
+   },
+   "tip": {
+    "tr": "Kick her vuruşta (four on the floor), trampet 2 ve 4'te. Hi-hat vuruşlarda kapalı, “ve”lerde açık: sol ayak vuruşta pedalı basar, “ve”de kaldırır. Açık hi-hat'in kısa ve düzenli olması groove'u taşır.",
+    "nl": "Kick op elke tel (four on the floor), snare op 2 en 4. De hi-hat is dicht op de tellen en open op de “en”: de linkervoet drukt het pedaal op de tel in en laat het op de “en” los. Een korte, regelmatige open hi-hat draagt de groove.",
+    "en": "Kick on every beat (four on the floor), snare on 2 and 4. The hi-hat is closed on the beats and open on the “and”s: the left foot presses the pedal on the beat and lifts it on the “and”. A short, even open hi-hat carries the groove."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xoxoxoxo",
+       "SN": "--x---x-",
+       "BD": "x-x-x-x-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stil-motown",
+   "cat": "stil",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "title": {
+    "tr": "Motown",
+    "nl": "Motown",
+    "en": "Motown"
+   },
+   "tip": {
+    "tr": "Trampet dört vuruşun hepsinde, eşit güçte. Kick 1'de, 3'ün ve 4'ün “ve”sinde; hi-hat düz sekizlik. Trampetin her vuruşu aynı ses seviyesinde olunca groove oturur.",
+    "nl": "Snare op alle vier de tellen, even hard. Kick op 1 en op de “en” van 3 en 4; de hi-hat speelt rechte achtsten. Als elke snareslag even luid is, gaat de groove zitten.",
+    "en": "Snare on all four beats, at the same volume. Kick on 1 and on the “and” of 3 and 4; the hi-hat plays straight eighths. When every snare hit is equally loud, the groove sits."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "x-x-x-x-",
+       "BD": "x----x-x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stil-reggaeton",
+   "cat": "stil",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 80,
+   "goal": 115,
+   "title": {
+    "tr": "Soca / reggaeton",
+    "nl": "Soca / reggaeton",
+    "en": "Soca / reggaeton"
+   },
+   "tip": {
+    "tr": "Kick her vuruşta. Trampet 1'in “a”sında ve 2'nin “ve”sinde: bu iki vuruşluk figür ölçüde iki kez tekrar eder. Hi-hat sekizlik. Önce sadece kick ve trampeti yavaş çal, “1 e ve A 2 e VE a” diye say.",
+    "nl": "Kick op elke tel. Snare op de “a” van 1 en de “en” van 2: dit figuur van twee tellen komt twee keer per maat. Hi-hat in achtsten. Speel eerst alleen kick en snare langzaam en tel “1 e en A 2 e EN a”.",
+    "en": "Kick on every beat. Snare on the “a” of 1 and the “and” of 2: this two-beat figure repeats twice per bar. Hi-hat in eighths. Play only kick and snare slowly first and count “1 e and A 2 e AND a”."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "---x--x----x--x-",
+       "BD": "x---x---x---x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stil-dortluk-senkop",
+   "cat": "stil",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 100,
+   "goal": 180,
+   "title": {
+    "tr": "Dörtlük hi-hat, senkoplu kick",
+    "nl": "Hi-hat in kwarten, gesyncopeerde kick",
+    "en": "Quarter-note feel with syncopation"
+   },
+   "tip": {
+    "tr": "Hi-hat dörtlük, trampet 2 ve 4'te. Kick 1'de, 2'nin ve 3'ün “ve”sinde. Hızlı tempolarda (180'e kadar) sağ el rahat kalsın; hi-hat'i bilekten değil, kolun ağırlığıyla çal.",
+    "nl": "Hi-hat in kwarten, snare op 2 en 4. Kick op 1 en op de “en” van 2 en 3. Houd de rechterhand ontspannen bij hoge tempo's (tot 180); speel de hi-hat met het gewicht van je arm, niet alleen uit de pols.",
+    "en": "Quarter notes on the hi-hat, snare on 2 and 4. Kick on 1 and on the “and” of 2 and 3. Keep the right hand relaxed at fast tempos (up to 180); play the hi-hat with the weight of the arm, not just the wrist."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-x-x-x-",
+       "SN": "--x---x-",
+       "BD": "x--x-x--"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stil-halftime-shuffle",
+   "cat": "stil",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 90,
+   "goal": 140,
+   "title": {
+    "tr": "Half-time shuffle",
+    "nl": "Half-time shuffle",
+    "en": "Half-time shuffle"
+   },
+   "tip": {
+    "tr": "Her vuruş üçe bölünür. Hi-hat 1. ve 3. triolede, trampet ortadaki triolede çok kısık ghost nota. Backbeat sadece 3'te (yarım zaman). Kick 1'de ve 2 ile 4'ün son triolesinde. Ghost notalar duyulmalı ama öne çıkmamalı; backbeat dolu olsun.",
+    "nl": "Elke tel wordt in drieën verdeeld. Hi-hat op de 1e en 3e triool, op de middelste triool een heel zachte ghostnote op de snare. De backbeat alleen op 3 (half-time). Kick op 1 en op de laatste triool van 2 en 4. De ghostnotes moet je horen maar ze mogen niet opvallen; de backbeat is vol.",
+    "en": "Every beat is split in three. Hi-hat on the 1st and 3rd triplet, a very soft ghost note on the snare on the middle one. The backbeat only on 3 (half time). Kick on 1 and on the last triplet of 2 and 4. You should hear the ghost notes without them standing out; the backbeat is full."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "x-xx-xx-xx-x",
+       "SN": "-g--g-xg--g-",
+       "BD": "x----x-----x"
+      }
+     ]
     }
    ]
   }
@@ -15214,10 +15376,13 @@
         "d": "stiller"
        },
        {
-        "e": "kick-rock"
+        "e": "stil-disko"
        },
        {
-        "e": "kick-hiphop"
+        "e": "stil-motown"
+       },
+       {
+        "e": "stil-reggaeton"
        }
       ]
      },
@@ -16204,6 +16369,18 @@
     },
     {
      "ex": "kick16-7"
+    },
+    {
+     "ex": "kick-rock"
+    },
+    {
+     "ex": "kick-pop"
+    },
+    {
+     "ex": "kick-funk"
+    },
+    {
+     "ex": "kick-hiphop"
     }
    ],
    "tags": "kick bas davul bass drum bassdrum 16 onaltılık sixteenth zestiende groove ayak voet foot"
@@ -16317,25 +16494,31 @@
     "en": "Core grooves by style"
    },
    "intro": {
-    "tr": "Her stilin kendine has bir hissi var: rock’ta düz sekizlikler, pop’ta kick süsleri, funk’ta onaltılık kick ve ghost notalar, hip-hop’ta ağır bir backbeat, marşta rudimentler. Her groove’u önce yavaş, sonra hedef tempoda çal ve kütüphanedeki şarkılarla birlikte dene.",
-    "nl": "Elke stijl heeft een eigen gevoel: rechte achtsten in rock, kickversieringen in pop, zestiende kicks en ghostnotes in funk, een zware backbeat in hiphop, rudimenten in de mars. Speel elke groove eerst langzaam, dan op doeltempo, en probeer hem met de nummers uit de bibliotheek.",
-    "en": "Every style has its own feel: straight eighths in rock, kick ornaments in pop, sixteenth kicks and ghost notes in funk, a heavy backbeat in hip-hop, rudiments in march. Play each groove slowly first, then at goal tempo, and try it with the songs in the library."
+    "tr": "Her stilin kendine has bir hissi var. Önce ritmi yavaş ve temiz çal, sonra hedef tempoya çık; en sonunda o stilden bir şarkıyla dene. Bu bölüm büyüyecek: yeni stiller eklendikçe burada görünür.",
+    "nl": "Elke stijl heeft een eigen gevoel. Speel de groove eerst langzaam en netjes, ga dan naar het doeltempo en probeer hem tot slot met een nummer in die stijl. Dit deel groeit: nieuwe stijlen verschijnen hier.",
+    "en": "Every style has its own feel. Play the groove slowly and cleanly first, then work up to the goal tempo, and finally try it with a song in that style. This section will grow: new styles show up here."
    },
    "steps": [
     {
-     "ex": "kick-rock"
+     "ex": "stil-disko"
     },
     {
-     "ex": "kick-pop"
+     "ex": "stil-motown"
     },
     {
-     "ex": "kick-funk"
+     "ex": "stil-dortluk-senkop"
     },
     {
-     "ex": "kick-hiphop"
+     "ex": "stil-reggaeton"
+    },
+    {
+     "ex": "hh16-3"
+    },
+    {
+     "ex": "stil-halftime-shuffle"
     }
    ],
-   "tags": "stil style stijl rock pop funk hiphop hip-hop marş march groove"
+   "tags": "stil style stijl disko disco motown reggaeton soca dembow shuffle half-time halftime dörtlük kwarten quarter senkop groove"
   },
   {
    "id": "bilinen",
