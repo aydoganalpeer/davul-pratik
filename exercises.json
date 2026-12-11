@@ -18237,10 +18237,6 @@
     {
      "e": "g44-1-5",
      "k": "step"
-    },
-    {
-     "e": "bb-shuffle",
-     "k": "prev"
     }
    ]
   },
@@ -28216,16 +28212,16 @@
      "ex": "vultures"
     },
     {
-     "ex": "kick-1and"
-    },
-    {
-     "ex": "roxanne-verse"
-    },
-    {
      "ex": "bb-128"
     },
     {
      "ex": "bb-shuffle"
+    },
+    {
+     "ex": "kick-1and"
+    },
+    {
+     "ex": "roxanne-verse"
     },
     {
      "ex": "bb-16-1"

@@ -132,7 +132,7 @@ if any(t['id'] == 'displaced' for t in tops):
         if t['cat'] == 'temel' and t.get('no', 0) >= 10: t['no'] -= 1
 bil = next(t for t in tops if t['id'] == 'bilinen')
 bil['steps'] = [st for st in bil['steps'] if st['ex'] not in ('disp-1', 'disp-roxanne', 'kick-1and', 'roxanne-verse')]
-at = [st['ex'] for st in bil['steps']].index('vultures') + 1
+at = [st['ex'] for st in bil['steps']].index('bb-shuffle') + 1  # after 12/8 and shuffle (12 Dec: right after Vultures put it in front of 12/8)
 bil['steps'][at:at] = [{"ex": "kick-1and"}, {"ex": "roxanne-verse"}]
 json.dump(d, open(P, 'w'), ensure_ascii=False, indent=1)
 print('ok', n, 'bars;', len(MAP), 'map points; verse 1 starts at bar', v1)
