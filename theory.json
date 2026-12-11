@@ -850,6 +850,145 @@
    ]
   },
   {
+   "id": "acik-hh",
+   "title": {
+    "tr": "Hi-hat’i açmak",
+    "nl": "De hi-hat openen",
+    "en": "Opening the hi-hat"
+   },
+   "intro": {
+    "tr": "“o” aç, “+” kapat.",
+    "nl": "“o” open, “+” dicht.",
+    "en": "“o” open, “+” closed."
+   },
+   "blocks": [
+    {
+     "t": "p",
+     "text": {
+      "tr": "Hi-hat iki zilden oluşur. Sol ayağın pedala basılıyken ziller kapalıdır: kısa, kuru bir “tss”. Ayağını hafifçe kaldırınca ziller birbirinden ayrılır ve vuruş uzun çınlar: açık hi-hat.",
+      "nl": "Een hi-hat bestaat uit twee bekkens. Zolang je linkervoet het pedaal indrukt, zijn ze dicht: een korte, droge “tss”. Til je je voet een beetje op, dan gaan de bekkens uit elkaar en klinkt de slag lang door: de open hi-hat.",
+      "en": "A hi-hat is two cymbals. While your left foot presses the pedal they are closed: a short, dry “tss”. Lift your foot a little and the cymbals come apart, so the hit rings long: the open hi-hat."
+     }
+    },
+    {
+     "t": "ul",
+     "items": {
+      "tr": [
+       "“o” = açık: vurduğun anda topuğunu ya da ayak ucunu biraz kaldır. Çok değil, 1–2 cm yeter.",
+       "“+” = kapalı: bir sonraki notada ayağını tekrar bas; ses tam o anda kesilsin.",
+       "Açık nota bir sonraki notaya kadar çınlar. Kapatma, bir sonraki vuruşla aynı anda olmalı: ne erken ne geç.",
+       "Groove’un geri kalanı (kick ve trampet) hiç değişmeden devam eder."
+      ],
+      "nl": [
+       "“o” = open: til je hiel of je tenen een beetje op op het moment dat je slaat. Niet veel, 1–2 cm is genoeg.",
+       "“+” = dicht: zet je voet bij de volgende noot weer neer; de klank stopt precies dan.",
+       "De open noot klinkt door tot de volgende noot. Het sluiten valt samen met die volgende slag: niet te vroeg, niet te laat.",
+       "De rest van de groove (kick en snare) loopt gewoon door."
+      ],
+      "en": [
+       "“o” = open: lift your heel or toes a little at the moment you hit. Not much, 1–2 cm is enough.",
+       "“+” = closed: press your foot down again on the next note; the sound stops right then.",
+       "The open note rings until the next note. Closing happens together with that next hit: not early, not late.",
+       "The rest of the groove (kick and snare) carries on unchanged."
+      ]
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Önce hepsi kapalı.",
+      "nl": "Eerst alles dicht.",
+      "en": "First everything closed."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 2,
+      "bpm": 60,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "xxxxxxxx"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "4’ün “ve”sinde aç, 1’de kapat.",
+      "nl": "Open op 4-en, dicht op 1.",
+      "en": "Open on the “and” of 4, close on 1."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 2,
+      "bpm": 60,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "xxxxxxxo"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Aynısı groove’la: kick 1 ve 3’te, trampet 2 ve 4’te.",
+      "nl": "Hetzelfde met de groove: kick op 1 en 3, snare op 2 en 4.",
+      "en": "The same with the groove: kick on 1 and 3, snare on 2 and 4."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 2,
+      "bpm": 60,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "xxxxxxxo",
+          "SN": "--x---x-",
+          "BD": "x---x---"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "p",
+     "text": {
+      "tr": "Sonra açık nota başka yerlere gelir, kick’le aynı anda açılır, bir ölçüde iki kez açılır. En sonda diskoda her “ve”de açık, her vuruşta kapalı. Bütün groove’lar kolaydan zora “Groove ve koordinasyon → Açık hi-hat” konusunda.",
+      "nl": "Daarna komt de open noot op andere plekken, gaat hij open samen met de kick en twee keer per maat. Tot slot disco: open op elke “en”, dicht op elke tel. Alle grooves van makkelijk naar moeilijk staan in het onderwerp “Groove en coördinatie → Open hi-hat”.",
+      "en": "Then the open note moves to other places, opens together with the kick, and opens twice in a bar. Finally disco: open on every “and”, closed on every beat. All the grooves, easy to hard, are in the “Groove and coordination → Open hi-hat” topic."
+     }
+    },
+    {
+     "t": "h",
+     "text": {
+      "tr": "Çalmaya başla",
+      "nl": "Begin met spelen",
+      "en": "Start playing"
+     }
+    },
+    {
+     "t": "songs",
+     "items": [
+      "ohh-intro",
+      "ohh-1",
+      "ohh-kick-3",
+      "stil-disko"
+     ]
+    }
+   ]
+  },
+  {
    "id": "shuffle",
    "title": {
     "tr": "Üçlemeler ve shuffle",

@@ -86,7 +86,7 @@ topic = {"id": "shuffle", "cat": "temel", "no": 6, "level": 2, "title": T("Shuff
 TP = d['topics']; tids = [t['id'] for t in TP]
 for t in TP:
     if t.get('cat') == 'temel' and t['id'] != 'shuffle' and t.get('no', 0) >= 6 and 'shuffle' not in tids: t['no'] += 1
-if 'shuffle' in tids: TP[tids.index('shuffle')] = topic
+if 'shuffle' in tids: topic['no'] = TP[tids.index('shuffle')]['no']; TP[tids.index('shuffle')] = topic  # keep its place
 else: TP.insert(tids.index('bilinen'), topic)
 assert all(any(e['id'] == s for e in E) for s in steps)
 json.dump(d, open(P, 'w'), ensure_ascii=False, indent=1)
