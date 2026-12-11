@@ -43,13 +43,11 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - **Video kutusu küçük** (11 Aralık gece, Alper videoyu istemedi, sadece müzik): `.vbox` 356 px geniş, `.vbox .vfr` 200 px yüksek. Daha küçük ya da gizli olamaz: YouTube kuralları gömülü oynatıcının en az 200×200 px görünür olmasını istiyor, sayfada görünmeyen (arka plan) oynatıcıdan ses çalmak yasak.
 - Şarkıyla çalma: sayfanın üstünde "♪ Şarkıyla / Sadece davul" düğmesi (`modeBar`). Ölçü haritası olan şarkılar varsayılan olarak şarkıyla açılır (`songMode`, çocukta `songModeKid`, cihazda hatırlanır); haritası olmayanlar sadece davulla açılır. Senkron araçları videonun altında "Senkron ayarı" içinde kapalı durur (harita yoksa açık).
 
-## Merdivenler (11 Aralık gece, Alper'in kararı: metot = paralel merdivenler)
-- Alper derste sırayı öğrenciye göre seçiyor (2. derste Vultures, 3.'de off-beat, sonra 8'lik ataklar), tek sıralı seviye sistemi ona uymadı. Onun yerine her alanın kendi kolaydan zora merdiveni: **Okuma** (okuma-1..16 + karışık, 55), **Groove** (temel topic'ler sırasıyla + Stiller sonda, 83), **Atak** (5), **Teknik** (rudiment aileleri, 34), **Şarkılar** (11; Seven Nation Army, Vultures, Can't Stop RHCP burada, Groove'da değil). `exercises.json` → `ladders` (`groups`: topic sırasıyla, her grup topic'in adımları + sınavı); `scripts/ladders.py` topic'lerden yeniden kurar (topic değişince çalıştır). Şarkı sırası betikte `SONGS`.
-- Öğrenci her merdivende ayrı basamakta (`dp.lad` = `{merdiven: basamak indeksi}`). **Basamağı Alper'in listesi ilerletir**: öğrenci gönderilen listeyi "Listelerime kaydet" deyince (`viewImport`) listedeki her egzersiz kendi merdiveninde basamak olur (merdiven başına listedeki en ileri olan; `ladFromList`), liste "Bu haftanın ödevi" olur (`dp.hwList`, ana sayfanın en üstünde, `hwBox`). Tempolu ödev linki (`#e-id--lv--bpm`) de o merdiveni o basamağa getirir. Öğretmensiz çalışan için egzersiz sayfasında `ladBar`: "Groove · Basamak 9 / 83" ve "✓ Bu basamağı geçtim" (sonraki basamağa geçirir).
-- Ana sayfa (genç/yetişkin): Bu haftanın ödevi → Merdivenler (her kartta basamak, ilerleme çubuğu, "Sıradaki" egzersiz) → Teori → Listelerim → kütüphane. Merdiven sayfası `#m-<id>`: topic başlıklarıyla gruplu basamaklar, teori dersi linki, geçilenler ✓, şu anki kırmızı çerçeveli ve sayfa oraya kayar. Merdivenden açılan egzersizde önceki/sonraki merdivenin sırasıyla (`curLad`).
-- Eski üç yol (`paths.pro`) ana sayfadan kalktı; veri ve `#y-` sayfaları duruyor (eski linkler çalışsın diye). Taslak dokümandaki 10 seviyelik plan bu yüzden geçersiz.
+## Merdivenler: ertelendi (11 Aralık gece)
+- Paralel merdivenler (Okuma, Groove, Atak, Teknik, Şarkılar; öğretmenin listesi basamağı ilerletir, ana sayfada "Bu haftanın ödevi") yapılıp yayınlandı, Alper aynı gece "şimdilik erteleyelim" dedi; geri alındı. Kod ve `scripts/ladders.py` commit 0ab11ba'da, gerekirse oradan geri getir. Alper'in beğendiği tek parça: **"Zor mu geldi?"** (her egzersizde onun basit hali), bütün egzersizlere ve konulara yayılacak.
+- Alper'in sonraki fikri (konuşulacak): bölümleri ayırmak: Teknik ayrı bölüm, Okuma ayrı bölüm ve orada Ritmik solfej öne çıksın (günde 5 dakika solfej oyunları), Common beats (Bilinen beat'ler) ayrı bölüm.
 
-## Yollar (`paths.pro`, eski; ana sayfada yok)
+## Yollar (`paths.pro`)
 - Sıfırdan başlayanlar (14 adım), Okumayı geliştir (10 adım), Groove'u geliştir (11 adım; 8. adım Senkoplu beat'ler).
 - İlerleme adım numarasıyla saklanır: araya adım eklersen `index.html`'deki `pver` taşımasını güncelle.
 - Her adım karışık: biraz okuma, teknik, groove ve şarkı.
@@ -119,7 +117,7 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - 10 Aralık 2026: 21 Guns, The Reason, Radioactive ve Sunflower resmi albüm sesine ("Provided to YouTube") geçirildi, haritaları sesin kendisinden çıkarıldı. Yöntem: Alper'in bilgisayarındaki uygulama tarayıcısında videoyu sessizce çalıp WebAudio ile kaydet, kısa bir seek kesitiyle zamanı sabitle, 3 bantlı onset zarfı çıkar, notadaki vuruşları (kick/trampet/hi-hat) şablon olarak ölçü ölçü eşleştir, sonra belirgin yerleri onset listesiyle elle doğrula. Dikkat: rock groove'ları yarım ölçü (2 vuruş) ve sekizlik kaymaya açık; tüm şarkı boyunca uzun pencereyle faz kontrolü yap.
 - Bulgular: 21 Guns kayıtta sabit tempolu değil (≈79 → 83 → 81 BPM), harita ölçü başına nokta içeriyor; girişte 7. ölçü 3 vuruş, 93. ölçü biraz uzun. The Reason 83,0, Radioactive 68,3, Sunflower 90,0 BPM sabit.
 
-## Metot planı (11 Aralık; gece karar verildi: seviyeler değil paralel merdivenler, yukarıya bak)
+## Metot planı (11 Aralık, karar bekliyor)
 - Alper'in sesli notları: kütüphane hem çok detaylı hem anlaşılır olsun, metot ayrı dursun; her öğrenci farklı; kütüphane büyüsün ama çöplüğe dönmesin (şarkının ritmini şarkıyı bilmeden bulabilmek).
 - Taslak Claude dokümanında: https://claude.ai/artifact/KCRintXVLwZKryKwxiNxuW (10 seviyelik omurga, öğrenciye göre değişenler, ana sayfa, kütüphane için otomatik etiketler ve ritimle arama). Alper'in kararları gelmeden ana sayfayı ve yolları değiştirme.
 
