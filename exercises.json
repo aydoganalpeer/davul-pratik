@@ -304,7 +304,7 @@
        "SN": "----x---xxxx----",
        "T1": "------------xx--",
        "FT": "--------------xx",
-       "BD": "x-------x-------"
+       "BD": "x---------------"
       }
      ],
      "st": "                        RLRLRLRL"
@@ -11610,162 +11610,6 @@
    ]
   },
   {
-   "id": "u-para-groove",
-   "cat": "atak",
-   "level": 2,
-   "ts": "4/4",
-   "sub": 4,
-   "bpm": 70,
-   "goal": 96,
-   "title": {
-    "tr": "Paradiddle groove",
-    "nl": "Paradiddle-groove",
-    "en": "Paradiddle groove"
-   },
-   "tip": {
-    "tr": "Paradiddle sticking’i sete dağıldı: R’ler hi-hat’te, L’ler trampette. 2 ve 4’teki L aksanlı (backbeat), diğer L’ler ghost nota. Funk ve fusion’da çok kullanılan bir doku.",
-    "nl": "De paradiddle-sticking over het drumstel: de R’s op de hi-hat, de L’s op de snare. De L op 2 en 4 krijgt een accent (backbeat), de andere L’s zijn ghostnotes. Veel gebruikt in funk en fusion.",
-    "en": "The paradiddle sticking spread over the kit: R’s on the hi-hat, L’s on the snare. The L on 2 and 4 is accented (backbeat), the other L’s are ghost notes. A texture used a lot in funk and fusion."
-   },
-   "lines": [
-    {
-     "bars": [
-      {
-       "HH": "x-xx-x--x-xx-x--",
-       "SN": "-g--X-gg-g--X-gg",
-       "BD": "x---------x-----"
-      },
-      {
-       "HH": "x-xx-x--x-xx-x--",
-       "SN": "-g--X-gg-g--X-gg",
-       "BD": "x-------x-x-----"
-      }
-     ],
-     "st": "RLRRLRLLRLRRLRLLRLRRLRLLRLRRLRLL"
-    }
-   ]
-  },
-  {
-   "id": "u-marsch",
-   "cat": "atak",
-   "level": 2,
-   "ts": "4/4",
-   "sub": 4,
-   "bpm": 76,
-   "goal": 104,
-   "title": {
-    "tr": "Marş: 5’li rulo ve flam",
-    "nl": "Mars: vijfslagroffel en flams",
-    "en": "March: five-stroke rolls and flams"
-   },
-   "tip": {
-    "tr": "Bando ve marş trampetinin dili: bas davul her vuruşta, trampette 5’li rulolar, flam’ler ve flam tap. Rudimentlerin müzikte ilk kullanıldığı yer burası.",
-    "nl": "De taal van de marssnare: de bassdrum op elke tel, op de snare vijfslagroffels, flams en flam taps. Hier werden rudimenten voor het eerst muzikaal gebruikt.",
-    "en": "The language of marching snare: bass drum on every beat, five-stroke rolls, flams and flam taps on the snare. This is where rudiments were first used musically."
-   },
-   "lines": [
-    {
-     "bars": [
-      {
-       "SN": "xxxxX---xxxxX---",
-       "BD": "x---x---x---x---"
-      },
-      {
-       "SN": "f---f---FxFxX---",
-       "BD": "x---x---x---x---"
-      }
-     ],
-     "st": "RRLLR   LLRRL   R   L   RRLLR   "
-    }
-   ]
-  },
-  {
-   "id": "u-flam-atak",
-   "cat": "atak",
-   "level": 2,
-   "ts": "4/4",
-   "sub": 4,
-   "bpm": 80,
-   "goal": 110,
-   "title": {
-    "tr": "Flam’li atak",
-    "nl": "Fill met flams",
-    "en": "Fill with flams"
-   },
-   "tip": {
-    "tr": "Üç ölçü groove, dördüncüde flam’li atak: trampet, tom, yer tomu. Flam’ler atağı “kalın” duyurur; rock ve pop’ta çok sık.",
-    "nl": "Drie maten groove, in de vierde een fill met flams: snare, tom, floortom. Flams laten een fill “dik” klinken; heel gewoon in rock en pop.",
-    "en": "Three bars of groove, a flam fill in the fourth: snare, tom, floor tom. Flams make a fill sound “fat”; very common in rock and pop."
-   },
-   "lines": [
-    {
-     "bars": [
-      {
-       "HH": "--x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-------",
-       "CR": "x---------------"
-      },
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-------"
-      },
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-------"
-      },
-      {
-       "SN": "F-x-F-x---------",
-       "T1": "--------F-x-----",
-       "FT": "------------F-x-",
-       "BD": "x-------x-------"
-      }
-     ],
-     "st": "                                                R L R L R L R L "
-    }
-   ]
-  },
-  {
-   "id": "u-rata-atak",
-   "cat": "atak",
-   "level": 2,
-   "ts": "4/4",
-   "sub": 6,
-   "bpm": 70,
-   "goal": 96,
-   "title": {
-    "tr": "Ratamacue atağı",
-    "nl": "Ratamacue-fill",
-    "en": "Ratamacue fill"
-   },
-   "tip": {
-    "tr": "Single ratamacue’nun triolesi trampette, aksanı tomlarda. Her vuruşta bir ratamacue; dört tane bir ölçüyü doldurur.",
-    "nl": "De triool van de single ratamacue op de snare, het accent op de toms. Elke tel één ratamacue; vier vullen een maat.",
-    "en": "The triplet of the single ratamacue on the snare, the accent on the toms. One ratamacue per beat; four fill a bar."
-   },
-   "lines": [
-    {
-     "bars": [
-      {
-       "CR": "x-----------------------",
-       "HH": "---x--x--x--x--x--x--x--",
-       "SN": "------x-----------x-----",
-       "BD": "x-----------x-----------"
-      },
-      {
-       "SN": "dxx---dxx---dxx---dxx---",
-       "T1": "---X-----------X--------",
-       "FT": "---------X-----------X--",
-       "BD": "x-----------x-----------"
-      }
-     ],
-     "st": "                        RLRL  LRLR  RLRL  LRLR  "
-    }
-   ]
-  },
-  {
    "id": "kick16-3",
    "cat": "temel",
    "level": 2,
@@ -15350,9 +15194,6 @@
         "e": "paradiddle"
        },
        {
-        "e": "u-para-groove"
-       },
-       {
         "e": "kick-funk"
        }
       ]
@@ -15377,9 +15218,6 @@
        },
        {
         "e": "kick-hiphop"
-       },
-       {
-        "e": "u-marsch"
        }
       ]
      },
@@ -16494,13 +16332,7 @@
      "ex": "kick-funk"
     },
     {
-     "ex": "u-para-groove"
-    },
-    {
      "ex": "kick-hiphop"
-    },
-    {
-     "ex": "u-marsch"
     }
    ],
    "tags": "stil style stijl rock pop funk hiphop hip-hop marş march groove"
