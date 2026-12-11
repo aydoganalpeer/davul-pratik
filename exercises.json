@@ -2065,44 +2065,44 @@
    "cat": "_kid",
    "level": 1,
    "ts": "4/4",
-   "sub": 2,
+   "sub": 1,
    "bpm": 70,
    "title": {
-    "tr": "Sekizlik hi-hat",
-    "nl": "Hi-hat in achtsten",
-    "en": "Eighth-note hi-hat"
+    "tr": "Half-time",
+    "nl": "Half-time",
+    "en": "Half-time"
    },
    "lines": [
     {
      "bars": [
       {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x---x---"
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "x---"
       },
       {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x---x---"
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "x---"
       },
       {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x---x---"
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "x---"
       },
       {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x---x---"
+       "HH": "xxxx",
+       "SN": "--x-",
+       "BD": "x---"
       }
      ],
      "st": ""
     }
    ],
    "tip": {
-    "tr": "Hi-hat iki kat: 1 ve 2 ve… Kick ve trampet yine aynı yerde.",
-    "nl": "Hi-hat twee keer zo vaak: 1 en 2 en… Kick en snare blijven op dezelfde plek.",
-    "en": "Hi-hat twice as often: 1 and 2 and… Kick and snare stay in the same place."
+    "tr": "Hi-hat yine her vuruşta. Kick sadece 1'de, trampet sadece 3'te: ölçüde bir kez. Sayarak çal: 1 2 3 4.",
+    "nl": "Hi-hat weer op elke tel. Kick alleen op 1, snare alleen op 3: één keer per maat. Tel mee: 1 2 3 4.",
+    "en": "Hi-hat on every beat again. Kick only on 1, snare only on 3: once a bar. Count as you play: 1 2 3 4."
    },
    "goal": 100
   },
@@ -2241,6 +2241,125 @@
    }
   },
   {
+   "id": "cant-stop",
+   "cat": "_kid",
+   "kidSong": true,
+   "level": 1,
+   "ts": "4/4",
+   "title": "Can't Stop the Feeling!",
+   "artist": "Justin Timberlake",
+   "songBpm": 113,
+   "bpm": 80,
+   "goal": 113,
+   "ytq": "Justin Timberlake Can't Stop the Feeling official video",
+   "variants": [
+    {
+     "lv": 1,
+     "name": {
+      "tr": "Kick + trampet",
+      "nl": "Kick + snare",
+      "en": "Kick + snare"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 2,
+     "name": {
+      "tr": "+ dörtlük hi-hat",
+      "nl": "+ hi-hat in kwarten",
+      "en": "+ quarter-note hi-hat"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 3,
+     "name": {
+      "tr": "Half-time: kick 1'de, trampet 3'te",
+      "nl": "Half-time: kick op 1, snare op 3",
+      "en": "Half-time: kick on 1, snare on 3"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "yt": {
+    "id": "KxKV_E-wB10"
+   }
+  },
+  {
    "id": "seven-nation",
    "cat": "_kid",
    "kidSong": true,
@@ -2322,54 +2441,33 @@
     {
      "lv": 3,
      "name": {
-      "tr": "+ sekizlik hi-hat, crash, atak",
-      "nl": "+ achtsten, crash, fill",
-      "en": "+ eighths, crash, fill"
+      "tr": "Half-time: kick 1'de, trampet 3'te",
+      "nl": "Half-time: kick op 1, snare op 3",
+      "en": "Half-time: kick on 1, snare on 3"
      },
-     "sub": 2,
+     "sub": 1,
      "lines": [
       {
        "bars": [
         {
-         "HH": "-xxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-",
-         "CR": "x-------"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxx--",
-         "BD": "x---x---",
-         "SN": "--x---xx"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         }
        ]
       }
@@ -2569,54 +2667,33 @@
     {
      "lv": 3,
      "name": {
-      "tr": "+ sekizlik hi-hat, crash, atak",
-      "nl": "+ achtsten, crash, fill",
-      "en": "+ eighths, crash, fill"
+      "tr": "Half-time: kick 1'de, trampet 3'te",
+      "nl": "Half-time: kick op 1, snare op 3",
+      "en": "Half-time: kick on 1, snare on 3"
      },
-     "sub": 2,
+     "sub": 1,
      "lines": [
       {
        "bars": [
         {
-         "HH": "-xxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-",
-         "CR": "x-------"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxx--",
-         "BD": "x---x---",
-         "SN": "--x---xx"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         }
        ]
       }
@@ -2749,54 +2826,33 @@
     {
      "lv": 3,
      "name": {
-      "tr": "+ sekizlik hi-hat, crash, atak",
-      "nl": "+ achtsten, crash, fill",
-      "en": "+ eighths, crash, fill"
+      "tr": "Half-time: kick 1'de, trampet 3'te",
+      "nl": "Half-time: kick op 1, snare op 3",
+      "en": "Half-time: kick on 1, snare on 3"
      },
-     "sub": 2,
+     "sub": 1,
      "lines": [
       {
        "bars": [
         {
-         "HH": "-xxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-",
-         "CR": "x-------"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxx--",
-         "BD": "x---x---",
-         "SN": "--x---xx"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         }
        ]
       }
@@ -2924,54 +2980,33 @@
     {
      "lv": 3,
      "name": {
-      "tr": "+ sekizlik hi-hat, crash, atak",
-      "nl": "+ achtsten, crash, fill",
-      "en": "+ eighths, crash, fill"
+      "tr": "Half-time: kick 1'de, trampet 3'te",
+      "nl": "Half-time: kick op 1, snare op 3",
+      "en": "Half-time: kick on 1, snare on 3"
      },
-     "sub": 2,
+     "sub": 1,
      "lines": [
       {
        "bars": [
         {
-         "HH": "-xxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-",
-         "CR": "x-------"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxx--",
-         "BD": "x---x---",
-         "SN": "--x---xx"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         }
        ]
       }
@@ -3064,54 +3099,33 @@
     {
      "lv": 3,
      "name": {
-      "tr": "+ sekizlik hi-hat, crash, atak",
-      "nl": "+ achtsten, crash, fill",
-      "en": "+ eighths, crash, fill"
+      "tr": "Half-time: kick 1'de, trampet 3'te",
+      "nl": "Half-time: kick op 1, snare op 3",
+      "en": "Half-time: kick on 1, snare on 3"
      },
-     "sub": 2,
+     "sub": 1,
      "lines": [
       {
        "bars": [
         {
-         "HH": "-xxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-",
-         "CR": "x-------"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxx--",
-         "BD": "x---x---",
-         "SN": "--x---xx"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         }
        ]
       }
@@ -3204,54 +3218,33 @@
     {
      "lv": 3,
      "name": {
-      "tr": "+ sekizlik hi-hat, crash, atak",
-      "nl": "+ achtsten, crash, fill",
-      "en": "+ eighths, crash, fill"
+      "tr": "Half-time: kick 1'de, trampet 3'te",
+      "nl": "Half-time: kick op 1, snare op 3",
+      "en": "Half-time: kick on 1, snare on 3"
      },
-     "sub": 2,
+     "sub": 1,
      "lines": [
       {
        "bars": [
         {
-         "HH": "-xxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-",
-         "CR": "x-------"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         },
         {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxxxx",
-         "BD": "x---x---",
-         "SN": "--x---x-"
-        },
-        {
-         "HH": "xxxxxx--",
-         "BD": "x---x---",
-         "SN": "--x---xx"
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
         }
        ]
       }
@@ -9500,7 +9493,7 @@
    "clip": 16
   },
   {
-   "id": "cant-stop",
+   "id": "cant-stop-rhcp",
    "cat": "temel",
    "level": 2,
    "ts": "4/4",
@@ -15980,22 +15973,18 @@
    {
     "id": "k3",
     "title": {
-     "tr": "Sekizlik hi-hat",
-     "nl": "Hi-hat in achtsten",
-     "en": "Eighth-note hi-hat"
+     "tr": "Half-time",
+     "nl": "Half-time",
+     "en": "Half-time"
     },
     "desc": {
-     "tr": "Hi-hat iki kat. 8 ölçüde bir atak ve crash.",
-     "nl": "Hi-hat twee keer zo vaak. Elke 8 maten een fill en een crash.",
-     "en": "Hi-hat twice as often. A fill and a crash every 8 bars."
+     "tr": "Hi-hat her vuruşta. Kick 1'de, trampet 3'te: ağır, geniş bir his.",
+     "nl": "Hi-hat op elke tel. Kick op 1, snare op 3: een zwaar, breed gevoel.",
+     "en": "Hi-hat on every beat. Kick on 1, snare on 3: a heavy, wide feel."
     },
     "items": [
      {
       "ex": "kid-3"
-     },
-     {
-      "ex": "wwry",
-      "lv": 3
      },
      {
       "ex": "cant-stop",
@@ -16061,6 +16050,10 @@
      {
       "ex": "wwry",
       "lv": 2
+     },
+     {
+      "ex": "wwry",
+      "lv": 3
      },
      {
       "ex": "another-one",
@@ -17766,7 +17759,7 @@
      "ex": "senkop-4"
     },
     {
-     "ex": "cant-stop"
+     "ex": "cant-stop-rhcp"
     },
     {
      "ex": "bb-16-4"
