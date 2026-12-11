@@ -1,0 +1,770 @@
+{
+ "exercises": [
+  {
+   "id": "seven-nation",
+   "cat": "_kid",
+   "kidSong": true,
+   "level": 1,
+   "ts": "4/4",
+   "title": "Seven Nation Army",
+   "artist": "The White Stripes",
+   "songBpm": 124,
+   "bpm": 80,
+   "goal": 124,
+   "ytq": "The White Stripes Seven Nation Army official video",
+   "variants": [
+    {
+     "lv": 1,
+     "name": {
+      "tr": "Şarkının formu",
+      "nl": "De vorm van het nummer",
+      "en": "The song’s form"
+     },
+     "sub": 2,
+     "song": true,
+     "lines": [
+      {
+       "name": {
+        "tr": "Giriş: sadece gitar",
+        "nl": "Intro: alleen gitaar",
+        "en": "Intro: guitar only"
+       },
+       "bars": [
+        {
+         "mr": 4
+        }
+       ]
+      },
+      {
+       "name": {
+        "tr": "Kick giriyor",
+        "nl": "Kick komt erbij",
+        "en": "Kick comes in"
+       },
+       "bars": [
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        }
+       ]
+      },
+      {
+       "name": {
+        "tr": "Kıta: şarkıcı giriyor",
+        "nl": "Couplet: zang komt erbij",
+        "en": "Verse: vocals come in"
+       },
+       "bars": [
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        }
+       ]
+      },
+      {
+       "name": {
+        "tr": "Kıta: trampet",
+        "nl": "Couplet: snare",
+        "en": "Verse: snare"
+       },
+       "bars": [
+        {
+         "SN": "x-x-x-x-"
+        },
+        {
+         "SN": "x-x-x-x-"
+        },
+        {
+         "SN": "x-x-x-x-"
+        },
+        {
+         "SN": "x-x-x-x-"
+        },
+        {
+         "SN": "x-x-x-x-"
+        },
+        {
+         "SN": "x-x-x-x-"
+        },
+        {
+         "SN": "x-x-x-x-"
+        },
+        {
+         "SN": "x-x-x-x-"
+        }
+       ]
+      },
+      {
+       "name": {
+        "tr": "Köprü",
+        "nl": "Brug",
+        "en": "Bridge"
+       },
+       "bars": [
+        {
+         "CR": "x-------",
+         "SN": "--xxxxxx"
+        },
+        {
+         "CR": "x-------",
+         "SN": "--xxxxxx"
+        }
+       ],
+       "st": "R RLRLRLR RLRLRL"
+      },
+      {
+       "name": {
+        "tr": "Nakarat",
+        "nl": "Refrein",
+        "en": "Chorus"
+       },
+       "bars": [
+        {
+         "CR": "x-x-x-x-",
+         "BD": "x-x-x-x-"
+        },
+        {
+         "CR": "x-x-x-x-",
+         "BD": "x-x-x-x-"
+        },
+        {
+         "CR": "x-x-x-x-",
+         "BD": "x-x-x-x-"
+        },
+        {
+         "CR": "x-x-x-x-",
+         "BD": "x-x-x-x-"
+        },
+        {
+         "CR": "x-x-x-x-",
+         "BD": "x-x-x-x-"
+        },
+        {
+         "CR": "x-x-x-x-",
+         "BD": "x-x-x-x-"
+        },
+        {
+         "CR": "x-x-x-x-",
+         "BD": "x-x-x-x-"
+        },
+        {
+         "CR": "x-x-x-x-",
+         "BD": "x-x-x-x-"
+        }
+       ]
+      },
+      {
+       "name": {
+        "tr": "Köprü (tekrar)",
+        "nl": "Brug (nog een keer)",
+        "en": "Bridge (again)"
+       },
+       "bars": [
+        {
+         "CR": "x-------",
+         "SN": "--xxxxxx"
+        },
+        {
+         "CR": "x-------",
+         "SN": "--xxxxxx"
+        }
+       ],
+       "st": "R RLRLRLR RLRLRL"
+      }
+     ]
+    },
+    {
+     "lv": 2,
+     "name": {
+      "tr": "+ dörtlük hi-hat",
+      "nl": "+ hi-hat in kwarten",
+      "en": "+ quarter-note hi-hat"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x-x-",
+         "SN": "-x-x"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 3,
+     "name": {
+      "tr": "Half-time: kick 1'de, trampet 3'te",
+      "nl": "Half-time: kick op 1, snare op 3",
+      "en": "Half-time: kick on 1, snare on 3"
+     },
+     "sub": 1,
+     "lines": [
+      {
+       "bars": [
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        },
+        {
+         "HH": "xxxx",
+         "BD": "x---",
+         "SN": "--x-"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "lv": 5,
+     "name": {
+      "tr": "Şarkının bölümleri",
+      "nl": "De delen van het nummer",
+      "en": "The song’s sections"
+     },
+     "sub": 2,
+     "song": true,
+     "lines": [
+      {
+       "name": {
+        "tr": "Giriş",
+        "nl": "Intro",
+        "en": "Intro"
+       },
+       "bars": [
+        {
+         "HH": "--x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-",
+         "CR": "x-------"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-----",
+         "BD": "x-------",
+         "SN": "--x-xxxx"
+        }
+       ]
+      },
+      {
+       "name": {
+        "tr": "Kıta",
+        "nl": "Couplet",
+        "en": "Verse"
+       },
+       "bars": [
+        {
+         "HH": "--x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-",
+         "CR": "x-------"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-----",
+         "BD": "x-------",
+         "SN": "--x-xxxx"
+        }
+       ]
+      },
+      {
+       "name": {
+        "tr": "Köprü",
+        "nl": "Brug",
+        "en": "Bridge"
+       },
+       "bars": [
+        {
+         "HH": "--x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-",
+         "CR": "x-------"
+        },
+        {
+         "HH": "x-x-----",
+         "BD": "x-------",
+         "SN": "--x-xxxx"
+        }
+       ]
+      },
+      {
+       "name": {
+        "tr": "Nakarat",
+        "nl": "Refrein",
+        "en": "Chorus"
+       },
+       "bars": [
+        {
+         "HH": "--x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-",
+         "CR": "x-------"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-"
+        },
+        {
+         "HH": "x-x-----",
+         "BD": "x-------",
+         "SN": "--x-xxxx"
+        }
+       ]
+      },
+      {
+       "name": {
+        "tr": "Köprü",
+        "nl": "Brug",
+        "en": "Bridge"
+       },
+       "bars": [
+        {
+         "HH": "--x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-",
+         "CR": "x-------"
+        },
+        {
+         "HH": "x-x-----",
+         "BD": "x-------",
+         "SN": "--x-xxxx"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "yt": {
+    "id": "D_QLxj8jCF0",
+    "map": [
+     [
+      0,
+      1.012
+     ],
+     [
+      1,
+      2.917
+     ],
+     [
+      2,
+      4.831
+     ],
+     [
+      3,
+      6.768
+     ],
+     [
+      6,
+      12.681
+     ],
+     [
+      7,
+      14.634
+     ],
+     [
+      8,
+      16.585
+     ],
+     [
+      10,
+      20.446
+     ],
+     [
+      13,
+      26.172
+     ],
+     [
+      14,
+      28.091
+     ],
+     [
+      15,
+      30.021
+     ],
+     [
+      16,
+      31.935
+     ],
+     [
+      17,
+      33.876
+     ],
+     [
+      18,
+      35.817
+     ],
+     [
+      21,
+      41.599
+     ],
+     [
+      24,
+      47.388
+     ],
+     [
+      25,
+      49.26
+     ],
+     [
+      26,
+      51.12
+     ],
+     [
+      27,
+      53.012
+     ],
+     [
+      28,
+      54.927
+     ],
+     [
+      29,
+      56.888
+     ],
+     [
+      30,
+      58.842
+     ],
+     [
+      31,
+      60.784
+     ],
+     [
+      33,
+      64.731
+     ],
+     [
+      34,
+      66.705
+     ],
+     [
+      37,
+      72.599
+     ]
+    ]
+   },
+   "clip": 36
+  },
+  {
+   "id": "seven-nation-army",
+   "cat": "temel",
+   "artist": "The White Stripes",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 100,
+   "goal": 124,
+   "title": {
+    "tr": "Seven Nation Army (The White Stripes)",
+    "nl": "Seven Nation Army (The White Stripes)",
+    "en": "Seven Nation Army (The White Stripes)"
+   },
+   "ytq": "The White Stripes Seven Nation Army",
+   "lines": [
+    {
+     "bars": [
+      {
+       "CR": "x--x--x--x--",
+       "BD": "x--x--x--x--",
+       "SN": "---x-----x--"
+      },
+      {
+       "CR": "x--x--x--x--",
+       "BD": "x--x--x--x--",
+       "SN": "---x-----x--"
+      },
+      {
+       "CR": "x--x--x-x-x-",
+       "BD": "x--x--x-x-x-",
+       "SN": "---x------x-"
+      },
+      {
+       "CR": "x--x--x--x--",
+       "BD": "x--x--x--x--",
+       "SN": "---x-----x--"
+      }
+     ]
+    }
+   ],
+   "tip": {
+    "tr": "Dörtlük nota groove’unu en iyi anlatan şarkı; bu, nakaratın beat’i. Her vuruşta crash ve bas davul, 2 ve 4’te trampet. 3. ölçünün sonunda dörtlük triplet var: iki vuruşa üç eşit vuruş. “♪ Şarkıyla” modunda şarkının nakaratı (8 ölçü) döngüde çalar, sen beat’i onunla birlikte çal.",
+    "nl": "Het nummer dat de groove in kwartnoten het best laat horen; dit is de beat van het refrein. Op elke tel crash en bassdrum, snare op 2 en 4. Aan het eind van maat 3 zit een kwartnoottriool: drie gelijke slagen over twee tellen. In de modus “♪ Met het nummer” loopt het refrein (8 maten) en speel jij de beat mee.",
+    "en": "The song that shows the quarter-note groove best; this is the chorus beat. Crash and bass drum on every beat, snare on 2 and 4. At the end of bar 3 there is a quarter-note triplet: three even hits across two beats. In “♪ With the song” mode the chorus (8 bars) loops and you play the beat along."
+   },
+   "clip": 8,
+   "yt": {
+    "id": "D_QLxj8jCF0",
+    "map": [
+     [
+      -1,
+      49.26
+     ],
+     [
+      0,
+      51.12
+     ],
+     [
+      1,
+      53.012
+     ],
+     [
+      2,
+      54.927
+     ],
+     [
+      3,
+      56.888
+     ],
+     [
+      4,
+      58.842
+     ],
+     [
+      5,
+      60.784
+     ],
+     [
+      7,
+      64.731
+     ],
+     [
+      8,
+      66.705
+     ],
+     [
+      11,
+      72.599
+     ]
+    ]
+   }
+  }
+ ],
+ "used": [
+  [
+   "/paths/kid[0]/items",
+   3,
+   {
+    "ex": "seven-nation",
+    "lv": 1
+   }
+  ],
+  [
+   "/paths/kid[1]/items",
+   2,
+   {
+    "ex": "seven-nation",
+    "lv": 2
+   }
+  ],
+  [
+   "/paths/kid[2]/items",
+   2,
+   {
+    "ex": "seven-nation",
+    "lv": 3
+   }
+  ],
+  [
+   "/paths/kid[5]/items",
+   1,
+   {
+    "ex": "seven-nation",
+    "lv": 5
+   }
+  ],
+  [
+   "/paths/pro[0]/steps[3]/items",
+   0,
+   {
+    "e": "seven-nation-army"
+   }
+  ],
+  [
+   "/topics[16]/steps",
+   0,
+   {
+    "ex": "seven-nation-army"
+   }
+  ]
+ ]
+}
