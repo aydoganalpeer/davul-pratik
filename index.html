@@ -760,7 +760,7 @@ function makeFills(ex,st){
     if(i===0&&st.cr){b.CR=b.CR||blank();b.CR[0]='x';if(b.HH)b.HH[0]='-';if(b.RD)b.RD[0]='-';if(st.imp)b.SN[0]='-';else{b.BD=b.BD||blank();b.BD[0]='x'}}
     if(i===n-1){
       const from=Math.floor(F.sn.search(/[^-]/)/4)*4;
-      for(const k in b)if(k!=='HF')for(let s=from;s<16;s++)if(!(k==='BD'&&s===0))b[k][s]='-';
+      for(const k in b)if(k!=='HF')for(let s=from;s<16;s++)b[k][s]='-';
       const om=orchFill(F,st.orch||'sn');Object.entries(om).forEach(([s,d])=>{b[d]=b[d]||blank();b[d][s]='x'});
     }
     const r={};for(const k in b)r[k]=b[k].join('');bars.push(r);

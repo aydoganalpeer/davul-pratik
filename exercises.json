@@ -9379,51 +9379,6 @@
    "ytq": "Red Hot Chili Peppers Californication"
   },
   {
-   "id": "senkop-cumle",
-   "cat": "temel",
-   "level": 2,
-   "ts": "4/4",
-   "sub": 4,
-   "bpm": 65,
-   "goal": 95,
-   "title": {
-    "tr": "Dört beat art arda",
-    "nl": "De vier beats achter elkaar",
-    "en": "The four beats in a row"
-   },
-   "tip": {
-    "tr": "Dört beat’i art arda çal, her ölçüde bir sonraki. Geçişlerde tempo kaymasın; zorlanırsan döngüyle iki ölçüyü tekrar et.",
-    "nl": "Speel de vier beats achter elkaar, elke maat de volgende. Houd het tempo vast bij de wissels; lukt het niet, herhaal dan twee maten met de loop.",
-    "en": "Play the four beats in a row, a new one every bar. Keep the tempo steady at the changes; if it’s hard, loop two bars."
-   },
-   "lines": [
-    {
-     "bars": [
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----x--x----x---",
-       "BD": "x-------x-------"
-      },
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----x--x----x---",
-       "BD": "x-----x-x-------"
-      },
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----x--x----x---",
-       "BD": "x---------x-----"
-      },
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----x--x-x--x--x",
-       "BD": "x---------x-----"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "bb-128",
    "cat": "temel",
    "level": 1,
@@ -17399,9 +17354,6 @@
     },
     {
      "ex": "senkop-4"
-    },
-    {
-     "ex": "senkop-cumle"
     },
     {
      "ex": "bb-16-4"
