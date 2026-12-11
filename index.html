@@ -1431,7 +1431,7 @@ function makePlayer(ex,full,style,hooks){
   // song speed: 25–200 % in 5 % steps (YouTube's own range); if a player only takes its preset speeds, steps follow those
   const RATES=[.25,.5,.75,1,1.25,1.5,1.75,2];
   const spV=h('span'),spB=h('small'),spR=h('input',{type:'range',min:25,max:200,step:5,'aria-label':T('speed'),oninput:e=>setRate(e.target.value/100)});
-  function showRate(){spV.textContent=Math.round(Y.rate*100)+'%';spB.textContent='≈ '+Math.round(ex.bpm*Y.rate)+' BPM';spR.value=Math.round(Y.rate*100)}
+  function showRate(){spV.textContent=Math.round(Y.rate*100)+'%';spB.textContent='≈ '+Math.round((ex.songBpm||ex.bpm)*Y.rate)+' BPM';spR.value=Math.round(Y.rate*100)}
   function setRate(r){
     r=Math.min(2,Math.max(.25,Math.round(r*20)/20));
     if(!Y.fine)r=RATES.reduce((a,b)=>Math.abs(b-r)<Math.abs(a-r)?b:a);
