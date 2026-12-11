@@ -10013,36 +10013,6 @@
    ]
   },
   {
-   "id": "bb-16-7",
-   "cat": "temel",
-   "level": 3,
-   "ts": "4/4",
-   "sub": 4,
-   "bpm": 60,
-   "goal": 100,
-   "title": {
-    "tr": "Ghost notalar ve onaltılık kick’ler",
-    "nl": "Ghostnoten en kicks in zestienden",
-    "en": "Ghost notes and sixteenth kicks"
-   },
-   "tip": {
-    "tr": "Kick 1’de, 1’in “an”ında, 2’nin “e”sinde ve 3’ün “a”sında; ghost notalar 2a, 3e ve 4a’da. 2’de sıra: trampet (aksan), kick, hi-hat, ghost. Parantezli notalar ghost: baget trampete 2–3 cm’den, çok hafif düşer. Aksanlı trampet (2 ve 4) güçlü.",
-    "nl": "Kick op 1, 1-en, 2-e en 3-a; ghostnoten op 2-a, 3-e en 4-a. Op 2 is de volgorde: snare (accent), kick, hi-hat, ghost. De noten tussen haakjes zijn ghostnoten: de stok valt van 2–3 cm heel zacht op de snare. De snare met accent (2 en 4) is luid.",
-    "en": "Kick on 1, the “and” of 1, the “e” of 2 and the “a” of 3; ghost notes on 2a, 3e and 4a. On 2 the order is: snare (accent), kick, hi-hat, ghost. The notes in brackets are ghost notes: the stick drops very softly onto the snare from 2–3 cm. The accented snare (2 and 4) is loud."
-   },
-   "lines": [
-    {
-     "bars": [
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----X--g-g--X--g",
-       "BD": "x-x--x-----x----"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "bb-16-8",
    "cat": "temel",
    "level": 3,
@@ -17721,9 +17691,6 @@
     },
     {
      "ex": "bb-16-6"
-    },
-    {
-     "ex": "bb-16-7"
     },
     {
      "ex": "bb-16-8"
