@@ -158,32 +158,41 @@ tops.append({"id":"okuma-karisik","cat":"okuma","no":17,"level":3,"title":T('Kar
             'Als alle niveaus klaar zijn, of tussendoor: leesstukken waarin alles door elkaar komt, en drie grote toetsen. Elke oefening geeft elke keer nieuwe noten.',
             'When all the levels are done, or in between: reading pieces with everything mixed, and three big tests. Every exercise gives new notes every time.'),
   "steps":steps,"tags":"okuma reading karışık gemengd mixed sınav toets test büyük grote big"})
-# rhythm solfège: its own section. Clap, say and play rhythms; sets of figures from easy to hard, then pick your own
-SOLTIP=T('Bu figürlerle her basışta yeni bir ritim gelir. Önce dinle, sonra alkışla ve sayarak söyle (“1 e ve a”) ya da “ta” diye seslendir. Ses “Alkış”ta; istersen “Trampet”e geçip çal. Davul sesini kapatıp sadece tıkla da oku: söyleyebildiğin ritmi çalabilirsin. Figürleri de değiştirebilirsin.',
- 'Met deze figuren komt er elke keer een nieuw ritme. Luister eerst, klap het dan en zeg het met de tellen (“1 e en a”) of zing het op “ta”. Het geluid staat op “Klappen”; wil je spelen, kies dan “Snare”. Lees het ook met alleen de klik: wat je kunt zeggen, kun je spelen. Je kunt de figuren ook veranderen.',
- 'A new rhythm with these figures every time. Listen first, then clap it and say it with the counts (“1 e and a”) or sing it on “ta”. The sound is set to “Clap”; switch to “Snare” to play it. Also read it with only the click: if you can say it, you can play it. You can change the figures too.')
-SOL=[("solfej-1",T('Dörtlük nota ve dörtlük sus','Kwartnoten en kwartrusten','Quarter notes and rests'),['q','qr'],60),
-     ("solfej-2",T('İkilik ve birlik nota','Halve en hele noten','Half and whole notes'),['q','qr','h','hr','w'],60),
-     ("solfej-3",T('Sekizlikler','Achtsten','Eighth notes'),['q','qr','e','er'],65),
-     ("solfej-4",T('Senkop ve noktalı dörtlük','Syncope en gepunteerde kwart','Syncopation and dotted quarter'),['q','qr','e','er','dq','syn'],65),
-     ("solfej-5",T('Onaltılıklar','Zestienden','Sixteenth notes'),['q','e','s','ess','sse'],60),
-     ("solfej-6",T('Noktalı sekizlik ve onaltılık sus','Gepunteerde achtste en zestiende rust','Dotted eighth and sixteenth rests'),['e','s','des','ses','sr'],55),
-     ("solfej-7",T('Triole','Triolen','Triplets'),['q','qr','tri'],60)]
+# rhythmic solfège: its own section. Count and understand the notes before playing them: clap or say the rhythm.
+# Short pieces (4 bars) at 60, from easy to hard; each level adds a figure, the new one comes in every bar.
+SOLTIP=T('Önce çal tuşuna basıp dinle. Sonra tıkla birlikte alkışla ve sayıyı yüksek sesle söyle: notalarda alkış ve sesli sayı, suslarda sadece içinden sayı. Takılırsan tempoyu düşür. Rahatça sayabildiğinde “↻ Yeni ritim” ile yeni bir tane oku. Trampete, sayabildiğin ritmi taşı.',
+ 'Druk eerst op play en luister. Klap daarna mee met de klik en tel hardop: bij de noten klappen en hardop tellen, bij de rusten alleen in jezelf tellen. Lukt het niet, zet het tempo lager. Kun je het rustig tellen, lees dan een nieuw ritme met “↻ Nieuw ritme”. Neem pas naar de snare mee wat je kunt tellen.',
+ 'Press play first and listen. Then clap along with the click and count out loud: clap and say the count on the notes, count silently in the rests. If you get stuck, lower the tempo. When you can count it easily, read a new one with “↻ New rhythm”. Only take to the snare what you can count.')
+SOL=[(T('Dörtlük nota ve dörtlük sus','Kwartnoten en kwartrusten','Quarter notes and rests'),['q','qr'],[],0),
+     (T('İkilik ve birlik nota','Halve en hele noten','Half and whole notes'),['q','qr','h','hr','w'],['h','hr','w'],0),
+     (T('Sekizlik nota','Achtste noten','Eighth notes'),['q','qr','h','e'],['e'],0),
+     (T('Sekizlik sus','Achtste rusten','Eighth rests'),['q','qr','e','er'],['er'],0),
+     (T('Onaltılık nota','Zestiende noten','Sixteenth notes'),['q','qr','e','s'],['s'],0),
+     (T('Sekizlik ve onaltılık','Achtsten en zestienden','Eighths and sixteenths'),['q','qr','e','s','ess','sse'],['ess','sse'],0),
+     (T('Onaltılık, sekizlik, onaltılık','Zestiende, achtste, zestiende','Sixteenth, eighth, sixteenth'),['q','e','er','s','ess','sse','ses'],['ses'],0),
+     (T('Noktalı dörtlük ve senkop','Gepunteerde kwart en syncope','Dotted quarter and syncopation'),['q','qr','e','er','dq','syn'],['dq','syn'],0),
+     (T('Noktalı sekizlik','Gepunteerde achtste','Dotted eighth'),['q','e','s','ess','sse','des'],['des'],0),
+     (T('Onaltılık sus','Zestiende rusten','Sixteenth rests'),['q','e','s','ess','sse','sr'],['sr'],0),
+     (T('Bağlı notalar','Overgebonden noten','Tied notes'),['q','qr','e','er','s','ess','sse','dq'],[],1),
+     (T('Triole','Triolen','Triplets'),['q','qr','tri'],['tri'],0),
+     (T('Hepsi karışık','Alles door elkaar','Everything mixed'),['q','qr','h','e','er','dq','syn','s','ess','sse','ses','des','sr'],[],1)]
 steps=[]
-for k,(id_,title,figs,bpm) in enumerate(SOL):
-    exs.append({"id":id_,"cat":"solfej","builder":"rhythm","notation":"read","level":1 if k<3 else 2,"ts":"4/4","sub":4,"bpm":bpm,"goal":bpm+40,"preset":figs,
-                "title":title,"tip":SOLTIP})
-    steps.append({"ex":id_})
+for k,(title,figs,fnew,tie) in enumerate(SOL):
+    id_="solfej-%d"%(k+1)
+    e={"id":id_,"cat":"solfej","builder":"rhythm","notation":"read","level":1 if k<4 else 2 if k<10 else 3,"ts":"4/4","sub":4,"bpm":60,"goal":90,
+       "preset":figs,"fnew":fnew,"nb":8 if k==len(SOL)-1 else 4,"title":{l:"%d · %s"%(k+1,title[l]) for l in title},"tip":SOLTIP}
+    if tie: e["tie"]=True
+    exs.append(e);steps.append({"ex":id_})
 exs.append({"id":"ritim-sec","cat":"solfej","builder":"rhythm","notation":"read","level":1,"ts":"4/4","sub":4,"bpm":70,"goal":110,"preset":['q','qr','e','s'],
   "title":T('Kendin seç: hangi figürler gelsin?','Kies zelf: welke figuren?','Pick your own: which figures?'),
-  "tip":T('Hangi figürlerin geleceğini seç; örneğin sadece dörtlük nota, dörtlük sus, sekizlik ve onaltılık. Her basışta o figürlerle yeni bir ritim gelir. Alkışla, sayarak söyle, sonra trampette çal.',
-          'Kies welke figuren er komen, bijvoorbeeld alleen kwartnoten, kwartrusten, achtsten en zestienden. Elke keer komt er een nieuw ritme met die figuren. Klap, zeg het met de tellen en speel het daarna op de snare.',
-          'Pick which figures come up, for example only quarter notes, quarter rests, eighths and sixteenths. Every press gives a new rhythm with them. Clap it, say it with the counts, then play it on the snare.')})
+  "tip":T('Hangi figürlerin geleceğini seç; örneğin sadece dörtlük nota, dörtlük sus, sekizlik ve onaltılık. Her basışta o figürlerle yeni bir ritim gelir. Önce alkışla ve sayarak söyle, sonra istersen trampette çal.',
+          'Kies welke figuren er komen, bijvoorbeeld alleen kwartnoten, kwartrusten, achtsten en zestienden. Elke keer komt er een nieuw ritme met die figuren. Klap en tel het eerst hardop, speel het daarna eventueel op de snare.',
+          'Pick which figures come up, for example only quarter notes, quarter rests, eighths and sixteenths. Every press gives a new rhythm with them. Clap it and count it out loud first, then play it on the snare if you like.')})
 steps.append({"ex":"ritim-sec"})
 tops.append({"id":"ritim-solfej","cat":"solfej","no":1,"level":1,"title":T('Ritmik solfej','Ritmische solfège','Rhythmic solfège'),
-  "intro":T('Ritmi önce sesle ve elle öğren: dinle, alkışla, sayarak ya da “ta” diye söyle, sonra çal. Figür grupları kolaydan zora; sonunda figürleri kendin seçersin. Her alıştırma her basışta yeni bir ritim getirir.',
-            'Leer een ritme eerst met je stem en je handen: luister, klap, zeg het met de tellen of op “ta”, speel het dan. De groepen figuren gaan van makkelijk naar moeilijk; aan het eind kies je zelf de figuren. Elke oefening geeft elke keer een nieuw ritme.',
-            'Learn a rhythm with your voice and hands first: listen, clap, say it with the counts or on “ta”, then play it. The groups of figures go from easy to hard; at the end you pick the figures yourself. Every exercise gives a new rhythm every time.'),
+  "intro":T('Çalmadan önce saymayı ve notayı anlamayı öğren: her ritmi önce dinle, sonra alkışla ve sayarak söyle. Seviyeler kolaydan zora gider, her seviye bir figür ekler ve yeni figür her ölçüde gelir. Nota okuma (trampet) ayrı bir bölüm; burada amaç ritmi saymak.',
+            'Leer tellen en de noten begrijpen voordat je speelt: luister eerst naar elk ritme, klap het dan en tel hardop. De niveaus gaan van makkelijk naar moeilijk; elk niveau voegt een figuur toe en het nieuwe figuur komt in elke maat. Noten lezen (snare) is een apart deel; hier gaat het om ritmes tellen.',
+            'Learn to count and understand the notes before you play: listen to each rhythm first, then clap it and count out loud. The levels go from easy to hard; each adds a figure, and the new figure comes in every bar. Snare reading is a separate section; here the point is counting rhythms.'),
   "steps":steps,"tags":"ritim ritme rhythm solfej solfège alkış klappen clap söyle zeggen say okuma reading figür ta"})
 
 # put it all in: old reading exercises and topics out, paths point at the new ids
@@ -225,9 +234,9 @@ d['categories']=[c for c in d['categories'] if c['id']!='solfej']
 if True:
     i=[c['id'] for c in d['categories']].index('okuma')
     d['categories'].insert(i+1,{"id":"solfej","mode":"pro","name":T('Ritmik solfej','Ritmische solfège','Rhythmic solfège'),
-      "desc":T('Ritmi alkışla, söyle ve çal: dörtlükten triole figür grupları, her seferinde yeni ritim. Figürleri kendin de seçebilirsin.',
-               'Klap, zeg en speel ritmes: groepen figuren van kwartnoot tot triool, steeds een nieuw ritme. Je kunt de figuren ook zelf kiezen.',
-               'Clap, say and play rhythms: groups of figures from quarter notes to triplets, a new rhythm every time. You can pick the figures yourself too.')})
+      "desc":T('Çalmadan önce saymayı öğren: ritmi alkışla ve sayarak söyle. Dörtlükten triole 13 seviye, her seferinde yeni ritim; figürleri kendin de seçebilirsin.',
+               'Leer tellen voordat je speelt: klap het ritme en tel hardop. 13 niveaus van kwartnoot tot triool, steeds een nieuw ritme; je kunt de figuren ook zelf kiezen.',
+               'Learn to count before you play: clap the rhythm and count out loud. 13 levels from quarter notes to triplets, a new rhythm every time; you can pick the figures yourself too.')})
 c=[c for c in d['categories'] if c['id']=='okuma'][0]
 c['desc']=T('16 seviye: dörtlükten bağlı notalara, triole, 6/8, aksan ve süslere. Her seviyede iki etüt ve sınav, her seferinde yeni nota. Sonunda karışık okuma ve büyük sınavlar.',
  '16 niveaus: van kwartnoten tot overgebonden noten, triolen, 6/8, accenten en versieringen. Per niveau twee etudes en een toets, steeds nieuwe noten. Aan het eind gemengd lezen en grote toetsen.',
