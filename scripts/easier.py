@@ -181,11 +181,12 @@ HAND = {
     'fill-16-toms': ['form-builder'], 'paradiddle-fill': ['paradiddle', 'fill-16-toms'],
     'rud-flam-para': ['paradiddle'], 'rud-flam-pdd': ['rud-pdd'], 'rud-dp1': ['paradiddle'], 'rud-dp2': ['rud-dp1'],
     'the-reason': ['blok-the-reason-11'], '21-guns': ['blok-21-guns-12'], 'radioactive': ['blok-radioactive-3313'],
-    'livin-on-a-prayer': ['blok-livin-on-a-prayer-31'], 'sunflower': ['blok-sunflower-38'], 'roxanne': ['disp-roxanne'],
+    'livin-on-a-prayer': ['blok-livin-on-a-prayer-31'], 'sunflower': ['blok-sunflower-38'], 'roxanne': ['roxanne-verse'],
     'senkop-3-orig': ['senkop-3'], 'groove-builder': ['g24-1'], 'offbeat-1': ['beat-a'], 'kid-2': ['kid-1'], 'kid-3': ['kid-2'],
-    'disp-1': ['beat-a'],
+    'kick-1and': ['beat-a'],
 }
-TOPIC_HAND = {'stiller': 'temel-beat'}
+# groove topics all build on the basic beats (the topic before is not always a prerequisite: Shuffle -> Common beats)
+TOPIC_HAND = {'stiller': 'temel-beat', **{t['id']: 'temel-beat' for t in TOP if t['cat'] == 'temel' and t['id'] != 'temel-beat'}}
 
 def entry(x, k='try'):
     if x in TH and x not in E: return {"t": x}

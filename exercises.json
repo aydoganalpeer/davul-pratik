@@ -12494,9 +12494,9 @@
     "en": "Roxanne"
    },
    "tip": {
-    "tr": "Kıtada kick 1'e değil 1'in “ve”sine gelir, trampet 2 ve 4'te, 4'ün “ve”sinde hi-hat açılır: groove 1'e basmadan, havada gibi akar (Displaced backbeat konusunda tek başına çalışabilirsin). Ön nakaratta hi-hat'te aksanlar (1, 2, 3, 3&, 4&) ve 4'te tomlar; nakaratta kick hareketlenir, 3& ve 4&'te hi-hat açılır. Son nakaratta karo nota başı yarı açık hi-hat. Bölüm düğmeleriyle istediğin yere atla.",
-    "nl": "In het couplet valt de kick niet op 1 maar op 1-en, snare op 2 en 4, op 4-en gaat de hi-hat open: de groove zweeft, zonder op de 1 te leunen (oefen hem los bij Displaced backbeat). In de pre-chorus accenten op de hi-hat (1, 2, 3, 3-en, 4-en) en toms op 4; in het refrein wordt de kick drukker en gaat de hi-hat open op 3-en en 4-en. In het slotrefrein is de ruitvormige noot een halfopen hi-hat. Spring met de knoppen naar elk deel.",
-    "en": "In the verse the kick lands on the “and” of 1, not on 1, snare on 2 and 4, and the hi-hat opens on the “and” of 4: the groove floats without leaning on the one (practise it on its own in Displaced backbeats). The pre-chorus has hi-hat accents (1, 2, 3, 3&, 4&) and toms on 4; in the chorus the kick gets busier and the hi-hat opens on 3& and 4&. In the outro chorus the diamond note head is a half-open hi-hat. Jump anywhere with the section buttons."
+    "tr": "Kıtada kick 1'e değil 1'in “ve”sine gelir, trampet 2 ve 4'te, 4'ün “ve”sinde hi-hat açılır: groove 1'e basmadan, havada gibi akar (Bilinen beat'ler'de tek başına çalışabilirsin). Ön nakaratta hi-hat'te aksanlar (1, 2, 3, 3&, 4&) ve 4'te tomlar; nakaratta kick hareketlenir, 3& ve 4&'te hi-hat açılır. Son nakaratta karo nota başı yarı açık hi-hat. Bölüm düğmeleriyle istediğin yere atla.",
+    "nl": "In het couplet valt de kick niet op 1 maar op 1-en, snare op 2 en 4, op 4-en gaat de hi-hat open: de groove zweeft, zonder op de 1 te leunen (oefen hem los bij Bekende beats). In de pre-chorus accenten op de hi-hat (1, 2, 3, 3-en, 4-en) en toms op 4; in het refrein wordt de kick drukker en gaat de hi-hat open op 3-en en 4-en. In het slotrefrein is de ruitvormige noot een halfopen hi-hat. Spring met de knoppen naar elk deel.",
+    "en": "In the verse the kick lands on the “and” of 1, not on 1, snare on 2 and 4, and the hi-hat opens on the “and” of 4: the groove floats without leaning on the one (practise it on its own in Common beats). The pre-chorus has hi-hat accents (1, 2, 3, 3&, 4&) and toms on 4; in the chorus the kick gets busier and the hi-hat opens on 3& and 4&. In the outro chorus the diamond note head is a half-open hi-hat. Jump anywhere with the section buttons."
    },
    "ytq": "The Police Roxanne",
    "yt": {
@@ -13687,11 +13687,11 @@
    ],
    "easy": [
     {
-     "e": "disp-roxanne",
+     "e": "roxanne-verse",
      "k": "try"
     },
     {
-     "e": "disp-1",
+     "e": "kick-1and",
      "k": "beat"
     },
     {
@@ -19997,7 +19997,7 @@
    ]
   },
   {
-   "id": "disp-1",
+   "id": "kick-1and",
    "cat": "temel",
    "level": 2,
    "ts": "4/4",
@@ -20010,9 +20010,9 @@
     "en": "Kick on the “and” of 1"
    },
    "tip": {
-    "tr": "Kick 1'den bir sekizlik sonraya, 1'in “ve”sine kayar; 1'de sadece hi-hat çalar. Saymak yardımcı olur: “bir VE iki ve”. Önce yavaş, kick'i hi-hat'in ikinci notasına tam oturt.",
-    "nl": "De kick schuift een achtste op, van 1 naar 1-en; op 1 speelt alleen de hi-hat. Tellen helpt: “een EN twee en”. Eerst langzaam, de kick precies op de tweede hi-hatnoot.",
-    "en": "The kick moves one eighth later, from 1 to the “and” of 1; on 1 only the hi-hat plays. Counting helps: “one AND two and”. Slowly first, with the kick right on the second hi-hat note."
+    "tr": "Alışılmadık bir groove: kick 1'de değil, bir sekizlik sonra 1'in “ve”sinde; 1'de sadece hi-hat çalar, trampet yine 2 ve 4'te. Reggae'den gelen bir his, groove 1'e basmadan havada akar (Roxanne'in kıtası böyle). Saymak yardımcı olur: “bir VE iki ve”. Önce yavaş, kick'i hi-hat'in ikinci notasına tam oturt.",
+    "nl": "Een ongewone groove: de kick valt niet op 1 maar een achtste later, op 1-en; op 1 speelt alleen de hi-hat, de snare blijft op 2 en 4. Een gevoel uit de reggae, de groove zweeft zonder op de 1 te leunen (zo klinkt het couplet van Roxanne). Tellen helpt: “een EN twee en”. Eerst langzaam, de kick precies op de tweede hi-hatnoot.",
+    "en": "An unusual groove: the kick doesn't land on 1 but one eighth later, on the “and” of 1; on 1 only the hi-hat plays, and the snare stays on 2 and 4. A feel that comes from reggae: the groove floats without leaning on the one (that's Roxanne's verse). Counting helps: “one AND two and”. Slowly first, with the kick right on the second hi-hat note."
    },
    "lines": [
     {
@@ -20041,7 +20041,7 @@
    ]
   },
   {
-   "id": "disp-roxanne",
+   "id": "roxanne-verse",
    "cat": "temel",
    "artist": "The Police",
    "level": 2,
@@ -20099,7 +20099,7 @@
    ],
    "easy": [
     {
-     "e": "disp-1",
+     "e": "kick-1and",
      "k": "beat"
     },
     {
@@ -28254,7 +28254,7 @@
    "tags": "open hi-hat açık hi-hat open hihat disco disko o +",
    "easy": [
     {
-     "d": "offbeat"
+     "d": "temel-beat"
     }
    ]
   },
@@ -28643,7 +28643,7 @@
    "tags": "kick bas davul bass drum bassdrum 16 onaltılık sixteenth zestiende groove ayak voet foot",
    "easy": [
     {
-     "d": "hh16"
+     "d": "temel-beat"
     }
    ]
   },
@@ -28679,7 +28679,7 @@
    "tags": "16 onaltılık sixteenth zestienden hi-hat hihat moeller groove alternating sırayla",
    "easy": [
     {
-     "d": "groove24"
+     "d": "temel-beat"
     }
    ]
   },
@@ -28751,7 +28751,7 @@
    "tags": "groove kur builder bouwen 2/4 parça stuk piece kombinasyon combine kendi own eigen",
    "easy": [
     {
-     "d": "acik-hh"
+     "d": "temel-beat"
     }
    ]
   },
@@ -28848,7 +28848,7 @@
    "tags": "shuffle triplet triool half-time purdie ghost blues",
    "easy": [
     {
-     "d": "kick16"
+     "d": "temel-beat"
     }
    ]
   },
@@ -28873,6 +28873,12 @@
     },
     {
      "ex": "vultures"
+    },
+    {
+     "ex": "kick-1and"
+    },
+    {
+     "ex": "roxanne-verse"
     },
     {
      "ex": "bb-128"
@@ -28923,44 +28929,14 @@
    "tags": "common beats bilinen beat bekende beats şarkı song nummer red hot chili peppers rhcp californication scar tissue funk ghost ghostnoot shuffle 12/8 blues senkop syncope syncopation gesyncopeerd",
    "easy": [
     {
-     "d": "shuffle"
-    }
-   ]
-  },
-  {
-   "id": "displaced",
-   "cat": "temel",
-   "no": 9,
-   "level": 2,
-   "title": {
-    "tr": "Displaced backbeat",
-    "nl": "Displaced backbeat",
-    "en": "Displaced backbeats"
-   },
-   "intro": {
-    "tr": "Beat'in bir parçası alıştığın yerinden bir sekizlik kaydırılır. Groove aynı kalır ama ağırlığı değişir: 1'e basmadan, havada gibi akar. Roxanne'de (The Police) kick 1'den 1'in “ve”sine kayar.\nÖnce kapalı hi-hat'le çal, sonra 4'ün “ve”sinde hi-hat'i aç, en sonda şarkıyla.",
-    "nl": "Een deel van de beat schuift een achtste op van de plek die je gewend bent. De groove blijft dezelfde, maar het gewicht verandert: hij zweeft, zonder op de 1 te leunen. In Roxanne (The Police) schuift de kick van 1 naar 1-en.\nSpeel eerst met dichte hi-hat, open dan de hi-hat op 4-en, en speel ten slotte met het nummer.",
-    "en": "One part of the beat moves one eighth away from where you're used to it. The groove stays the same but its weight changes: it floats without leaning on the one. In Roxanne (The Police) the kick moves from 1 to the “and” of 1.\nPlay it with a closed hi-hat first, then open the hi-hat on the “and” of 4, and finally with the song."
-   },
-   "steps": [
-    {
-     "ex": "disp-1"
-    },
-    {
-     "ex": "disp-roxanne"
-    }
-   ],
-   "tags": "displaced verschoven kaydırılmış kayık backbeat roxanne police",
-   "easy": [
-    {
-     "d": "bilinen"
+     "d": "temel-beat"
     }
    ]
   },
   {
    "id": "aksak",
    "cat": "temel",
-   "no": 10,
+   "no": 9,
    "level": 3,
    "title": {
     "tr": "Aksak ölçüler (odd time)",
@@ -28998,7 +28974,7 @@
    "tags": "odd time aksak oneven maatsoort 5/8 7/8 9/8 tek ölçü",
    "easy": [
     {
-     "d": "displaced"
+     "d": "temel-beat"
     }
    ]
   },
