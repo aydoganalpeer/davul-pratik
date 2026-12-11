@@ -9001,41 +9001,6 @@
    ]
   },
   {
-   "id": "kick-funk",
-   "cat": "temel",
-   "level": 3,
-   "ts": "4/4",
-   "sub": 4,
-   "bpm": 88,
-   "goal": 104,
-   "title": {
-    "tr": "Funk: onaltılık kick ve ghost notalar",
-    "nl": "Funk: zestiende kicks en ghostnotes",
-    "en": "Funk: sixteenth kicks and ghost notes"
-   },
-   "tip": {
-    "tr": "Hi-hat sekizlik, trampette 2 ve 4 aksanlı, aralarda çok hafif ghost notalar. Kick “a” ve “e”lere oturuyor: funk’ın kıvrak hissi buradan gelir.",
-    "nl": "Hi-hat in achtsten, op de snare accenten op 2 en 4 met heel zachte ghostnotes ertussen. De kick zit op de “a” en de “e”: daar komt het soepele funkgevoel vandaan.",
-    "en": "Eighth-note hi-hat, accents on 2 and 4 on the snare with very soft ghost notes between. The kick sits on the “a” and the “e”: that’s where the supple funk feel comes from."
-   },
-   "lines": [
-    {
-     "bars": [
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----X--g-g--X--g",
-       "BD": "x-x----x--x-----"
-      },
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----X--g-g--X--g",
-       "BD": "x-x----x--x--x--"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "kick-hiphop",
    "cat": "temel",
    "level": 2,
@@ -11564,9 +11529,6 @@
     },
     {
      "ex": "senkop-4"
-    },
-    {
-     "ex": "kick-funk"
     },
     {
      "ex": "bb-16-4"
@@ -17706,9 +17668,6 @@
       "items": [
        {
         "e": "paradiddle"
-       },
-       {
-        "e": "kick-funk"
        }
       ]
      },
@@ -18237,9 +18196,6 @@
     },
     {
      "ex": "kick-pop"
-    },
-    {
-     "ex": "kick-funk"
     },
     {
      "ex": "kick-hiphop"
