@@ -1814,7 +1814,7 @@ function exCard(e){const mine=LS.get('bpm.'+e.id,null);return h('li',{},h('a',{c
   h('div',{class:'meta'},lvl(e.level),h('span',{text:e.ts}),h('span',{text:e.song?T('secs')(e.L.length)+' · '+T('bars')(e.L.reduce((a,l)=>a+l.meas,0)):e.L.length>1?T('lines')(e.L.length):T('bars')(e.L[0].meas)}),e.sample&&h('span',{class:'tag',text:T('sample')})),
   mine&&h('span',{class:'mine',text:T('mine')+': '+mine+' BPM'})))}
 function topicCard(t,i){const n=t.steps.length+(t.use||[]).length;return h('li',{},h('a',{class:'cat',href:'#d-'+t.id},
-  h('span',{class:'no',text:t.no||i+1}),h('div',{},h('h2',{text:tx(t.title)}),h('p',{text:tx(t.intro).split(/(?<=[.!?])\s/)[0]})),
+  h('span',{class:'no',text:t.mark||t.no||i+1}),h('div',{},h('h2',{text:tx(t.title)}),h('p',{text:tx(t.intro).split(/(?<=[.!?])\s/)[0]})),
   h('span',{class:'ct'},h('b',{text:n}),' '+T('tN')(n).replace(/^\d+\s/,''))))}
 function viewCat(c){
   if(c.id==='sarki')return viewLib(c);
