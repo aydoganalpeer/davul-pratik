@@ -7705,91 +7705,91 @@
      ],
      [
       97,
-      203.365
+      204.369
      ],
      [
       98,
-      205.348
+      206.332
      ],
      [
       99,
-      207.298
+      208.276
      ],
      [
       100,
-      209.246
+      210.215
      ],
      [
       101,
-      211.179
+      212.139
      ],
      [
       102,
-      213.097
+      214.075
      ],
      [
       103,
-      215.039
+      216.006
      ],
      [
       104,
-      216.978
+      217.933
      ],
      [
       105,
-      218.873
+      219.843
      ],
      [
       106,
-      220.812
+      221.77
      ],
      [
       107,
-      222.722
+      223.686
      ],
      [
       108,
-      224.655
+      225.616
      ],
      [
       109,
-      226.568
+      227.563
      ],
      [
       110,
-      228.475
+      229.467
      ],
      [
       111,
-      230.434
+      231.397
      ],
      [
       112,
-      232.361
+      233.313
      ],
      [
       113,
-      234.259
+      235.223
      ],
      [
       114,
-      236.187
+      237.153
      ],
      [
       115,
-      238.117
+      239.063
      ],
      [
       116,
-      240.05
+      241.005
      ],
      [
       117,
-      241.965
+      242.926
      ],
      [
       118,
-      243.901
+      244.863
      ]
     ]
    },
@@ -7799,9 +7799,9 @@
     "en": "Livin' on a Prayer"
    },
    "tip": {
-    "tr": "Kıtalarda hi-hat sekizlik, nakaratta dörtlük. Ön nakaratın sonunda dörtlük triplet: iki vuruşa üç eşit vuruş, trampet ve yer tomu birlikte. Köprüden sonra bir ölçü 2/4: iki vuruşa üç eşit vuruş (dörtlük triplet), sonra nakarata gir. Şarkı burada albümdeki çalma sırasıyla yazıldı; bölüm düğmeleriyle istediğin yere atla.",
-    "nl": "In de coupletten achtsten op de hi-hat, in het refrein kwarten. Aan het eind van de pre-chorus een kwarttriool: drie gelijke slagen over twee tellen, snare en floortom samen. Na de bridge één maat 2/4: drie gelijke slagen over twee tellen (kwarttriool), dan het refrein in. Het nummer staat hier in de speelvolgorde van het album; spring met de deelknoppen naar waar je wilt.",
-    "en": "Eighths on the hi-hat in the verses, quarters in the chorus. At the end of the pre-chorus a quarter-note triplet: three even hits over two beats, snare and floor tom together. After the bridge one bar of 2/4: three even hits over two beats (quarter-note triplet), then into the chorus. The song is written here in the album’s playing order; jump anywhere with the section buttons."
+    "tr": "Kıtalarda hi-hat sekizlik, nakaratta dörtlük. Ön nakaratın sonunda dörtlük triplet: iki vuruşa üç eşit vuruş, trampet ve yer tomu birlikte. Köprüden sonraki ön nakarat da aynı triplet ölçüsüyle biter, sonra son nakarata gir. Şarkı burada albümdeki çalma sırasıyla yazıldı; bölüm düğmeleriyle istediğin yere atla.",
+    "nl": "In de coupletten achtsten op de hi-hat, in het refrein kwarten. Aan het eind van de pre-chorus een kwarttriool: drie gelijke slagen over twee tellen, snare en floortom samen. De pre-chorus na de bridge eindigt met dezelfde triool-maat, dan het laatste refrein in. Het nummer staat hier in de speelvolgorde van het album; spring met de deelknoppen naar waar je wilt.",
+    "en": "Eighths on the hi-hat in the verses, quarters in the chorus. At the end of the pre-chorus a quarter-note triplet: three even hits over two beats, snare and floor tom together. The pre-chorus after the bridge ends with the same triplet bar, then into the last chorus. The song is written here in the album’s playing order; jump anywhere with the section buttons."
    },
    "lines": [
     {
@@ -8428,17 +8428,16 @@
     },
     {
      "name": {
-      "tr": "Ön nakarat 3: 2/4",
-      "nl": "Pre-chorus 3: 2/4",
-      "en": "Pre-chorus 3: 2/4"
+      "tr": "Ön nakarat 3: triplet",
+      "nl": "Pre-chorus 3: triool",
+      "en": "Pre-chorus 3: triplets"
      },
      "bars": [
       {
-       "SN": "x-x-x-",
-       "FT": "x-x-x-"
+       "SN": "x-x-x-x--f--",
+       "FT": "x-x-x-x-----"
       }
      ],
-     "ts": "2/4",
      "sub": 3
     },
     {
