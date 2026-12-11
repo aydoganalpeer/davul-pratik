@@ -8,7 +8,7 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 
 ## Kurallar (Alper'in istekleri)
 - Mesaj ya da e-posta göndermeden önce mutlaka Alper'e sor.
-- El renkleri: sağ el turuncu, sol el pembe. Davul renkleri (`COL`) ile çakışan renk kullanma.
+- El renkleri: sağ el turuncu, sol el pembe. Notadaki el sırası (`.stk.R` / `.stk.L`) da bu renklerde, kalın; sayımda vuruş numaraları koyu yuvarlak etiket (`.cnt.b`), e/&/a gri (11 Aralık, Alper istedi). Davul renkleri (`COL`) ile çakışan renk kullanma.
 - YouTube senkronunun varsayılanı **0** (`YT_OFF`). −0.10 s sadece ilk şarkıda tutmuştu, genel değil. Senkronu ofsetle değil, ölçü haritasını (`yt.map`) sese göre doğru kurarak sağla; olmazsa Alper uygulamadan kendisi ayarlar.
 - Şarkılarda klip değil, **resmi audio / albüm sesi** kullan.
 - 21 Guns notasyonunun alındığı videodaki kişinin adı asla geçmeyecek.

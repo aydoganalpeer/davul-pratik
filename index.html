@@ -137,10 +137,15 @@ a.cat.theory:hover{border-color:#fff}
 .row{position:relative}
 .row svg{display:block}
 .cnt,.stk{position:absolute;transform:translateX(-50%);white-space:nowrap;line-height:1;pointer-events:none}
-.cnt{top:2px;font-size:13px;color:#9a9a9a;font-style:italic}
-.cnt.b{font-style:normal;font-weight:600;color:#555}
-.stk{font-size:13px;font-weight:600;color:#555}
-.cnt.on,.stk.on{color:var(--red);font-weight:800}
+.cnt{top:2px;font-size:13px;color:#7d7d7d;font-weight:600}
+/* beat numbers stand out as dark pills; e, & and a stay grey; sticking in the hand colours (right orange, left pink) */
+.cnt.b{top:0;color:#fff;background:#2b2b2b;border-radius:10px;padding:2px 5px;font-weight:700}
+.cnt.b:empty{display:none}
+.stk{font-size:14px;font-weight:800;color:#555}
+.stk.R{color:#e36400}.stk.L{color:#d0388b}
+.cnt.on{color:var(--red);font-weight:800}
+.cnt.b.on{background:var(--red);color:#fff}
+.stk.on{transform:translateX(-50%) scale(1.35)}
 .hl{position:absolute;top:18px;bottom:2px;background:var(--band);border-radius:4px;pointer-events:none;display:none}
 .ci{position:absolute;inset:0;display:none;place-items:center;background:rgba(255,255,255,.8);border-radius:6px;font-weight:800;font-size:clamp(72px,14vw,150px);color:var(--red);pointer-events:none}
 .mini .ci{font-size:clamp(56px,10vw,96px)}
@@ -1069,7 +1074,7 @@ function drawLine(VF,ex,line,li,host,showTs){
         const gap=Math.min(s?xs[s]-xs[s-1]:99,xs[s+1]-xs[s]),quiet=s%ex.sub&&!hitAt.has(s)&&(gap<15||(ex.sub===4&&s%2===1));
         const t=h('span',{class:'cnt'+(s%ex.sub?'':' b'),text:quiet?'':s%ex.sub?LB[s%ex.sub]:String(grpCount(ex,s/ex.sub))});t.style.left=xs[s]+'px';row.append(t);cnt.push(t);
         const ch=(line.st[bi*ex.res+s]||' ').trim();
-        if(ch){const k=h('span',{class:'stk',text:ch.toUpperCase()});k.style.left=xs[s]+'px';k.style.top=stY*sc+'px';row.append(k);stk.push(k)}else stk.push(null);
+        if(ch){const k=h('span',{class:'stk '+(ch.toUpperCase()==='L'?'L':ch.toUpperCase()==='R'?'R':''),text:ch.toUpperCase()});k.style.left=xs[s]+'px';k.style.top=stY*sc+'px';row.append(k);stk.push(k)}else stk.push(null);
       }
       if(showDyn&&bar.dyn){const dy=h('span',{class:'dyn',text:bar.dyn});dy.style.left=xs[0]+'px';dy.style.top=(hasSt?stY+20:Y+84)*sc+'px';row.append(dy)}
       geo.push({xs,hl,cnt,stk,row,x0:(j?x:st.getNoteStartX()-8)*sc,x1:(x+w)*sc});
