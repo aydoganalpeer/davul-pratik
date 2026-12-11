@@ -9473,6 +9473,7 @@
     }
    ],
    "songs": [
+    "bj-beat-a",
     "blok-the-reason-11"
    ],
    "songsNote": {
@@ -14001,6 +14002,78 @@
        "HH": "xXxXxXxX",
        "SN": "--x---x-",
        "BD": "x---xx--"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bj-beat-a",
+   "cat": "temel",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 117,
+   "goal": 117,
+   "clip": 32,
+   "title": {
+    "tr": "Michael Jackson – Billie Jean: giriş ve kıta",
+    "nl": "Michael Jackson – Billie Jean: intro en couplet",
+    "en": "Michael Jackson – Billie Jean: intro and verse"
+   },
+   "tip": {
+    "tr": "Billie Jean baştan sona bu beat: hi-hat sekizlik, kick 1 ve 3’te, trampet 2 ve 4’te. Şarkı davulla başlıyor, ilk ölçülerde beat’i tek başına duyarsın. “♪ Şarkıyla” modunda girişle ilk kıta (32 ölçü) döngüde çalar; sen hiç değiştirmeden aynı beat’i çal. Tempo hızlı gelirse alttaki hız ayarıyla şarkıyı yavaşlat.",
+    "nl": "Billie Jean is van begin tot eind deze beat: hi-hat in achtsten, kick op 1 en 3, snare op 2 en 4. Het nummer begint met alleen drums, dus in de eerste maten hoor je de beat los. In de modus “♪ Met het nummer” loopen de intro en het eerste couplet (32 maten); speel steeds dezelfde beat mee. Te snel? Zet het nummer langzamer met de snelheidsknop.",
+    "en": "Billie Jean is this beat from start to finish: eighth-note hi-hat, kick on 1 and 3, snare on 2 and 4. The song opens with the drums alone, so in the first bars you hear the beat on its own. In “♪ With the song” mode the intro and first verse (32 bars) loop; keep playing the same beat. Too fast? Slow the song down with the speed control."
+   },
+   "yt": {
+    "id": "Kr4EQDVETuA",
+    "map": [
+     [
+      0,
+      1.222
+     ],
+     [
+      4,
+      9.424
+     ],
+     [
+      8,
+      17.64
+     ],
+     [
+      12,
+      25.852
+     ],
+     [
+      16,
+      34.064
+     ],
+     [
+      20,
+      42.27
+     ],
+     [
+      24,
+      50.483
+     ],
+     [
+      28,
+      58.693
+     ],
+     [
+      32,
+      66.9
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
       }
      ]
     }

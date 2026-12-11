@@ -10,6 +10,7 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - Mesaj ya da e-posta göndermeden önce mutlaka Alper'e sor.
 - El renkleri: sağ el turuncu, sol el pembe. Notadaki el sırası (`.stk.R` / `.stk.L`) da bu renklerde, kalın; sayımda vuruş numaraları koyu yuvarlak etiket (`.cnt.b`), e/&/a gri (11 Aralık, Alper istedi). Davul renkleri (`COL`) ile çakışan renk kullanma.
 - YouTube senkronunun varsayılanı **0** (`YT_OFF`). −0.10 s sadece ilk şarkıda tutmuştu, genel değil. Senkronu ofsetle değil, ölçü haritasını (`yt.map`) sese göre doğru kurarak sağla; olmazsa Alper uygulamadan kendisi ayarlar.
+- **Senkron ayarı cihaz başına tek ayar** (11 Aralık akşam): "Senkron ±" artık bütün şarkılar için geçerli (`syncDev`); eski şarkı başına `sync.<id>` değerleri okunmuyor. Haritalar sesten doğru ölçüldüğü için geriye kalan fark cihazın gecikmesi.
 - Şarkılarda klip değil, **resmi audio / albüm sesi** kullan.
 - 21 Guns notasyonunun alındığı videodaki kişinin adı asla geçmeyecek.
 - Şarkı sözü yazma. Kitaplardan alıştırma kopyalama (site herkese açık); sadece yöntemi al, alıştırmaları kendin üret.
@@ -109,4 +110,9 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - **Boulevard of Broken Dreams**: video zaten resmi audio (hBvJyi3fbtA); haritası henüz sesle kontrol edilmedi.
 - **Livin' on a Prayer**: 11 Aralık 2026'da resmi albüm sesine (YBdyc1WDlBQ) ve sesten çıkarılan ayrıntılı haritaya geçti; köprüden sonraki geçiş ölçüsü sesle uyumlu olarak 3/4 yerine 2/4 (dörtlük triole). Giriş Alper'in kulağıyla düzeltildi: müzik 14,57. saniyede başlıyor ve 4 ölçü sayıyor; nota 14,57'de başlar, `Sayım` 3 ölçü sus + 4. ölçünün sonunda atak, `Giriş` 10 ölçü (2 ölçülük cümleler, son ölçü break), kıta 14. ölçüde (0'dan). Harita eskisinin 3 ölçü geri kaydırılmışı (toplam 129 ölçü). 2/4'lük ölçü (107) civarındaki harita noktaları bu kaydırmayla tam oturmayabilir: Alper oradan bir şey derse o kısmı sese göre düzelt.
 - **Radioactive**: notadaki giriş esi 16 ölçü, albümde 8 (yarım-zaman). İstenirse `mr` 16 → 8 yap ve haritayı 8 ölçü kaydır (`[[0,0.137],[52,182.856]]`).
-- Öğrenciler "Dokunarak senkronla" ile kendi senkronlarını cihaza kaydedebilir (`ytmap.<id>.<videoId>`). "Senkron değerlerini kopyala" ile aldıkları değerler bu haritaya eklenebilir.
+- Öğrenciler "Dokunarak senkronla" ile kendi senkronlarını cihaza kaydedebilir (`ytmap.<id>.<videoId>` = `{m, base}`; `base` o anki resmi haritanın JSON'u). Resmi harita değişince (ya da şarkıya sonradan harita gelince) eski dokunuş haritası yok sayılır; eski düz dizi biçimi sadece haritası olmayan şarkılarda geçerli. "Senkron değerlerini kopyala" ile aldıkları değerler bu haritaya eklenebilir.
+
+## Şarkıyla çalarken zamanlama (11 Aralık akşam)
+- Uygulamanın davul sesi ve tık, cihazın ses gecikmesi kadar erken planlanır (`outLat`: `baseLatency + outputLatency`, yoksa `getOutputTimestamp`'ten ölçülür, + limiter'ın 6 ms ön gecikmesi). Alper'in Mac'inde ≈ 50–70 ms, Bluetooth kulaklıkta 0,1–0,3 s. "Sadece davul" modunda da nota ışığı sesin duyulduğu ana göre yanar (`frame`: `ctx.currentTime - outLat()`).
+- YouTube iframe API'sinin zamanı ≈ 265 ms'de bir mesajla gelir; arada geç gelen bir mesaj 0,15–0,4 s geride olabiliyor (canlı sitede ölçüldü). `vtime` artık 0,25 s'den büyük bir sıçramayı ancak 0,4 s'den uzun sürerse kabul ediyor (gerçek atlama); tek geç mesaj yok sayılıyor. Eskiden bu anlarda nota yarım saniye geri sıçrayıp davul vuruşları atlanıyordu.
+- Canlı sitede ölçüm (Billie Jean, Mac, Chrome): nota ışığı video saatine göre −17…+7 ms.
