@@ -16334,6 +16334,570 @@
     "nl": "Kies welke figuren er komen, bijvoorbeeld alleen kwartnoten, kwartrusten, achtsten en zestienden. Elke keer komt er een nieuw ritme met die figuren. Klap en tel het eerst hardop, speel het daarna eventueel op de snare.",
     "en": "Pick which figures come up, for example only quarter notes, quarter rests, eighths and sixteenths. Every press gives a new rhythm with them. Clap it and count it out loud first, then play it on the snare if you like."
    }
+  },
+  {
+   "id": "kr-1-ex",
+   "cat": "_kid",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 80,
+   "title": {
+    "tr": "Örnek: dinle ve say",
+    "nl": "Voorbeeld: luister en tel",
+    "en": "Example: listen and count"
+   },
+   "tip": {
+    "tr": "Önce dinle: çal tuşuna bas, notayı gözünle takip et. Sonra sayıları yüksek sesle söyle, sonra alkışla, en son trampette çal.",
+    "nl": "Eerst luisteren: druk op play en volg de noten met je ogen. Zeg dan de tellen hardop, klap daarna, en speel het als laatste op de snare.",
+    "en": "Listen first: press play and follow the notes with your eyes. Then say the counts out loud, then clap, and last play it on the snare."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "xxxx"
+      },
+      {
+       "SN": "xxxx"
+      },
+      {
+       "SN": "xxxx"
+      },
+      {
+       "SN": "xxxx"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kr-2-ex",
+   "cat": "_kid",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 80,
+   "title": {
+    "tr": "Örnek: dinle ve say",
+    "nl": "Voorbeeld: luister en tel",
+    "en": "Example: listen and count"
+   },
+   "tip": {
+    "tr": "Önce dinle: çal tuşuna bas, notayı gözünle takip et. Sonra sayıları yüksek sesle söyle, sonra alkışla, en son trampette çal.",
+    "nl": "Eerst luisteren: druk op play en volg de noten met je ogen. Zeg dan de tellen hardop, klap daarna, en speel het als laatste op de snare.",
+    "en": "Listen first: press play and follow the notes with your eyes. Then say the counts out loud, then clap, and last play it on the snare."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x.x."
+      },
+      {
+       "SN": "xx.x"
+      },
+      {
+       "SN": ".x.x"
+      },
+      {
+       "SN": "xxx."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kr-2-rd",
+   "cat": "_kid",
+   "builder": "rhythm",
+   "level": 1,
+   "ts": "4/4",
+   "bpm": 60,
+   "goal": 80,
+   "nb": 4,
+   "preset": [
+    "q",
+    "qr"
+   ],
+   "fnew": [
+    "qr"
+   ],
+   "title": {
+    "tr": "Oku ve çal",
+    "nl": "Lees en speel",
+    "en": "Read and play"
+   },
+   "tip": {
+    "tr": "Her “↻ Yeni ritim”de yeni bir ritim gelir. Çalmadan önce bir kez sayarak oku. Zor gelirse tempoyu düşür; 4 kez hatasız çalınca yıldızını al.",
+    "nl": "Bij elke “↻ Nieuw ritme” komt er een nieuw ritme. Lees het één keer hardop tellend voordat je speelt. Is het moeilijk, zet het tempo lager; speel je het 4 keer foutloos, pak dan je ster.",
+    "en": "Every “↻ New rhythm” gives a new rhythm. Read it once while counting before you play. If it’s hard, slow it down; play it 4 times without mistakes and take your star."
+   }
+  },
+  {
+   "id": "kr-3-ex",
+   "cat": "_kid",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 80,
+   "title": {
+    "tr": "Örnek: dinle ve say",
+    "nl": "Voorbeeld: luister en tel",
+    "en": "Example: listen and count"
+   },
+   "tip": {
+    "tr": "Önce dinle: çal tuşuna bas, notayı gözünle takip et. Sonra sayıları yüksek sesle söyle, sonra alkışla, en son trampette çal.",
+    "nl": "Eerst luisteren: druk op play en volg de noten met je ogen. Zeg dan de tellen hardop, klap daarna, en speel het als laatste op de snare.",
+    "en": "Listen first: press play and follow the notes with your eyes. Then say the counts out loud, then clap, and last play it on the snare."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-"
+      },
+      {
+       "SN": "xxx-"
+      },
+      {
+       "SN": "x-xx"
+      },
+      {
+       "SN": "x-x."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kr-3-rd",
+   "cat": "_kid",
+   "builder": "rhythm",
+   "level": 1,
+   "ts": "4/4",
+   "bpm": 60,
+   "goal": 80,
+   "nb": 4,
+   "preset": [
+    "q",
+    "qr",
+    "h"
+   ],
+   "fnew": [
+    "h"
+   ],
+   "title": {
+    "tr": "Oku ve çal",
+    "nl": "Lees en speel",
+    "en": "Read and play"
+   },
+   "tip": {
+    "tr": "Her “↻ Yeni ritim”de yeni bir ritim gelir. Çalmadan önce bir kez sayarak oku. Zor gelirse tempoyu düşür; 4 kez hatasız çalınca yıldızını al.",
+    "nl": "Bij elke “↻ Nieuw ritme” komt er een nieuw ritme. Lees het één keer hardop tellend voordat je speelt. Is het moeilijk, zet het tempo lager; speel je het 4 keer foutloos, pak dan je ster.",
+    "en": "Every “↻ New rhythm” gives a new rhythm. Read it once while counting before you play. If it’s hard, slow it down; play it 4 times without mistakes and take your star."
+   }
+  },
+  {
+   "id": "kr-4-ex",
+   "cat": "_kid",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 80,
+   "title": {
+    "tr": "Örnek: dinle ve say",
+    "nl": "Voorbeeld: luister en tel",
+    "en": "Example: listen and count"
+   },
+   "tip": {
+    "tr": "Önce dinle: çal tuşuna bas, notayı gözünle takip et. Sonra sayıları yüksek sesle söyle, sonra alkışla, en son trampette çal.",
+    "nl": "Eerst luisteren: druk op play en volg de noten met je ogen. Zeg dan de tellen hardop, klap daarna, en speel het als laatste op de snare.",
+    "en": "Listen first: press play and follow the notes with your eyes. Then say the counts out loud, then clap, and last play it on the snare."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-.."
+      },
+      {
+       "SN": "..x-"
+      },
+      {
+       "SN": "xx.."
+      },
+      {
+       "SN": "..xx"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kr-4-rd",
+   "cat": "_kid",
+   "builder": "rhythm",
+   "level": 1,
+   "ts": "4/4",
+   "bpm": 60,
+   "goal": 80,
+   "nb": 4,
+   "preset": [
+    "q",
+    "qr",
+    "h",
+    "hr"
+   ],
+   "fnew": [
+    "hr"
+   ],
+   "title": {
+    "tr": "Oku ve çal",
+    "nl": "Lees en speel",
+    "en": "Read and play"
+   },
+   "tip": {
+    "tr": "Her “↻ Yeni ritim”de yeni bir ritim gelir. Çalmadan önce bir kez sayarak oku. Zor gelirse tempoyu düşür; 4 kez hatasız çalınca yıldızını al.",
+    "nl": "Bij elke “↻ Nieuw ritme” komt er een nieuw ritme. Lees het één keer hardop tellend voordat je speelt. Is het moeilijk, zet het tempo lager; speel je het 4 keer foutloos, pak dan je ster.",
+    "en": "Every “↻ New rhythm” gives a new rhythm. Read it once while counting before you play. If it’s hard, slow it down; play it 4 times without mistakes and take your star."
+   }
+  },
+  {
+   "id": "kr-5-ex",
+   "cat": "_kid",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 60,
+   "goal": 80,
+   "title": {
+    "tr": "Örnek: dinle ve say",
+    "nl": "Voorbeeld: luister en tel",
+    "en": "Example: listen and count"
+   },
+   "tip": {
+    "tr": "Önce dinle: çal tuşuna bas, notayı gözünle takip et. Sonra sayıları yüksek sesle söyle, sonra alkışla, en son trampette çal.",
+    "nl": "Eerst luisteren: druk op play en volg de noten met je ogen. Zeg dan de tellen hardop, klap daarna, en speel het als laatste op de snare.",
+    "en": "Listen first: press play and follow the notes with your eyes. Then say the counts out loud, then clap, and last play it on the snare."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x---"
+      },
+      {
+       "SN": "xxxx"
+      },
+      {
+       "SN": "x-x-"
+      },
+      {
+       "SN": "x---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kr-5-rd",
+   "cat": "_kid",
+   "builder": "rhythm",
+   "level": 1,
+   "ts": "4/4",
+   "bpm": 60,
+   "goal": 80,
+   "nb": 4,
+   "preset": [
+    "q",
+    "qr",
+    "h",
+    "hr",
+    "w"
+   ],
+   "fnew": [
+    "w"
+   ],
+   "title": {
+    "tr": "Oku ve çal",
+    "nl": "Lees en speel",
+    "en": "Read and play"
+   },
+   "tip": {
+    "tr": "Her “↻ Yeni ritim”de yeni bir ritim gelir. Çalmadan önce bir kez sayarak oku. Zor gelirse tempoyu düşür; 4 kez hatasız çalınca yıldızını al.",
+    "nl": "Bij elke “↻ Nieuw ritme” komt er een nieuw ritme. Lees het één keer hardop tellend voordat je speelt. Is het moeilijk, zet het tempo lager; speel je het 4 keer foutloos, pak dan je ster.",
+    "en": "Every “↻ New rhythm” gives a new rhythm. Read it once while counting before you play. If it’s hard, slow it down; play it 4 times without mistakes and take your star."
+   }
+  },
+  {
+   "id": "kr-6-test",
+   "cat": "_kid",
+   "builder": "rhythm",
+   "level": 1,
+   "ts": "4/4",
+   "bpm": 60,
+   "goal": 80,
+   "nb": 8,
+   "preset": [
+    "q",
+    "qr",
+    "h",
+    "hr",
+    "w"
+   ],
+   "fnew": [],
+   "title": {
+    "tr": "Sınav",
+    "nl": "Toets",
+    "en": "Test"
+   },
+   "tip": {
+    "tr": "Sınav: öğrendiğin her şey karışık. Önce bütün ritmi sayarak oku, sonra çal.",
+    "nl": "Toets: alles wat je geleerd hebt door elkaar. Lees eerst het hele ritme tellend, speel het dan.",
+    "en": "Test: everything you have learned, mixed. First read the whole rhythm while counting, then play it."
+   }
+  },
+  {
+   "id": "kr-7-ex",
+   "cat": "_kid",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 80,
+   "title": {
+    "tr": "Örnek: dinle ve say",
+    "nl": "Voorbeeld: luister en tel",
+    "en": "Example: listen and count"
+   },
+   "tip": {
+    "tr": "Önce dinle: çal tuşuna bas, notayı gözünle takip et. Sonra sayıları yüksek sesle söyle, sonra alkışla, en son trampette çal.",
+    "nl": "Eerst luisteren: druk op play en volg de noten met je ogen. Zeg dan de tellen hardop, klap daarna, en speel het als laatste op de snare.",
+    "en": "Listen first: press play and follow the notes with your eyes. Then say the counts out loud, then clap, and last play it on the snare."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-x-x-x-"
+      },
+      {
+       "SN": "xxxxxxxx"
+      },
+      {
+       "SN": "x-xxx-xx"
+      },
+      {
+       "SN": "xxx-xxx-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kr-7-rd",
+   "cat": "_kid",
+   "builder": "rhythm",
+   "level": 1,
+   "ts": "4/4",
+   "bpm": 60,
+   "goal": 80,
+   "nb": 4,
+   "preset": [
+    "q",
+    "qr",
+    "h",
+    "e"
+   ],
+   "fnew": [
+    "e"
+   ],
+   "title": {
+    "tr": "Oku ve çal",
+    "nl": "Lees en speel",
+    "en": "Read and play"
+   },
+   "tip": {
+    "tr": "Her “↻ Yeni ritim”de yeni bir ritim gelir. Çalmadan önce bir kez sayarak oku. Zor gelirse tempoyu düşür; 4 kez hatasız çalınca yıldızını al.",
+    "nl": "Bij elke “↻ Nieuw ritme” komt er een nieuw ritme. Lees het één keer hardop tellend voordat je speelt. Is het moeilijk, zet het tempo lager; speel je het 4 keer foutloos, pak dan je ster.",
+    "en": "Every “↻ New rhythm” gives a new rhythm. Read it once while counting before you play. If it’s hard, slow it down; play it 4 times without mistakes and take your star."
+   }
+  },
+  {
+   "id": "kr-8-ex",
+   "cat": "_kid",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 60,
+   "goal": 80,
+   "title": {
+    "tr": "Örnek: dinle ve say",
+    "nl": "Voorbeeld: luister en tel",
+    "en": "Example: listen and count"
+   },
+   "tip": {
+    "tr": "Önce dinle: çal tuşuna bas, notayı gözünle takip et. Sonra sayıları yüksek sesle söyle, sonra alkışla, en son trampette çal.",
+    "nl": "Eerst luisteren: druk op play en volg de noten met je ogen. Zeg dan de tellen hardop, klap daarna, en speel het als laatste op de snare.",
+    "en": "Listen first: press play and follow the notes with your eyes. Then say the counts out loud, then clap, and last play it on the snare."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x-.xx-.x"
+      },
+      {
+       "SN": ".x.x.x.x"
+      },
+      {
+       "SN": "x.x.x-x-"
+      },
+      {
+       "SN": "xx.xx-.x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kr-8-rd",
+   "cat": "_kid",
+   "builder": "rhythm",
+   "level": 1,
+   "ts": "4/4",
+   "bpm": 60,
+   "goal": 80,
+   "nb": 4,
+   "preset": [
+    "q",
+    "qr",
+    "e",
+    "er"
+   ],
+   "fnew": [
+    "er"
+   ],
+   "title": {
+    "tr": "Oku ve çal",
+    "nl": "Lees en speel",
+    "en": "Read and play"
+   },
+   "tip": {
+    "tr": "Her “↻ Yeni ritim”de yeni bir ritim gelir. Çalmadan önce bir kez sayarak oku. Zor gelirse tempoyu düşür; 4 kez hatasız çalınca yıldızını al.",
+    "nl": "Bij elke “↻ Nieuw ritme” komt er een nieuw ritme. Lees het één keer hardop tellend voordat je speelt. Is het moeilijk, zet het tempo lager; speel je het 4 keer foutloos, pak dan je ster.",
+    "en": "Every “↻ New rhythm” gives a new rhythm. Read it once while counting before you play. If it’s hard, slow it down; play it 4 times without mistakes and take your star."
+   }
+  },
+  {
+   "id": "kr-9-ex",
+   "cat": "_kid",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 50,
+   "goal": 70,
+   "title": {
+    "tr": "Örnek: dinle ve say",
+    "nl": "Voorbeeld: luister en tel",
+    "en": "Example: listen and count"
+   },
+   "tip": {
+    "tr": "Önce dinle: çal tuşuna bas, notayı gözünle takip et. Sonra sayıları yüksek sesle söyle, sonra alkışla, en son trampette çal.",
+    "nl": "Eerst luisteren: druk op play en volg de noten met je ogen. Zeg dan de tellen hardop, klap daarna, en speel het als laatste op de snare.",
+    "en": "Listen first: press play and follow the notes with your eyes. Then say the counts out loud, then clap, and last play it on the snare."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "x---x---xxxxxxxx"
+      },
+      {
+       "SN": "xxxxx---xxxxx---"
+      },
+      {
+       "SN": "x-x-x-x-xxxxx---"
+      },
+      {
+       "SN": "xxxxxxxxxxxxx---"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kr-9-rd",
+   "cat": "_kid",
+   "builder": "rhythm",
+   "level": 1,
+   "ts": "4/4",
+   "bpm": 50,
+   "goal": 70,
+   "nb": 4,
+   "preset": [
+    "q",
+    "qr",
+    "e",
+    "s"
+   ],
+   "fnew": [
+    "s"
+   ],
+   "title": {
+    "tr": "Oku ve çal",
+    "nl": "Lees en speel",
+    "en": "Read and play"
+   },
+   "tip": {
+    "tr": "Her “↻ Yeni ritim”de yeni bir ritim gelir. Çalmadan önce bir kez sayarak oku. Zor gelirse tempoyu düşür; 4 kez hatasız çalınca yıldızını al.",
+    "nl": "Bij elke “↻ Nieuw ritme” komt er een nieuw ritme. Lees het één keer hardop tellend voordat je speelt. Is het moeilijk, zet het tempo lager; speel je het 4 keer foutloos, pak dan je ster.",
+    "en": "Every “↻ New rhythm” gives a new rhythm. Read it once while counting before you play. If it’s hard, slow it down; play it 4 times without mistakes and take your star."
+   }
+  },
+  {
+   "id": "kr-10-test",
+   "cat": "_kid",
+   "builder": "rhythm",
+   "level": 1,
+   "ts": "4/4",
+   "bpm": 55,
+   "goal": 75,
+   "nb": 8,
+   "preset": [
+    "q",
+    "qr",
+    "h",
+    "hr",
+    "w",
+    "e",
+    "er",
+    "s"
+   ],
+   "fnew": [],
+   "title": {
+    "tr": "Sınav",
+    "nl": "Toets",
+    "en": "Test"
+   },
+   "tip": {
+    "tr": "Sınav: öğrendiğin her şey karışık. Önce bütün ritmi sayarak oku, sonra çal.",
+    "nl": "Toets: alles wat je geleerd hebt door elkaar. Lees eerst het hele ritme tellend, speel het dan.",
+    "en": "Test: everything you have learned, mixed. First read the whole rhythm while counting, then play it."
+   }
   }
  ],
  "paths": {
@@ -17727,6 +18291,289 @@
         "e": "livin-on-a-prayer"
        }
       ]
+     }
+    ]
+   }
+  ],
+  "kidread": [
+   {
+    "id": "r1",
+    "title": {
+     "tr": "Dörtlük nota",
+     "nl": "Kwartnoot",
+     "en": "Quarter note"
+    },
+    "desc": {
+     "tr": "Dörtlük nota 1 vuruş sürer. Her sayıda bir kez vur: 1, 2, 3, 4.",
+     "nl": "Een kwartnoot duurt 1 tel. Sla op elke tel één keer: 1, 2, 3, 4.",
+     "en": "A quarter note lasts 1 beat. Hit once on every count: 1, 2, 3, 4."
+    },
+    "items": [
+     {
+      "ex": "kr-1-ex"
+     }
+    ],
+    "dur": {
+     "tr": "1 vuruş",
+     "nl": "1 tel",
+     "en": "1 beat"
+    },
+    "say": {
+     "tr": "ta",
+     "nl": "ta",
+     "en": "ta"
+    }
+   },
+   {
+    "id": "r2",
+    "title": {
+     "tr": "Dörtlük sus",
+     "nl": "Kwartrust",
+     "en": "Quarter rest"
+    },
+    "desc": {
+     "tr": "Sus işaretinde çalma, ama saymaya devam et. Dörtlük sus da 1 vuruş sürer.",
+     "nl": "Bij een rust speel je niet, maar je blijft tellen. Een kwartrust duurt ook 1 tel.",
+     "en": "At a rest you don’t play, but you keep counting. A quarter rest lasts 1 beat too."
+    },
+    "items": [
+     {
+      "ex": "kr-2-ex"
+     },
+     {
+      "ex": "kr-2-rd"
+     }
+    ],
+    "dur": {
+     "tr": "1 vuruş, sessiz",
+     "nl": "1 tel, stil",
+     "en": "1 beat, silent"
+    },
+    "say": {
+     "tr": "sus",
+     "nl": "rust",
+     "en": "rest"
+    }
+   },
+   {
+    "id": "r3",
+    "title": {
+     "tr": "İkilik nota",
+     "nl": "Halve noot",
+     "en": "Half note"
+    },
+    "desc": {
+     "tr": "İkilik nota 2 vuruş sürer: bir kez vur, 2’ye kadar say.",
+     "nl": "Een halve noot duurt 2 tellen: sla één keer en tel tot 2.",
+     "en": "A half note lasts 2 beats: hit once and count to 2."
+    },
+    "items": [
+     {
+      "ex": "kr-3-ex"
+     },
+     {
+      "ex": "kr-3-rd"
+     }
+    ],
+    "dur": {
+     "tr": "2 vuruş",
+     "nl": "2 tellen",
+     "en": "2 beats"
+    },
+    "say": {
+     "tr": "ta-a",
+     "nl": "ta-a",
+     "en": "ta-a"
+    }
+   },
+   {
+    "id": "r4",
+    "title": {
+     "tr": "İkilik sus",
+     "nl": "Halve rust",
+     "en": "Half rest"
+    },
+    "desc": {
+     "tr": "İkilik sus 2 vuruş boyunca sessiz: çalma, 2 vuruş say.",
+     "nl": "Een halve rust is 2 tellen stil: niet spelen, wel 2 tellen tellen.",
+     "en": "A half rest is silent for 2 beats: don’t play, count 2 beats."
+    },
+    "items": [
+     {
+      "ex": "kr-4-ex"
+     },
+     {
+      "ex": "kr-4-rd"
+     }
+    ],
+    "dur": {
+     "tr": "2 vuruş, sessiz",
+     "nl": "2 tellen, stil",
+     "en": "2 beats, silent"
+    },
+    "say": {
+     "tr": "sus-sus",
+     "nl": "rust-rust",
+     "en": "rest-rest"
+    }
+   },
+   {
+    "id": "r5",
+    "title": {
+     "tr": "Birlik nota",
+     "nl": "Hele noot",
+     "en": "Whole note"
+    },
+    "desc": {
+     "tr": "Birlik nota 4 vuruş sürer, bütün ölçüyü doldurur: bir kez vur, 1 2 3 4 say.",
+     "nl": "Een hele noot duurt 4 tellen, de hele maat: sla één keer en tel 1 2 3 4.",
+     "en": "A whole note lasts 4 beats, the whole bar: hit once and count 1 2 3 4."
+    },
+    "items": [
+     {
+      "ex": "kr-5-ex"
+     },
+     {
+      "ex": "kr-5-rd"
+     }
+    ],
+    "dur": {
+     "tr": "4 vuruş",
+     "nl": "4 tellen",
+     "en": "4 beats"
+    },
+    "say": {
+     "tr": "ta-a-a-a",
+     "nl": "ta-a-a-a",
+     "en": "ta-a-a-a"
+    }
+   },
+   {
+    "id": "r6",
+    "title": {
+     "tr": "Ara sınav",
+     "nl": "Tussentoets",
+     "en": "Checkpoint"
+    },
+    "desc": {
+     "tr": "Şimdiye kadar öğrendiklerin karışık: dörtlük, ikilik, birlik ve suslar. 8 ölçü.",
+     "nl": "Alles tot nu toe door elkaar: kwarten, halven, hele noten en rusten. 8 maten.",
+     "en": "Everything so far, mixed: quarters, halves, whole notes and rests. 8 bars."
+    },
+    "items": [
+     {
+      "ex": "kr-6-test"
+     }
+    ]
+   },
+   {
+    "id": "r7",
+    "title": {
+     "tr": "Sekizlik nota",
+     "nl": "Achtste noten",
+     "en": "Eighth notes"
+    },
+    "desc": {
+     "tr": "Bir vuruşta iki nota: 1 ve 2 ve 3 ve 4 ve. İkisi üstte bir çizgiyle birbirine bağlı.",
+     "nl": "Twee noten op één tel: 1 en 2 en 3 en 4 en. Ze zijn bovenaan met een balk verbonden.",
+     "en": "Two notes in one beat: 1 and 2 and 3 and 4 and. They are joined by a beam on top."
+    },
+    "items": [
+     {
+      "ex": "kr-7-ex"
+     },
+     {
+      "ex": "kr-7-rd"
+     }
+    ],
+    "dur": {
+     "tr": "yarım vuruş",
+     "nl": "halve tel",
+     "en": "half a beat"
+    },
+    "say": {
+     "tr": "ti-ti",
+     "nl": "ti-ti",
+     "en": "ti-ti"
+    }
+   },
+   {
+    "id": "r8",
+    "title": {
+     "tr": "Sekizlik sus",
+     "nl": "Achtste rust",
+     "en": "Eighth rest"
+    },
+    "desc": {
+     "tr": "Yarım vuruş sessiz. Sayıda sus, “ve”de çal: (1) ve, (2) ve.",
+     "nl": "Een halve tel stil. Op de tel stil, op “en” spelen: (1) en, (2) en.",
+     "en": "Half a beat of silence. Silent on the number, play on “and”: (1) and, (2) and."
+    },
+    "items": [
+     {
+      "ex": "kr-8-ex"
+     },
+     {
+      "ex": "kr-8-rd"
+     }
+    ],
+    "dur": {
+     "tr": "yarım vuruş, sessiz",
+     "nl": "halve tel, stil",
+     "en": "half a beat, silent"
+    },
+    "say": {
+     "tr": "(1) ve",
+     "nl": "(1) en",
+     "en": "(1) and"
+    }
+   },
+   {
+    "id": "r9",
+    "title": {
+     "tr": "Onaltılık nota",
+     "nl": "Zestiende noten",
+     "en": "Sixteenth notes"
+    },
+    "desc": {
+     "tr": "Bir vuruşta dört nota: 1 e ve a. Üstte iki çizgiyle bağlı.",
+     "nl": "Vier noten op één tel: 1 e en a. Ze zijn verbonden met twee balken.",
+     "en": "Four notes in one beat: 1 e and a. They are joined by two beams."
+    },
+    "items": [
+     {
+      "ex": "kr-9-ex"
+     },
+     {
+      "ex": "kr-9-rd"
+     }
+    ],
+    "dur": {
+     "tr": "çeyrek vuruş",
+     "nl": "kwart tel",
+     "en": "a quarter of a beat"
+    },
+    "say": {
+     "tr": "ti-ki-ti-ki",
+     "nl": "ti-ki-ti-ki",
+     "en": "ti-ki-ti-ki"
+    }
+   },
+   {
+    "id": "r10",
+    "title": {
+     "tr": "Büyük sınav",
+     "nl": "Grote toets",
+     "en": "Big test"
+    },
+    "desc": {
+     "tr": "Hepsi bir arada, 8 ölçü. Önce sayarak oku, sonra çal.",
+     "nl": "Alles samen, 8 maten. Lees eerst tellend, speel daarna.",
+     "en": "Everything together, 8 bars. Read it while counting first, then play."
+    },
+    "items": [
+     {
+      "ex": "kr-10-test"
      }
     ]
    }
