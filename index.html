@@ -568,7 +568,8 @@ function makeForm(o,len){
   const fb=groove(n===1),notes=[];
   beats.forEach(bt=>{for(let s=bt*sub;s<(bt+1)*sub;s++){fb.HH[s]='-';fb.SN[s]='-';fb.BD[s]='-'}
     cell.forEach(p=>notes.push(bt*sub+p*sub/4))});
-  notes.forEach((s,i)=>{const k=o.src==='toms'?(i<notes.length/3?'SN':i<2*notes.length/3?'T1':'FT'):'SN';fb[k][s]='x'});
+  const ks=uncross(notes.map((s,i)=>o.src==='toms'?(i<notes.length/3?'SN':i<2*notes.length/3?'T1':'FT'):'SN'),notes.map((s,i)=>i%2?'L':'R'));
+  notes.forEach((s,i)=>{fb[ks[i]][s]='x'});
   const bars=[];for(let i=0;i<n-1;i++)bars.push(groove(i===0));bars.push(fb);
   const st=Array(n*res).fill(' ');notes.forEach((s,i)=>{st[(n-1)*res+s]=i%2?'L':'R'});
   return {ts:'4/4',sub,lines:[{bars:bars.map(b=>{const r={};for(const k in b)r[k]=b[k].join('');return r}),st:st.join('')}]};
@@ -750,6 +751,14 @@ function fillState(ex){const st=LS.get('fills',null),F=ex.fills||[],B=ex.grooves
   return st&&F[st.f]&&B.some(b=>b.ex===st.b)&&['2','4','8'].includes(st.len)?Object.assign({imp:false,orch:'sn',v:2},st):{f:0,b:(B[0]||{}).ex,len:'2',cr:true,imp:false,orch:'sn',v:2}}
 // orchestration: where the fill's notes go on the kit
 const ORCH=['sn','beat','down','hands'],DRUMS=['SN','T1','T2','FT'];
+// no crossed hands: the kit runs left to right snare, tom 1, tom 2, floor tom. A right hand followed by the left
+// may not move to a drum further right, a left hand followed by the right may not move further left: the note waits on its drum
+const KITX={SN:0,T1:1,T2:2,FT:3};
+function uncross(ds,hs){const a=[];ds.forEach((d,j)=>{let x=d;
+  if(j){const p=a[j-1],h0=hs[j-1],h1=hs[j];
+    if(h0==='R'&&h1==='L'&&KITX[x]>KITX[p])x=p;
+    else if(h0==='L'&&h1==='R'&&KITX[x]<KITX[p])x=p}
+  a.push(x)});return a}
 function orchFill(F,o){
   const pos=[...F.sn].map((c,i)=>c!=='-'?i:-1).filter(i=>i>=0),out={};if(!pos.length)return out;
   const from=Math.floor(pos[0]/4)*4,beats=[...new Set(pos.map(p=>p>>2))];
@@ -758,6 +767,8 @@ function orchFill(F,o){
     else if(o==='beat'){const i=beats.indexOf(p>>2);d=DRUMS[Math.round(i*3/(beats.length-1))]}
     else if(o==='hands'){const hnd=(F.st||'')[p];d=hnd==='R'?['T1','T2','FT'][Math.min(2,Math.floor((p-from)*3/(16-from)))]:'SN'}
     out[p]=d});
+  if(o==='down'||o==='beat'){const hs=pos.map((p,j)=>{const c=((F.st||'')[p]||'').toUpperCase();return c==='R'||c==='L'?c:(j%2?'L':'R')});
+    uncross(pos.map(p=>out[p]),hs).forEach((d,j)=>{out[pos[j]]=d})}
   return out;
 }
 function fillWords(F){const syl=['','e','&','a'],out=[];[...F.sn].forEach((c,i)=>{if(c!=='-')out.push(i%4?syl[i%4]:String(i/4+1))});return out.join(' ')}
