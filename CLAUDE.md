@@ -20,7 +20,7 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - `index.html`: tek sayfalık uygulama (VexFlow 4.2.5 ile nota, WebAudio ile ses, YouTube ile şarkıyla çalma).
 - `exercises.json`: tüm egzersizler, konular ve yollar. Python betikleriyle üretiliyor (çoğu betik bu repoda değil; gerekirse JSON doğrudan düzenlenebilir). Okuma bölümü `scripts/reading_levels.py` ile yazılır.
 - `theory.json`: teori dersleri.
-- `sw.js`, `manifest.webmanifest`, `icons/`: telefona kurulabilir uygulama (PWA). `sounds/`: davul sesleri.
+- `sw.js`, `manifest.webmanifest`, `icons/`: telefona kurulabilir uygulama (PWA). `sounds/`: davul sesleri. GitHub Pages dosyaları tarayıcıda 10 dakika tutturuyor (`max-age=600`); 11 Aralık gece Alper düzeltmeden sonra eski `exercises.json`'u gördü. Artık sayfa, `exercises.json` ve `theory.json` her açılışta sunucuya sorularak alınıyor (`cache: 'no-cache'`, hem `index.html`'deki fetch'te hem `sw.js`'te; değişmediyse 304, hızlı).
 
 ## Modlar
 - **Minikler** (`#minik`): Alper'in kullandığı çocuk play-along videoları gibi resimli dizek (`drawMini`, `miniIcon`): her davulun bir çizgisi, solunda davulun renkli resmi, davulun renginde büyük nota başları (zillerde ×; çalan nota büyür), siyah saplar, ortak sap, sekizliklerde bağlayıcı çizgi. 4 seviye: eller (tomlar ve trampet) → hi-hat → ayak → tomlu ritimler. El satırında `B` iki eli birlikte gösterir.

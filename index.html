@@ -932,8 +932,8 @@ function prep(ex){
   return out;
 }
 Promise.all([
-  fetch('exercises.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),
-  fetch('theory.json').then(r=>r.ok?r.json():null).catch(()=>null)
+  fetch('exercises.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),
+  fetch('theory.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
 ]).then(([d,t])=>{
   RAWX=Object.fromEntries((d.exercises||[]).map(e=>[e.id,e]));
   DB={cats:d.categories||[],topics:d.topics||[],ex:(d.exercises||[]).map(e=>e.builder==='fills'?Object.assign({},e,makeFills(e,fillState(e))):e.builder==='form'?Object.assign({},e,(()=>{const f=formState();return makeForm(f.o,f.len,f)})()):e.builder==='form1'?Object.assign({},e,(()=>{const f=fill1State();return makeForm(fill1Step(f),f.len)})()):e.builder==='groove'?Object.assign({},e,makeGroove(grooveState())):e.builder==='read'?Object.assign({},e,makeRead(e.gen,e.nb||8,hashStr(e.id))):e.builder==='rhythm'?Object.assign({},e,makeRhythm(rhyState(e),e)):e.variants?Object.assign({},e,e.variants[0],{variants:e.variants}):e).map(prep).filter(e=>e.L.length),paths:d.paths||{}};
