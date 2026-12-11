@@ -9373,6 +9373,95 @@
    "clip": 16
   },
   {
+   "id": "senkop-3-orig",
+   "cat": "temel",
+   "level": 3,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 70,
+   "goal": 89,
+   "artist": "Red Hot Chili Peppers",
+   "songBpm": 89,
+   "title": {
+    "tr": "Scar Tissue (Red Hot Chili Peppers) – Advanced Original Version",
+    "nl": "Scar Tissue (Red Hot Chili Peppers) – Advanced Original Version",
+    "en": "Scar Tissue (Red Hot Chili Peppers) – Advanced Original Version"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "CR": "x---------------",
+       "HH": "--x-x-x-x-x-x-o-",
+       "SN": "----x--x----x---",
+       "BD": "x--x------x-----"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-o-",
+       "SN": "-g--x--x----x---",
+       "BD": "x--x------x-----"
+      }
+     ]
+    }
+   ],
+   "clip": 16,
+   "yt": {
+    "id": "tpYdGgzCW-M",
+    "map": [
+     [
+      -1,
+      8.13
+     ],
+     [
+      0,
+      10.823
+     ],
+     [
+      1,
+      13.485
+     ],
+     [
+      2,
+      16.178
+     ],
+     [
+      3,
+      18.826
+     ],
+     [
+      8,
+      32.264
+     ],
+     [
+      11,
+      40.298
+     ],
+     [
+      14,
+      48.39
+     ],
+     [
+      15,
+      51.104
+     ],
+     [
+      16,
+      53.8
+     ],
+     [
+      18,
+      59.234
+     ]
+    ]
+   },
+   "ytq": "Red Hot Chili Peppers Scar Tissue",
+   "tip": {
+    "tr": "Şarkının kıtasındaki asıl davul partisi, temel versiyondan biraz daha zor. Kick 1’de ve 1’in “a”sında, sonra 3’ün “an”ında; trampet 2’de, 2’nin “a”sında ve 4’te. Hi-hat 4’ün “an”ında açılır, bir sonraki 1’de kapanır. İkinci ölçüde 1’in “e”sinde çok hafif bir ghost nota var. Kıta crash’le başlar. Önce temel versiyonu rahat çal, sonra buna geç. “♪ Şarkıyla” modunda şarkının ilk kıtası (16 ölçü) döngüde çalar.",
+    "nl": "De echte drumpartij uit het couplet, iets moeilijker dan de basisversie. Kick op 1 en op de a van 1, dan op 3-en; snare op 2, op de a van 2 en op 4. De hi-hat gaat open op 4-en en weer dicht op de volgende 1. In de tweede maat zit een heel zachte ghostnoot op de e van 1. Het couplet begint met een crash. Speel eerst de basisversie ontspannen, ga daarna naar deze. In de modus “♪ Met het nummer” loopt het eerste couplet (16 maten).",
+    "en": "The actual drum part from the verse, a bit harder than the basic version. Kick on 1 and the a of 1, then on the & of 3; snare on 2, the a of 2 and 4. The hi-hat opens on the & of 4 and closes on the next 1. In the second bar there is a very soft ghost note on the e of 1. The verse starts with a crash. Play the basic version comfortably first, then move to this one. In “♪ With the song” mode the first verse (16 bars) loops."
+   }
+  },
+  {
    "id": "senkop-4",
    "cat": "temel",
    "level": 2,
@@ -17722,6 +17811,9 @@
     },
     {
      "ex": "senkop-3"
+    },
+    {
+     "ex": "senkop-3-orig"
     },
     {
      "ex": "senkop-4"
