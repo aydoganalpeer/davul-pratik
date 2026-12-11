@@ -130,6 +130,16 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "beat"
+    },
+    {
+     "e": "g24-1",
+     "k": "parts"
+    }
    ]
   },
   {
@@ -160,6 +170,16 @@
        "BD": "x--x----"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "g24-3",
+     "k": "parts"
+    },
+    {
+     "e": "g24-8",
+     "k": "parts"
     }
    ]
   },
@@ -192,6 +212,11 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "t": "acik-hh"
+    }
    ]
   },
   {
@@ -221,6 +246,19 @@
        "BD": "x---x---"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "ohh-intro",
+     "k": "prev"
+    },
+    {
+     "t": "acik-hh"
     }
    ]
   },
@@ -252,6 +290,19 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "open-hh",
+     "k": "prev"
+    },
+    {
+     "t": "acik-hh"
+    }
    ]
   },
   {
@@ -281,6 +332,19 @@
        "BD": "x---x---"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "ohh-2",
+     "k": "prev"
+    },
+    {
+     "t": "acik-hh"
     }
    ]
   },
@@ -312,6 +376,20 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "ohh-2",
+     "k": "step"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
+    },
+    {
+     "e": "ohh-3",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -341,6 +419,19 @@
        "BD": "x--xx---"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "ohh-kick-3",
+     "k": "prev"
+    },
+    {
+     "t": "acik-hh"
     }
    ]
   },
@@ -372,6 +463,19 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "ohh-intro",
+     "k": "step"
+    },
+    {
+     "e": "ohh-kick-2",
+     "k": "prev"
+    },
+    {
+     "t": "acik-hh"
+    }
    ]
   },
   {
@@ -401,6 +505,15 @@
        "BD": "xx---x--"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "ohh-kick-4",
+     "k": "prev"
+    },
+    {
+     "t": "acik-hh"
     }
    ]
   },
@@ -432,6 +545,20 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "ohh-kick-4",
+     "k": "step"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
+    },
+    {
+     "e": "ohh-two-13",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -462,6 +589,19 @@
        "HF": "x-------"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "ohh-1",
+     "k": "step"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
+    },
+    {
+     "t": "acik-hh"
     }
    ]
   },
@@ -501,6 +641,16 @@
      ],
      "st": "                RLRRLRLLRLRRLRLL"
     }
+   ],
+   "easy": [
+    {
+     "e": "paradiddle",
+     "k": "try"
+    },
+    {
+     "e": "fill-16-toms",
+     "k": "try"
+    }
    ]
   },
   {
@@ -518,7 +668,13 @@
     "tr": "İlk atak: 3 ve 4’te dört sekizlik, trampette, sağ-sol sırayla. Önce 2 ölçüde bir çal: bir ölçü groove, bir ölçü groove ve atak. Rahatlayınca 4 ölçüde bire geç. Atak bitince 1’de crash ile yeni cümleye gir. Ölçüleri yüksek sesle say, atağın geleceği yeri önceden hisset. Hi-hat’i önce dörtlük çal; rahatlayınca sekizliğe geç.",
     "nl": "De eerste fill: vier achtsten op 3 en 4, op de snare, rechts-links om en om. Speel eerst om de 2 maten: een maat groove, een maat groove met fill. Ga daarna naar om de 4. Na de fill begin je de nieuwe zin met een crash op 1. Tel de maten hardop en voel van tevoren waar de fill komt. Speel de hi-hat eerst in kwarten; als dat goed gaat, in achtsten.",
     "en": "Your first fill: four eighth notes on 3 and 4, on the snare, right-left alternating. Play it every 2 bars first: one bar of groove, one bar of groove with the fill. Then go to every 4 bars. After the fill, start the new phrase with a crash on 1. Count the bars out loud and feel where the fill is coming. Play the hi-hat in quarter notes first; once that feels easy, switch to eighths."
-   }
+   },
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "try"
+    }
+   ]
   },
   {
    "id": "form-builder",
@@ -535,7 +691,13 @@
     "tr": "Her adımda atak başka bir vuruşta başlar ve ölçünün sonuna kadar sürer: 3’te başlarsa dört, 2’de başlarsa altı, 1’de başlarsa sekiz sekizlik, yani bir ölçülük atak. Sonra onaltılıklar ve sekizlik-onaltılık karışımları, en son tomlar. Önce 2 ölçüde bir çal, rahatlayınca 4 ölçüde bire geç. Atak bitince crash ile yeni cümleye gir; ölçüleri sayarak ne zaman atak geleceğini hisset.",
     "nl": "Bij elke stap begint de fill op een andere tel en loopt hij door tot het eind van de maat: op 3 zijn het vier achtsten, op 2 zes, op 1 acht, een fill van een hele maat. Daarna zestienden en mengvormen van achtsten en zestienden, als laatste de toms. Speel eerst om de 2 maten, ga daarna naar om de 4. Na de fill begin je de nieuwe zin met de crash; tel de maten en voel wanneer de fill komt.",
     "en": "At each step the fill starts on another beat and runs to the end of the bar: from 3 it is four eighth notes, from 2 six, from 1 eight, a one-bar fill. Then sixteenths and mixes of eighths and sixteenths, and the toms last. Play it every 2 bars first, then every 4. After the fill, start the new phrase with the crash; count the bars and feel when the fill is coming."
-   }
+   },
+   "easy": [
+    {
+     "e": "first-fill",
+     "k": "try"
+    }
+   ]
   },
   {
    "id": "fill-16-toms",
@@ -573,6 +735,12 @@
       }
      ],
      "st": "                        RLRLRLRL"
+    }
+   ],
+   "easy": [
+    {
+     "e": "form-builder",
+     "k": "try"
     }
    ]
   },
@@ -1321,6 +1489,20 @@
        "BD": "x---------------"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "blok-21-guns-12",
+     "k": "try"
+    },
+    {
+     "e": "g44-1-5",
+     "k": "beat"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
     }
    ]
   },
@@ -2329,7 +2511,13 @@
     "nl": "Rechterhand op elke tel op de hi-hat. Linkerhand op 2 en 4 op de snare.",
     "en": "Right hand on the hi-hat on every beat. Left hand on the snare on 2 and 4."
    },
-   "goal": 100
+   "goal": 100,
+   "easy": [
+    {
+     "e": "kid-1",
+     "k": "try"
+    }
+   ]
   },
   {
    "id": "kid-3",
@@ -2375,7 +2563,13 @@
     "nl": "Hi-hat weer op elke tel. Kick alleen op 1, snare alleen op 3: één keer per maat. Tel mee: 1 2 3 4.",
     "en": "Hi-hat on every beat again. Kick only on 1, snare only on 3: once a bar. Count as you play: 1 2 3 4."
    },
-   "goal": 100
+   "goal": 100,
+   "easy": [
+    {
+     "e": "kid-2",
+     "k": "try"
+    }
+   ]
   },
   {
    "id": "wwry",
@@ -8567,6 +8761,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "blok-livin-on-a-prayer-31",
+     "k": "try"
+    }
    ]
   },
   {
@@ -9032,7 +9232,21 @@
       222.955
      ]
     ]
-   }
+   },
+   "easy": [
+    {
+     "e": "blok-the-reason-11",
+     "k": "try"
+    },
+    {
+     "e": "beat-a",
+     "k": "beat"
+    },
+    {
+     "e": "g24-1",
+     "k": "parts"
+    }
+   ]
   },
   {
    "id": "radioactive",
@@ -9334,7 +9548,21 @@
       182.856
      ]
     ]
-   }
+   },
+   "easy": [
+    {
+     "e": "blok-radioactive-3313",
+     "k": "try"
+    },
+    {
+     "e": "beat-c",
+     "k": "beat"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
+    }
+   ]
   },
   {
    "id": "sunflower",
@@ -9642,7 +9870,13 @@
       144.477
      ]
     ]
-   }
+   },
+   "easy": [
+    {
+     "e": "blok-sunflower-38",
+     "k": "try"
+    }
+   ]
   },
   {
    "id": "boulevard",
@@ -10119,7 +10353,21 @@
       253.226
      ]
     ]
-   }
+   },
+   "easy": [
+    {
+     "e": "g44-1-5",
+     "k": "beat"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
+    },
+    {
+     "e": "g24-1",
+     "k": "parts"
+    }
+   ]
   },
   {
    "id": "clint-eastwood",
@@ -10933,6 +11181,20 @@
        "sim": true
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "g44-1-5",
+     "k": "beat"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
+    },
+    {
+     "e": "g24-1",
+     "k": "parts"
     }
    ]
   },
@@ -12198,7 +12460,21 @@
       286.779
      ]
     ]
-   }
+   },
+   "easy": [
+    {
+     "e": "g44-1-5",
+     "k": "beat"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
+    },
+    {
+     "e": "g24-1",
+     "k": "parts"
+    }
+   ]
   },
   {
    "id": "roxanne",
@@ -13408,6 +13684,20 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "disp-roxanne",
+     "k": "try"
+    },
+    {
+     "e": "disp-1",
+     "k": "beat"
+    },
+    {
+     "e": "ohh-intro",
+     "k": "base"
+    }
    ]
   },
   {
@@ -13452,7 +13742,13 @@
     "tr": "Bu, davulda öğrenilen ilk beat ve çoğu beat’in yapı taşı: hi-hat sekizlik, kick 1 ve 3’te, trampet 2 ve 4’te. Pop ve rock’ta sayısız şarkının davulu bu. Michael Jackson’ın “Billie Jean”ı baştan sona bu beat üzerine kurulu; bu uygulamadaki Livin’ on a Prayer ve The Reason’ın kıtalarında da bu var. Diğer beat’lerin çoğu buna bir nota ekleyerek ya da kick’i kaydırarak çıkar. Bu yüzden bu beat’i rahat, dengeli ve zamanında çalabilmek her şeyden önemli.",
     "nl": "Dit is de eerste beat die je op drums leert en de bouwsteen van de meeste beats: hi-hat in achtsten, kick op 1 en 3, snare op 2 en 4. In ontelbare pop- en rocknummers is dit de drumpartij. “Billie Jean” van Michael Jackson is van begin tot eind op deze beat gebouwd; in deze app zit hij ook in de coupletten van Livin’ on a Prayer en The Reason. De meeste andere beats ontstaan door hier een noot aan toe te voegen of de kick te verschuiven. Daarom is het belangrijker dan alles om deze beat ontspannen, gelijkmatig en strak te kunnen spelen.",
     "en": "This is the first beat you learn on drums and the building block of most beats: eighth-note hi-hat, kick on 1 and 3, snare on 2 and 4. It is the drum part of countless pop and rock songs. Michael Jackson’s “Billie Jean” is built on this beat from start to finish; in this app you also hear it in the verses of Livin’ on a Prayer and The Reason. Most other beats come from adding a note to it or moving the kick. That is why playing this beat relaxed, even and in time matters more than anything."
-   }
+   },
+   "easy": [
+    {
+     "e": "g24-1",
+     "k": "parts"
+    }
+   ]
   },
   {
    "id": "beat-b",
@@ -13486,6 +13782,16 @@
        "BD": "xx--xx--"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "g24-2",
+     "k": "parts"
     }
    ]
   },
@@ -13522,6 +13828,20 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "g24-3",
+     "k": "parts"
+    },
+    {
+     "e": "beat-b",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -13556,6 +13876,20 @@
        "BD": "xx-xx---"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "g24-4",
+     "k": "parts"
+    },
+    {
+     "e": "g24-1",
+     "k": "parts"
     }
    ]
   },
@@ -13592,6 +13926,20 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "g24-1",
+     "k": "parts"
+    },
+    {
+     "e": "g24-4",
+     "k": "parts"
+    }
    ]
   },
   {
@@ -13627,6 +13975,16 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "g24-7",
+     "k": "parts"
+    },
+    {
+     "e": "beat-e",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -13661,6 +14019,20 @@
        "BD": "x--x-x--"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "g24-3",
+     "k": "parts"
+    },
+    {
+     "e": "g24-5",
+     "k": "parts"
+    },
+    {
+     "e": "beat-f",
+     "k": "prev"
     }
    ]
   },
@@ -13745,6 +14117,11 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "t": "yol-haritasi"
+    }
    ]
   },
   {
@@ -13807,6 +14184,15 @@
        "BD": "x-------"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "isaret-tekrar",
+     "k": "prev"
+    },
+    {
+     "t": "yol-haritasi"
     }
    ]
   },
@@ -13897,6 +14283,15 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "isaret-olcu-tekrari",
+     "k": "prev"
+    },
+    {
+     "t": "yol-haritasi"
+    }
    ]
   },
   {
@@ -13978,6 +14373,15 @@
        "rep": "dcfine"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "isaret-volta",
+     "k": "prev"
+    },
+    {
+     "t": "yol-haritasi"
     }
    ]
   },
@@ -14062,6 +14466,15 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "isaret-dc-fine",
+     "k": "prev"
+    },
+    {
+     "t": "yol-haritasi"
+    }
    ]
   },
   {
@@ -14144,6 +14557,15 @@
        "BD": "x-------"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "isaret-ds-fine",
+     "k": "prev"
+    },
+    {
+     "t": "yol-haritasi"
     }
    ]
   },
@@ -14229,6 +14651,15 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "isaret-dc-coda",
+     "k": "prev"
+    },
+    {
+     "t": "yol-haritasi"
+    }
    ]
   },
   {
@@ -14283,6 +14714,15 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "isaret-ds-coda",
+     "k": "prev"
+    },
+    {
+     "t": "yol-haritasi"
+    }
    ]
   },
   {
@@ -14326,6 +14766,15 @@
        "BD": "x--xx--x"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "isaret-dinamik",
+     "k": "prev"
+    },
+    {
+     "t": "yol-haritasi"
     }
    ]
   },
@@ -14435,6 +14884,15 @@
        "BD": "x-------"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "isaret-uzun-sus",
+     "k": "prev"
+    },
+    {
+     "t": "yol-haritasi"
     }
    ]
   },
@@ -14623,6 +15081,15 @@
      },
      "a": 2
     }
+   ],
+   "easy": [
+    {
+     "e": "isaret-sarki",
+     "k": "prev"
+    },
+    {
+     "t": "yol-haritasi"
+    }
    ]
   },
   {
@@ -14687,6 +15154,12 @@
      ],
      "st": "RLRLRLRLRLRLRLRL"
     }
+   ],
+   "easy": [
+    {
+     "e": "rud-tek-4",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -14715,6 +15188,16 @@
       }
      ],
      "st": "RLRLRLRLRLRLRLRL"
+    }
+   ],
+   "easy": [
+    {
+     "e": "rud-tek-8",
+     "k": "prev"
+    },
+    {
+     "e": "rud-tek-4",
+     "k": "base"
     }
    ]
   },
@@ -14753,6 +15236,16 @@
       }
      ],
      "st": "RLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRL"
+    }
+   ],
+   "easy": [
+    {
+     "e": "single-stroke",
+     "k": "prev"
+    },
+    {
+     "e": "rud-tek-4",
+     "k": "base"
     }
    ]
   },
@@ -14815,6 +15308,12 @@
      ],
      "st": "RRLLRRLLRRLLRRLL"
     }
+   ],
+   "easy": [
+    {
+     "e": "rud-cift-8",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -14844,6 +15343,16 @@
      ],
      "st": "RRLLR   LLRRL   "
     }
+   ],
+   "easy": [
+    {
+     "e": "double-stroke",
+     "k": "prev"
+    },
+    {
+     "e": "rud-cift-8",
+     "k": "base"
+    }
    ]
   },
   {
@@ -14872,6 +15381,16 @@
       }
      ],
      "st": "LLRRLLR RRLLRRL "
+    }
+   ],
+   "easy": [
+    {
+     "e": "rud-5",
+     "k": "prev"
+    },
+    {
+     "e": "rud-cift-8",
+     "k": "base"
     }
    ]
   },
@@ -14905,6 +15424,16 @@
      ],
      "st": "RRLLRRLLR       LLRRLLRRL       "
     }
+   ],
+   "easy": [
+    {
+     "e": "rud-7",
+     "k": "prev"
+    },
+    {
+     "e": "rud-cift-8",
+     "k": "base"
+    }
    ]
   },
   {
@@ -14936,6 +15465,16 @@
       }
      ],
      "st": "RRLLRRLLR L     RRLLRRLLR L     "
+    }
+   ],
+   "easy": [
+    {
+     "e": "rud-9",
+     "k": "prev"
+    },
+    {
+     "e": "rud-cift-8",
+     "k": "base"
     }
    ]
   },
@@ -14969,6 +15508,16 @@
      ],
      "st": "RRLLRRLLRRL     LLRRLLRRLLR     "
     }
+   ],
+   "easy": [
+    {
+     "e": "rud-10",
+     "k": "prev"
+    },
+    {
+     "e": "rud-cift-8",
+     "k": "base"
+    }
    ]
   },
   {
@@ -15001,6 +15550,16 @@
      ],
      "st": "RRLLRRLLRRLLR   LLRRLLRRLLRRL   "
     }
+   ],
+   "easy": [
+    {
+     "e": "rud-11",
+     "k": "prev"
+    },
+    {
+     "e": "rud-cift-8",
+     "k": "base"
+    }
    ]
   },
   {
@@ -15032,6 +15591,16 @@
       }
      ],
      "st": "RRLLRRLLRRLLRRL LLRRLLRRLLRRLLR "
+    }
+   ],
+   "easy": [
+    {
+     "e": "rud-13",
+     "k": "prev"
+    },
+    {
+     "e": "rud-cift-8",
+     "k": "base"
     }
    ]
   },
@@ -15094,6 +15663,12 @@
      ],
      "st": "RLRLRRLRLRLLRLRLRRLRLRLL"
     }
+   ],
+   "easy": [
+    {
+     "e": "paradiddle",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -15122,6 +15697,16 @@
       }
      ],
      "st": "RLRRLLRLRRLLRLRRLLRLRRLL"
+    }
+   ],
+   "easy": [
+    {
+     "e": "rud-dbl-para",
+     "k": "prev"
+    },
+    {
+     "e": "paradiddle",
+     "k": "base"
     }
    ]
   },
@@ -15187,6 +15772,12 @@
      ],
      "st": "RLRLRLRL"
     }
+   ],
+   "easy": [
+    {
+     "e": "rud-flam-hazir",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -15215,6 +15806,16 @@
       }
      ],
      "st": "RRLLRRLLRRLLRRLL"
+    }
+   ],
+   "easy": [
+    {
+     "e": "rud-flam",
+     "k": "prev"
+    },
+    {
+     "e": "rud-flam-hazir",
+     "k": "base"
     }
    ]
   },
@@ -15248,6 +15849,16 @@
      ],
      "st": "RLRLRLRLRLRLRLRLRLRLRLRL"
     }
+   ],
+   "easy": [
+    {
+     "e": "rud-flam-tap",
+     "k": "prev"
+    },
+    {
+     "e": "rud-flam-hazir",
+     "k": "base"
+    }
    ]
   },
   {
@@ -15276,6 +15887,16 @@
       }
      ],
      "st": "RLRLR   LRLRL   "
+    }
+   ],
+   "easy": [
+    {
+     "e": "rud-flam-para",
+     "k": "prev"
+    },
+    {
+     "e": "rud-flam-hazir",
+     "k": "base"
     }
    ]
   },
@@ -15306,6 +15927,20 @@
      ],
      "st": "RLRRLRLLRLRRLRLL"
     }
+   ],
+   "easy": [
+    {
+     "e": "paradiddle",
+     "k": "try"
+    },
+    {
+     "e": "rud-flam-acc",
+     "k": "prev"
+    },
+    {
+     "e": "rud-flam-hazir",
+     "k": "base"
+    }
    ]
   },
   {
@@ -15334,6 +15969,20 @@
       }
      ],
      "st": "RLRRLLLRLLRRRLRRLLLRLLRR"
+    }
+   ],
+   "easy": [
+    {
+     "e": "rud-pdd",
+     "k": "try"
+    },
+    {
+     "e": "rud-flamacue",
+     "k": "prev"
+    },
+    {
+     "e": "rud-flam-hazir",
+     "k": "base"
     }
    ]
   },
@@ -15396,6 +16045,12 @@
      ],
      "st": "RLRLRLRL"
     }
+   ],
+   "easy": [
+    {
+     "e": "rud-drag-acik",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -15428,6 +16083,16 @@
      ],
      "st": "RLLRRLLRRLLRRLLR"
     }
+   ],
+   "easy": [
+    {
+     "e": "rud-drag",
+     "k": "prev"
+    },
+    {
+     "e": "rud-drag-acik",
+     "k": "base"
+    }
    ]
   },
   {
@@ -15456,6 +16121,16 @@
       }
      ],
      "st": "RRL LLR RRL LLR "
+    }
+   ],
+   "easy": [
+    {
+     "e": "rud-sdt",
+     "k": "prev"
+    },
+    {
+     "e": "rud-drag-acik",
+     "k": "base"
     }
    ]
   },
@@ -15486,6 +16161,16 @@
      ],
      "st": "RLR LRL RLR LRL "
     }
+   ],
+   "easy": [
+    {
+     "e": "rud-ddt",
+     "k": "prev"
+    },
+    {
+     "e": "rud-drag-acik",
+     "k": "base"
+    }
    ]
   },
   {
@@ -15515,6 +16200,20 @@
      ],
      "st": "R   RLRRL   LRLL"
     }
+   ],
+   "easy": [
+    {
+     "e": "paradiddle",
+     "k": "try"
+    },
+    {
+     "e": "rud-l25",
+     "k": "prev"
+    },
+    {
+     "e": "rud-drag-acik",
+     "k": "base"
+    }
    ]
   },
   {
@@ -15543,6 +16242,16 @@
       }
      ],
      "st": "R R RLRRL L LRLL"
+    }
+   ],
+   "easy": [
+    {
+     "e": "rud-dp1",
+     "k": "try"
+    },
+    {
+     "e": "rud-drag-acik",
+     "k": "base"
     }
    ]
   },
@@ -15602,6 +16311,12 @@
      ],
      "st": "RLRL  LRLR  RLRL  LRLR  "
     }
+   ],
+   "easy": [
+    {
+     "e": "rud-rata-hazir",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -15631,6 +16346,16 @@
      ],
      "st": "R  RLRL     L  LRLR     "
     }
+   ],
+   "easy": [
+    {
+     "e": "rud-rata1",
+     "k": "prev"
+    },
+    {
+     "e": "rud-rata-hazir",
+     "k": "base"
+    }
    ]
   },
   {
@@ -15659,6 +16384,16 @@
       }
      ],
      "st": "R  R  RLRL  L  L  LRLR  "
+    }
+   ],
+   "easy": [
+    {
+     "e": "rud-rata2",
+     "k": "prev"
+    },
+    {
+     "e": "rud-rata-hazir",
+     "k": "base"
     }
    ]
   },
@@ -15695,6 +16430,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    }
    ]
   },
   {
@@ -15729,6 +16470,16 @@
        "BD": "x--x----x------x"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "kick16-3",
+     "k": "prev"
     }
    ]
   },
@@ -15765,6 +16516,16 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "kick16-a2",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -15799,6 +16560,20 @@
        "BD": "x------xx-x--x--"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "kick16-3",
+     "k": "step"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
+    },
+    {
+     "e": "kick16-4",
+     "k": "prev"
     }
    ]
   },
@@ -15845,6 +16620,16 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "g44-1-5",
+     "k": "step"
+    },
+    {
+     "e": "kick16-5",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -15879,6 +16664,16 @@
        "BD": "x--x--x-x-------"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "kick16-6",
+     "k": "prev"
     }
    ]
   },
@@ -15926,6 +16721,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "kick16-7",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -15960,6 +16761,16 @@
        "BD": "x--x----x-----x-"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "kick-pop",
+     "k": "prev"
     }
    ]
   },
@@ -15996,6 +16807,20 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "kick16-3",
+     "k": "step"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
+    },
+    {
+     "e": "kick-rock",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -16026,6 +16851,12 @@
       }
      ],
      "st": "RRRRRRRRRRRRRRRR"
+    }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
     }
    ]
   },
@@ -16058,6 +16889,16 @@
      ],
      "st": "RRRRRRRRRRRRRRRR"
     }
+   ],
+   "easy": [
+    {
+     "e": "hh16-1",
+     "k": "step"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
+    }
    ]
   },
   {
@@ -16089,6 +16930,12 @@
      ],
      "st": "RLRLRLRLRLRLRLRL"
     }
+   ],
+   "easy": [
+    {
+     "e": "stil-reggaeton",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -16119,6 +16966,12 @@
       }
      ],
      "st": "RLRLRLRLRLRLRLRL"
+    }
+   ],
+   "easy": [
+    {
+     "e": "hh16-3",
+     "k": "step"
     }
    ]
   },
@@ -16190,6 +17043,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "g24-1",
+     "k": "step"
+    }
    ]
   },
   {
@@ -16224,6 +17083,16 @@
        "BD": "x--x"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "g24-1",
+     "k": "step"
+    },
+    {
+     "e": "g24-2",
+     "k": "prev"
     }
    ]
   },
@@ -16260,6 +17129,16 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "g24-3",
+     "k": "step"
+    },
+    {
+     "e": "g24-1",
+     "k": "base"
+    }
    ]
   },
   {
@@ -16294,6 +17173,12 @@
        "BD": "-x--"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "g24-4",
+     "k": "prev"
     }
    ]
   },
@@ -16330,6 +17215,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "g24-5",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -16364,6 +17255,16 @@
        "BD": "-x-x"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "g24-6",
+     "k": "step"
+    },
+    {
+     "e": "g24-5",
+     "k": "base"
     }
    ]
   },
@@ -16400,6 +17301,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "g24-7",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -16434,6 +17341,12 @@
        "BD": "x---x---"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "g24-8",
+     "k": "prev"
     }
    ]
   },
@@ -16470,6 +17383,16 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "g44-1-1",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -16504,6 +17427,16 @@
        "BD": "x--xx---"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "g44-1-3",
+     "k": "prev"
     }
    ]
   },
@@ -16540,6 +17473,16 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "g44-3-1",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -16574,6 +17517,12 @@
        "BD": "x----x--"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "g44-2-1",
+     "k": "prev"
     }
    ]
   },
@@ -16610,6 +17559,20 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "beat-d",
+     "k": "step"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
+    },
+    {
+     "e": "g44-1-5",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -16645,6 +17608,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "g44-4-3",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -16676,6 +17645,16 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "g24-1",
+     "k": "try"
+    },
+    {
+     "e": "g44-7-6",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -16706,6 +17685,16 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "bb-16-3",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -16735,6 +17724,16 @@
        "BD": "x-----x-x-------"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "senkop-1",
+     "k": "step"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
     }
    ]
   },
@@ -16819,7 +17818,17 @@
      ]
     ]
    },
-   "clip": 16
+   "clip": 16,
+   "easy": [
+    {
+     "e": "g44-1-5",
+     "k": "beat"
+    },
+    {
+     "e": "senkop-2",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "senkop-3-orig",
@@ -16908,7 +17917,21 @@
     "tr": "Şarkının kıtasındaki asıl davul partisi, temel versiyondan biraz daha zor. Kick 1’de ve 1’in “a”sında, sonra 3’ün “an”ında; trampet 2’de, 2’nin “a”sında ve 4’te. Hi-hat 4’ün “an”ında açılır, bir sonraki 1’de kapanır. İkinci ölçüde 1’in “e”sinde çok hafif bir ghost nota var. Kıta crash’le başlar. Önce temel versiyonu rahat çal, sonra buna geç. “♪ Şarkıyla” modunda şarkının ilk kıtası (16 ölçü) döngüde çalar.",
     "nl": "De echte drumpartij uit het couplet, iets moeilijker dan de basisversie. Kick op 1 en op de a van 1, dan op 3-en; snare op 2, op de a van 2 en op 4. De hi-hat gaat open op 4-en en weer dicht op de volgende 1. In de tweede maat zit een heel zachte ghostnoot op de e van 1. Het couplet begint met een crash. Speel eerst de basisversie ontspannen, ga daarna naar deze. In de modus “♪ Met het nummer” loopt het eerste couplet (16 maten).",
     "en": "The actual drum part from the verse, a bit harder than the basic version. Kick on 1 and the a of 1, then on the & of 3; snare on 2, the a of 2 and 4. The hi-hat opens on the & of 4 and closes on the next 1. In the second bar there is a very soft ghost note on the e of 1. The verse starts with a crash. Play the basic version comfortably first, then move to this one. In “♪ With the song” mode the first verse (16 bars) loops."
-   }
+   },
+   "easy": [
+    {
+     "e": "senkop-3",
+     "k": "try"
+    },
+    {
+     "e": "g44-1-5",
+     "k": "beat"
+    },
+    {
+     "e": "ohh-intro",
+     "k": "base"
+    }
+   ]
   },
   {
    "id": "senkop-4",
@@ -16999,7 +18022,13 @@
      ]
     ]
    },
-   "clip": 16
+   "clip": 16,
+   "easy": [
+    {
+     "e": "g44-1-5",
+     "k": "beat"
+    }
+   ]
   },
   {
    "id": "cant-stop-rhcp",
@@ -17078,7 +18107,13 @@
     ]
    },
    "clip": 16,
-   "songBpm": 91
+   "songBpm": 91,
+   "easy": [
+    {
+     "e": "g44-1-5",
+     "k": "beat"
+    }
+   ]
   },
   {
    "id": "seven-nation-army",
@@ -17410,7 +18445,13 @@
      ]
     }
    ],
-   "pre": 1
+   "pre": 1,
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "beat"
+    }
+   ]
   },
   {
    "id": "bb-128",
@@ -17470,6 +18511,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "bb-128",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -17501,6 +18548,11 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "t": "shuffle"
+    }
    ]
   },
   {
@@ -17530,6 +18582,15 @@
        "BD": "x-----x-x---"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "bb-shuffle",
+     "k": "step"
+    },
+    {
+     "t": "shuffle"
     }
    ]
   },
@@ -17561,6 +18622,19 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "bb-shuffle",
+     "k": "step"
+    },
+    {
+     "e": "shuf-kick-3",
+     "k": "prev"
+    },
+    {
+     "t": "shuffle"
+    }
    ]
   },
   {
@@ -17590,6 +18664,15 @@
        "BD": "x----x--x---"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "shuf-kick-2",
+     "k": "prev"
+    },
+    {
+     "t": "shuffle"
     }
    ]
   },
@@ -17621,6 +18704,15 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "shuf-ghost-24",
+     "k": "prev"
+    },
+    {
+     "t": "shuffle"
+    }
    ]
   },
   {
@@ -17650,6 +18742,15 @@
        "BD": "x----x--x---"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "shuf-half",
+     "k": "prev"
+    },
+    {
+     "t": "shuffle"
     }
    ]
   },
@@ -17681,6 +18782,19 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "shuf-half",
+     "k": "step"
+    },
+    {
+     "e": "shuf-ghost-1",
+     "k": "prev"
+    },
+    {
+     "t": "shuffle"
+    }
    ]
   },
   {
@@ -17710,6 +18824,20 @@
        "BD": "x-x--xx-----"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "shuf-kick-2",
+     "k": "step"
+    },
+    {
+     "e": "bb-shuffle",
+     "k": "base"
+    },
+    {
+     "e": "shuf-kick-23",
+     "k": "prev"
     }
    ]
   },
@@ -17741,6 +18869,16 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "g44-1-5",
+     "k": "step"
+    },
+    {
+     "e": "bb-shuffle",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -17770,6 +18908,16 @@
        "BD": "x------x--x---x-"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "g44-1-5",
+     "k": "step"
+    },
+    {
+     "e": "bb-16-1",
+     "k": "prev"
     }
    ]
   },
@@ -17801,6 +18949,16 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "g44-1-5",
+     "k": "step"
+    },
+    {
+     "e": "bb-16-2",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -17830,6 +18988,16 @@
        "BD": "x-------x-x---x-"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "beat-e",
+     "k": "step"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
     }
    ]
   },
@@ -17861,6 +19029,16 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "bb-16-4",
+     "k": "step"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
+    }
    ]
   },
   {
@@ -17891,6 +19069,20 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "beat-b",
+     "k": "step"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
+    },
+    {
+     "e": "bb-16-5",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -17920,6 +19112,12 @@
        "BD": "x-----x---x-----"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "bb-16-6",
+     "k": "prev"
     }
    ]
   },
@@ -17999,6 +19197,12 @@
    "grp": [
     3,
     2
+   ],
+   "easy": [
+    {
+     "e": "aksak-5-1",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -18034,6 +19238,12 @@
     2,
     2,
     3
+   ],
+   "easy": [
+    {
+     "e": "aksak-5-2",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -18070,6 +19280,12 @@
     2,
     2,
     3
+   ],
+   "easy": [
+    {
+     "e": "aksak-7-1",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -18105,6 +19321,16 @@
     2,
     2,
     3
+   ],
+   "easy": [
+    {
+     "e": "aksak-7-1",
+     "k": "step"
+    },
+    {
+     "e": "aksak-9-1",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -18139,6 +19365,12 @@
    "grp": [
     2,
     3
+   ],
+   "easy": [
+    {
+     "e": "aksak-7-2",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -18174,6 +19406,20 @@
     2,
     2,
     3
+   ],
+   "easy": [
+    {
+     "e": "aksak-7-2",
+     "k": "step"
+    },
+    {
+     "e": "aksak-7-1",
+     "k": "base"
+    },
+    {
+     "e": "aksak-5-3",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -18203,6 +19449,12 @@
        "BD": "x---x---"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "try"
     }
    ]
   },
@@ -18239,6 +19491,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "offbeat-1",
+     "k": "step"
+    }
    ]
   },
   {
@@ -18268,6 +19526,16 @@
        "BD": "x---xx--"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "offbeat-2",
+     "k": "prev"
     }
    ]
   },
@@ -18341,6 +19609,16 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "beat"
+    },
+    {
+     "e": "g24-1",
+     "k": "parts"
+    }
    ]
   },
   {
@@ -18384,6 +19662,16 @@
        "BD": "x---x---"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "beat"
+    },
+    {
+     "e": "g24-1",
+     "k": "parts"
     }
    ]
   },
@@ -18437,6 +19725,20 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "g44-1-5",
+     "k": "beat"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
+    },
+    {
+     "e": "g24-1",
+     "k": "parts"
+    }
    ]
   },
   {
@@ -18489,6 +19791,16 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "ohh-two-13",
+     "k": "beat"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
+    }
    ]
   },
   {
@@ -18537,6 +19849,16 @@
        "BD": "x---x--x"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "g44-1-3",
+     "k": "beat"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
     }
    ]
   },
@@ -18662,6 +19984,16 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "g24-3",
+     "k": "parts"
+    },
+    {
+     "e": "g24-8",
+     "k": "parts"
+    }
    ]
   },
   {
@@ -18691,6 +20023,20 @@
        "BD": "-x------"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "try"
+    },
+    {
+     "e": "g24-5",
+     "k": "parts"
+    },
+    {
+     "e": "g24-8",
+     "k": "parts"
     }
    ]
   },
@@ -18749,6 +20095,16 @@
        "BD": "-x------"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "disp-1",
+     "k": "beat"
+    },
+    {
+     "e": "ohh-intro",
+     "k": "base"
     }
    ]
   },
@@ -18880,6 +20236,16 @@
     {
      "ex": "stil-reggaeton"
     }
+   ],
+   "easy": [
+    {
+     "e": "first-fill",
+     "k": "try"
+    },
+    {
+     "e": "form-builder",
+     "k": "try"
+    }
    ]
   },
   {
@@ -18911,7 +20277,20 @@
      ]
     }
    ],
-   "easier": "acik-hh"
+   "easier": "acik-hh",
+   "easy": [
+    {
+     "t": "acik-hh"
+    },
+    {
+     "e": "ohh-2",
+     "k": "step"
+    },
+    {
+     "e": "beat-a",
+     "k": "base"
+    }
+   ]
   },
   {
    "id": "stil-motown",
@@ -18940,6 +20319,16 @@
        "BD": "x----x-x"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "g44-1-5",
+     "k": "step"
+    },
+    {
+     "e": "stil-disko",
+     "k": "prev"
     }
    ]
   },
@@ -18971,6 +20360,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "stil-dortluk-senkop",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -19000,6 +20395,12 @@
        "BD": "x--x-x--"
       }
      ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "stil-motown",
+     "k": "prev"
     }
    ]
   },
@@ -19032,7 +20433,20 @@
      ]
     }
    ],
-   "easier": "shuffle"
+   "easier": "shuffle",
+   "easy": [
+    {
+     "t": "shuffle"
+    },
+    {
+     "e": "shuf-half",
+     "k": "step"
+    },
+    {
+     "e": "shuf-half-kick",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "oku-1-1",
@@ -19072,7 +20486,12 @@
     "tr": "Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.",
     "nl": "Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.",
     "en": "This level’s new figure comes up a lot. Turn the drum sound off first and read with only the click; if you get stuck, turn it on and listen. Clap or say the rhythm before you play it. “↻ New notes” gives a new etude every time."
-   }
+   },
+   "easy": [
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-1-2",
@@ -19112,7 +20531,16 @@
     "tr": "Yeni figür önceki seviyelerle karışık. 4 ölçülük cümleleri hisset: her cümlenin sonunda kısa bir duruş var, ilk ölçüdeki motif sonra yine gelir. Dinamik işaretleri varsa (p kısık, mf orta, f güçlü) cümleyi o seste çal.",
     "nl": "Het nieuwe figuur door de vorige niveaus heen. Voel de zinnen van 4 maten: elke zin eindigt met een korte rust en het motief uit de eerste maat komt terug. Staan er dynamiektekens (p zacht, mf half luid, f luid), speel de zin dan op dat volume.",
     "en": "The new figure mixed with the earlier levels. Feel the 4-bar phrases: every phrase ends with a short stop, and the motif from the first bar comes back. If there are dynamics (p soft, mf medium, f loud), play the phrase at that volume."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-1-1",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-1-sinav",
@@ -19153,7 +20581,16 @@
     "nl": "Toets: dit niveau en de vorige door elkaar. Speel je hem twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau. Elke keer komt er een nieuwe toets; uit je hoofd leren kan niet, je moet lezen.",
     "en": "Test: this level and the earlier ones mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level. Every press gives a new test; you can’t memorise it, you have to read it."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-1-2",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-2-1",
@@ -19213,7 +20650,16 @@
     "tr": "Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.",
     "nl": "Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.",
     "en": "This level’s new figure comes up a lot. Turn the drum sound off first and read with only the click; if you get stuck, turn it on and listen. Clap or say the rhythm before you play it. “↻ New notes” gives a new etude every time."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-1-1",
+     "k": "level"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-2-2",
@@ -19272,7 +20718,16 @@
     "tr": "Yeni figür önceki seviyelerle karışık. 4 ölçülük cümleleri hisset: her cümlenin sonunda kısa bir duruş var, ilk ölçüdeki motif sonra yine gelir. Dinamik işaretleri varsa (p kısık, mf orta, f güçlü) cümleyi o seste çal.",
     "nl": "Het nieuwe figuur door de vorige niveaus heen. Voel de zinnen van 4 maten: elke zin eindigt met een korte rust en het motief uit de eerste maat komt terug. Staan er dynamiektekens (p zacht, mf half luid, f luid), speel de zin dan op dat volume.",
     "en": "The new figure mixed with the earlier levels. Feel the 4-bar phrases: every phrase ends with a short stop, and the motif from the first bar comes back. If there are dynamics (p soft, mf medium, f loud), play the phrase at that volume."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-2-1",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-2-sinav",
@@ -19332,7 +20787,16 @@
     "nl": "Toets: dit niveau en de vorige door elkaar. Speel je hem twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau. Elke keer komt er een nieuwe toets; uit je hoofd leren kan niet, je moet lezen.",
     "en": "Test: this level and the earlier ones mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level. Every press gives a new test; you can’t memorise it, you have to read it."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-2-2",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-3-1",
@@ -19385,7 +20849,16 @@
     "tr": "Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.",
     "nl": "Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.",
     "en": "This level’s new figure comes up a lot. Turn the drum sound off first and read with only the click; if you get stuck, turn it on and listen. Clap or say the rhythm before you play it. “↻ New notes” gives a new etude every time."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-2-1",
+     "k": "level"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-3-2",
@@ -19446,7 +20919,16 @@
     "tr": "Yeni figür önceki seviyelerle karışık. 4 ölçülük cümleleri hisset: her cümlenin sonunda kısa bir duruş var, ilk ölçüdeki motif sonra yine gelir. Dinamik işaretleri varsa (p kısık, mf orta, f güçlü) cümleyi o seste çal.",
     "nl": "Het nieuwe figuur door de vorige niveaus heen. Voel de zinnen van 4 maten: elke zin eindigt met een korte rust en het motief uit de eerste maat komt terug. Staan er dynamiektekens (p zacht, mf half luid, f luid), speel de zin dan op dat volume.",
     "en": "The new figure mixed with the earlier levels. Feel the 4-bar phrases: every phrase ends with a short stop, and the motif from the first bar comes back. If there are dynamics (p soft, mf medium, f loud), play the phrase at that volume."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-3-1",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-3-sinav",
@@ -19508,7 +20990,16 @@
     "nl": "Toets: dit niveau en de vorige door elkaar. Speel je hem twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau. Elke keer komt er een nieuwe toets; uit je hoofd leren kan niet, je moet lezen.",
     "en": "Test: this level and the earlier ones mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level. Every press gives a new test; you can’t memorise it, you have to read it."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-3-2",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-4-1",
@@ -19570,7 +21061,16 @@
     "tr": "Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.",
     "nl": "Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.",
     "en": "This level’s new figure comes up a lot. Turn the drum sound off first and read with only the click; if you get stuck, turn it on and listen. Clap or say the rhythm before you play it. “↻ New notes” gives a new etude every time."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-3-1",
+     "k": "level"
+    },
+    {
+     "t": "sus-noktali"
+    }
+   ]
   },
   {
    "id": "oku-4-2",
@@ -19640,7 +21140,16 @@
     "tr": "Yeni figür önceki seviyelerle karışık. 4 ölçülük cümleleri hisset: her cümlenin sonunda kısa bir duruş var, ilk ölçüdeki motif sonra yine gelir. Dinamik işaretleri varsa (p kısık, mf orta, f güçlü) cümleyi o seste çal.",
     "nl": "Het nieuwe figuur door de vorige niveaus heen. Voel de zinnen van 4 maten: elke zin eindigt met een korte rust en het motief uit de eerste maat komt terug. Staan er dynamiektekens (p zacht, mf half luid, f luid), speel de zin dan op dat volume.",
     "en": "The new figure mixed with the earlier levels. Feel the 4-bar phrases: every phrase ends with a short stop, and the motif from the first bar comes back. If there are dynamics (p soft, mf medium, f loud), play the phrase at that volume."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-4-1",
+     "k": "prev"
+    },
+    {
+     "t": "sus-noktali"
+    }
+   ]
   },
   {
    "id": "oku-4-sinav",
@@ -19711,7 +21220,16 @@
     "nl": "Toets: dit niveau en de vorige door elkaar. Speel je hem twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau. Elke keer komt er een nieuwe toets; uit je hoofd leren kan niet, je moet lezen.",
     "en": "Test: this level and the earlier ones mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level. Every press gives a new test; you can’t memorise it, you have to read it."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-4-2",
+     "k": "prev"
+    },
+    {
+     "t": "sus-noktali"
+    }
+   ]
   },
   {
    "id": "oku-5-1",
@@ -19765,7 +21283,16 @@
     "tr": "Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.",
     "nl": "Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.",
     "en": "This level’s new figure comes up a lot. Turn the drum sound off first and read with only the click; if you get stuck, turn it on and listen. Clap or say the rhythm before you play it. “↻ New notes” gives a new etude every time."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-4-1",
+     "k": "level"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-5-2",
@@ -19832,7 +21359,16 @@
     "tr": "Yeni figür önceki seviyelerle karışık. 4 ölçülük cümleleri hisset: her cümlenin sonunda kısa bir duruş var, ilk ölçüdeki motif sonra yine gelir. Dinamik işaretleri varsa (p kısık, mf orta, f güçlü) cümleyi o seste çal.",
     "nl": "Het nieuwe figuur door de vorige niveaus heen. Voel de zinnen van 4 maten: elke zin eindigt met een korte rust en het motief uit de eerste maat komt terug. Staan er dynamiektekens (p zacht, mf half luid, f luid), speel de zin dan op dat volume.",
     "en": "The new figure mixed with the earlier levels. Feel the 4-bar phrases: every phrase ends with a short stop, and the motif from the first bar comes back. If there are dynamics (p soft, mf medium, f loud), play the phrase at that volume."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-5-1",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-5-sinav",
@@ -19900,7 +21436,16 @@
     "nl": "Toets: dit niveau en de vorige door elkaar. Speel je hem twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau. Elke keer komt er een nieuwe toets; uit je hoofd leren kan niet, je moet lezen.",
     "en": "Test: this level and the earlier ones mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level. Every press gives a new test; you can’t memorise it, you have to read it."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-5-2",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-6-1",
@@ -19972,7 +21517,16 @@
     "tr": "Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.",
     "nl": "Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.",
     "en": "This level’s new figure comes up a lot. Turn the drum sound off first and read with only the click; if you get stuck, turn it on and listen. Clap or say the rhythm before you play it. “↻ New notes” gives a new etude every time."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-5-1",
+     "k": "level"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-6-2",
@@ -20048,7 +21602,16 @@
     "tr": "Yeni figür önceki seviyelerle karışık. 4 ölçülük cümleleri hisset: her cümlenin sonunda kısa bir duruş var, ilk ölçüdeki motif sonra yine gelir. Dinamik işaretleri varsa (p kısık, mf orta, f güçlü) cümleyi o seste çal.",
     "nl": "Het nieuwe figuur door de vorige niveaus heen. Voel de zinnen van 4 maten: elke zin eindigt met een korte rust en het motief uit de eerste maat komt terug. Staan er dynamiektekens (p zacht, mf half luid, f luid), speel de zin dan op dat volume.",
     "en": "The new figure mixed with the earlier levels. Feel the 4-bar phrases: every phrase ends with a short stop, and the motif from the first bar comes back. If there are dynamics (p soft, mf medium, f loud), play the phrase at that volume."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-6-1",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-6-sinav",
@@ -20125,7 +21688,16 @@
     "nl": "Toets: dit niveau en de vorige door elkaar. Speel je hem twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau. Elke keer komt er een nieuwe toets; uit je hoofd leren kan niet, je moet lezen.",
     "en": "Test: this level and the earlier ones mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level. Every press gives a new test; you can’t memorise it, you have to read it."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-6-2",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-7-1",
@@ -20194,7 +21766,16 @@
     "tr": "Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.",
     "nl": "Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.",
     "en": "This level’s new figure comes up a lot. Turn the drum sound off first and read with only the click; if you get stuck, turn it on and listen. Clap or say the rhythm before you play it. “↻ New notes” gives a new etude every time."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-6-1",
+     "k": "level"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-7-2",
@@ -20264,7 +21845,16 @@
     "tr": "Yeni figür önceki seviyelerle karışık. 4 ölçülük cümleleri hisset: her cümlenin sonunda kısa bir duruş var, ilk ölçüdeki motif sonra yine gelir. Dinamik işaretleri varsa (p kısık, mf orta, f güçlü) cümleyi o seste çal.",
     "nl": "Het nieuwe figuur door de vorige niveaus heen. Voel de zinnen van 4 maten: elke zin eindigt met een korte rust en het motief uit de eerste maat komt terug. Staan er dynamiektekens (p zacht, mf half luid, f luid), speel de zin dan op dat volume.",
     "en": "The new figure mixed with the earlier levels. Feel the 4-bar phrases: every phrase ends with a short stop, and the motif from the first bar comes back. If there are dynamics (p soft, mf medium, f loud), play the phrase at that volume."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-7-1",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-7-sinav",
@@ -20339,7 +21929,16 @@
     "nl": "Toets: dit niveau en de vorige door elkaar. Speel je hem twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau. Elke keer komt er een nieuwe toets; uit je hoofd leren kan niet, je moet lezen.",
     "en": "Test: this level and the earlier ones mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level. Every press gives a new test; you can’t memorise it, you have to read it."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-7-2",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-8-1",
@@ -20400,7 +21999,16 @@
     "tr": "Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.",
     "nl": "Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.",
     "en": "This level’s new figure comes up a lot. Turn the drum sound off first and read with only the click; if you get stuck, turn it on and listen. Clap or say the rhythm before you play it. “↻ New notes” gives a new etude every time."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-7-1",
+     "k": "level"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-8-2",
@@ -20481,7 +22089,16 @@
     "tr": "Yeni figür önceki seviyelerle karışık. 4 ölçülük cümleleri hisset: her cümlenin sonunda kısa bir duruş var, ilk ölçüdeki motif sonra yine gelir. Dinamik işaretleri varsa (p kısık, mf orta, f güçlü) cümleyi o seste çal.",
     "nl": "Het nieuwe figuur door de vorige niveaus heen. Voel de zinnen van 4 maten: elke zin eindigt met een korte rust en het motief uit de eerste maat komt terug. Staan er dynamiektekens (p zacht, mf half luid, f luid), speel de zin dan op dat volume.",
     "en": "The new figure mixed with the earlier levels. Feel the 4-bar phrases: every phrase ends with a short stop, and the motif from the first bar comes back. If there are dynamics (p soft, mf medium, f loud), play the phrase at that volume."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-8-1",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-8-sinav",
@@ -20563,7 +22180,16 @@
     "nl": "Toets: dit niveau en de vorige door elkaar. Speel je hem twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau. Elke keer komt er een nieuwe toets; uit je hoofd leren kan niet, je moet lezen.",
     "en": "Test: this level and the earlier ones mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level. Every press gives a new test; you can’t memorise it, you have to read it."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-8-2",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-9-1",
@@ -20624,7 +22250,16 @@
     "tr": "Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.",
     "nl": "Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.",
     "en": "This level’s new figure comes up a lot. Turn the drum sound off first and read with only the click; if you get stuck, turn it on and listen. Clap or say the rhythm before you play it. “↻ New notes” gives a new etude every time."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-8-1",
+     "k": "level"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-9-2",
@@ -20713,7 +22348,16 @@
     "tr": "Yeni figür önceki seviyelerle karışık. 4 ölçülük cümleleri hisset: her cümlenin sonunda kısa bir duruş var, ilk ölçüdeki motif sonra yine gelir. Dinamik işaretleri varsa (p kısık, mf orta, f güçlü) cümleyi o seste çal.",
     "nl": "Het nieuwe figuur door de vorige niveaus heen. Voel de zinnen van 4 maten: elke zin eindigt met een korte rust en het motief uit de eerste maat komt terug. Staan er dynamiektekens (p zacht, mf half luid, f luid), speel de zin dan op dat volume.",
     "en": "The new figure mixed with the earlier levels. Feel the 4-bar phrases: every phrase ends with a short stop, and the motif from the first bar comes back. If there are dynamics (p soft, mf medium, f loud), play the phrase at that volume."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-9-1",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-9-sinav",
@@ -20803,7 +22447,16 @@
     "nl": "Toets: dit niveau en de vorige door elkaar. Speel je hem twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau. Elke keer komt er een nieuwe toets; uit je hoofd leren kan niet, je moet lezen.",
     "en": "Test: this level and the earlier ones mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level. Every press gives a new test; you can’t memorise it, you have to read it."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-9-2",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-10-1",
@@ -20877,7 +22530,16 @@
     "tr": "Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.",
     "nl": "Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.",
     "en": "This level’s new figure comes up a lot. Turn the drum sound off first and read with only the click; if you get stuck, turn it on and listen. Clap or say the rhythm before you play it. “↻ New notes” gives a new etude every time."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-9-1",
+     "k": "level"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-10-2",
@@ -20975,7 +22637,16 @@
     "tr": "Yeni figür önceki seviyelerle karışık. 4 ölçülük cümleleri hisset: her cümlenin sonunda kısa bir duruş var, ilk ölçüdeki motif sonra yine gelir. Dinamik işaretleri varsa (p kısık, mf orta, f güçlü) cümleyi o seste çal.",
     "nl": "Het nieuwe figuur door de vorige niveaus heen. Voel de zinnen van 4 maten: elke zin eindigt met een korte rust en het motief uit de eerste maat komt terug. Staan er dynamiektekens (p zacht, mf half luid, f luid), speel de zin dan op dat volume.",
     "en": "The new figure mixed with the earlier levels. Feel the 4-bar phrases: every phrase ends with a short stop, and the motif from the first bar comes back. If there are dynamics (p soft, mf medium, f loud), play the phrase at that volume."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-10-1",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-10-sinav",
@@ -21074,7 +22745,16 @@
     "nl": "Toets: dit niveau en de vorige door elkaar. Speel je hem twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau. Elke keer komt er een nieuwe toets; uit je hoofd leren kan niet, je moet lezen.",
     "en": "Test: this level and the earlier ones mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level. Every press gives a new test; you can’t memorise it, you have to read it."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-10-2",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-11-1",
@@ -21158,7 +22838,16 @@
     "tr": "Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.",
     "nl": "Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.",
     "en": "This level’s new figure comes up a lot. Turn the drum sound off first and read with only the click; if you get stuck, turn it on and listen. Clap or say the rhythm before you play it. “↻ New notes” gives a new etude every time."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-10-1",
+     "k": "level"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-11-2",
@@ -21262,7 +22951,16 @@
     "tr": "Yeni figür önceki seviyelerle karışık. 4 ölçülük cümleleri hisset: her cümlenin sonunda kısa bir duruş var, ilk ölçüdeki motif sonra yine gelir. Dinamik işaretleri varsa (p kısık, mf orta, f güçlü) cümleyi o seste çal.",
     "nl": "Het nieuwe figuur door de vorige niveaus heen. Voel de zinnen van 4 maten: elke zin eindigt met een korte rust en het motief uit de eerste maat komt terug. Staan er dynamiektekens (p zacht, mf half luid, f luid), speel de zin dan op dat volume.",
     "en": "The new figure mixed with the earlier levels. Feel the 4-bar phrases: every phrase ends with a short stop, and the motif from the first bar comes back. If there are dynamics (p soft, mf medium, f loud), play the phrase at that volume."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-11-1",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-11-sinav",
@@ -21367,7 +23065,16 @@
     "nl": "Toets: dit niveau en de vorige door elkaar. Speel je hem twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau. Elke keer komt er een nieuwe toets; uit je hoofd leren kan niet, je moet lezen.",
     "en": "Test: this level and the earlier ones mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level. Every press gives a new test; you can’t memorise it, you have to read it."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-11-2",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-12-1",
@@ -21431,7 +23138,16 @@
     "tr": "Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.",
     "nl": "Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.",
     "en": "This level’s new figure comes up a lot. Turn the drum sound off first and read with only the click; if you get stuck, turn it on and listen. Clap or say the rhythm before you play it. “↻ New notes” gives a new etude every time."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-11-1",
+     "k": "level"
+    },
+    {
+     "t": "sus-noktali"
+    }
+   ]
   },
   {
    "id": "oku-12-2",
@@ -21495,7 +23211,16 @@
     "tr": "Yeni figür önceki seviyelerle karışık. 4 ölçülük cümleleri hisset: her cümlenin sonunda kısa bir duruş var, ilk ölçüdeki motif sonra yine gelir. Dinamik işaretleri varsa (p kısık, mf orta, f güçlü) cümleyi o seste çal.",
     "nl": "Het nieuwe figuur door de vorige niveaus heen. Voel de zinnen van 4 maten: elke zin eindigt met een korte rust en het motief uit de eerste maat komt terug. Staan er dynamiektekens (p zacht, mf half luid, f luid), speel de zin dan op dat volume.",
     "en": "The new figure mixed with the earlier levels. Feel the 4-bar phrases: every phrase ends with a short stop, and the motif from the first bar comes back. If there are dynamics (p soft, mf medium, f loud), play the phrase at that volume."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-12-1",
+     "k": "prev"
+    },
+    {
+     "t": "sus-noktali"
+    }
+   ]
   },
   {
    "id": "oku-12-sinav",
@@ -21560,7 +23285,16 @@
     "nl": "Toets: dit niveau en de vorige door elkaar. Speel je hem twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau. Elke keer komt er een nieuwe toets; uit je hoofd leren kan niet, je moet lezen.",
     "en": "Test: this level and the earlier ones mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level. Every press gives a new test; you can’t memorise it, you have to read it."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-12-2",
+     "k": "prev"
+    },
+    {
+     "t": "sus-noktali"
+    }
+   ]
   },
   {
    "id": "oku-13-1",
@@ -21623,7 +23357,16 @@
     "tr": "Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.",
     "nl": "Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.",
     "en": "This level’s new figure comes up a lot. Turn the drum sound off first and read with only the click; if you get stuck, turn it on and listen. Clap or say the rhythm before you play it. “↻ New notes” gives a new etude every time."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-12-1",
+     "k": "level"
+    },
+    {
+     "t": "yapi-taslari"
+    }
+   ]
   },
   {
    "id": "oku-13-2",
@@ -21686,7 +23429,16 @@
     "tr": "Yeni figür önceki seviyelerle karışık. 4 ölçülük cümleleri hisset: her cümlenin sonunda kısa bir duruş var, ilk ölçüdeki motif sonra yine gelir. Dinamik işaretleri varsa (p kısık, mf orta, f güçlü) cümleyi o seste çal.",
     "nl": "Het nieuwe figuur door de vorige niveaus heen. Voel de zinnen van 4 maten: elke zin eindigt met een korte rust en het motief uit de eerste maat komt terug. Staan er dynamiektekens (p zacht, mf half luid, f luid), speel de zin dan op dat volume.",
     "en": "The new figure mixed with the earlier levels. Feel the 4-bar phrases: every phrase ends with a short stop, and the motif from the first bar comes back. If there are dynamics (p soft, mf medium, f loud), play the phrase at that volume."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-13-1",
+     "k": "prev"
+    },
+    {
+     "t": "yapi-taslari"
+    }
+   ]
   },
   {
    "id": "oku-13-sinav",
@@ -21750,7 +23502,16 @@
     "nl": "Toets: dit niveau en de vorige door elkaar. Speel je hem twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau. Elke keer komt er een nieuwe toets; uit je hoofd leren kan niet, je moet lezen.",
     "en": "Test: this level and the earlier ones mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level. Every press gives a new test; you can’t memorise it, you have to read it."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-13-2",
+     "k": "prev"
+    },
+    {
+     "t": "yapi-taslari"
+    }
+   ]
   },
   {
    "id": "oku-14-1",
@@ -21816,7 +23577,16 @@
     "tr": "Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.",
     "nl": "Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.",
     "en": "This level’s new figure comes up a lot. Turn the drum sound off first and read with only the click; if you get stuck, turn it on and listen. Clap or say the rhythm before you play it. “↻ New notes” gives a new etude every time."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-13-1",
+     "k": "level"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-14-2",
@@ -21882,7 +23652,16 @@
     "tr": "Yeni figür önceki seviyelerle karışık. 4 ölçülük cümleleri hisset: her cümlenin sonunda kısa bir duruş var, ilk ölçüdeki motif sonra yine gelir. Dinamik işaretleri varsa (p kısık, mf orta, f güçlü) cümleyi o seste çal.",
     "nl": "Het nieuwe figuur door de vorige niveaus heen. Voel de zinnen van 4 maten: elke zin eindigt met een korte rust en het motief uit de eerste maat komt terug. Staan er dynamiektekens (p zacht, mf half luid, f luid), speel de zin dan op dat volume.",
     "en": "The new figure mixed with the earlier levels. Feel the 4-bar phrases: every phrase ends with a short stop, and the motif from the first bar comes back. If there are dynamics (p soft, mf medium, f loud), play the phrase at that volume."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-14-1",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-14-sinav",
@@ -21949,7 +23728,16 @@
     "nl": "Toets: dit niveau en de vorige door elkaar. Speel je hem twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau. Elke keer komt er een nieuwe toets; uit je hoofd leren kan niet, je moet lezen.",
     "en": "Test: this level and the earlier ones mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level. Every press gives a new test; you can’t memorise it, you have to read it."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-14-2",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-15-1",
@@ -22030,7 +23818,16 @@
     "tr": "Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.",
     "nl": "Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.",
     "en": "This level’s new figure comes up a lot. Turn the drum sound off first and read with only the click; if you get stuck, turn it on and listen. Clap or say the rhythm before you play it. “↻ New notes” gives a new etude every time."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-14-1",
+     "k": "level"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-15-2",
@@ -22110,7 +23907,16 @@
     "tr": "Yeni figür önceki seviyelerle karışık. 4 ölçülük cümleleri hisset: her cümlenin sonunda kısa bir duruş var, ilk ölçüdeki motif sonra yine gelir. Dinamik işaretleri varsa (p kısık, mf orta, f güçlü) cümleyi o seste çal.",
     "nl": "Het nieuwe figuur door de vorige niveaus heen. Voel de zinnen van 4 maten: elke zin eindigt met een korte rust en het motief uit de eerste maat komt terug. Staan er dynamiektekens (p zacht, mf half luid, f luid), speel de zin dan op dat volume.",
     "en": "The new figure mixed with the earlier levels. Feel the 4-bar phrases: every phrase ends with a short stop, and the motif from the first bar comes back. If there are dynamics (p soft, mf medium, f loud), play the phrase at that volume."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-15-1",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-15-sinav",
@@ -22191,7 +23997,16 @@
     "nl": "Toets: dit niveau en de vorige door elkaar. Speel je hem twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau. Elke keer komt er een nieuwe toets; uit je hoofd leren kan niet, je moet lezen.",
     "en": "Test: this level and the earlier ones mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level. Every press gives a new test; you can’t memorise it, you have to read it."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-15-2",
+     "k": "prev"
+    },
+    {
+     "t": "nota-degerleri"
+    }
+   ]
   },
   {
    "id": "oku-16-1",
@@ -22279,7 +24094,16 @@
     "tr": "Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.",
     "nl": "Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.",
     "en": "This level’s new figure comes up a lot. Turn the drum sound off first and read with only the click; if you get stuck, turn it on and listen. Clap or say the rhythm before you play it. “↻ New notes” gives a new etude every time."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-15-1",
+     "k": "level"
+    },
+    {
+     "t": "sus-noktali"
+    }
+   ]
   },
   {
    "id": "oku-16-2",
@@ -22367,7 +24191,16 @@
     "tr": "Yeni figür önceki seviyelerle karışık. 4 ölçülük cümleleri hisset: her cümlenin sonunda kısa bir duruş var, ilk ölçüdeki motif sonra yine gelir. Dinamik işaretleri varsa (p kısık, mf orta, f güçlü) cümleyi o seste çal.",
     "nl": "Het nieuwe figuur door de vorige niveaus heen. Voel de zinnen van 4 maten: elke zin eindigt met een korte rust en het motief uit de eerste maat komt terug. Staan er dynamiektekens (p zacht, mf half luid, f luid), speel de zin dan op dat volume.",
     "en": "The new figure mixed with the earlier levels. Feel the 4-bar phrases: every phrase ends with a short stop, and the motif from the first bar comes back. If there are dynamics (p soft, mf medium, f loud), play the phrase at that volume."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-16-1",
+     "k": "prev"
+    },
+    {
+     "t": "sus-noktali"
+    }
+   ]
   },
   {
    "id": "oku-16-sinav",
@@ -22456,7 +24289,16 @@
     "nl": "Toets: dit niveau en de vorige door elkaar. Speel je hem twee keer achter elkaar foutloos op doeltempo, ga dan naar het volgende niveau. Elke keer komt er een nieuwe toets; uit je hoofd leren kan niet, je moet lezen.",
     "en": "Test: this level and the earlier ones mixed. If you can play it twice in a row without mistakes at the goal tempo, move on to the next level. Every press gives a new test; you can’t memorise it, you have to read it."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-16-2",
+     "k": "prev"
+    },
+    {
+     "t": "sus-noktali"
+    }
+   ]
   },
   {
    "id": "oku-k-1",
@@ -22539,7 +24381,13 @@
     "tr": "Bütün seviyelerin figürleri karışık geliyor. Her basışta yeni bir parça: her gün bir tane oku. Önce alkışla ya da say, sonra çal.",
     "nl": "De figuren van alle niveaus door elkaar. Elke keer een nieuw stuk: lees er elke dag één. Klap of tel eerst, speel dan.",
     "en": "Figures from all the levels, mixed. A new piece every time: read one every day. Clap or count first, then play."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-16-1",
+     "k": "level"
+    }
+   ]
   },
   {
    "id": "oku-k-2",
@@ -22658,7 +24506,13 @@
     "tr": "Bütün seviyelerin figürleri karışık geliyor. Her basışta yeni bir parça: her gün bir tane oku. Önce alkışla ya da say, sonra çal.",
     "nl": "De figuren van alle niveaus door elkaar. Elke keer een nieuw stuk: lees er elke dag één. Klap of tel eerst, speel dan.",
     "en": "Figures from all the levels, mixed. A new piece every time: read one every day. Clap or count first, then play."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-k-1",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "oku-k-3",
@@ -22740,7 +24594,13 @@
     "tr": "Bütün seviyelerin figürleri karışık geliyor. Her basışta yeni bir parça: her gün bir tane oku. Önce alkışla ya da say, sonra çal.",
     "nl": "De figuren van alle niveaus door elkaar. Elke keer een nieuw stuk: lees er elke dag één. Klap of tel eerst, speel dan.",
     "en": "Figures from all the levels, mixed. A new piece every time: read one every day. Clap or count first, then play."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-k-2",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "oku-k-4",
@@ -22901,7 +24761,13 @@
     "tr": "Bütün seviyelerin figürleri karışık geliyor. Her basışta yeni bir parça: her gün bir tane oku. Önce alkışla ya da say, sonra çal.",
     "nl": "De figuren van alle niveaus door elkaar. Elke keer een nieuw stuk: lees er elke dag één. Klap of tel eerst, speel dan.",
     "en": "Figures from all the levels, mixed. A new piece every time: read one every day. Clap or count first, then play."
-   }
+   },
+   "easy": [
+    {
+     "e": "oku-k-3",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "oku-bs-1",
@@ -22984,7 +24850,13 @@
     "nl": "Grote toets: 16 maten, alle figuren van dit deel. Speel je hem twee keer achter elkaar foutloos op doeltempo, dan heb je dit deel af. Elke keer komt er een nieuwe toets.",
     "en": "Big test: 16 bars, every figure of this part. If you can play it twice in a row without mistakes at the goal tempo, you have finished that part. Every press gives a new test."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-k-4",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "oku-bs-2",
@@ -23103,7 +24975,13 @@
     "nl": "Grote toets: 16 maten, alle figuren van dit deel. Speel je hem twee keer achter elkaar foutloos op doeltempo, dan heb je dit deel af. Elke keer komt er een nieuwe toets.",
     "en": "Big test: 16 bars, every figure of this part. If you can play it twice in a row without mistakes at the goal tempo, you have finished that part. Every press gives a new test."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-bs-1",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "oku-bs-3",
@@ -23264,7 +25142,13 @@
     "nl": "Grote toets: 16 maten, alle figuren van dit deel. Speel je hem twee keer achter elkaar foutloos op doeltempo, dan heb je dit deel af. Elke keer komt er een nieuwe toets.",
     "en": "Big test: 16 bars, every figure of this part. If you can play it twice in a row without mistakes at the goal tempo, you have finished that part. Every press gives a new test."
    },
-   "test": true
+   "test": true,
+   "easy": [
+    {
+     "e": "oku-bs-2",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "solfej-1",
@@ -23325,7 +25209,13 @@
     "tr": "Önce çal tuşuna basıp dinle. Sonra tıkla birlikte alkışla ve sayıyı yüksek sesle söyle: notalarda alkış ve sesli sayı, suslarda sadece içinden sayı. Takılırsan tempoyu düşür. Rahatça sayabildiğinde “↻ Yeni ritim” ile yeni bir tane oku. Trampete, sayabildiğin ritmi taşı.",
     "nl": "Druk eerst op play en luister. Klap daarna mee met de klik en tel hardop: bij de noten klappen en hardop tellen, bij de rusten alleen in jezelf tellen. Lukt het niet, zet het tempo lager. Kun je het rustig tellen, lees dan een nieuw ritme met “↻ Nieuw ritme”. Neem pas naar de snare mee wat je kunt tellen.",
     "en": "Press play first and listen. Then clap along with the click and count out loud: clap and say the count on the notes, count silently in the rests. If you get stuck, lower the tempo. When you can count it easily, read a new one with “↻ New rhythm”. Only take to the snare what you can count."
-   }
+   },
+   "easy": [
+    {
+     "e": "solfej-1",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "solfej-3",
@@ -23356,7 +25246,13 @@
     "tr": "Önce çal tuşuna basıp dinle. Sonra tıkla birlikte alkışla ve sayıyı yüksek sesle söyle: notalarda alkış ve sesli sayı, suslarda sadece içinden sayı. Takılırsan tempoyu düşür. Rahatça sayabildiğinde “↻ Yeni ritim” ile yeni bir tane oku. Trampete, sayabildiğin ritmi taşı.",
     "nl": "Druk eerst op play en luister. Klap daarna mee met de klik en tel hardop: bij de noten klappen en hardop tellen, bij de rusten alleen in jezelf tellen. Lukt het niet, zet het tempo lager. Kun je het rustig tellen, lees dan een nieuw ritme met “↻ Nieuw ritme”. Neem pas naar de snare mee wat je kunt tellen.",
     "en": "Press play first and listen. Then clap along with the click and count out loud: clap and say the count on the notes, count silently in the rests. If you get stuck, lower the tempo. When you can count it easily, read a new one with “↻ New rhythm”. Only take to the snare what you can count."
-   }
+   },
+   "easy": [
+    {
+     "e": "solfej-2",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "solfej-4",
@@ -23387,7 +25283,13 @@
     "tr": "Önce çal tuşuna basıp dinle. Sonra tıkla birlikte alkışla ve sayıyı yüksek sesle söyle: notalarda alkış ve sesli sayı, suslarda sadece içinden sayı. Takılırsan tempoyu düşür. Rahatça sayabildiğinde “↻ Yeni ritim” ile yeni bir tane oku. Trampete, sayabildiğin ritmi taşı.",
     "nl": "Druk eerst op play en luister. Klap daarna mee met de klik en tel hardop: bij de noten klappen en hardop tellen, bij de rusten alleen in jezelf tellen. Lukt het niet, zet het tempo lager. Kun je het rustig tellen, lees dan een nieuw ritme met “↻ Nieuw ritme”. Neem pas naar de snare mee wat je kunt tellen.",
     "en": "Press play first and listen. Then clap along with the click and count out loud: clap and say the count on the notes, count silently in the rests. If you get stuck, lower the tempo. When you can count it easily, read a new one with “↻ New rhythm”. Only take to the snare what you can count."
-   }
+   },
+   "easy": [
+    {
+     "e": "solfej-3",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "solfej-5",
@@ -23418,7 +25320,13 @@
     "tr": "Önce çal tuşuna basıp dinle. Sonra tıkla birlikte alkışla ve sayıyı yüksek sesle söyle: notalarda alkış ve sesli sayı, suslarda sadece içinden sayı. Takılırsan tempoyu düşür. Rahatça sayabildiğinde “↻ Yeni ritim” ile yeni bir tane oku. Trampete, sayabildiğin ritmi taşı.",
     "nl": "Druk eerst op play en luister. Klap daarna mee met de klik en tel hardop: bij de noten klappen en hardop tellen, bij de rusten alleen in jezelf tellen. Lukt het niet, zet het tempo lager. Kun je het rustig tellen, lees dan een nieuw ritme met “↻ Nieuw ritme”. Neem pas naar de snare mee wat je kunt tellen.",
     "en": "Press play first and listen. Then clap along with the click and count out loud: clap and say the count on the notes, count silently in the rests. If you get stuck, lower the tempo. When you can count it easily, read a new one with “↻ New rhythm”. Only take to the snare what you can count."
-   }
+   },
+   "easy": [
+    {
+     "e": "solfej-4",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "solfej-6",
@@ -23452,7 +25360,13 @@
     "tr": "Önce çal tuşuna basıp dinle. Sonra tıkla birlikte alkışla ve sayıyı yüksek sesle söyle: notalarda alkış ve sesli sayı, suslarda sadece içinden sayı. Takılırsan tempoyu düşür. Rahatça sayabildiğinde “↻ Yeni ritim” ile yeni bir tane oku. Trampete, sayabildiğin ritmi taşı.",
     "nl": "Druk eerst op play en luister. Klap daarna mee met de klik en tel hardop: bij de noten klappen en hardop tellen, bij de rusten alleen in jezelf tellen. Lukt het niet, zet het tempo lager. Kun je het rustig tellen, lees dan een nieuw ritme met “↻ Nieuw ritme”. Neem pas naar de snare mee wat je kunt tellen.",
     "en": "Press play first and listen. Then clap along with the click and count out loud: clap and say the count on the notes, count silently in the rests. If you get stuck, lower the tempo. When you can count it easily, read a new one with “↻ New rhythm”. Only take to the snare what you can count."
-   }
+   },
+   "easy": [
+    {
+     "e": "solfej-5",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "solfej-7",
@@ -23486,7 +25400,13 @@
     "tr": "Önce çal tuşuna basıp dinle. Sonra tıkla birlikte alkışla ve sayıyı yüksek sesle söyle: notalarda alkış ve sesli sayı, suslarda sadece içinden sayı. Takılırsan tempoyu düşür. Rahatça sayabildiğinde “↻ Yeni ritim” ile yeni bir tane oku. Trampete, sayabildiğin ritmi taşı.",
     "nl": "Druk eerst op play en luister. Klap daarna mee met de klik en tel hardop: bij de noten klappen en hardop tellen, bij de rusten alleen in jezelf tellen. Lukt het niet, zet het tempo lager. Kun je het rustig tellen, lees dan een nieuw ritme met “↻ Nieuw ritme”. Neem pas naar de snare mee wat je kunt tellen.",
     "en": "Press play first and listen. Then clap along with the click and count out loud: clap and say the count on the notes, count silently in the rests. If you get stuck, lower the tempo. When you can count it easily, read a new one with “↻ New rhythm”. Only take to the snare what you can count."
-   }
+   },
+   "easy": [
+    {
+     "e": "solfej-6",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "solfej-8",
@@ -23520,7 +25440,13 @@
     "tr": "Önce çal tuşuna basıp dinle. Sonra tıkla birlikte alkışla ve sayıyı yüksek sesle söyle: notalarda alkış ve sesli sayı, suslarda sadece içinden sayı. Takılırsan tempoyu düşür. Rahatça sayabildiğinde “↻ Yeni ritim” ile yeni bir tane oku. Trampete, sayabildiğin ritmi taşı.",
     "nl": "Druk eerst op play en luister. Klap daarna mee met de klik en tel hardop: bij de noten klappen en hardop tellen, bij de rusten alleen in jezelf tellen. Lukt het niet, zet het tempo lager. Kun je het rustig tellen, lees dan een nieuw ritme met “↻ Nieuw ritme”. Neem pas naar de snare mee wat je kunt tellen.",
     "en": "Press play first and listen. Then clap along with the click and count out loud: clap and say the count on the notes, count silently in the rests. If you get stuck, lower the tempo. When you can count it easily, read a new one with “↻ New rhythm”. Only take to the snare what you can count."
-   }
+   },
+   "easy": [
+    {
+     "e": "solfej-7",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "solfej-9",
@@ -23553,7 +25479,13 @@
     "tr": "Önce çal tuşuna basıp dinle. Sonra tıkla birlikte alkışla ve sayıyı yüksek sesle söyle: notalarda alkış ve sesli sayı, suslarda sadece içinden sayı. Takılırsan tempoyu düşür. Rahatça sayabildiğinde “↻ Yeni ritim” ile yeni bir tane oku. Trampete, sayabildiğin ritmi taşı.",
     "nl": "Druk eerst op play en luister. Klap daarna mee met de klik en tel hardop: bij de noten klappen en hardop tellen, bij de rusten alleen in jezelf tellen. Lukt het niet, zet het tempo lager. Kun je het rustig tellen, lees dan een nieuw ritme met “↻ Nieuw ritme”. Neem pas naar de snare mee wat je kunt tellen.",
     "en": "Press play first and listen. Then clap along with the click and count out loud: clap and say the count on the notes, count silently in the rests. If you get stuck, lower the tempo. When you can count it easily, read a new one with “↻ New rhythm”. Only take to the snare what you can count."
-   }
+   },
+   "easy": [
+    {
+     "e": "solfej-8",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "solfej-10",
@@ -23586,7 +25518,13 @@
     "tr": "Önce çal tuşuna basıp dinle. Sonra tıkla birlikte alkışla ve sayıyı yüksek sesle söyle: notalarda alkış ve sesli sayı, suslarda sadece içinden sayı. Takılırsan tempoyu düşür. Rahatça sayabildiğinde “↻ Yeni ritim” ile yeni bir tane oku. Trampete, sayabildiğin ritmi taşı.",
     "nl": "Druk eerst op play en luister. Klap daarna mee met de klik en tel hardop: bij de noten klappen en hardop tellen, bij de rusten alleen in jezelf tellen. Lukt het niet, zet het tempo lager. Kun je het rustig tellen, lees dan een nieuw ritme met “↻ Nieuw ritme”. Neem pas naar de snare mee wat je kunt tellen.",
     "en": "Press play first and listen. Then clap along with the click and count out loud: clap and say the count on the notes, count silently in the rests. If you get stuck, lower the tempo. When you can count it easily, read a new one with “↻ New rhythm”. Only take to the snare what you can count."
-   }
+   },
+   "easy": [
+    {
+     "e": "solfej-9",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "solfej-11",
@@ -23620,7 +25558,13 @@
     "nl": "Druk eerst op play en luister. Klap daarna mee met de klik en tel hardop: bij de noten klappen en hardop tellen, bij de rusten alleen in jezelf tellen. Lukt het niet, zet het tempo lager. Kun je het rustig tellen, lees dan een nieuw ritme met “↻ Nieuw ritme”. Neem pas naar de snare mee wat je kunt tellen.",
     "en": "Press play first and listen. Then clap along with the click and count out loud: clap and say the count on the notes, count silently in the rests. If you get stuck, lower the tempo. When you can count it easily, read a new one with “↻ New rhythm”. Only take to the snare what you can count."
    },
-   "tie": true
+   "tie": true,
+   "easy": [
+    {
+     "e": "solfej-10",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "solfej-12",
@@ -23650,7 +25594,13 @@
     "tr": "Önce çal tuşuna basıp dinle. Sonra tıkla birlikte alkışla ve sayıyı yüksek sesle söyle: notalarda alkış ve sesli sayı, suslarda sadece içinden sayı. Takılırsan tempoyu düşür. Rahatça sayabildiğinde “↻ Yeni ritim” ile yeni bir tane oku. Trampete, sayabildiğin ritmi taşı.",
     "nl": "Druk eerst op play en luister. Klap daarna mee met de klik en tel hardop: bij de noten klappen en hardop tellen, bij de rusten alleen in jezelf tellen. Lukt het niet, zet het tempo lager. Kun je het rustig tellen, lees dan een nieuw ritme met “↻ Nieuw ritme”. Neem pas naar de snare mee wat je kunt tellen.",
     "en": "Press play first and listen. Then clap along with the click and count out loud: clap and say the count on the notes, count silently in the rests. If you get stuck, lower the tempo. When you can count it easily, read a new one with “↻ New rhythm”. Only take to the snare what you can count."
-   }
+   },
+   "easy": [
+    {
+     "e": "solfej-11",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "solfej-13",
@@ -23689,7 +25639,13 @@
     "nl": "Druk eerst op play en luister. Klap daarna mee met de klik en tel hardop: bij de noten klappen en hardop tellen, bij de rusten alleen in jezelf tellen. Lukt het niet, zet het tempo lager. Kun je het rustig tellen, lees dan een nieuw ritme met “↻ Nieuw ritme”. Neem pas naar de snare mee wat je kunt tellen.",
     "en": "Press play first and listen. Then clap along with the click and count out loud: clap and say the count on the notes, count silently in the rests. If you get stuck, lower the tempo. When you can count it easily, read a new one with “↻ New rhythm”. Only take to the snare what you can count."
    },
-   "tie": true
+   "tie": true,
+   "easy": [
+    {
+     "e": "solfej-12",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "ritim-sec",
@@ -23716,7 +25672,13 @@
     "tr": "Hangi figürlerin geleceğini seç; örneğin sadece dörtlük nota, dörtlük sus, sekizlik ve onaltılık. Her basışta o figürlerle yeni bir ritim gelir. Önce alkışla ve sayarak söyle, sonra istersen trampette çal.",
     "nl": "Kies welke figuren er komen, bijvoorbeeld alleen kwartnoten, kwartrusten, achtsten en zestienden. Elke keer komt er een nieuw ritme met die figuren. Klap en tel het eerst hardop, speel het daarna eventueel op de snare.",
     "en": "Pick which figures come up, for example only quarter notes, quarter rests, eighths and sixteenths. Every press gives a new rhythm with them. Clap it and count it out loud first, then play it on the snare if you like."
-   }
+   },
+   "easy": [
+    {
+     "e": "solfej-13",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "kr-1-ex",
@@ -23792,6 +25754,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "kr-1-ex",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -23819,7 +25787,13 @@
     "tr": "Her “↻ Yeni ritim”de yeni bir ritim gelir. Çalmadan önce bir kez sayarak oku. Zor gelirse tempoyu düşür; 4 kez hatasız çalınca yıldızını al.",
     "nl": "Bij elke “↻ Nieuw ritme” komt er een nieuw ritme. Lees het één keer hardop tellend voordat je speelt. Is het moeilijk, zet het tempo lager; speel je het 4 keer foutloos, pak dan je ster.",
     "en": "Every “↻ New rhythm” gives a new rhythm. Read it once while counting before you play. If it’s hard, slow it down; play it 4 times without mistakes and take your star."
-   }
+   },
+   "easy": [
+    {
+     "e": "kr-2-ex",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "kr-3-ex",
@@ -23857,6 +25831,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "kr-2-rd",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -23885,7 +25865,13 @@
     "tr": "Her “↻ Yeni ritim”de yeni bir ritim gelir. Çalmadan önce bir kez sayarak oku. Zor gelirse tempoyu düşür; 4 kez hatasız çalınca yıldızını al.",
     "nl": "Bij elke “↻ Nieuw ritme” komt er een nieuw ritme. Lees het één keer hardop tellend voordat je speelt. Is het moeilijk, zet het tempo lager; speel je het 4 keer foutloos, pak dan je ster.",
     "en": "Every “↻ New rhythm” gives a new rhythm. Read it once while counting before you play. If it’s hard, slow it down; play it 4 times without mistakes and take your star."
-   }
+   },
+   "easy": [
+    {
+     "e": "kr-3-ex",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "kr-4-ex",
@@ -23923,6 +25909,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "kr-3-rd",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -23952,7 +25944,13 @@
     "tr": "Her “↻ Yeni ritim”de yeni bir ritim gelir. Çalmadan önce bir kez sayarak oku. Zor gelirse tempoyu düşür; 4 kez hatasız çalınca yıldızını al.",
     "nl": "Bij elke “↻ Nieuw ritme” komt er een nieuw ritme. Lees het één keer hardop tellend voordat je speelt. Is het moeilijk, zet het tempo lager; speel je het 4 keer foutloos, pak dan je ster.",
     "en": "Every “↻ New rhythm” gives a new rhythm. Read it once while counting before you play. If it’s hard, slow it down; play it 4 times without mistakes and take your star."
-   }
+   },
+   "easy": [
+    {
+     "e": "kr-4-ex",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "kr-5-ex",
@@ -23990,6 +25988,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "kr-4-rd",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -24020,7 +26024,13 @@
     "tr": "Her “↻ Yeni ritim”de yeni bir ritim gelir. Çalmadan önce bir kez sayarak oku. Zor gelirse tempoyu düşür; 4 kez hatasız çalınca yıldızını al.",
     "nl": "Bij elke “↻ Nieuw ritme” komt er een nieuw ritme. Lees het één keer hardop tellend voordat je speelt. Is het moeilijk, zet het tempo lager; speel je het 4 keer foutloos, pak dan je ster.",
     "en": "Every “↻ New rhythm” gives a new rhythm. Read it once while counting before you play. If it’s hard, slow it down; play it 4 times without mistakes and take your star."
-   }
+   },
+   "easy": [
+    {
+     "e": "kr-5-ex",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "kr-6-test",
@@ -24048,7 +26058,13 @@
     "tr": "Sınav: öğrendiğin her şey karışık. Önce bütün ritmi sayarak oku, sonra çal.",
     "nl": "Toets: alles wat je geleerd hebt door elkaar. Lees eerst het hele ritme tellend, speel het dan.",
     "en": "Test: everything you have learned, mixed. First read the whole rhythm while counting, then play it."
-   }
+   },
+   "easy": [
+    {
+     "e": "kr-5-rd",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "kr-7-ex",
@@ -24086,6 +26102,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "kr-6-test",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -24115,7 +26137,13 @@
     "tr": "Her “↻ Yeni ritim”de yeni bir ritim gelir. Çalmadan önce bir kez sayarak oku. Zor gelirse tempoyu düşür; 4 kez hatasız çalınca yıldızını al.",
     "nl": "Bij elke “↻ Nieuw ritme” komt er een nieuw ritme. Lees het één keer hardop tellend voordat je speelt. Is het moeilijk, zet het tempo lager; speel je het 4 keer foutloos, pak dan je ster.",
     "en": "Every “↻ New rhythm” gives a new rhythm. Read it once while counting before you play. If it’s hard, slow it down; play it 4 times without mistakes and take your star."
-   }
+   },
+   "easy": [
+    {
+     "e": "kr-7-ex",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "kr-8-ex",
@@ -24153,6 +26181,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "kr-7-rd",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -24182,7 +26216,13 @@
     "tr": "Her “↻ Yeni ritim”de yeni bir ritim gelir. Çalmadan önce bir kez sayarak oku. Zor gelirse tempoyu düşür; 4 kez hatasız çalınca yıldızını al.",
     "nl": "Bij elke “↻ Nieuw ritme” komt er een nieuw ritme. Lees het één keer hardop tellend voordat je speelt. Is het moeilijk, zet het tempo lager; speel je het 4 keer foutloos, pak dan je ster.",
     "en": "Every “↻ New rhythm” gives a new rhythm. Read it once while counting before you play. If it’s hard, slow it down; play it 4 times without mistakes and take your star."
-   }
+   },
+   "easy": [
+    {
+     "e": "kr-8-ex",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "kr-9-ex",
@@ -24220,6 +26260,12 @@
       }
      ]
     }
+   ],
+   "easy": [
+    {
+     "e": "kr-8-rd",
+     "k": "prev"
+    }
    ]
   },
   {
@@ -24249,7 +26295,13 @@
     "tr": "Her “↻ Yeni ritim”de yeni bir ritim gelir. Çalmadan önce bir kez sayarak oku. Zor gelirse tempoyu düşür; 4 kez hatasız çalınca yıldızını al.",
     "nl": "Bij elke “↻ Nieuw ritme” komt er een nieuw ritme. Lees het één keer hardop tellend voordat je speelt. Is het moeilijk, zet het tempo lager; speel je het 4 keer foutloos, pak dan je ster.",
     "en": "Every “↻ New rhythm” gives a new rhythm. Read it once while counting before you play. If it’s hard, slow it down; play it 4 times without mistakes and take your star."
-   }
+   },
+   "easy": [
+    {
+     "e": "kr-9-ex",
+     "k": "prev"
+    }
+   ]
   },
   {
    "id": "kr-10-test",
@@ -24280,7 +26332,13 @@
     "tr": "Sınav: öğrendiğin her şey karışık. Önce bütün ritmi sayarak oku, sonra çal.",
     "nl": "Toets: alles wat je geleerd hebt door elkaar. Lees eerst het hele ritme tellend, speel het dan.",
     "en": "Test: everything you have learned, mixed. First read the whole rhythm while counting, then play it."
-   }
+   },
+   "easy": [
+    {
+     "e": "kr-9-rd",
+     "k": "prev"
+    }
+   ]
   }
  ],
  "paths": {
@@ -26135,7 +28193,12 @@
      "ex": "offbeat-3"
     }
    ],
-   "tags": "offbeat off-beat off beat hi-hat hihat hh groove groovelar grooves ve en and disko disco dance aksan accent sekizlik achtsten eighth"
+   "tags": "offbeat off-beat off beat hi-hat hihat hh groove groovelar grooves ve en and disko disco dance aksan accent sekizlik achtsten eighth",
+   "easy": [
+    {
+     "d": "temel-beat"
+    }
+   ]
   },
   {
    "id": "acik-hh",
@@ -26188,7 +28251,12 @@
      "ex": "stil-disko"
     }
    ],
-   "tags": "open hi-hat açık hi-hat open hihat disco disko o +"
+   "tags": "open hi-hat açık hi-hat open hihat disco disko o +",
+   "easy": [
+    {
+     "d": "offbeat"
+    }
+   ]
   },
   {
    "id": "rud-tek",
@@ -26265,7 +28333,12 @@
      "ex": "rud-15"
     }
    ],
-   "tags": "rudiment double stroke roll rulo çift roffel"
+   "tags": "rudiment double stroke roll rulo çift roffel",
+   "easy": [
+    {
+     "d": "rud-tek"
+    }
+   ]
   },
   {
    "id": "rud-para",
@@ -26293,7 +28366,12 @@
      "ex": "rud-pdd"
     }
    ],
-   "tags": "rudiment paradiddle"
+   "tags": "rudiment paradiddle",
+   "easy": [
+    {
+     "d": "rud-rulo"
+    }
+   ]
   },
   {
    "id": "rud-flam",
@@ -26333,7 +28411,12 @@
      "ex": "rud-flam-pdd"
     }
    ],
-   "tags": "rudiment flam"
+   "tags": "rudiment flam",
+   "easy": [
+    {
+     "d": "rud-para"
+    }
+   ]
   },
   {
    "id": "rud-drag",
@@ -26373,7 +28456,12 @@
      "ex": "rud-dp2"
     }
    ],
-   "tags": "rudiment drag ruff"
+   "tags": "rudiment drag ruff",
+   "easy": [
+    {
+     "d": "rud-flam"
+    }
+   ]
   },
   {
    "id": "rud-rata",
@@ -26404,7 +28492,12 @@
      "ex": "rud-rata3"
     }
    ],
-   "tags": "rudiment ratamacue drag"
+   "tags": "rudiment ratamacue drag",
+   "easy": [
+    {
+     "d": "rud-drag"
+    }
+   ]
   },
   {
    "id": "rud-26",
@@ -26547,7 +28640,12 @@
      "ex": "kick-hiphop"
     }
    ],
-   "tags": "kick bas davul bass drum bassdrum 16 onaltılık sixteenth zestiende groove ayak voet foot"
+   "tags": "kick bas davul bass drum bassdrum 16 onaltılık sixteenth zestiende groove ayak voet foot",
+   "easy": [
+    {
+     "d": "hh16"
+    }
+   ]
   },
   {
    "id": "hh16",
@@ -26578,7 +28676,12 @@
      "ex": "hh16-4"
     }
    ],
-   "tags": "16 onaltılık sixteenth zestienden hi-hat hihat moeller groove alternating sırayla"
+   "tags": "16 onaltılık sixteenth zestienden hi-hat hihat moeller groove alternating sırayla",
+   "easy": [
+    {
+     "d": "groove24"
+    }
+   ]
   },
   {
    "id": "groove24",
@@ -26645,7 +28748,12 @@
      "ex": "groove-builder"
     }
    ],
-   "tags": "groove kur builder bouwen 2/4 parça stuk piece kombinasyon combine kendi own eigen"
+   "tags": "groove kur builder bouwen 2/4 parça stuk piece kombinasyon combine kendi own eigen",
+   "easy": [
+    {
+     "d": "acik-hh"
+    }
+   ]
   },
   {
    "id": "stiller",
@@ -26682,7 +28790,12 @@
      "ex": "stil-halftime-shuffle"
     }
    ],
-   "tags": "stil style stijl disko disco motown reggaeton soca dembow shuffle half-time halftime dörtlük kwarten quarter senkop groove"
+   "tags": "stil style stijl disko disco motown reggaeton soca dembow shuffle half-time halftime dörtlük kwarten quarter senkop groove",
+   "easy": [
+    {
+     "d": "temel-beat"
+    }
+   ]
   },
   {
    "id": "shuffle",
@@ -26732,7 +28845,12 @@
      "ex": "stil-halftime-shuffle"
     }
    ],
-   "tags": "shuffle triplet triool half-time purdie ghost blues"
+   "tags": "shuffle triplet triool half-time purdie ghost blues",
+   "easy": [
+    {
+     "d": "kick16"
+    }
+   ]
   },
   {
    "id": "bilinen",
@@ -26802,7 +28920,12 @@
      "ex": "bb-16-8"
     }
    ],
-   "tags": "common beats bilinen beat bekende beats şarkı song nummer red hot chili peppers rhcp californication scar tissue funk ghost ghostnoot shuffle 12/8 blues senkop syncope syncopation gesyncopeerd"
+   "tags": "common beats bilinen beat bekende beats şarkı song nummer red hot chili peppers rhcp californication scar tissue funk ghost ghostnoot shuffle 12/8 blues senkop syncope syncopation gesyncopeerd",
+   "easy": [
+    {
+     "d": "shuffle"
+    }
+   ]
   },
   {
    "id": "displaced",
@@ -26827,7 +28950,12 @@
      "ex": "disp-roxanne"
     }
    ],
-   "tags": "displaced verschoven kaydırılmış kayık backbeat roxanne police"
+   "tags": "displaced verschoven kaydırılmış kayık backbeat roxanne police",
+   "easy": [
+    {
+     "d": "bilinen"
+    }
+   ]
   },
   {
    "id": "aksak",
@@ -26867,7 +28995,12 @@
      "ex": "aksak-7-3"
     }
    ],
-   "tags": "odd time aksak oneven maatsoort 5/8 7/8 9/8 tek ölçü"
+   "tags": "odd time aksak oneven maatsoort 5/8 7/8 9/8 tek ölçü",
+   "easy": [
+    {
+     "d": "displaced"
+    }
+   ]
   },
   {
    "id": "okuma-1",
@@ -26921,7 +29054,12 @@
    ],
    "test": "oku-2-sinav",
    "tags": "okuma reading lezen nota etüt etude İkilik ve birlik nota Half and whole notes",
-   "theory": "nota-degerleri"
+   "theory": "nota-degerleri",
+   "easy": [
+    {
+     "d": "okuma-1"
+    }
+   ]
   },
   {
    "id": "okuma-3",
@@ -26948,7 +29086,12 @@
    ],
    "test": "oku-3-sinav",
    "tags": "okuma reading lezen nota etüt etude Sekizlik notalar Eighth notes",
-   "theory": "nota-degerleri"
+   "theory": "nota-degerleri",
+   "easy": [
+    {
+     "d": "okuma-2"
+    }
+   ]
   },
   {
    "id": "okuma-4",
@@ -26975,7 +29118,12 @@
    ],
    "test": "oku-4-sinav",
    "tags": "okuma reading lezen nota etüt etude Sekizlik sus Eighth rests",
-   "theory": "sus-noktali"
+   "theory": "sus-noktali",
+   "easy": [
+    {
+     "d": "okuma-3"
+    }
+   ]
   },
   {
    "id": "okuma-5",
@@ -27002,7 +29150,12 @@
    ],
    "test": "oku-5-sinav",
    "tags": "okuma reading lezen nota etüt etude Bağlı notalar Tied notes",
-   "theory": "nota-degerleri"
+   "theory": "nota-degerleri",
+   "easy": [
+    {
+     "d": "okuma-4"
+    }
+   ]
   },
   {
    "id": "okuma-6",
@@ -27029,7 +29182,12 @@
    ],
    "test": "oku-6-sinav",
    "tags": "okuma reading lezen nota etüt etude Noktalı dörtlük ve senkop Dotted quarter and syncopation",
-   "theory": "nota-degerleri"
+   "theory": "nota-degerleri",
+   "easy": [
+    {
+     "d": "okuma-5"
+    }
+   ]
   },
   {
    "id": "okuma-7",
@@ -27056,7 +29214,12 @@
    ],
    "test": "oku-7-sinav",
    "tags": "okuma reading lezen nota etüt etude Ölçüler: 3/4, 2/4 ve 5/4 Time signatures: 3/4, 2/4 and 5/4",
-   "theory": "nota-degerleri"
+   "theory": "nota-degerleri",
+   "easy": [
+    {
+     "d": "okuma-6"
+    }
+   ]
   },
   {
    "id": "okuma-8",
@@ -27083,7 +29246,12 @@
    ],
    "test": "oku-8-sinav",
    "tags": "okuma reading lezen nota etüt etude Onaltılıklar Sixteenth notes",
-   "theory": "nota-degerleri"
+   "theory": "nota-degerleri",
+   "easy": [
+    {
+     "d": "okuma-7"
+    }
+   ]
   },
   {
    "id": "okuma-9",
@@ -27110,7 +29278,12 @@
    ],
    "test": "oku-9-sinav",
    "tags": "okuma reading lezen nota etüt etude Sekizlik ve onaltılık Eighths and sixteenths",
-   "theory": "nota-degerleri"
+   "theory": "nota-degerleri",
+   "easy": [
+    {
+     "d": "okuma-8"
+    }
+   ]
   },
   {
    "id": "okuma-10",
@@ -27137,7 +29310,12 @@
    ],
    "test": "oku-10-sinav",
    "tags": "okuma reading lezen nota etüt etude Noktalı sekizlik Dotted eighth",
-   "theory": "nota-degerleri"
+   "theory": "nota-degerleri",
+   "easy": [
+    {
+     "d": "okuma-9"
+    }
+   ]
   },
   {
    "id": "okuma-11",
@@ -27164,7 +29342,12 @@
    ],
    "test": "oku-11-sinav",
    "tags": "okuma reading lezen nota etüt etude Onaltılık suslar Sixteenth rests",
-   "theory": "nota-degerleri"
+   "theory": "nota-degerleri",
+   "easy": [
+    {
+     "d": "okuma-10"
+    }
+   ]
   },
   {
    "id": "okuma-12",
@@ -27191,7 +29374,12 @@
    ],
    "test": "oku-12-sinav",
    "tags": "okuma reading lezen nota etüt etude Sekizlik triole Eighth-note triplets",
-   "theory": "sus-noktali"
+   "theory": "sus-noktali",
+   "easy": [
+    {
+     "d": "okuma-11"
+    }
+   ]
   },
   {
    "id": "okuma-13",
@@ -27218,7 +29406,12 @@
    ],
    "test": "oku-13-sinav",
    "tags": "okuma reading lezen nota etüt etude Onaltılık triole Sixteenth-note triplets",
-   "theory": "yapi-taslari"
+   "theory": "yapi-taslari",
+   "easy": [
+    {
+     "d": "okuma-12"
+    }
+   ]
   },
   {
    "id": "okuma-14",
@@ -27245,7 +29438,12 @@
    ],
    "test": "oku-14-sinav",
    "tags": "okuma reading lezen nota etüt etude 6/8 ölçü 6/8 time",
-   "theory": "nota-degerleri"
+   "theory": "nota-degerleri",
+   "easy": [
+    {
+     "d": "okuma-13"
+    }
+   ]
   },
   {
    "id": "okuma-15",
@@ -27272,7 +29470,12 @@
    ],
    "test": "oku-15-sinav",
    "tags": "okuma reading lezen nota etüt etude Aksan ve dinamik Accents and dynamics",
-   "theory": "nota-degerleri"
+   "theory": "nota-degerleri",
+   "easy": [
+    {
+     "d": "okuma-14"
+    }
+   ]
   },
   {
    "id": "okuma-16",
@@ -27299,7 +29502,12 @@
    ],
    "test": "oku-16-sinav",
    "tags": "okuma reading lezen nota etüt etude Süslemeli okuma: flam, drag, rulo Reading with ornaments: flam, drag, roll",
-   "theory": "sus-noktali"
+   "theory": "sus-noktali",
+   "easy": [
+    {
+     "d": "okuma-15"
+    }
+   ]
   },
   {
    "id": "okuma-karisik",
@@ -27339,7 +29547,12 @@
      "ex": "oku-bs-3"
     }
    ],
-   "tags": "okuma reading karışık gemengd mixed sınav toets test büyük grote big"
+   "tags": "okuma reading karışık gemengd mixed sınav toets test büyük grote big",
+   "easy": [
+    {
+     "d": "okuma-16"
+    }
+   ]
   },
   {
    "id": "ritim-solfej",
