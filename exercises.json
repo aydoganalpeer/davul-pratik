@@ -239,14 +239,14 @@
    "level": 1,
    "bpm": 80,
    "title": {
-    "tr": "Atak ve form çalışması",
-    "nl": "Fills en vorm",
-    "en": "Fills and form"
+    "tr": "İlk atağın, basit bir formla",
+    "nl": "Je eerste fill, met een simpele vorm",
+    "en": "Your first fill with a simple form"
    },
    "tip": {
-    "tr": "Cümle uzunluğunu ve atak tipini seç. Ölçüleri de say: atak her cümlenin son ölçüsünde gelir, sonra crash ile yeni cümleye başlarsın. Sayaca bakmadan ne zaman atak geleceğini hissetmeye çalış.",
-    "nl": "Kies de lengte van de zin en het soort fill. Tel ook de maten: de fill komt in de laatste maat van elke zin, daarna begin je met de crash aan een nieuwe zin. Probeer te voelen wanneer de fill komt, zonder naar de teller te kijken.",
-    "en": "Pick the phrase length and the kind of fill. Count the bars too: the fill comes in the last bar of each phrase, then you start the next phrase with the crash. Try to feel when the fill is coming without looking at the counter."
+    "tr": "İlk atak 3 ve 4'te dört sekizlik. Her adımda atak başka bir vuruşta başlar ve ölçünün sonuna kadar sürer: 2'de başlarsa altı, 1'de başlarsa sekiz sekizlik, yani bir ölçülük atak. Önce 2 ölçüde bir çal, rahatlayınca 4 ölçüde bire geç. Atak bitince crash ile yeni cümleye gir; ölçüleri sayarak ne zaman atak geleceğini hisset.",
+    "nl": "De eerste fill: vier achtsten op 3 en 4. Bij elke stap begint de fill op een andere tel en loopt hij door tot het eind van de maat: begint hij op 2, dan zijn het zes achtsten, op 1 acht, een fill van een hele maat. Speel eerst om de 2 maten, ga daarna naar om de 4. Na de fill begin je de nieuwe zin met de crash; tel de maten en voel wanneer de fill komt.",
+    "en": "The first fill: four eighth notes on 3 and 4. At each step the fill starts on another beat and runs to the end of the bar: starting on 2 it is six eighths, on 1 it is eight, a one-bar fill. Play it every 2 bars first, then every 4. After the fill, start the new phrase with the crash; count the bars and feel when the fill is coming."
    }
   },
   {
