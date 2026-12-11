@@ -561,7 +561,7 @@ function makeForm(o,len){
     b.SN[sub]='x';b.SN[3*sub]='x';b.BD[0]='x';b.BD[2*sub]='x';
     if(crash){b.CR[0]='x';b.HH[0]='-'}return b};
   const fb=groove(n===1),notes=[];
-  beats.forEach(bt=>{for(let s=bt*sub;s<(bt+1)*sub;s++){fb.HH[s]='-';fb.SN[s]='-';if(bt)fb.BD[s]='-'}
+  beats.forEach(bt=>{for(let s=bt*sub;s<(bt+1)*sub;s++){fb.HH[s]='-';fb.SN[s]='-';fb.BD[s]='-'}
     cell.forEach(p=>notes.push(bt*sub+p*sub/4))});
   notes.forEach((s,i)=>{const k=o.src==='toms'?(i<notes.length/3?'SN':i<2*notes.length/3?'T1':'FT'):'SN';fb[k][s]='x'});
   const bars=[];for(let i=0;i<n-1;i++)bars.push(groove(i===0));bars.push(fb);
