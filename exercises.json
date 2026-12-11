@@ -10765,7 +10765,11 @@
     },
     {
      "ex": "vultures",
-     "name": "Vultures (John Mayer)"
+     "name": "Vultures (John Mayer)",
+     "bars": [
+      1,
+      2
+     ]
     },
     {
      "ex": "open-hh"
