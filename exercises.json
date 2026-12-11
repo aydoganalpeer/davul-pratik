@@ -7320,12 +7320,64 @@
       14.57
      ],
      [
+      1,
+      16.514
+     ],
+     [
+      2,
+      18.457
+     ],
+     [
+      3,
+      20.401
+     ],
+     [
       4,
       22.345
      ],
      [
+      5,
+      24.319
+     ],
+     [
+      6,
+      26.293
+     ],
+     [
+      7,
+      28.266
+     ],
+     [
+      8,
+      30.24
+     ],
+     [
+      9,
+      32.214
+     ],
+     [
+      10,
+      34.188
+     ],
+     [
+      11,
+      36.161
+     ],
+     [
+      12,
+      38.135
+     ],
+     [
       13,
       40.109
+     ],
+     [
+      14,
+      42.061
+     ],
+     [
+      15,
+      44.012
      ],
      [
       16,
@@ -7340,12 +7392,32 @@
       49.9
      ],
      [
+      19,
+      51.875
+     ],
+     [
+      20,
+      53.849
+     ],
+     [
       21,
       55.824
      ],
      [
+      22,
+      57.787
+     ],
+     [
+      23,
+      59.751
+     ],
+     [
       24,
       61.714
+     ],
+     [
+      25,
+      63.696
      ],
      [
       26,
@@ -7354,6 +7426,10 @@
      [
       27,
       67.704
+     ],
+     [
+      28,
+      69.651
      ],
      [
       29,
@@ -7368,12 +7444,24 @@
       75.531
      ],
      [
+      32,
+      77.503
+     ],
+     [
+      33,
+      79.474
+     ],
+     [
       34,
       81.446
      ],
      [
       35,
       83.405
+     ],
+     [
+      36,
+      85.35
      ],
      [
       37,
@@ -7384,8 +7472,24 @@
       89.328
      ],
      [
+      39,
+      91.266
+     ],
+     [
+      40,
+      93.203
+     ],
+     [
       41,
       95.141
+     ],
+     [
+      42,
+      97.086
+     ],
+     [
+      43,
+      99.032
      ],
      [
       44,
@@ -7396,20 +7500,52 @@
       102.875
      ],
      [
+      46,
+      104.821
+     ],
+     [
+      47,
+      106.766
+     ],
+     [
       48,
       108.712
+     ],
+     [
+      49,
+      110.667
      ],
      [
       50,
       112.622
      ],
      [
+      51,
+      114.584
+     ],
+     [
+      52,
+      116.547
+     ],
+     [
       53,
       118.509
      ],
      [
+      54,
+      120.461
+     ],
+     [
       55,
       122.413
+     ],
+     [
+      56,
+      124.371
+     ],
+     [
+      57,
+      126.328
      ],
      [
       58,
@@ -7424,6 +7560,18 @@
       132.192
      ],
      [
+      61,
+      134.134
+     ],
+     [
+      62,
+      136.076
+     ],
+     [
+      63,
+      138.018
+     ],
+     [
       64,
       139.96
      ],
@@ -7436,6 +7584,10 @@
       143.887
      ],
      [
+      67,
+      145.851
+     ],
+     [
       68,
       147.816
      ],
@@ -7444,12 +7596,52 @@
       149.77
      ],
      [
+      70,
+      151.755
+     ],
+     [
+      71,
+      153.741
+     ],
+     [
       72,
       155.726
      ],
      [
+      73,
+      157.664
+     ],
+     [
+      74,
+      159.602
+     ],
+     [
+      75,
+      161.54
+     ],
+     [
+      76,
+      163.479
+     ],
+     [
+      77,
+      165.417
+     ],
+     [
+      78,
+      167.355
+     ],
+     [
       79,
       169.293
+     ],
+     [
+      80,
+      171.226
+     ],
+     [
+      81,
+      173.16
      ],
      [
       82,
@@ -7480,32 +7672,80 @@
       186.865
      ],
      [
+      89,
+      188.778
+     ],
+     [
+      90,
+      190.69
+     ],
+     [
+      91,
+      192.603
+     ],
+     [
       92,
       194.516
+     ],
+     [
+      93,
+      196.492
      ],
      [
       94,
       198.468
      ],
      [
+      95,
+      200.487
+     ],
+     [
+      96,
+      202.507
+     ],
+     [
+      97,
+      203.516
+     ],
+     [
+      98,
+      205.536
+     ],
+     [
+      99,
+      207.555
+     ],
+     [
+      100,
+      209.574
+     ],
+     [
       101,
-      212.603
+      211.593
      ],
      [
       102,
-      214.553
+      213.578
      ],
      [
       103,
-      216.48
+      215.517
+     ],
+     [
+      104,
+      217.433
+     ],
+     [
+      105,
+      219.34
      ],
      [
       106,
-      222.2
+      221.247
      ],
      [
       107,
-      224.13
+      223.165
      ],
      [
       108,
@@ -7520,12 +7760,24 @@
       228.963
      ],
      [
+      111,
+      230.887
+     ],
+     [
       112,
       232.811
      ],
      [
       113,
       234.72
+     ],
+     [
+      114,
+      236.648
+     ],
+     [
+      115,
+      238.575
      ],
      [
       116,
@@ -7538,14 +7790,6 @@
      [
       118,
       244.361
-     ],
-     [
-      119,
-      246.256
-     ],
-     [
-      128,
-      263.547
      ]
     ]
    },
@@ -7555,9 +7799,9 @@
     "en": "Livin' on a Prayer"
    },
    "tip": {
-    "tr": "Kıtalarda hi-hat sekizlik, nakaratta dörtlük. Ön nakaratın sonunda dörtlük triplet: iki vuruşa üç eşit vuruş, trampet ve yer tomu birlikte. Köprüden sonra bir ölçü 2/4: iki vuruşa üç eşit vuruş (dörtlük triplet), sonra nakarata gir. Şarkı burada çalma sırasıyla yazıldı (D.C. al Coda açılmış hali); bölüm düğmeleriyle istediğin yere atla.",
-    "nl": "In de coupletten achtsten op de hi-hat, in het refrein kwarten. Aan het eind van de pre-chorus een kwarttriool: drie gelijke slagen over twee tellen, snare en floortom samen. Na de bridge één maat 2/4: drie gelijke slagen over twee tellen (kwarttriool), dan het refrein in. Het nummer staat hier in speelvolgorde (D.C. al Coda uitgeschreven); spring met de deelknoppen naar waar je wilt.",
-    "en": "Eighths on the hi-hat in the verses, quarters in the chorus. At the end of the pre-chorus a quarter-note triplet: three even hits over two beats, snare and floor tom together. After the bridge one bar of 2/4: three even hits over two beats (quarter-note triplet), then into the chorus. The song is written here in playing order (D.C. al Coda written out); jump anywhere with the section buttons."
+    "tr": "Kıtalarda hi-hat sekizlik, nakaratta dörtlük. Ön nakaratın sonunda dörtlük triplet: iki vuruşa üç eşit vuruş, trampet ve yer tomu birlikte. Köprüden sonra bir ölçü 2/4: iki vuruşa üç eşit vuruş (dörtlük triplet), sonra nakarata gir. Şarkı burada albümdeki çalma sırasıyla yazıldı; bölüm düğmeleriyle istediğin yere atla.",
+    "nl": "In de coupletten achtsten op de hi-hat, in het refrein kwarten. Aan het eind van de pre-chorus een kwarttriool: drie gelijke slagen over twee tellen, snare en floortom samen. Na de bridge één maat 2/4: drie gelijke slagen over twee tellen (kwarttriool), dan het refrein in. Het nummer staat hier in de speelvolgorde van het album; spring met de deelknoppen naar waar je wilt.",
+    "en": "Eighths on the hi-hat in the verses, quarters in the chorus. At the end of the pre-chorus a quarter-note triplet: three even hits over two beats, snare and floor tom together. After the bridge one bar of 2/4: three even hits over two beats (quarter-note triplet), then into the chorus. The song is written here in the album’s playing order; jump anywhere with the section buttons."
    },
    "lines": [
     {
@@ -7588,6 +7832,16 @@
        "SN": "----x-------x---",
        "BD": "x-------x-----x-",
        "CR": "x---------------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-------"
+      },
+      {
+       "HH": "x-x-x-x-x-x-x-x-",
+       "SN": "----x-------x---",
+       "BD": "x-------x-----x-"
       },
       {
        "HH": "x-x-x-x-x-x-x-x-",
@@ -7847,9 +8101,9 @@
     },
     {
      "name": {
-      "tr": "Ara (D.C. al Coda)",
-      "nl": "Tussenstuk (D.C. al Coda)",
-      "en": "Link (D.C. al Coda)"
+      "tr": "Ara",
+      "nl": "Tussenstuk",
+      "en": "Link"
      },
      "bars": [
       {
@@ -7864,84 +8118,6 @@
        "BD": "x-------x-------"
       }
      ]
-    },
-    {
-     "name": {
-      "tr": "Giriş (D.C.)",
-      "nl": "Intro (D.C.)",
-      "en": "Intro (D.C.)"
-     },
-     "bars": [
-      {
-       "SN": "--------xxxxx-x-"
-      },
-      {
-       "HH": "--x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-----x-",
-       "CR": "x---------------"
-      },
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-------"
-      },
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-----x-"
-      },
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-------"
-      },
-      {
-       "HH": "--x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-----x-",
-       "CR": "x---------------"
-      },
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-------"
-      },
-      {
-       "HH": "--x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-----x-",
-       "CR": "x---------------"
-      },
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-------"
-      },
-      {
-       "HH": "--x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-----x-",
-       "CR": "x---------------"
-      },
-      {
-       "HH": "x-x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-------"
-      },
-      {
-       "HH": "--x-x-x-x-x-x-x-",
-       "SN": "----x-------x---",
-       "BD": "x-------x-------",
-       "CR": "x---------------"
-      },
-      {
-       "HH": "x-x-x-x-x-x-----",
-       "SN": "x-----x-----f---",
-       "BD": "--x-x---x-x-----"
-      }
-     ],
-     "st": "        RLRLR L                                                                                                                                                                                                 "
     },
     {
      "name": {
@@ -8097,9 +8273,9 @@
     },
     {
      "name": {
-      "tr": "Nakarat 2 (To Coda)",
-      "nl": "Refrein 2 (To Coda)",
-      "en": "Chorus 2 (To Coda)"
+      "tr": "Nakarat 2",
+      "nl": "Refrein 2",
+      "en": "Chorus 2"
      },
      "bars": [
       {
@@ -8150,9 +8326,9 @@
     },
     {
      "name": {
-      "tr": "Coda",
-      "nl": "Coda",
-      "en": "Coda"
+      "tr": "Ara 2",
+      "nl": "Tussenstuk 2",
+      "en": "Link 2"
      },
      "bars": [
       {
@@ -10761,6 +10937,745 @@
    ]
   },
   {
+   "id": "like-a-stone",
+   "cat": "sarki",
+   "artist": "Audioslave",
+   "genre": "rock",
+   "song": true,
+   "start": 0,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 108,
+   "goal": 108,
+   "title": {
+    "tr": "Like a Stone",
+    "nl": "Like a Stone",
+    "en": "Like a Stone"
+   },
+   "tip": {
+    "tr": "Bütün şarkı tek bir groove: hi-hat sekizlik, trampet 2 ve 4'te, kick 1, 3 ve 3'ün “ve”sinde. Nakarat, ara ve solo crash'le başlar; yeni bölümden önceki ölçünün son sekizliğinde (4'ün “ve”si) hi-hat açılır. Gitar solosunda aynı groove'u hi-hat yerine yer tomunda çal. Üçüncü kıta sakin: önce sadece 1'de kick ve uzun sus, sonra dörtlük hi-hat ve 1'de kick (ölçü aşırı 4'ün “ve”sinde de). Son nakarattan önce iki ölçü trampet, yer tomu ve kick sekizlik, gittikçe güçlenerek. Bölüm düğmeleriyle istediğin yere atla.",
+    "nl": "Het hele nummer is één groove: achtsten op de hi-hat, snare op 2 en 4, kick op 1, 3 en 3-en. Refrein, tussenstuk en solo beginnen met een crash; in de maat vóór een nieuw deel gaat de hi-hat open op de laatste achtste (4-en). In de gitaarsolo speel je dezelfde groove op de floortom in plaats van de hi-hat. Couplet 3 is rustig: eerst alleen een kick op 1 en een lange rust, dan kwarten op de hi-hat met een kick op 1 (om de maat ook op 4-en). Vóór het laatste refrein twee maten achtsten op snare, floortom en kick, steeds harder. Spring met de knoppen naar elk deel.",
+    "en": "The whole song is one groove: eighths on the hi-hat, snare on 2 and 4, kick on 1, 3 and the “and” of 3. The chorus, interlude and solo start with a crash; in the bar before a new section the hi-hat opens on the last eighth (the “and” of 4). In the guitar solo, play the same groove on the floor tom instead of the hi-hat. Verse 3 is quiet: first just a kick on 1 and a long rest, then quarters on the hi-hat with a kick on 1 (every other bar also on the “and” of 4). Before the last chorus, two bars of eighths on snare, floor tom and kick, getting louder. Jump anywhere with the section buttons."
+   },
+   "ytq": "Audioslave Like a Stone",
+   "lines": [
+    {
+     "name": {
+      "tr": "Giriş",
+      "nl": "Intro",
+      "en": "Intro"
+     },
+     "bars": [
+      {
+       "CR": "x-------",
+       "HH": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kıta 1",
+      "nl": "Couplet 1",
+      "en": "Verse 1"
+     },
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxo",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Nakarat 1",
+      "nl": "Refrein 1",
+      "en": "Chorus 1"
+     },
+     "bars": [
+      {
+       "CR": "x-------",
+       "HH": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxo",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Ara",
+      "nl": "Tussenstuk",
+      "en": "Interlude"
+     },
+     "bars": [
+      {
+       "CR": "x-------",
+       "HH": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxo",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kıta 2",
+      "nl": "Couplet 2",
+      "en": "Verse 2"
+     },
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxo",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Nakarat 2",
+      "nl": "Refrein 2",
+      "en": "Chorus 2"
+     },
+     "bars": [
+      {
+       "CR": "x-------",
+       "HH": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxo-",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Gitar solosu",
+      "nl": "Gitaarsolo",
+      "en": "Guitar solo"
+     },
+     "bars": [
+      {
+       "CR": "x-------",
+       "FT": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "FT": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "FT": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "FT": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "FT": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "FT": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "FT": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "FT": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "FT": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "FT": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "FT": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "FT": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "FT": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "FT": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "FT": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "FT": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kıta 3 (sakin)",
+      "nl": "Couplet 3 (rustig)",
+      "en": "Verse 3 (quiet)"
+     },
+     "bars": [
+      {
+       "BD": "x-------"
+      },
+      {
+       "mr": 7
+      },
+      {
+       "CR": "x-------",
+       "HH": "--x-x-x-",
+       "BD": "x------x"
+      },
+      {
+       "HH": "x-x-x-x-",
+       "BD": "x-------"
+      },
+      {
+       "HH": "x-x-x-x-",
+       "BD": "x------x"
+      },
+      {
+       "HH": "x-x-x-x-",
+       "BD": "x-------"
+      },
+      {
+       "HH": "x-x-x-x-",
+       "BD": "x------x"
+      },
+      {
+       "HH": "x-x-x-x-",
+       "BD": "x-------"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Yükseliş",
+      "nl": "Opbouw",
+      "en": "Build-up"
+     },
+     "bars": [
+      {
+       "CR": "x-------",
+       "SN": "xxxxxxxx",
+       "FT": "-xxxxxxx",
+       "BD": "xxxxxxxx",
+       "txt": "cresc."
+      },
+      {
+       "SN": "xxxxxxxx",
+       "FT": "xxxxxxxx",
+       "BD": "xxxxxxxx"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Nakarat 3",
+      "nl": "Refrein 3",
+      "en": "Chorus 3"
+     },
+     "bars": [
+      {
+       "CR": "x-------",
+       "HH": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Bitiş",
+      "nl": "Slot",
+      "en": "Ending"
+     },
+     "bars": [
+      {
+       "CR": "x-------",
+       "HH": "-xxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxo-",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "CR": "x-------",
+       "BD": "x-------"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "beat-a",
    "cat": "temel",
    "level": 1,
@@ -12910,9 +13825,9 @@
     "en": "Ratamacue preparation"
    },
    "tip": {
-    "tr": "Drag’siz: onaltılık triplet + aksanlı sekizlik. “1 la li ve”, aksan “ve”de. Bunu rahat çalınca ilk notaya drag ekle.",
-    "nl": "Zonder drag: zestiende triool + achtste met accent. “1 la li en”, het accent op “en”. Gaat dit makkelijk, zet dan een drag op de eerste noot.",
-    "en": "Without the drag: sixteenth triplet + accented eighth. “1 la li and”, accent on “and”. When this feels easy, add a drag to the first note."
+    "tr": "Drag’siz: onaltılık triplet + aksanlı sekizlik. “1 trip let ve”, aksan “ve”de. Bunu rahat çalınca ilk notaya drag ekle.",
+    "nl": "Zonder drag: zestiende triool + achtste met accent. “1 trip let en”, het accent op “en”. Gaat dit makkelijk, zet dan een drag op de eerste noot.",
+    "en": "Without the drag: sixteenth triplet + accented eighth. “1 trip let and”, accent on “and”. When this feels easy, add a drag to the first note."
    },
    "lines": [
     {
@@ -14806,8 +15721,8 @@
     "en": "Shuffle"
    },
    "tip": {
-    "tr": "Her vuruş üçe bölünür (triplet); hi-hat ortadaki notayı atlar: “1 – li, 2 – li”. Uzun–kısa, sallanan bir his. Kick 1 ve 3’te, trampet 2 ve 4’te.",
-    "nl": "Elke tel wordt in drieën verdeeld (triool); de hi-hat slaat de middelste noot over: “1 – li, 2 – li”. Een swingend lang–kort gevoel. Kick op 1 en 3, snare op 2 en 4.",
+    "tr": "Her vuruş üçe bölünür (triplet); hi-hat ortadaki notayı atlar: “1 – let, 2 – let”. Uzun–kısa, sallanan bir his. Kick 1 ve 3’te, trampet 2 ve 4’te.",
+    "nl": "Elke tel wordt in drieën verdeeld (triool); de hi-hat slaat de middelste noot over: “1 – let, 2 – let”. Een swingend lang–kort gevoel. Kick op 1 en 3, snare op 2 en 4.",
     "en": "Every beat is split in three (triplets); the hi-hat skips the middle note: “1 – let, 2 – let”. A swinging long–short feel. Kick on 1 and 3, snare on 2 and 4."
    },
    "lines": [
@@ -14836,9 +15751,9 @@
     "en": "From triplets to shuffle"
    },
    "tip": {
-    "tr": "1. ölçüde hi-hat’te bütün üçlemeler: her vuruşa üç eşit nota, “1 la li, 2 la li…”. 2. ölçüde ortadaki notayı boş bırak (sus): “1 – li, 2 – li…”. İşte shuffle: uzun–kısa, sallanan bir his. Sadece sağ elle hi-hat.",
-    "nl": "In maat 1 alle triolen op de hi-hat: drie gelijke noten per tel, “1 la li, 2 la li…”. In maat 2 laat je de middelste noot weg (rust): “1 – li, 2 – li…”. Dat is de shuffle: een swingend lang–kort gevoel. Alleen de rechterhand op de hi-hat.",
-    "en": "In bar 1, all the triplets on the hi-hat: three even notes per beat, “1 la li, 2 la li…”. In bar 2, leave the middle note out (a rest): “1 – li, 2 – li…”. That is the shuffle: a swinging long–short feel. Right hand only, on the hi-hat."
+    "tr": "1. ölçüde hi-hat’te bütün üçlemeler: her vuruşa üç eşit nota, “1 trip let, 2 trip let…”. 2. ölçüde ortadaki notayı boş bırak (sus): “1 – let, 2 – let…”. İşte shuffle: uzun–kısa, sallanan bir his. Sadece sağ elle hi-hat. Sonraki egzersizlerde sus yazılmaz: triplet içinde dörtlük + sekizlik olarak yazılır, aynı ritim.",
+    "nl": "In maat 1 alle triolen op de hi-hat: drie gelijke noten per tel, “1 trip let, 2 trip let…”. In maat 2 laat je de middelste noot weg (rust): “1 – let, 2 – let…”. Dat is de shuffle: een swingend lang–kort gevoel. Alleen de rechterhand op de hi-hat. In de volgende oefeningen staat de rust er niet: kwart + achtste in de triool, hetzelfde ritme.",
+    "en": "In bar 1, all the triplets on the hi-hat: three even notes per beat, “1 trip let, 2 trip let…”. In bar 2, leave the middle note out (a rest): “1 – let, 2 – let…”. That is the shuffle: a swinging long–short feel. Right hand only, on the hi-hat. In the next exercises the rest isn’t written: quarter + eighth inside the triplet, the same rhythm."
    },
    "lines": [
     {
@@ -14847,7 +15762,7 @@
        "HH": "xxxxxxxxxxxx"
       },
       {
-       "HH": "x-xx-xx-xx-x"
+       "HH": "x.xx.xx.xx.x"
       }
      ]
     }
