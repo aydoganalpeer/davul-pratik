@@ -10,9 +10,23 @@
     "en": "Reading (snare)"
    },
    "desc": {
-    "tr": "16 seviye: dörtlükten bağlı notalara, triole, 6/8, aksan ve süslere. Her seviyede iki etüt ve sınav, her seferinde yeni nota. Sonunda karışık okuma ve büyük sınavlar; başta figürleri kendin seçtiğin ritim egzersizi.",
-    "nl": "16 niveaus: van kwartnoten tot overgebonden noten, triolen, 6/8, accenten en versieringen. Per niveau twee etudes en een toets, steeds nieuwe noten. Aan het eind gemengd lezen en grote toetsen; vooraan een ritmeoefening waarin je zelf de figuren kiest.",
-    "en": "16 levels: from quarter notes to ties, triplets, 6/8, accents and ornaments. Each level has two etudes and a test, new notes every time. At the end mixed reading and big tests; at the start a rhythm exercise where you pick the figures."
+    "tr": "16 seviye: dörtlükten bağlı notalara, triole, 6/8, aksan ve süslere. Her seviyede iki etüt ve sınav, her seferinde yeni nota. Sonunda karışık okuma ve büyük sınavlar.",
+    "nl": "16 niveaus: van kwartnoten tot overgebonden noten, triolen, 6/8, accenten en versieringen. Per niveau twee etudes en een toets, steeds nieuwe noten. Aan het eind gemengd lezen en grote toetsen.",
+    "en": "16 levels: from quarter notes to ties, triplets, 6/8, accents and ornaments. Each level has two etudes and a test, new notes every time. At the end mixed reading and big tests."
+   }
+  },
+  {
+   "id": "solfej",
+   "mode": "pro",
+   "name": {
+    "tr": "Ritmik solfej",
+    "nl": "Ritmische solfège",
+    "en": "Rhythmic solfège"
+   },
+   "desc": {
+    "tr": "Ritmi alkışla, söyle ve çal: dörtlükten triole figür grupları, her seferinde yeni ritim. Figürleri kendin de seçebilirsin.",
+    "nl": "Klap, zeg en speel ritmes: groepen figuren van kwartnoot tot triool, steeds een nieuw ritme. Je kunt de figuren ook zelf kiezen.",
+    "en": "Clap, say and play rhythms: groups of figures from quarter notes to triplets, a new rhythm every time. You can pick the figures yourself too."
    }
   },
   {
@@ -14932,8 +14946,199 @@
    "test": true
   },
   {
+   "id": "solfej-1",
+   "cat": "solfej",
+   "builder": "rhythm",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "preset": [
+    "q",
+    "qr"
+   ],
+   "title": {
+    "tr": "Dörtlük nota ve dörtlük sus",
+    "nl": "Kwartnoten en kwartrusten",
+    "en": "Quarter notes and rests"
+   },
+   "tip": {
+    "tr": "Bu figürlerle her basışta yeni bir ritim gelir. Önce dinle, sonra alkışla ve sayarak söyle (“1 e ve a”) ya da “ta” diye seslendir. Ses “Alkış”ta; istersen “Trampet”e geçip çal. Davul sesini kapatıp sadece tıkla da oku: söyleyebildiğin ritmi çalabilirsin. Figürleri de değiştirebilirsin.",
+    "nl": "Met deze figuren komt er elke keer een nieuw ritme. Luister eerst, klap het dan en zeg het met de tellen (“1 e en a”) of zing het op “ta”. Het geluid staat op “Klappen”; wil je spelen, kies dan “Snare”. Lees het ook met alleen de klik: wat je kunt zeggen, kun je spelen. Je kunt de figuren ook veranderen.",
+    "en": "A new rhythm with these figures every time. Listen first, then clap it and say it with the counts (“1 e and a”) or sing it on “ta”. The sound is set to “Clap”; switch to “Snare” to play it. Also read it with only the click: if you can say it, you can play it. You can change the figures too."
+   }
+  },
+  {
+   "id": "solfej-2",
+   "cat": "solfej",
+   "builder": "rhythm",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "preset": [
+    "q",
+    "qr",
+    "h",
+    "hr",
+    "w"
+   ],
+   "title": {
+    "tr": "İkilik ve birlik nota",
+    "nl": "Halve en hele noten",
+    "en": "Half and whole notes"
+   },
+   "tip": {
+    "tr": "Bu figürlerle her basışta yeni bir ritim gelir. Önce dinle, sonra alkışla ve sayarak söyle (“1 e ve a”) ya da “ta” diye seslendir. Ses “Alkış”ta; istersen “Trampet”e geçip çal. Davul sesini kapatıp sadece tıkla da oku: söyleyebildiğin ritmi çalabilirsin. Figürleri de değiştirebilirsin.",
+    "nl": "Met deze figuren komt er elke keer een nieuw ritme. Luister eerst, klap het dan en zeg het met de tellen (“1 e en a”) of zing het op “ta”. Het geluid staat op “Klappen”; wil je spelen, kies dan “Snare”. Lees het ook met alleen de klik: wat je kunt zeggen, kun je spelen. Je kunt de figuren ook veranderen.",
+    "en": "A new rhythm with these figures every time. Listen first, then clap it and say it with the counts (“1 e and a”) or sing it on “ta”. The sound is set to “Clap”; switch to “Snare” to play it. Also read it with only the click: if you can say it, you can play it. You can change the figures too."
+   }
+  },
+  {
+   "id": "solfej-3",
+   "cat": "solfej",
+   "builder": "rhythm",
+   "notation": "read",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 65,
+   "goal": 105,
+   "preset": [
+    "q",
+    "qr",
+    "e",
+    "er"
+   ],
+   "title": {
+    "tr": "Sekizlikler",
+    "nl": "Achtsten",
+    "en": "Eighth notes"
+   },
+   "tip": {
+    "tr": "Bu figürlerle her basışta yeni bir ritim gelir. Önce dinle, sonra alkışla ve sayarak söyle (“1 e ve a”) ya da “ta” diye seslendir. Ses “Alkış”ta; istersen “Trampet”e geçip çal. Davul sesini kapatıp sadece tıkla da oku: söyleyebildiğin ritmi çalabilirsin. Figürleri de değiştirebilirsin.",
+    "nl": "Met deze figuren komt er elke keer een nieuw ritme. Luister eerst, klap het dan en zeg het met de tellen (“1 e en a”) of zing het op “ta”. Het geluid staat op “Klappen”; wil je spelen, kies dan “Snare”. Lees het ook met alleen de klik: wat je kunt zeggen, kun je spelen. Je kunt de figuren ook veranderen.",
+    "en": "A new rhythm with these figures every time. Listen first, then clap it and say it with the counts (“1 e and a”) or sing it on “ta”. The sound is set to “Clap”; switch to “Snare” to play it. Also read it with only the click: if you can say it, you can play it. You can change the figures too."
+   }
+  },
+  {
+   "id": "solfej-4",
+   "cat": "solfej",
+   "builder": "rhythm",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 65,
+   "goal": 105,
+   "preset": [
+    "q",
+    "qr",
+    "e",
+    "er",
+    "dq",
+    "syn"
+   ],
+   "title": {
+    "tr": "Senkop ve noktalı dörtlük",
+    "nl": "Syncope en gepunteerde kwart",
+    "en": "Syncopation and dotted quarter"
+   },
+   "tip": {
+    "tr": "Bu figürlerle her basışta yeni bir ritim gelir. Önce dinle, sonra alkışla ve sayarak söyle (“1 e ve a”) ya da “ta” diye seslendir. Ses “Alkış”ta; istersen “Trampet”e geçip çal. Davul sesini kapatıp sadece tıkla da oku: söyleyebildiğin ritmi çalabilirsin. Figürleri de değiştirebilirsin.",
+    "nl": "Met deze figuren komt er elke keer een nieuw ritme. Luister eerst, klap het dan en zeg het met de tellen (“1 e en a”) of zing het op “ta”. Het geluid staat op “Klappen”; wil je spelen, kies dan “Snare”. Lees het ook met alleen de klik: wat je kunt zeggen, kun je spelen. Je kunt de figuren ook veranderen.",
+    "en": "A new rhythm with these figures every time. Listen first, then clap it and say it with the counts (“1 e and a”) or sing it on “ta”. The sound is set to “Clap”; switch to “Snare” to play it. Also read it with only the click: if you can say it, you can play it. You can change the figures too."
+   }
+  },
+  {
+   "id": "solfej-5",
+   "cat": "solfej",
+   "builder": "rhythm",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "preset": [
+    "q",
+    "e",
+    "s",
+    "ess",
+    "sse"
+   ],
+   "title": {
+    "tr": "Onaltılıklar",
+    "nl": "Zestienden",
+    "en": "Sixteenth notes"
+   },
+   "tip": {
+    "tr": "Bu figürlerle her basışta yeni bir ritim gelir. Önce dinle, sonra alkışla ve sayarak söyle (“1 e ve a”) ya da “ta” diye seslendir. Ses “Alkış”ta; istersen “Trampet”e geçip çal. Davul sesini kapatıp sadece tıkla da oku: söyleyebildiğin ritmi çalabilirsin. Figürleri de değiştirebilirsin.",
+    "nl": "Met deze figuren komt er elke keer een nieuw ritme. Luister eerst, klap het dan en zeg het met de tellen (“1 e en a”) of zing het op “ta”. Het geluid staat op “Klappen”; wil je spelen, kies dan “Snare”. Lees het ook met alleen de klik: wat je kunt zeggen, kun je spelen. Je kunt de figuren ook veranderen.",
+    "en": "A new rhythm with these figures every time. Listen first, then clap it and say it with the counts (“1 e and a”) or sing it on “ta”. The sound is set to “Clap”; switch to “Snare” to play it. Also read it with only the click: if you can say it, you can play it. You can change the figures too."
+   }
+  },
+  {
+   "id": "solfej-6",
+   "cat": "solfej",
+   "builder": "rhythm",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 55,
+   "goal": 95,
+   "preset": [
+    "e",
+    "s",
+    "des",
+    "ses",
+    "sr"
+   ],
+   "title": {
+    "tr": "Noktalı sekizlik ve onaltılık sus",
+    "nl": "Gepunteerde achtste en zestiende rust",
+    "en": "Dotted eighth and sixteenth rests"
+   },
+   "tip": {
+    "tr": "Bu figürlerle her basışta yeni bir ritim gelir. Önce dinle, sonra alkışla ve sayarak söyle (“1 e ve a”) ya da “ta” diye seslendir. Ses “Alkış”ta; istersen “Trampet”e geçip çal. Davul sesini kapatıp sadece tıkla da oku: söyleyebildiğin ritmi çalabilirsin. Figürleri de değiştirebilirsin.",
+    "nl": "Met deze figuren komt er elke keer een nieuw ritme. Luister eerst, klap het dan en zeg het met de tellen (“1 e en a”) of zing het op “ta”. Het geluid staat op “Klappen”; wil je spelen, kies dan “Snare”. Lees het ook met alleen de klik: wat je kunt zeggen, kun je spelen. Je kunt de figuren ook veranderen.",
+    "en": "A new rhythm with these figures every time. Listen first, then clap it and say it with the counts (“1 e and a”) or sing it on “ta”. The sound is set to “Clap”; switch to “Snare” to play it. Also read it with only the click: if you can say it, you can play it. You can change the figures too."
+   }
+  },
+  {
+   "id": "solfej-7",
+   "cat": "solfej",
+   "builder": "rhythm",
+   "notation": "read",
+   "level": 2,
+   "ts": "4/4",
+   "sub": 4,
+   "bpm": 60,
+   "goal": 100,
+   "preset": [
+    "q",
+    "qr",
+    "tri"
+   ],
+   "title": {
+    "tr": "Triole",
+    "nl": "Triolen",
+    "en": "Triplets"
+   },
+   "tip": {
+    "tr": "Bu figürlerle her basışta yeni bir ritim gelir. Önce dinle, sonra alkışla ve sayarak söyle (“1 e ve a”) ya da “ta” diye seslendir. Ses “Alkış”ta; istersen “Trampet”e geçip çal. Davul sesini kapatıp sadece tıkla da oku: söyleyebildiğin ritmi çalabilirsin. Figürleri de değiştirebilirsin.",
+    "nl": "Met deze figuren komt er elke keer een nieuw ritme. Luister eerst, klap het dan en zeg het met de tellen (“1 e en a”) of zing het op “ta”. Het geluid staat op “Klappen”; wil je spelen, kies dan “Snare”. Lees het ook met alleen de klik: wat je kunt zeggen, kun je spelen. Je kunt de figuren ook veranderen.",
+    "en": "A new rhythm with these figures every time. Listen first, then clap it and say it with the counts (“1 e and a”) or sing it on “ta”. The sound is set to “Clap”; switch to “Snare” to play it. Also read it with only the click: if you can say it, you can play it. You can change the figures too."
+   }
+  },
+  {
    "id": "ritim-sec",
-   "cat": "okuma",
+   "cat": "solfej",
    "builder": "rhythm",
    "notation": "read",
    "level": 1,
@@ -14941,15 +15146,21 @@
    "sub": 4,
    "bpm": 70,
    "goal": 110,
+   "preset": [
+    "q",
+    "qr",
+    "e",
+    "s"
+   ],
    "title": {
-    "tr": "Ritim egzersizi: figürleri sen seç",
-    "nl": "Ritmeoefening: kies zelf de figuren",
-    "en": "Rhythm exercise: pick the figures"
+    "tr": "Kendin seç: hangi figürler gelsin?",
+    "nl": "Kies zelf: welke figuren?",
+    "en": "Pick your own: which figures?"
    },
    "tip": {
-    "tr": "Hangi figürlerin geleceğini seç; her basışta o figürlerle yeni bir ritim gelir. Trampette yazıyor ama sadece çalmak zorunda değilsin: önce alkışla, sonra sayarak söyle (“1 e ve a”) ya da “ta” diye seslendir. Davul sesini kapatıp sadece tıkla oku. Söyleyebildiğin ritmi çalabilirsin.",
-    "nl": "Kies welke figuren er komen; elke keer komt er een nieuw ritme met die figuren. Het staat op de snare, maar je hoeft het niet alleen te spelen: klap het eerst, zeg het dan met de tellen (“1 e en a”) of zing het op “ta”. Zet het drumgeluid uit en lees alleen met de klik. Wat je kunt zeggen, kun je spelen.",
-    "en": "Pick which figures come up; every press gives a new rhythm with them. It’s written for snare, but you don’t only have to play it: clap it first, then say it with the counts (“1 e and a”) or sing it on “ta”. Turn the drum sound off and read with only the click. If you can say it, you can play it."
+    "tr": "Hangi figürlerin geleceğini seç; örneğin sadece dörtlük nota, dörtlük sus, sekizlik ve onaltılık. Her basışta o figürlerle yeni bir ritim gelir. Alkışla, sayarak söyle, sonra trampette çal.",
+    "nl": "Kies welke figuren er komen, bijvoorbeeld alleen kwartnoten, kwartrusten, achtsten en zestienden. Elke keer komt er een nieuw ritme met die figuren. Klap, zeg het met de tellen en speel het daarna op de snare.",
+    "en": "Pick which figures come up, for example only quarter notes, quarter rests, eighths and sixteenths. Every press gives a new rhythm with them. Clap it, say it with the counts, then play it on the snare."
    }
   }
  ],
@@ -15565,10 +15776,10 @@
       },
       "items": [
        {
-        "e": "oku-6-1"
+        "e": "oku-9-1"
        },
        {
-        "e": "oku-6-2"
+        "e": "oku-9-2"
        },
        {
         "e": "beat-e"
@@ -15577,7 +15788,7 @@
         "e": "beat-f"
        },
        {
-        "e": "oku-6-sinav"
+        "e": "oku-9-sinav"
        }
       ]
      },
@@ -15646,7 +15857,7 @@
       },
       "items": [
        {
-        "e": "oku-8-1"
+        "e": "oku-11-1"
        },
        {
         "e": "hh16-1"
@@ -15748,16 +15959,25 @@
         "d": "okuma-5"
        },
        {
+        "d": "okuma-6"
+       },
+       {
+        "d": "okuma-7"
+       },
+       {
+        "d": "okuma-8"
+       },
+       {
         "t": "sus-noktali"
        },
        {
-        "d": "okuma-6"
+        "d": "okuma-9"
        },
        {
         "e": "beat-f"
        },
        {
-        "e": "oku-6-sinav"
+        "e": "oku-9-sinav"
        }
       ]
      },
@@ -15777,13 +15997,13 @@
         "t": "yapi-taslari"
        },
        {
-        "d": "okuma-7"
+        "d": "okuma-10"
        },
        {
         "e": "g24-3"
        },
        {
-        "e": "oku-7-sinav"
+        "e": "oku-10-sinav"
        }
       ]
      },
@@ -15800,16 +16020,16 @@
       },
       "items": [
        {
-        "d": "okuma-8"
+        "d": "okuma-11"
        },
        {
-        "d": "okuma-9"
+        "d": "okuma-12"
        },
        {
         "e": "hh16-1"
        },
        {
-        "e": "oku-9-sinav"
+        "e": "oku-12-sinav"
        }
       ]
      },
@@ -15826,16 +16046,16 @@
       },
       "items": [
        {
-        "d": "okuma-10"
+        "d": "okuma-13"
        },
        {
-        "d": "okuma-11"
+        "d": "okuma-14"
        },
        {
         "e": "kick16-3"
        },
        {
-        "e": "oku-11-sinav"
+        "e": "oku-14-sinav"
        }
       ]
      },
@@ -15852,16 +16072,16 @@
       },
       "items": [
        {
-        "d": "okuma-12"
+        "d": "okuma-15"
        },
        {
-        "d": "okuma-13"
+        "d": "okuma-16"
        },
        {
         "e": "livin-on-a-prayer"
        },
        {
-        "e": "oku-13-sinav"
+        "e": "oku-16-sinav"
        }
       ]
      },
@@ -15878,10 +16098,10 @@
       },
       "items": [
        {
-        "d": "okuma-14"
+        "d": "okuma-17"
        },
        {
-        "e": "oku-14-sinav"
+        "e": "oku-17-sinav"
        }
       ]
      },
@@ -15898,16 +16118,16 @@
       },
       "items": [
        {
-        "d": "okuma-15"
+        "d": "okuma-18"
        },
        {
         "e": "rud-flam"
        },
        {
-        "d": "okuma-16"
+        "d": "okuma-19"
        },
        {
-        "e": "oku-16-sinav"
+        "e": "oku-19-sinav"
        }
       ]
      },
@@ -17144,9 +17364,9 @@
     "en": "Dotted quarter and syncopation"
    },
    "intro": {
-    "tr": "Nokta, notaya kendi uzunluğunun yarısını ekler: noktalı dörtlük bir buçuk vuruş sürer (1 ve 2), arkasından gelen sekizlik 2’nin “ve”sine düşer. Senkop: vuruşun arasında başlayan uzun nota (sekizlik, dörtlük, sekizlik). Sayarak oku, her notanın nerede başladığına bak.",
-    "nl": "Een punt voegt de helft van de lengte toe: een gepunteerde kwart duurt anderhalve tel (1 en 2), de achtste erna valt op 2-en. Syncope: een lange noot die tussen de tellen begint (achtste, kwart, achtste). Lees tellend en kijk waar elke noot begint.",
-    "en": "A dot adds half the note’s length: a dotted quarter lasts one and a half beats (1 and 2), the eighth after it lands on the “and” of 2. Syncopation: a long note that starts between beats (eighth, quarter, eighth). Read while counting and look at where each note starts."
+    "tr": "Bağ (eğri çizgi), iki notayı tek bir nota yapar: ilk notayı çalarsın, bağlı ikinci notayı çalmaz, sayarak beklersin. Bağ çoğu zaman vuruşu ya da ölçü çizgisini aşan uzun bir notayı yazmak için kullanılır. Davulda ses uzamasa da sayım uzar: bağlı notanın sayısını içinden söyle, elini kaldırma.",
+    "nl": "Een boog verbindt twee noten tot één: je speelt de eerste noot, de tweede (overgebonden) noot speel je niet, je telt hem uit. Een boog schrijft meestal een lange noot die over de tel of de maatstreep loopt. Op de drums klinkt de noot niet langer, maar de tel wel: zeg de tel van de overgebonden noot in jezelf en speel hem niet.",
+    "en": "A tie (curved line) joins two notes into one: you play the first note, you don’t play the tied second note, you count through it. A tie usually writes a long note that runs over the beat or the bar line. On drums the sound doesn’t get longer, but the count does: say the count of the tied note to yourself and don’t play it."
    },
    "steps": [
     {
@@ -17158,7 +17378,7 @@
    ],
    "test": "oku-6-sinav",
    "tags": "okuma reading lezen nota etüt etude Noktalı dörtlük ve senkop Dotted quarter and syncopation",
-   "theory": "sus-noktali"
+   "theory": "nota-degerleri"
   },
   {
    "id": "okuma-7",
@@ -17185,7 +17405,7 @@
    ],
    "test": "oku-7-sinav",
    "tags": "okuma reading lezen nota etüt etude Ölçüler: 3/4, 2/4 ve 5/4 Time signatures: 3/4, 2/4 and 5/4",
-   "theory": "yapi-taslari"
+   "theory": "nota-degerleri"
   },
   {
    "id": "okuma-8",
@@ -17198,9 +17418,9 @@
     "en": "Sixteenth notes"
    },
    "intro": {
-    "tr": "Vuruşu dörde böl: 1 e ve a, 2 e ve a… Dört onaltılık bir dörtlük eder. Sağ-sol sırayla, iki el eşit; önce yavaş tempoda temiz say.",
-    "nl": "Deel de tel in vieren: 1 e en a, 2 e en a… Vier zestienden zijn samen één kwart. Rechts-links om en om, beide handen gelijk; tel eerst langzaam en netjes.",
-    "en": "Split the beat in four: 1 e and a, 2 e and a… Four sixteenths make one quarter. Right-left alternating, both hands even; count slowly and cleanly first."
+    "tr": "Ölçü işaretindeki üstteki sayı bir ölçüdeki vuruş sayısını söyler. 3/4’te 1 2 3, 2/4’te 1 2, 5/4’te 1 2 3 4 5 sayılır; 1 her zaman ölçünün başı. Ritimler bildiğin ritimler, sadece ölçünün uzunluğu değişiyor. 3/4’te noktalı ikilik bütün ölçüyü doldurur.",
+    "nl": "Het bovenste getal van de maatsoort zegt hoeveel tellen er in een maat zitten. In 3/4 tel je 1 2 3, in 2/4 1 2, in 5/4 1 2 3 4 5; 1 is altijd het begin van de maat. De ritmes ken je al, alleen de lengte van de maat verandert. In 3/4 vult een gepunteerde halve de hele maat.",
+    "en": "The top number of the time signature tells how many beats are in a bar. In 3/4 you count 1 2 3, in 2/4 1 2, in 5/4 1 2 3 4 5; 1 is always the start of the bar. The rhythms are ones you know; only the length of the bar changes. In 3/4 a dotted half fills the whole bar."
    },
    "steps": [
     {
@@ -17225,9 +17445,9 @@
     "en": "Eighths and sixteenths"
    },
    "intro": {
-    "tr": "Bir sekizlik + iki onaltılık (1 … ve a) ve iki onaltılık + bir sekizlik (1 e ve …): okumada en sık karşına çıkacak iki şekil. İçinden onaltılıkları saymaya devam et; sekizlik iki onaltılık kadar sürer.",
-    "nl": "Eén achtste + twee zestienden (1 … en a) en twee zestienden + één achtste (1 e en …): de twee figuren die je het vaakst zult lezen. Tel de zestienden in je hoofd door; een achtste duurt twee zestienden.",
-    "en": "One eighth + two sixteenths (1 … and a) and two sixteenths + one eighth (1 e and …): the two figures you’ll read most often. Keep counting sixteenths in your head; an eighth lasts two sixteenths."
+    "tr": "Ölçü işaretindeki üstteki sayı bir ölçüdeki vuruş sayısını söyler. 3/4’te 1 2 3, 2/4’te 1 2, 5/4’te 1 2 3 4 5 sayılır; 1 her zaman ölçünün başı. Ritimler bildiğin ritimler, sadece ölçünün uzunluğu değişiyor. 3/4’te noktalı ikilik bütün ölçüyü doldurur.",
+    "nl": "Het bovenste getal van de maatsoort zegt hoeveel tellen er in een maat zitten. In 3/4 tel je 1 2 3, in 2/4 1 2, in 5/4 1 2 3 4 5; 1 is altijd het begin van de maat. De ritmes ken je al, alleen de lengte van de maat verandert. In 3/4 vult een gepunteerde halve de hele maat.",
+    "en": "The top number of the time signature tells how many beats are in a bar. In 3/4 you count 1 2 3, in 2/4 1 2, in 5/4 1 2 3 4 5; 1 is always the start of the bar. The rhythms are ones you know; only the length of the bar changes. In 3/4 a dotted half fills the whole bar."
    },
    "steps": [
     {
@@ -17239,7 +17459,7 @@
    ],
    "test": "oku-9-sinav",
    "tags": "okuma reading lezen nota etüt etude Sekizlik ve onaltılık Eighths and sixteenths",
-   "theory": "nota-degerleri"
+   "theory": "sus-noktali"
   },
   {
    "id": "okuma-10",
@@ -17252,9 +17472,9 @@
     "en": "Dotted eighth"
    },
    "intro": {
-    "tr": "Noktalı sekizlik üç onaltılık sürer. Noktalı sekizlik + onaltılık = 1 … … a (dörtnala ritmi). Tersi: onaltılık + noktalı sekizlik = 1 e … … Sayarken “e” ve “a”yı fısılda, sadece çaldığın yerleri yüksek söyle.",
-    "nl": "Een gepunteerde achtste duurt drie zestienden. Gepunteerde achtste + zestiende = 1 … … a (het galopritme). Omgekeerd: zestiende + gepunteerde achtste = 1 e … … Fluister de “e” en “a” en zeg alleen hardop waar je speelt.",
-    "en": "A dotted eighth lasts three sixteenths. Dotted eighth + sixteenth = 1 … … a (the gallop). The other way round: sixteenth + dotted eighth = 1 e … … Whisper the “e” and “a”; say out loud only where you play."
+    "tr": "Ölçü işaretindeki üstteki sayı bir ölçüdeki vuruş sayısını söyler. 3/4’te 1 2 3, 2/4’te 1 2, 5/4’te 1 2 3 4 5 sayılır; 1 her zaman ölçünün başı. Ritimler bildiğin ritimler, sadece ölçünün uzunluğu değişiyor. 3/4’te noktalı ikilik bütün ölçüyü doldurur.",
+    "nl": "Het bovenste getal van de maatsoort zegt hoeveel tellen er in een maat zitten. In 3/4 tel je 1 2 3, in 2/4 1 2, in 5/4 1 2 3 4 5; 1 is altijd het begin van de maat. De ritmes ken je al, alleen de lengte van de maat verandert. In 3/4 vult een gepunteerde halve de hele maat.",
+    "en": "The top number of the time signature tells how many beats are in a bar. In 3/4 you count 1 2 3, in 2/4 1 2, in 5/4 1 2 3 4 5; 1 is always the start of the bar. The rhythms are ones you know; only the length of the bar changes. In 3/4 a dotted half fills the whole bar."
    },
    "steps": [
     {
@@ -17266,7 +17486,7 @@
    ],
    "test": "oku-10-sinav",
    "tags": "okuma reading lezen nota etüt etude Noktalı sekizlik Dotted eighth",
-   "theory": "sus-noktali"
+   "theory": "yapi-taslari"
   },
   {
    "id": "okuma-11",
@@ -17279,9 +17499,9 @@
     "en": "Sixteenth rests"
    },
    "intro": {
-    "tr": "Notalar artık “e” ve “a” üzerinde de başlıyor. Bütün onaltılıkları say; sus olan yerlerde elini hareket ettir ama vurma. Böylece yerini hiç kaybetmezsin.",
-    "nl": "Noten beginnen nu ook op de “e” en de “a”. Tel alle zestienden en beweeg op de rusten je hand wel, maar sla niet. Zo raak je je plek nooit kwijt.",
-    "en": "Notes now also start on the “e” and the “a”. Count all the sixteenths, and on the rests move your hand without hitting. That way you never lose your place."
+    "tr": "Vuruşu dörde böl: 1 e ve a, 2 e ve a… Dört onaltılık bir dörtlük eder. Sağ-sol sırayla, iki el eşit; önce yavaş tempoda temiz say.",
+    "nl": "Deel de tel in vieren: 1 e en a, 2 e en a… Vier zestienden zijn samen één kwart. Rechts-links om en om, beide handen gelijk; tel eerst langzaam en netjes.",
+    "en": "Split the beat in four: 1 e and a, 2 e and a… Four sixteenths make one quarter. Right-left alternating, both hands even; count slowly and cleanly first."
    },
    "steps": [
     {
@@ -17293,7 +17513,7 @@
    ],
    "test": "oku-11-sinav",
    "tags": "okuma reading lezen nota etüt etude Onaltılık suslar Sixteenth rests",
-   "theory": "sus-noktali"
+   "theory": "nota-degerleri"
   },
   {
    "id": "okuma-12",
@@ -17306,9 +17526,9 @@
     "en": "Eighth-note triplets"
    },
    "intro": {
-    "tr": "Triole: vuruşu üçe bölmek. Üç sekizlik bir dörtlük eder, üstünde “3” yazar. “1 la li 2 la li” diye say. Sağ-sol sırayla çalınca her vuruş başka elle başlar; bu normal.",
-    "nl": "Triool: de tel in drieën delen. Drie achtsten zijn samen één kwart; er staat een “3” boven. Tel “1 la li 2 la li”. Speel je rechts-links om en om, dan begint elke tel met een andere hand: dat hoort zo.",
-    "en": "Triplet: splitting the beat in three. Three eighths make one quarter, with a “3” above them. Count “1 la li 2 la li”. Playing right-left alternating, each beat starts with a different hand: that’s normal."
+    "tr": "Bir sekizlik + iki onaltılık (1 … ve a) ve iki onaltılık + bir sekizlik (1 e ve …): okumada en sık karşına çıkacak iki şekil. İçinden onaltılıkları saymaya devam et; sekizlik iki onaltılık kadar sürer.",
+    "nl": "Eén achtste + twee zestienden (1 … en a) en twee zestienden + één achtste (1 e en …): de twee figuren die je het vaakst zult lezen. Tel de zestienden in je hoofd door; een achtste duurt twee zestienden.",
+    "en": "One eighth + two sixteenths (1 … and a) and two sixteenths + one eighth (1 e and …): the two figures you’ll read most often. Keep counting sixteenths in your head; an eighth lasts two sixteenths."
    },
    "steps": [
     {
@@ -17333,9 +17553,9 @@
     "en": "Sixteenth-note triplets"
    },
    "intro": {
-    "tr": "Yarım vuruşa üç nota: onaltılık triole. En sık şekil onaltılık triole + sekizlik (“1 la li ve”). Sekizlik nabzını sabit tut, triole o nabzın içine sığsın.",
-    "nl": "Drie noten op een halve tel: de zestiende triool. De meest voorkomende vorm is zestiende triool + achtste (“1 la li en”). Houd de achtste puls stevig en laat de triool daarbinnen passen.",
-    "en": "Three notes in half a beat: the sixteenth-note triplet. The most common shape is sixteenth triplet + eighth (“1 la li and”). Keep the eighth-note pulse steady and fit the triplet inside it."
+    "tr": "Noktalı sekizlik üç onaltılık sürer. Noktalı sekizlik + onaltılık = 1 … … a (dörtnala ritmi). Tersi: onaltılık + noktalı sekizlik = 1 e … … Sayarken “e” ve “a”yı fısılda, sadece çaldığın yerleri yüksek söyle.",
+    "nl": "Een gepunteerde achtste duurt drie zestienden. Gepunteerde achtste + zestiende = 1 … … a (het galopritme). Omgekeerd: zestiende + gepunteerde achtste = 1 e … … Fluister de “e” en “a” en zeg alleen hardop waar je speelt.",
+    "en": "A dotted eighth lasts three sixteenths. Dotted eighth + sixteenth = 1 … … a (the gallop). The other way round: sixteenth + dotted eighth = 1 e … … Whisper the “e” and “a”; say out loud only where you play."
    },
    "steps": [
     {
@@ -17347,7 +17567,7 @@
    ],
    "test": "oku-13-sinav",
    "tags": "okuma reading lezen nota etüt etude Onaltılık triole Sixteenth-note triplets",
-   "theory": "nota-degerleri"
+   "theory": "sus-noktali"
   },
   {
    "id": "okuma-14",
@@ -17360,9 +17580,9 @@
     "en": "6/8 time"
    },
    "intro": {
-    "tr": "6/8’de bir ölçüde altı sekizlik var ve ikiye gruplanır: 1 2 3 4 5 6 ya da “1 ve a 2 ve a”, vurgu 1 ve 4’te. Tempo noktalı dörtlüğe göre sayılır, yani ölçüde iki büyük vuruş var; tık 1 ve 4’te çalar.",
-    "nl": "In 6/8 zitten zes achtsten in een maat, in twee groepen: 1 2 3 4 5 6 of “1 en a 2 en a”, met nadruk op 1 en 4. Het tempo telt in gepunteerde kwarten, dus twee grote tellen per maat; de klik valt op 1 en 4.",
-    "en": "In 6/8 there are six eighths in a bar, grouped in two: 1 2 3 4 5 6 or “1 and a 2 and a”, stressed on 1 and 4. The tempo counts dotted quarters, so there are two big beats per bar; the click plays on 1 and 4."
+    "tr": "Notalar artık “e” ve “a” üzerinde de başlıyor. Bütün onaltılıkları say; sus olan yerlerde elini hareket ettir ama vurma. Böylece yerini hiç kaybetmezsin.",
+    "nl": "Noten beginnen nu ook op de “e” en de “a”. Tel alle zestienden en beweeg op de rusten je hand wel, maar sla niet. Zo raak je je plek nooit kwijt.",
+    "en": "Notes now also start on the “e” and the “a”. Count all the sixteenths, and on the rests move your hand without hitting. That way you never lose your place."
    },
    "steps": [
     {
@@ -17374,7 +17594,7 @@
    ],
    "test": "oku-14-sinav",
    "tags": "okuma reading lezen nota etüt etude 6/8 ölçü 6/8 time",
-   "theory": "nota-degerleri"
+   "theory": "sus-noktali"
   },
   {
    "id": "okuma-15",
@@ -17414,9 +17634,9 @@
     "en": "Reading with ornaments: flam, drag, roll"
    },
    "intro": {
-    "tr": "Gerçek trampet parçalarında rudimentler notaların içinde gelir. Flam: önünde tek küçük nota. Drag: önünde iki küçük nota. 5’li rulo burada açık (ölçülü) yazıldı: RR LL R. Önce Rudimentler’deki flam ve drag adımlarını çalış, sonra buraya gel.",
-    "nl": "In echte snarestukken zitten de rudimenten midden in de noten. Flam: één klein nootje ervoor. Drag: twee kleine nootjes ervoor. De vijfslagroffel staat hier open (uitgeschreven): RR LL R. Oefen eerst de flam- en dragstappen bij Rudimenten en kom dan hier.",
-    "en": "In real snare pieces the rudiments sit inside the notes. Flam: one small grace note in front. Drag: two small grace notes in front. The five-stroke roll is written open (measured) here: RR LL R. Practise the flam and drag steps under Rudiments first, then come back here."
+    "tr": "Aksan (>) o notayı daha yüksekten ve güçlü çal demek; diğer notalar alçaktan. Dinamik işaretleri bütün cümlenin ses seviyesini söyler: p kısık, mp orta kısık, mf orta güçlü, f güçlü. Aksanlar her dinamikte duyulmalı: p’de de aksan diğer notalardan yüksek.",
+    "nl": "Een accent (>) betekent: speel die noot hoger en harder, de andere noten laag. Dynamiektekens geven het volume van de hele zin: p zacht, mp half zacht, mf half luid, f luid. Accenten moet je in elke dynamiek horen: ook in p is het accent luider dan de rest.",
+    "en": "An accent (>) means play that note from higher up and stronger, the other notes low. Dynamic marks give the volume of the whole phrase: p soft, mp medium soft, mf medium loud, f loud. You should hear the accents at every dynamic: even in p the accent stands out."
    },
    "steps": [
     {
@@ -17472,26 +17692,46 @@
   },
   {
    "id": "ritim-solfej",
-   "cat": "okuma",
-   "no": 0,
+   "cat": "solfej",
+   "no": 1,
    "level": 1,
    "title": {
-    "tr": "Ritim egzersizi (solfej)",
-    "nl": "Ritmeoefening (solfège)",
-    "en": "Rhythm exercise (solfège)"
+    "tr": "Ritmik solfej",
+    "nl": "Ritmische solfège",
+    "en": "Rhythmic solfège"
    },
    "intro": {
-    "tr": "Ritim okumayı alkışla, sesle ve trampette çalış. Hangi figürlerin geleceğini sen seç: örneğin sadece dörtlük nota, dörtlük sus, sekizlik ve onaltılık.",
-    "nl": "Oefen ritmes lezen met klappen, je stem en de snare. Kies zelf welke figuren er komen: bijvoorbeeld alleen kwartnoten, kwartrusten, achtsten en zestienden.",
-    "en": "Practise reading rhythms by clapping, with your voice and on the snare. Pick which figures come up: for example only quarter notes, quarter rests, eighths and sixteenths."
+    "tr": "Ritmi önce sesle ve elle öğren: dinle, alkışla, sayarak ya da “ta” diye söyle, sonra çal. Figür grupları kolaydan zora; sonunda figürleri kendin seçersin. Her alıştırma her basışta yeni bir ritim getirir.",
+    "nl": "Leer een ritme eerst met je stem en je handen: luister, klap, zeg het met de tellen of op “ta”, speel het dan. De groepen figuren gaan van makkelijk naar moeilijk; aan het eind kies je zelf de figuren. Elke oefening geeft elke keer een nieuw ritme.",
+    "en": "Learn a rhythm with your voice and hands first: listen, clap, say it with the counts or on “ta”, then play it. The groups of figures go from easy to hard; at the end you pick the figures yourself. Every exercise gives a new rhythm every time."
    },
    "steps": [
+    {
+     "ex": "solfej-1"
+    },
+    {
+     "ex": "solfej-2"
+    },
+    {
+     "ex": "solfej-3"
+    },
+    {
+     "ex": "solfej-4"
+    },
+    {
+     "ex": "solfej-5"
+    },
+    {
+     "ex": "solfej-6"
+    },
+    {
+     "ex": "solfej-7"
+    },
     {
      "ex": "ritim-sec"
     }
    ],
-   "tags": "ritim ritme rhythm solfej solfège alkış klappen clap okuma reading figür",
-   "mark": "♪"
+   "tags": "ritim ritme rhythm solfej solfège alkış klappen clap söyle zeggen say okuma reading figür ta"
   }
  ]
 }

@@ -40,7 +40,7 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - İlerleme cihazda saklanır (`dp.pdone`).
 
 ## Kütüphane
-- Bölümler: Teori, Nota okuma (16 seviye, karışık okuma, ritim egzersizi), Teknik ve rudimentler (26 NARD dahil), Groove ve koordinasyon, Stiller, Ataklar, Şarkılar.
+- Bölümler: Teori, Nota okuma (16 seviye, karışık okuma), Ritmik solfej, Teknik ve rudimentler (26 NARD dahil), Groove ve koordinasyon, Stiller, Ataklar, Şarkılar.
 - Groove ve koordinasyon içindeki konular: temel beat'ler → off-beat hi-hat (`offbeat`, Alper'in el yazısı notalarından) → 2/4 parçalarla groove kurucu → 16'lık hi-hat (Moeller ve sırayla) → 16'lık kick → bilinen beat'ler (`bilinen`, "Common beats") → aksak ölçüler (`aksak`, "Odd time signatures").
 - Bilinen beat'ler (11 Aralık): Alper'in gönderdiği beat'ler, kolaydan zora: 12/8, shuffle, 16'lık kick'ler (`bb-16-1..3`), senkoplu beat'ler (`senkop-1..4`, `senkop-cumle`; eski "Senkoplu beat'ler" konusu kaldırıldı, id'ler aynı), ghost notalı funk (`bb-16-4..8`). Californication = `senkop-4`, Scar Tissue = `senkop-3` (RHCP). Alper diğerlerine şarkıları sonra bulacak; o zaman egzersiz adları şarkı adı olabilir. Kaynak videoların adı/numarası sitede geçmesin.
 - Aksak ölçüler (`aksak-*`): 5/8, 7/8, 9/8, kolaydan zora. `grp` alanı sekizlik grupları ([2,2,3] gibi): bağlama gruplarını ve sayımı belirler (her grup 1'den), 9/8'i bileşik değil gruplu sayar. Tempo sekizlik nota başına (simge ♪).
@@ -55,7 +55,8 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - Alper eski rastgele 4 ölçülük parçaları "karışık ve saçma" buldu. Kitaplardaki etütlerin yöntemi alındı (alıştırmalar kopyalanmadı): 4 ölçülük cümleler, geri gelen motif, her cümle sonunda iniş, yeni figür sık, dinamikler.
 - Parçaları tarayıcı üretir: `makeRead(gen, nb, seed)` (index.html). Aynı seed aynı parçayı verir; "↻ Yeni nota" yeni seed (cihazda `rs.<id>`), ölçü sayısı `rb.<id>`. Bütün okuma egzersizleri `builder: "read"`, `gen` içinde figürler (`cells`), `focus`, `boost`, `tie`, `dyn`, `half`, `rests`, `st`.
 - Okuma yazımında `-` notayı tutar, `.` sustur (notayı keser), `t` bağlı nota (çizilir, çalınmaz; bağ yayı çizilir, satır sonunda da), `s` slash (doğaçla: çizilir, çalınmaz).
-- 16 seviye (`okuma-1..16`, her biri Etüt 1, Etüt 2, Seviye sınavı: `oku-N-1/2/sinav`). 5 = Bağlı notalar (yeni), 7 = 3/4, 2/4, 5/4. Sonra `okuma-karisik` (Karışık 1–4, Büyük sınav 1–3), başta `ritim-solfej` (`ritim-sec`, `builder: "rhythm"`: öğrenci figürleri seçer, triole düz 8'lik/16'lıkla karışmaz; alkışla/söyle teşviki).
+- 16 seviye (`okuma-1..16`, her biri Etüt 1, Etüt 2, Seviye sınavı: `oku-N-1/2/sinav`). 5 = Bağlı notalar (yeni), 7 = 3/4, 2/4, 5/4. Sonra `okuma-karisik` (Karışık 1–4, Büyük sınav 1–3).
+- **Ritmik solfej** (Alper'in verdiği ad; ayrı bölüm, kategori `solfej`, konu `ritim-solfej`): figür grupları kolaydan zora (`solfej-1..7`, `preset` figürler) ve "Kendin seç" (`ritim-sec`). Hepsi `builder: "rhythm"`: öğrenci figürleri değiştirebilir (triole düz 8'lik/16'lıkla karışmaz), ölçü işareti, uzunluk, bağlı nota ve ses (Alkış: gürültüden yapılmış `clapAt`, ya da Trampet) seçer; durum her egzersiz için `rhy.<id>`. Alkışla, say, söyle, sonra çal teşviki.
 - Seviyeleri değiştirmek için `scripts/reading_levels.py`'yi düzenleyip çalıştır (eski okuma egzersizlerini ve konularını silip yeniden yazar, yollardaki eski id'leri eşler). Atak çalışmasında "Ritim kısmı: Boş, doğaçla" seçeneği groove'u slash olarak gösterir, sadece atak yazılı.
 
 ## Şarkı kesitleri (`clip`)
