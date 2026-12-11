@@ -315,11 +315,12 @@
        {
         "bars": [
          {
-          "SN": "x-x-x-x-"
+          "SN": "x.x.x.x."
          }
         ]
        }
-      ]
+      ],
+      "sustain": true
      }
     },
     {

@@ -1179,7 +1179,10 @@ function makePlayer(ex,full,style,hooks){
   const Y={mode:false,player:null,ready:false,rate:1,fine:true,asked:0,off:yt?+LS.get('sync.'+ex.id,yt.off??YT_OFF)||0:0,raw:null,t0:0,at:0,sec:0};
   // beats from the start of the song to each bar (a 3/4 bar is shorter)
   const BA=[0];ex.L.forEach(l=>{const X=l.x||ex;for(let k=0;k<l.meas;k++)BA.push(BA[BA.length-1]+X.TN*(X.TD===8?.5:1))});
-  const BAx=m=>loopSong?BA[TOT]*Math.floor(m/TOT)+BA[m%TOT]:BA[Math.min(m,TOT)];
+  // a looped song may start with bars that play once (ex.pre, e.g. a pickup): the loop wraps the bars after them
+  const LF=loopSong?Math.max(0,Math.min(ex.pre||0,TOT-1)):0,LN=TOT-LF;
+  const wrapM=gm=>loopSong&&gm>=LF?LF+(gm-LF)%LN:gm;
+  const BAx=m=>loopSong?(m<LF?BA[m]:BA[LF]+(BA[TOT]-BA[LF])*Math.floor((m-LF)/LN)+BA[wrapM(m)]-BA[LF]):BA[Math.min(m,TOT)];
   const segAt=(x,k)=>{let i=0;while(i<YM.length-2&&x>YM[i+1][k])i++;return i};
   const m2t=m=>{const i=segAt(m,0),a=YM[i],b=YM[i+1];return a[1]+(m-a[0])*(b[1]-a[1])/(b[0]-a[0])};
   const t2m=t=>{const i=segAt(t,1),a=YM[i],b=YM[i+1];return a[0]+(t-a[1])*(b[0]-a[0])/(b[1]-a[1])};
@@ -1397,7 +1400,7 @@ function makePlayer(ex,full,style,hooks){
     const now=ctx.currentTime,fNow=t2m(vt),fEnd=t2m(vt+.15*Y.rate);
     if(fNow<Y.lastG-.5)Y.lastG=fNow-1e-6;
     for(let gm=Math.max(0,Math.floor(fNow));gm<=Math.floor(fEnd)&&gm<CEND;gm++){
-      const gl=loopSong?gm%TOT:gm;let li=0;while(li<M0.length-1&&gl>=M0[li+1])li++;
+      const gl=wrapM(gm);let li=0;while(li<M0.length-1&&gl>=M0[li+1])li++;
       const ln=ex.L[li],X=ln.x||ex,bar=ln.bars[ln.map[gl-M0[li]]];
       for(let s=0;s<X.res;s++){
         const f=gm+s/X.res;if(f<=Y.lastG+1e-9||f<fNow-1e-9||f>=fEnd)continue;Y.lastG=f;
@@ -1417,7 +1420,7 @@ function makePlayer(ex,full,style,hooks){
     else if(OPTS.loopSec&&song&&mf>=M0[Y.sec]+ex.L[Y.sec].meas){if(performance.now()>(Y.hold||0)){seekSec(Y.sec);Y.hold=performance.now()+800}}
     else if(mf>=CEND){stop(!ex.clip);S.cur=first;showLine(first);return}
     else if(mf>=0){
-      const gm=Math.floor(mf),gl=loopSong?gm%TOT:gm;let li=0;while(li<M0.length-1&&gl>=M0[li+1])li++;
+      const gm=Math.floor(mf),gl=wrapM(gm);let li=0;while(li<M0.length-1&&gl>=M0[li+1])li++;
       const l=ex.L[li],m=gl-M0[li];
       const X=l.x||ex;if(m<l.meas)show({line:li,bi:l.map[m],m,s:Math.min(X.res-1,Math.floor((mf-gm)*X.res)),loop:0});
       if(gm!==Y.lastM){if(Y.lastM!=null&&gm===Y.lastM+1&&++Y.bars%4===0&&hooks.onLoop)hooks.onLoop();Y.lastM=gm}
@@ -1456,7 +1459,7 @@ function makePlayer(ex,full,style,hooks){
       }else{
         if(LP.r&&S.line===LP.r.li&&S.pos>=(LP.r.m1+1)*(ex.L[S.line].x||ex).res){S.pos=LP.r.m0*(ex.L[S.line].x||ex).res;S.loop++;S.loops++;if(hooks.onLoop)setTimeout(hooks.onLoop);if(full&&OPTS.ramp&&S.loops%4===0)setBpm(S.bpm+5)}
         else if(S.pos>=lineLen(S.line)){
-          S.pos=0;S.loop++;S.loops++;if(hooks.onLoop)setTimeout(hooks.onLoop);
+          S.pos=!song&&!multi&&ex.pre?ex.pre*(ex.L[S.line].x||ex).res:0;S.loop++;S.loops++;if(hooks.onLoop)setTimeout(hooks.onLoop);
           if(song){
             if(!OPTS.loopSec){if(S.line<ex.L.length-1){S.line++;S.loop=0;S.cur=S.line}else{S.done=true;S.endT=t;break}}
           }else{
