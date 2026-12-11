@@ -30,6 +30,7 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - Çal düğmesi ekrandan çıkınca altta yüzen panel (`updFab`, `.fab`): çal/durdur ve tempo −/+ (şarkıyla çalarken sadece çal/durdur). Kullanıcı ekranı kaydırınca otomatik takip 6 saniye bekler (`UT`).
 - CSS sınıf adları çakışmasın: Minikler'de zil nota başı `.mnx` (`.nx` "Sonraki" kartının sınıfı), yol haritası şeridi `.rmap` (`.road` çocuk yolu).
 
+- Şarkıyla çalarken durdurup tekrar başlatınca şarkı kaldığı yerden devam eder (`Y.resume`: aynı bölüm, aynı döngü aralığı, video yerinde duruyorsa; bölüm ya da aralık değişince bölüm başından). Şarkı bitince baştan.
 - Şarkıyla çalma: sayfanın üstünde "♪ Şarkıyla / Sadece davul" düğmesi (`modeBar`). Ölçü haritası olan şarkılar varsayılan olarak şarkıyla açılır (`songMode` cihazda hatırlanır); haritası olmayanlar (çocuk şarkıları) sadece davulla açılır. Senkron araçları videonun altında "Senkron ayarı" içinde kapalı durur (harita yoksa açık).
 
 ## Yollar (`paths.pro`)

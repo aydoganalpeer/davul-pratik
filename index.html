@@ -1377,7 +1377,7 @@ function makePlayer(ex,full,style,hooks){
     if(on&&!Y.player)Y.player=new YT.Player(vtarget,{videoId:yt.id,playerVars:{playsinline:1,rel:0,origin:location.origin},events:{
       onReady:()=>{Y.ready=true;Y.asked=performance.now();Y.player.setPlaybackRate(Y.rate);applyVol()},
       onPlaybackRateChange:e=>{const r=+e.data;if(!r)return;if(Math.abs(r-Y.rate)>.001&&performance.now()-(Y.asked||0)<1500)Y.fine=false;Y.rate=r;Y.raw=null;showRate()},
-      onStateChange:e=>{if(!Y.mode)return;if(e.data===1&&!S.on)beginSong(false);else if((e.data===2||e.data===0)&&S.on)stop(true)}}});
+      onStateChange:e=>{if(!Y.mode)return;if(e.data===1&&!S.on)beginSong(false);else if((e.data===2||e.data===0)&&S.on){stop(true);if(e.data===0)Y.resume=null}}}});
   }
   function seekSec(i){const m=M0[i];Y.player.seekTo((i===0&&!ex.clip)||!YM?0:Math.max(0,m2t(m)-2-Y.off),true);Y.raw=null;Y.lastG=-1e9}
   function beginSong(seek){
@@ -1386,7 +1386,12 @@ function makePlayer(ex,full,style,hooks){
     Object.assign(S,{on:true,lastKey:null,q:[]});Y.sec=S.cur;Y.raw=null;Y.lastG=-1e9;Y.bars=0;Y.lastM=null;loopEl.textContent='';
     ac();if(ctx.state!=='running')ctx.resume();if(SND.some(n=>!BUF[n]))loadSounds().then(decodeAll);applyVol();
     S.raf=requestAnimationFrame(frameY);setIcon(true);
-    if(seek){if(LP.r){S.cur=LP.r.li;showLine(LP.r.li);seekLoop()}else seekSec(S.cur);Y.player.setPlaybackRate(Y.rate);Y.player.playVideo()}
+    if(seek){
+      // after a stop, play on from where the song was paused (same section, same loop, video not moved)
+      const R=Y.resume;Y.resume=null;let t=null;try{t=Y.player.getCurrentTime()}catch(e){}
+      const cont=R&&R.cur===S.cur&&R.lp===LP.r&&R.t!=null&&t!=null&&Math.abs(t-R.t)<1.5;
+      if(!cont){if(LP.r){S.cur=LP.r.li;showLine(LP.r.li);seekLoop()}else seekSec(S.cur)}
+      Y.player.setPlaybackRate(Y.rate);Y.player.playVideo()}
   }
   function vtime(){
     const p=Y.player,raw=p.getCurrentTime()||0,now=performance.now()/1000;
@@ -1421,7 +1426,7 @@ function makePlayer(ex,full,style,hooks){
     else if(mf>=CEND){
       // a song excerpt (clip) loops: back to its first bar, just before it, and on
       if(ex.clip){if(performance.now()>(Y.hold||0)){Y.player.seekTo(Math.max(0,m2t(0)-.3-Y.off),true);Y.raw=null;Y.lastG=-1e9;Y.hold=performance.now()+800}}
-      else{stop(true);S.cur=first;showLine(first);return}}
+      else{stop(true);Y.resume=null;S.cur=first;showLine(first);return}}
     else if(mf>=0){
       const gm=Math.floor(mf),gl=wrapM(gm);let li=0;while(li<M0.length-1&&gl>=M0[li+1])li++;
       const l=ex.L[li],m=gl-M0[li];
@@ -1524,6 +1529,7 @@ function makePlayer(ex,full,style,hooks){
   function stop(keepVideo){
     if(Y.mode&&Y.ready&&!keepVideo)try{Y.player.pauseVideo()}catch(e){}
     if(!S.on)return;
+    if(Y.mode&&Y.ready){let t=null;try{t=Y.player.getCurrentTime()}catch(e){}Y.resume={cur:S.cur,lp:LP.r,t}}
     S.on=false;clearInterval(S.timer);cancelAnimationFrame(S.raf);if(ctx)choke(ctx.currentTime);
     ci.classList.remove('show');
     lines.forEach((o,i)=>{o.el.classList.remove('dim');o.el.setAttribute('aria-pressed',String(i===S.cur))});loopEl.textContent='';
