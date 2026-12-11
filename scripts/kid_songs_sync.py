@@ -21,7 +21,7 @@ SYNC={
  'dance-monkey':{'id':'0Yy9YzdmTJA','map':[[0,1.553],[9,23.594],[10,25.839],[27,67.472]],'clip':27,'sec':[('i',3),('v',8),('p',8),('c',8)]},  # 98 BPM; after the stop in bar 9 the beat comes back 0.2 s early (checked 11 Dec evening)
  'roar':{'id':'6nJuUdc2qNg','map':[[0,0.372],[32,85.705]],'clip':31,'sec':[('i',2),('v',8),('p',7),('c',14)]},
  'soda-pop':{'id':'9cZ7Nl3Ynxo','map':[[0,0.197],[45,85.911]],'clip':45,'sec':[('i',9),('v',16),('p',8),('c',12)]},
- 'seven-nation':{'sec':[('i',9),('v',16),('b',2),('c',8)]},
+ 'seven-nation':{'sec':[('i',8),('v',16),('b',2),('c',8),('b',2)]},  # 11 Dec night, Alper's form: riff alone 4 + kick 4, vocals at bar 8, snare 16, bridge 24-25, chorus 26-33, bridge again; loops 0-35
 }
 G={'HH':'x-x-x-x-','BD':'x---x---','SN':'--x---x-'}
 def section_bars(n):

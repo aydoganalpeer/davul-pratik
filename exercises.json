@@ -2768,31 +2768,188 @@
     {
      "lv": 1,
      "name": {
-      "tr": "Kick + trampet",
-      "nl": "Kick + snare",
-      "en": "Kick + snare"
+      "tr": "Şarkının formu",
+      "nl": "De vorm van het nummer",
+      "en": "The song’s form"
      },
-     "sub": 1,
+     "sub": 2,
+     "song": true,
      "lines": [
       {
+       "name": {
+        "tr": "Giriş: sadece gitar",
+        "nl": "Intro: alleen gitaar",
+        "en": "Intro: guitar only"
+       },
        "bars": [
         {
-         "BD": "x-x-",
-         "SN": "-x-x"
-        },
-        {
-         "BD": "x-x-",
-         "SN": "-x-x"
-        },
-        {
-         "BD": "x-x-",
-         "SN": "-x-x"
-        },
-        {
-         "BD": "x-x-",
-         "SN": "-x-x"
+         "mr": 4
         }
        ]
+      },
+      {
+       "name": {
+        "tr": "Kick giriyor",
+        "nl": "Kick komt erbij",
+        "en": "Kick comes in"
+       },
+       "bars": [
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        }
+       ]
+      },
+      {
+       "name": {
+        "tr": "Kıta: şarkıcı giriyor",
+        "nl": "Couplet: zang komt erbij",
+        "en": "Verse: vocals come in"
+       },
+       "bars": [
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        },
+        {
+         "BD": "x-x-x-x-"
+        }
+       ]
+      },
+      {
+       "name": {
+        "tr": "Kıta: trampet",
+        "nl": "Couplet: snare",
+        "en": "Verse: snare"
+       },
+       "bars": [
+        {
+         "SN": "x-x-x-x-"
+        },
+        {
+         "SN": "x-x-x-x-"
+        },
+        {
+         "SN": "x-x-x-x-"
+        },
+        {
+         "SN": "x-x-x-x-"
+        },
+        {
+         "SN": "x-x-x-x-"
+        },
+        {
+         "SN": "x-x-x-x-"
+        },
+        {
+         "SN": "x-x-x-x-"
+        },
+        {
+         "SN": "x-x-x-x-"
+        }
+       ]
+      },
+      {
+       "name": {
+        "tr": "Köprü",
+        "nl": "Brug",
+        "en": "Bridge"
+       },
+       "bars": [
+        {
+         "CR": "x-------",
+         "SN": "--xxxxxx"
+        },
+        {
+         "CR": "x-------",
+         "SN": "--xxxxxx"
+        }
+       ],
+       "st": "R RLRLRLR RLRLRL"
+      },
+      {
+       "name": {
+        "tr": "Nakarat",
+        "nl": "Refrein",
+        "en": "Chorus"
+       },
+       "bars": [
+        {
+         "CR": "x-x-x-x-",
+         "BD": "x-x-x-x-"
+        },
+        {
+         "CR": "x-x-x-x-",
+         "BD": "x-x-x-x-"
+        },
+        {
+         "CR": "x-x-x-x-",
+         "BD": "x-x-x-x-"
+        },
+        {
+         "CR": "x-x-x-x-",
+         "BD": "x-x-x-x-"
+        },
+        {
+         "CR": "x-x-x-x-",
+         "BD": "x-x-x-x-"
+        },
+        {
+         "CR": "x-x-x-x-",
+         "BD": "x-x-x-x-"
+        },
+        {
+         "CR": "x-x-x-x-",
+         "BD": "x-x-x-x-"
+        },
+        {
+         "CR": "x-x-x-x-",
+         "BD": "x-x-x-x-"
+        }
+       ]
+      },
+      {
+       "name": {
+        "tr": "Köprü (tekrar)",
+        "nl": "Brug (nog een keer)",
+        "en": "Bridge (again)"
+       },
+       "bars": [
+        {
+         "CR": "x-------",
+         "SN": "--xxxxxx"
+        },
+        {
+         "CR": "x-------",
+         "SN": "--xxxxxx"
+        }
+       ],
+       "st": "R RLRLRLR RLRLRL"
       }
      ]
     },
@@ -2888,11 +3045,6 @@
          "BD": "x---x---",
          "SN": "--x---x-",
          "CR": "x-------"
-        },
-        {
-         "HH": "x-x-x-x-",
-         "BD": "x---x---",
-         "SN": "--x---x-"
         },
         {
          "HH": "x-x-x-x-",
@@ -3090,6 +3242,26 @@
          "SN": "--x-xxxx"
         }
        ]
+      },
+      {
+       "name": {
+        "tr": "Köprü",
+        "nl": "Brug",
+        "en": "Bridge"
+       },
+       "bars": [
+        {
+         "HH": "--x-x-x-",
+         "BD": "x---x---",
+         "SN": "--x---x-",
+         "CR": "x-------"
+        },
+        {
+         "HH": "x-x-----",
+         "BD": "x-------",
+         "SN": "--x-xxxx"
+        }
+       ]
       }
      ]
     }
@@ -3203,7 +3375,7 @@
      ]
     ]
    },
-   "clip": 35
+   "clip": 36
   },
   {
    "id": "another-one",
@@ -13224,38 +13396,42 @@
     "map": [
      [
       -1,
-      50.18
+      48.34
      ],
      [
       0,
-      52.06
+      50.18
      ],
      [
       1,
-      53.964
+      52.06
      ],
      [
       2,
-      55.89
+      53.964
      ],
      [
       3,
-      57.885
+      55.89
      ],
      [
       4,
+      57.885
+     ],
+     [
+      5,
       59.799
      ],
      [
-      6,
+      7,
       63.738
      ],
      [
-      7,
+      8,
       65.723
      ],
      [
-      10,
+      11,
       71.617
      ]
     ]
