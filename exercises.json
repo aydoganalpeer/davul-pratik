@@ -326,535 +326,6 @@
    ]
   },
   {
-   "id": "seven-nation-army",
-   "cat": "sarki",
-   "artist": "The White Stripes",
-   "genre": "rock",
-   "song": true,
-   "voices": 1,
-   "start": 0,
-   "level": 1,
-   "ts": "4/4",
-   "sub": 1,
-   "bpm": 124,
-   "goal": 124,
-   "songBpm": 124,
-   "title": {
-    "tr": "The White Stripes – Seven Nation Army",
-    "nl": "The White Stripes – Seven Nation Army",
-    "en": "The White Stripes – Seven Nation Army"
-   },
-   "ytq": "The White Stripes Seven Nation Army",
-   "yt": {
-    "id": "D_QLxj8jCF0",
-    "map": [
-     [
-      0,
-      0.074
-     ],
-     [
-      1,
-      1.951
-     ],
-     [
-      2,
-      3.882
-     ],
-     [
-      3,
-      5.78
-     ],
-     [
-      6,
-      11.71
-     ],
-     [
-      7,
-      13.651
-     ],
-     [
-      8,
-      15.617
-     ],
-     [
-      10,
-      19.489
-     ],
-     [
-      13,
-      25.233
-     ],
-     [
-      14,
-      27.112
-     ],
-     [
-      15,
-      29.07
-     ],
-     [
-      16,
-      30.972
-     ],
-     [
-      17,
-      32.898
-     ],
-     [
-      18,
-      34.854
-     ],
-     [
-      21,
-      40.632
-     ],
-     [
-      24,
-      46.436
-     ],
-     [
-      25,
-      48.34
-     ],
-     [
-      26,
-      50.18
-     ],
-     [
-      27,
-      52.06
-     ],
-     [
-      28,
-      53.964
-     ],
-     [
-      29,
-      55.89
-     ],
-     [
-      30,
-      57.885
-     ],
-     [
-      31,
-      59.799
-     ],
-     [
-      33,
-      63.738
-     ],
-     [
-      34,
-      65.723
-     ],
-     [
-      37,
-      71.617
-     ]
-    ]
-   },
-   "lines": [
-    {
-     "name": {
-      "tr": "Giriş",
-      "nl": "Intro",
-      "en": "Intro"
-     },
-     "bars": [
-      {
-       "mr": 4
-      },
-      {
-       "BD": "xxxx",
-       "FT": "xxxx"
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      }
-     ]
-    },
-    {
-     "name": {
-      "tr": "Kıta",
-      "nl": "Couplet",
-      "en": "Verse"
-     },
-     "bars": [
-      {
-       "BD": "xxxx",
-       "FT": "xxxx"
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      }
-     ]
-    },
-    {
-     "name": {
-      "tr": "Kıta: trampetle",
-      "nl": "Couplet: met snare",
-      "en": "Verse: with snare"
-     },
-     "bars": [
-      {
-       "BD": "xxxx",
-       "FT": "xxxx",
-       "SN": "-x-x"
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      }
-     ]
-    },
-    {
-     "name": {
-      "tr": "Köprü",
-      "nl": "Brug",
-      "en": "Bridge"
-     },
-     "bars": [
-      {
-       "CR": "x---",
-       "BD": "xxxx",
-       "FT": "xxxx",
-       "SN": "-xxx"
-      },
-      {
-       "sim": true
-      }
-     ]
-    },
-    {
-     "name": {
-      "tr": "Nakarat",
-      "nl": "Refrein",
-      "en": "Chorus"
-     },
-     "sub": 3,
-     "bars": [
-      {
-       "CR": "x--x--x--x--",
-       "BD": "x--x--x--x--",
-       "SN": "---x-----x--",
-       "beg": "repeat"
-      },
-      {
-       "sim": true
-      },
-      {
-       "CR": "x--x--x-x-x-",
-       "BD": "x--x--x-x-x-",
-       "SN": "---x------x-"
-      },
-      {
-       "CR": "x--x--x--x--",
-       "BD": "x--x--x--x--",
-       "SN": "---x-----x--",
-       "end": "repeat"
-      }
-     ],
-     "road": [
-      0,
-      1,
-      2,
-      3,
-      0,
-      1,
-      2,
-      3
-     ]
-    }
-   ],
-   "tip": {
-    "tr": "Dörtlük nota groove’unu en iyi anlatan şarkı. Kıtada bas davul ve yer tomu birlikte, her vuruşta çalar; kıtanın ikinci yarısında 2 ve 4’e trampet eklenir. Köprüde 1’de crash, 2, 3 ve 4’te trampet. Nakaratta her vuruşta crash; 3. ölçünün sonunda dörtlük triplet var. Bir bölüm seç, “Bölümü tekrarla”yı aç: o bölüm şarkıyla birlikte döngüde çalar. Nota ilk nakaratın sonuna kadar.",
-    "nl": "Het nummer dat de groove in kwartnoten het best laat horen. In het couplet spelen bassdrum en floor tom samen op elke tel; in de tweede helft van het couplet komt de snare op 2 en 4 erbij. In de brug een crash op 1 en snare op 2, 3 en 4. In het refrein een crash op elke tel; aan het eind van maat 3 zit een kwartnoottriool. Kies een deel en zet “Deel herhalen” aan: dat deel loopt dan mee met het nummer. De notatie gaat tot het eind van het eerste refrein.",
-    "en": "The song that shows the quarter-note groove best. In the verse the bass drum and floor tom play together on every beat; in the second half of the verse the snare joins on 2 and 4. In the bridge, a crash on 1 and snare on 2, 3 and 4. In the chorus, a crash on every beat; at the end of bar 3 there is a quarter-note triplet. Pick a section and turn on “Repeat section”: that section loops along with the song. The notation runs to the end of the first chorus."
-   }
-  },
-  {
-   "id": "vultures",
-   "cat": "sarki",
-   "artist": "John Mayer",
-   "genre": "pop",
-   "loop": true,
-   "level": 1,
-   "ts": "4/4",
-   "sub": 2,
-   "bpm": 98,
-   "goal": 98,
-   "songBpm": 98,
-   "title": {
-    "tr": "John Mayer – Vultures",
-    "nl": "John Mayer – Vultures",
-    "en": "John Mayer – Vultures"
-   },
-   "tip": {
-    "tr": "Şarkı 4. vuruştaki tek bir trampetle başlar: ilk ölçü bir kez çalınır, sonra giriş groove’u şarkı boyunca döngüde çalar. 1. ölçü temel rock beat (parça 1+1), 2. ölçüde kick 3’ün &’ında da var (parça 1+2). Steve Jordan şarkı boyunca groove’u yer yer biraz değiştiriyor; o değişiklikleri çalmana gerek yok. Önemli olan aynı groove’u baştan sona tutabilmek. Notası çok basit; asıl iş onu groove’lu çalmak. Davulda Steve Jordan var, şarkının yazarlarından ve prodüktörü: basit bir beat’i bu kadar oturaklı çalabilmek, karmaşık şeyler çalmaktan daha değerli. Hi-hat’i eşit ve rahat çal, trampeti her seferinde aynı güçte vur, kick’i basla birlikte oturt. Kendini kaydedip dinle: zaman ve ses dengesi oturuyor mu?",
-    "nl": "Het nummer begint met één snare op tel 4: die eerste maat speel je één keer, daarna loopt de intro-groove door het hele nummer. Maat 1 is de basis-rockbeat (stuk 1+1), in maat 2 komt er ook een kick op de & van 3 (stuk 1+2). Steve Jordan varieert de groove hier en daar een beetje; die variaties hoef je niet te spelen. Het gaat erom dat je dezelfde groove van begin tot eind vasthoudt. De noten zijn heel eenvoudig; het echte werk is ze met groove spelen. Steve Jordan drumt hier, hij schreef en produceerde het nummer mee: een simpele beat zo stevig laten zitten is meer waard dan ingewikkelde dingen spelen. Speel de hi-hat gelijkmatig en ontspannen, sla de snare elke keer even hard, laat de kick samen met de bas zitten. Neem jezelf op en luister: kloppen de timing en de balans?",
-    "en": "The song starts with a single snare on beat 4: that first bar plays once, then the intro groove loops through the whole song. Bar 1 is the basic rock beat (piece 1+1); bar 2 adds a kick on the & of 3 (piece 1+2). Steve Jordan changes the groove a little here and there; you don’t need to play those changes. What matters is holding the same groove from start to finish. The notes are very simple; the real work is playing them with groove. Steve Jordan plays drums here, and co-wrote and produced the song: making a simple beat sit this well is worth more than playing complicated things. Keep the hi-hat even and relaxed, hit the snare equally hard every time, and lock the kick in with the bass. Record yourself and listen: do the timing and the balance sit right?"
-   },
-   "yt": {
-    "id": "9WDkazi__Bw",
-    "map": [
-     [
-      0,
-      -1.435
-     ],
-     [
-      2,
-      3.463
-     ],
-     [
-      5,
-      10.832
-     ],
-     [
-      8,
-      18.18
-     ],
-     [
-      10,
-      23.107
-     ],
-     [
-      12,
-      27.98
-     ],
-     [
-      15,
-      35.357
-     ],
-     [
-      16,
-      37.783
-     ],
-     [
-      18,
-      42.714
-     ],
-     [
-      20,
-      47.604
-     ],
-     [
-      23,
-      54.964
-     ],
-     [
-      24,
-      57.369
-     ],
-     [
-      25,
-      59.865
-     ],
-     [
-      26,
-      62.334
-     ],
-     [
-      32,
-      77.044
-     ],
-     [
-      35,
-      84.418
-     ],
-     [
-      37,
-      89.302
-     ],
-     [
-      38,
-      91.781
-     ],
-     [
-      42,
-      101.587
-     ],
-     [
-      43,
-      104.036
-     ],
-     [
-      44,
-      106.455
-     ],
-     [
-      46,
-      111.39
-     ],
-     [
-      48,
-      116.295
-     ],
-     [
-      53,
-      128.614
-     ],
-     [
-      54,
-      131.069
-     ],
-     [
-      56,
-      135.952
-     ],
-     [
-      57,
-      138.417
-     ],
-     [
-      59,
-      143.288
-     ],
-     [
-      60,
-      145.75
-     ],
-     [
-      61,
-      148.189
-     ],
-     [
-      65,
-      158.047
-     ],
-     [
-      67,
-      162.956
-     ],
-     [
-      68,
-      165.467
-     ],
-     [
-      69,
-      167.859
-     ],
-     [
-      71,
-      172.785
-     ],
-     [
-      74,
-      180.124
-     ],
-     [
-      75,
-      182.583
-     ],
-     [
-      76,
-      184.999
-     ],
-     [
-      77,
-      187.446
-     ],
-     [
-      80,
-      194.827
-     ],
-     [
-      82,
-      199.724
-     ],
-     [
-      84,
-      204.651
-     ],
-     [
-      86,
-      209.541
-     ],
-     [
-      89,
-      216.947
-     ],
-     [
-      90,
-      219.387
-     ],
-     [
-      94,
-      229.219
-     ],
-     [
-      99,
-      241.487
-     ],
-     [
-      102,
-      248.833
-     ]
-    ]
-   },
-   "lines": [
-    {
-     "bars": [
-      {
-       "SN": "------x-"
-      },
-      {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x---x---"
-      },
-      {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x---xx--"
-      }
-     ]
-    }
-   ],
-   "pre": 1
-  },
-  {
    "id": "21-guns",
    "cat": "sarki",
    "artist": "Green Day",
@@ -10453,6 +9924,338 @@
    }
   },
   {
+   "id": "seven-nation-army",
+   "cat": "temel",
+   "artist": "The White Stripes",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 100,
+   "goal": 124,
+   "title": {
+    "tr": "Seven Nation Army (The White Stripes)",
+    "nl": "Seven Nation Army (The White Stripes)",
+    "en": "Seven Nation Army (The White Stripes)"
+   },
+   "ytq": "The White Stripes Seven Nation Army",
+   "lines": [
+    {
+     "name": {
+      "tr": "Kıta",
+      "nl": "Couplet",
+      "en": "Verse"
+     },
+     "bars": [
+      {
+       "BD": "xxxx",
+       "FT": "xxxx"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kıta: trampetle",
+      "nl": "Couplet: met snare",
+      "en": "Verse: with snare"
+     },
+     "bars": [
+      {
+       "BD": "xxxx",
+       "FT": "xxxx",
+       "SN": "-x-x"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Köprü",
+      "nl": "Brug",
+      "en": "Bridge"
+     },
+     "bars": [
+      {
+       "CR": "x---",
+       "BD": "xxxx",
+       "FT": "xxxx",
+       "SN": "-xxx"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Nakarat",
+      "nl": "Refrein",
+      "en": "Chorus"
+     },
+     "sub": 3,
+     "bars": [
+      {
+       "CR": "x--x--x--x--",
+       "BD": "x--x--x--x--",
+       "SN": "---x-----x--"
+      },
+      {
+       "sim": true
+      },
+      {
+       "CR": "x--x--x-x-x-",
+       "BD": "x--x--x-x-x-",
+       "SN": "---x------x-"
+      },
+      {
+       "CR": "x--x--x--x--",
+       "BD": "x--x--x--x--",
+       "SN": "---x-----x--"
+      }
+     ]
+    }
+   ],
+   "tip": {
+    "tr": "Dörtlük nota groove’unu en iyi anlatan şarkı. Kıtada bas davul ve yer tomu birlikte, her vuruşta çalar; kıtanın ikinci yarısında 2 ve 4’e trampet eklenir. Köprüde 1’de crash, 2, 3 ve 4’te trampet. Nakaratta her vuruşta crash; 3. ölçünün sonunda dörtlük triplet var. Bir satır seç ve döngüde çal.",
+    "nl": "Het nummer dat de groove in kwartnoten het best laat horen. In het couplet spelen bassdrum en floor tom samen op elke tel; in de tweede helft van het couplet komt de snare op 2 en 4 erbij. In de brug een crash op 1 en snare op 2, 3 en 4. In het refrein een crash op elke tel; aan het eind van maat 3 zit een kwartnoottriool. Kies een regel en speel hem in een loop.",
+    "en": "The song that shows the quarter-note groove best. In the verse the bass drum and floor tom play together on every beat; in the second half of the verse the snare joins on 2 and 4. In the bridge, a crash on 1 and snare on 2, 3 and 4. In the chorus, a crash on every beat; at the end of bar 3 there is a quarter-note triplet. Pick a line and play it in a loop."
+   }
+  },
+  {
+   "id": "vultures",
+   "cat": "temel",
+   "artist": "John Mayer",
+   "loop": true,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 98,
+   "goal": 98,
+   "songBpm": 98,
+   "title": {
+    "tr": "Vultures (John Mayer)",
+    "nl": "Vultures (John Mayer)",
+    "en": "Vultures (John Mayer)"
+   },
+   "tip": {
+    "tr": "Şarkı 4. vuruştaki tek bir trampetle başlar: ilk ölçü bir kez çalınır, sonra giriş groove’u şarkı boyunca döngüde çalar. 1. ölçü temel rock beat (parça 1+1), 2. ölçüde kick 3’ün &’ında da var (parça 1+2). Steve Jordan şarkı boyunca groove’u yer yer biraz değiştiriyor; o değişiklikleri çalmana gerek yok. Önemli olan aynı groove’u baştan sona tutabilmek. Notası çok basit; asıl iş onu groove’lu çalmak. Davulda Steve Jordan var, şarkının yazarlarından ve prodüktörü: basit bir beat’i bu kadar oturaklı çalabilmek, karmaşık şeyler çalmaktan daha değerli. Hi-hat’i eşit ve rahat çal, trampeti her seferinde aynı güçte vur, kick’i basla birlikte oturt. Kendini kaydedip dinle: zaman ve ses dengesi oturuyor mu?",
+    "nl": "Het nummer begint met één snare op tel 4: die eerste maat speel je één keer, daarna loopt de intro-groove door het hele nummer. Maat 1 is de basis-rockbeat (stuk 1+1), in maat 2 komt er ook een kick op de & van 3 (stuk 1+2). Steve Jordan varieert de groove hier en daar een beetje; die variaties hoef je niet te spelen. Het gaat erom dat je dezelfde groove van begin tot eind vasthoudt. De noten zijn heel eenvoudig; het echte werk is ze met groove spelen. Steve Jordan drumt hier, hij schreef en produceerde het nummer mee: een simpele beat zo stevig laten zitten is meer waard dan ingewikkelde dingen spelen. Speel de hi-hat gelijkmatig en ontspannen, sla de snare elke keer even hard, laat de kick samen met de bas zitten. Neem jezelf op en luister: kloppen de timing en de balans?",
+    "en": "The song starts with a single snare on beat 4: that first bar plays once, then the intro groove loops through the whole song. Bar 1 is the basic rock beat (piece 1+1); bar 2 adds a kick on the & of 3 (piece 1+2). Steve Jordan changes the groove a little here and there; you don’t need to play those changes. What matters is holding the same groove from start to finish. The notes are very simple; the real work is playing them with groove. Steve Jordan plays drums here, and co-wrote and produced the song: making a simple beat sit this well is worth more than playing complicated things. Keep the hi-hat even and relaxed, hit the snare equally hard every time, and lock the kick in with the bass. Record yourself and listen: do the timing and the balance sit right?"
+   },
+   "yt": {
+    "id": "9WDkazi__Bw",
+    "map": [
+     [
+      0,
+      -1.435
+     ],
+     [
+      2,
+      3.463
+     ],
+     [
+      5,
+      10.832
+     ],
+     [
+      8,
+      18.18
+     ],
+     [
+      10,
+      23.107
+     ],
+     [
+      12,
+      27.98
+     ],
+     [
+      15,
+      35.357
+     ],
+     [
+      16,
+      37.783
+     ],
+     [
+      18,
+      42.714
+     ],
+     [
+      20,
+      47.604
+     ],
+     [
+      23,
+      54.964
+     ],
+     [
+      24,
+      57.369
+     ],
+     [
+      25,
+      59.865
+     ],
+     [
+      26,
+      62.334
+     ],
+     [
+      32,
+      77.044
+     ],
+     [
+      35,
+      84.418
+     ],
+     [
+      37,
+      89.302
+     ],
+     [
+      38,
+      91.781
+     ],
+     [
+      42,
+      101.587
+     ],
+     [
+      43,
+      104.036
+     ],
+     [
+      44,
+      106.455
+     ],
+     [
+      46,
+      111.39
+     ],
+     [
+      48,
+      116.295
+     ],
+     [
+      53,
+      128.614
+     ],
+     [
+      54,
+      131.069
+     ],
+     [
+      56,
+      135.952
+     ],
+     [
+      57,
+      138.417
+     ],
+     [
+      59,
+      143.288
+     ],
+     [
+      60,
+      145.75
+     ],
+     [
+      61,
+      148.189
+     ],
+     [
+      65,
+      158.047
+     ],
+     [
+      67,
+      162.956
+     ],
+     [
+      68,
+      165.467
+     ],
+     [
+      69,
+      167.859
+     ],
+     [
+      71,
+      172.785
+     ],
+     [
+      74,
+      180.124
+     ],
+     [
+      75,
+      182.583
+     ],
+     [
+      76,
+      184.999
+     ],
+     [
+      77,
+      187.446
+     ],
+     [
+      80,
+      194.827
+     ],
+     [
+      82,
+      199.724
+     ],
+     [
+      84,
+      204.651
+     ],
+     [
+      86,
+      209.541
+     ],
+     [
+      89,
+      216.947
+     ],
+     [
+      90,
+      219.387
+     ],
+     [
+      94,
+      229.219
+     ],
+     [
+      99,
+      241.487
+     ],
+     [
+      102,
+      248.833
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "------x-"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      }
+     ]
+    }
+   ],
+   "pre": 1
+  },
+  {
    "id": "bb-128",
    "cat": "temel",
    "level": 1,
@@ -11115,9 +10918,9 @@
     "en": "Hoobastank – The Reason: piece 1 + 1"
    },
    "tip": {
-    "tr": "Şarkının kıta bölümünde davul parça 1 + parça 1 çalıyor. “♪ Şarkıyla” modunda şarkı bu bölümden 16 ölçü çalar, sen groove’u döngüde çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
-    "nl": "In het couplet speelt de drummer stuk 1 + stuk 1. In de modus “♪ Met het nummer” speelt het nummer 16 maten van dit deel en speel jij de groove in een loop. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
-    "en": "In the verse the drummer plays piece 1 + piece 1. In “♪ With the song” mode the song plays 16 bars of this section while you loop the groove. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
+    "tr": "Şarkının kıta bölümünde davul parça 1 + parça 1 çalıyor. “♪ Şarkıyla” modunda şarkının bu 16 ölçüsü döngüde çalar, sen groove’u onunla birlikte çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
+    "nl": "In het couplet speelt de drummer stuk 1 + stuk 1. In de modus “♪ Met het nummer” loopen deze 16 maten van het nummer en speel jij de groove mee. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
+    "en": "In the verse the drummer plays piece 1 + piece 1. In “♪ With the song” mode these 16 bars of the song loop while you play the groove along. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
    },
    "yt": {
     "id": "qQ0zxuWFxrY",
@@ -11159,9 +10962,9 @@
     "en": "Green Day – 21 Guns: piece 1 + 2"
    },
    "tip": {
-    "tr": "Şarkının kıta bölümünde davul parça 1 + parça 2 çalıyor. “♪ Şarkıyla” modunda şarkı bu bölümden 13 ölçü çalar, sen groove’u döngüde çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
-    "nl": "In het couplet speelt de drummer stuk 1 + stuk 2. In de modus “♪ Met het nummer” speelt het nummer 13 maten van dit deel en speel jij de groove in een loop. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
-    "en": "In the verse the drummer plays piece 1 + piece 2. In “♪ With the song” mode the song plays 13 bars of this section while you loop the groove. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
+    "tr": "Şarkının kıta bölümünde davul parça 1 + parça 2 çalıyor. “♪ Şarkıyla” modunda şarkının bu 13 ölçüsü döngüde çalar, sen groove’u onunla birlikte çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
+    "nl": "In het couplet speelt de drummer stuk 1 + stuk 2. In de modus “♪ Met het nummer” loopen deze 13 maten van het nummer en speel jij de groove mee. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
+    "en": "In the verse the drummer plays piece 1 + piece 2. In “♪ With the song” mode these 13 bars of the song loop while you play the groove along. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
    },
    "yt": {
     "id": "U0XcqF7rqHk",
@@ -11211,9 +11014,9 @@
     "en": "Green Day – 21 Guns: piece 2 + 2"
    },
    "tip": {
-    "tr": "Şarkının köprü bölümünde davul parça 2 + parça 2 çalıyor, hi-hat açık. “♪ Şarkıyla” modunda şarkı bu bölümden 7 ölçü çalar, sen groove’u döngüde çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
-    "nl": "In het brug speelt de drummer stuk 2 + stuk 2, hi-hat open. In de modus “♪ Met het nummer” speelt het nummer 7 maten van dit deel en speel jij de groove in een loop. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
-    "en": "In the bridge the drummer plays piece 2 + piece 2, open hi-hat. In “♪ With the song” mode the song plays 7 bars of this section while you loop the groove. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
+    "tr": "Şarkının köprü bölümünde davul parça 2 + parça 2 çalıyor, hi-hat açık. “♪ Şarkıyla” modunda şarkının bu 7 ölçüsü döngüde çalar, sen groove’u onunla birlikte çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
+    "nl": "In het brug speelt de drummer stuk 2 + stuk 2, hi-hat open. In de modus “♪ Met het nummer” loopen deze 7 maten van het nummer en speel jij de groove mee. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
+    "en": "In the bridge the drummer plays piece 2 + piece 2, open hi-hat. In “♪ With the song” mode these 7 bars of the song loop while you play the groove along. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
    },
    "yt": {
     "id": "U0XcqF7rqHk",
@@ -11263,9 +11066,9 @@
     "en": "Imagine Dragons – Radioactive: piece 3 + 3 | 1 + 3"
    },
    "tip": {
-    "tr": "Şarkının kıta bölümünde davul iki ölçülük bir kalıp çalıyor: parça 3 + 3, sonra 1 + 3. “♪ Şarkıyla” modunda şarkı bu bölümden 16 ölçü çalar, sen groove’u döngüde çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
-    "nl": "In het couplet speelt de drummer een patroon van twee maten: stuk 3 + 3, dan 1 + 3. In de modus “♪ Met het nummer” speelt het nummer 16 maten van dit deel en speel jij de groove in een loop. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
-    "en": "In the verse the drummer plays a two-bar pattern: piece 3 + 3, then 1 + 3. In “♪ With the song” mode the song plays 16 bars of this section while you loop the groove. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
+    "tr": "Şarkının kıta bölümünde davul iki ölçülük bir kalıp çalıyor: parça 3 + 3, sonra 1 + 3. “♪ Şarkıyla” modunda şarkının bu 16 ölçüsü döngüde çalar, sen groove’u onunla birlikte çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
+    "nl": "In het couplet speelt de drummer een patroon van twee maten: stuk 3 + 3, dan 1 + 3. In de modus “♪ Met het nummer” loopen deze 16 maten van het nummer en speel jij de groove mee. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
+    "en": "In the verse the drummer plays a two-bar pattern: piece 3 + 3, then 1 + 3. In “♪ With the song” mode these 16 bars of the song loop while you play the groove along. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
    },
    "yt": {
     "id": "sudXI02WdPM",
@@ -11312,9 +11115,9 @@
     "en": "Bon Jovi – Livin' on a Prayer: piece 3 + 1"
    },
    "tip": {
-    "tr": "Şarkının nakarat bölümünde davul parça 3 + parça 1 çalıyor, hi-hat dörtlük. “♪ Şarkıyla” modunda şarkı bu bölümden 16 ölçü çalar, sen groove’u döngüde çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
-    "nl": "In het refrein speelt de drummer stuk 3 + stuk 1, hi-hat in kwarten. In de modus “♪ Met het nummer” speelt het nummer 16 maten van dit deel en speel jij de groove in een loop. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
-    "en": "In the chorus the drummer plays piece 3 + piece 1, quarter-note hi-hat. In “♪ With the song” mode the song plays 16 bars of this section while you loop the groove. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
+    "tr": "Şarkının nakarat bölümünde davul parça 3 + parça 1 çalıyor, hi-hat dörtlük. “♪ Şarkıyla” modunda şarkının bu 16 ölçüsü döngüde çalar, sen groove’u onunla birlikte çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
+    "nl": "In het refrein speelt de drummer stuk 3 + stuk 1, hi-hat in kwarten. In de modus “♪ Met het nummer” loopen deze 16 maten van het nummer en speel jij de groove mee. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
+    "en": "In the chorus the drummer plays piece 3 + piece 1, quarter-note hi-hat. In “♪ With the song” mode these 16 bars of the song loop while you play the groove along. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
    },
    "yt": {
     "id": "YBdyc1WDlBQ",
@@ -11388,9 +11191,9 @@
     "en": "Post Malone & Swae Lee – Sunflower: piece 3 + 8"
    },
    "tip": {
-    "tr": "Şarkının kıta bölümünde davul parça 3 + parça 8 çalıyor. “♪ Şarkıyla” modunda şarkı bu bölümden 16 ölçü çalar, sen groove’u döngüde çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
-    "nl": "In het couplet speelt de drummer stuk 3 + stuk 8. In de modus “♪ Met het nummer” speelt het nummer 16 maten van dit deel en speel jij de groove in een loop. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
-    "en": "In the verse the drummer plays piece 3 + piece 8. In “♪ With the song” mode the song plays 16 bars of this section while you loop the groove. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
+    "tr": "Şarkının kıta bölümünde davul parça 3 + parça 8 çalıyor. “♪ Şarkıyla” modunda şarkının bu 16 ölçüsü döngüde çalar, sen groove’u onunla birlikte çal. Şarkıdaki davulcu arada crash ya da atak ekler; sen temel groove’da kal.",
+    "nl": "In het couplet speelt de drummer stuk 3 + stuk 8. In de modus “♪ Met het nummer” loopen deze 16 maten van het nummer en speel jij de groove mee. De drummer in het nummer voegt soms een crash of fill toe; jij blijft bij de basisgroove.",
+    "en": "In the verse the drummer plays piece 3 + piece 8. In “♪ With the song” mode these 16 bars of the song loop while you play the groove along. The drummer on the record adds the odd crash or fill; you stay on the basic groove."
    },
    "yt": {
     "id": "r7Rn4ryE_w8",
@@ -16792,14 +16595,14 @@
      },
      {
       "title": {
-       "tr": "İlk şarkı",
-       "nl": "Het eerste nummer",
-       "en": "Your first song"
+       "tr": "İlk şarkı beat’leri",
+       "nl": "De eerste beats uit nummers",
+       "en": "Your first beats from songs"
       },
       "note": {
-       "tr": "İlk şarkı Seven Nation Army: dörtlük nota groove’u. Sonra Vultures’ın groove’u şarkı boyunca. Sonra okuma sınavları.",
-       "nl": "Het eerste nummer is Seven Nation Army: de groove in kwartnoten. Daarna de groove van Vultures, het hele nummer door. Daarna de leestoetsen.",
-       "en": "The first song is Seven Nation Army: the quarter-note groove. Then the Vultures groove through the whole song. Then the reading tests."
+       "tr": "Seven Nation Army’nin dörtlük groove’u, sonra Vultures’ın groove’u. Sonra okuma sınavları.",
+       "nl": "De kwartnotengroove van Seven Nation Army, daarna de groove van Vultures. Daarna de leestoetsen.",
+       "en": "The quarter-note groove of Seven Nation Army, then the Vultures groove. Then the reading tests."
       },
       "items": [
        {
@@ -18354,6 +18157,12 @@
     "en": "Beats that show up in lots of songs, easy to hard: 12/8 and shuffle, sixteenth-note kicks, syncopated snare, then funk grooves with ghost notes. Play slowly from the notes first; once it sits, raise the tempo. Some are named after the song they come from; songs for the others are coming."
    },
    "steps": [
+    {
+     "ex": "seven-nation-army"
+    },
+    {
+     "ex": "vultures"
+    },
     {
      "ex": "bb-128"
     },

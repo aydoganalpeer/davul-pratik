@@ -1418,7 +1418,10 @@ function makePlayer(ex,full,style,hooks){
     schedY(vt);
     if(LP.r&&!loopSong&&mf>=M0[LP.r.li]+LP.r.m1+1){if(performance.now()>(Y.hold||0))seekLoop()}
     else if(OPTS.loopSec&&song&&mf>=M0[Y.sec]+ex.L[Y.sec].meas){if(performance.now()>(Y.hold||0)){seekSec(Y.sec);Y.hold=performance.now()+800}}
-    else if(mf>=CEND){stop(!ex.clip);S.cur=first;showLine(first);return}
+    else if(mf>=CEND){
+      // a song excerpt (clip) loops: back to its first bar, just before it, and on
+      if(ex.clip){if(performance.now()>(Y.hold||0)){Y.player.seekTo(Math.max(0,m2t(0)-.3-Y.off),true);Y.raw=null;Y.lastG=-1e9;Y.hold=performance.now()+800}}
+      else{stop(true);S.cur=first;showLine(first);return}}
     else if(mf>=0){
       const gm=Math.floor(mf),gl=wrapM(gm);let li=0;while(li<M0.length-1&&gl>=M0[li+1])li++;
       const l=ex.L[li],m=gl-M0[li];
