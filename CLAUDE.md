@@ -39,6 +39,7 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - CSS sınıf adları çakışmasın: Minikler'de zil nota başı `.mnx` (`.nx` "Sonraki" kartının sınıfı), yol haritası şeridi `.rmap` (`.road` çocuk yolu).
 
 - Şarkıyla çalarken durdurup tekrar başlatınca şarkı kaldığı yerden devam eder (`Y.resume`: aynı bölüm, aynı döngü aralığı, video yerinde duruyorsa; bölüm ya da aralık değişince bölüm başından). Şarkı bitince baştan.
+- **Video kutusu küçük** (11 Aralık gece, Alper videoyu istemedi, sadece müzik): `.vbox` 356 px geniş, `.vbox .vfr` 200 px yüksek. Daha küçük ya da gizli olamaz: YouTube kuralları gömülü oynatıcının en az 200×200 px görünür olmasını istiyor, sayfada görünmeyen (arka plan) oynatıcıdan ses çalmak yasak.
 - Şarkıyla çalma: sayfanın üstünde "♪ Şarkıyla / Sadece davul" düğmesi (`modeBar`). Ölçü haritası olan şarkılar varsayılan olarak şarkıyla açılır (`songMode`, çocukta `songModeKid`, cihazda hatırlanır); haritası olmayanlar sadece davulla açılır. Senkron araçları videonun altında "Senkron ayarı" içinde kapalı durur (harita yoksa açık).
 
 ## Yollar (`paths.pro`)

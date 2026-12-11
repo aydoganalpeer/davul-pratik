@@ -180,7 +180,8 @@ a.cat.theory:hover{border-color:#fff}
 .secs button small{margin-left:6px;color:#9a9a9a;font-size:12px;font-variant-numeric:tabular-nums}
 .secs button[aria-pressed=true]{background:#111;border-color:#111;color:#fff}
 .secs button[aria-pressed=true] small{color:#bdbdbd}
-.vbox{max-width:520px;margin:0 auto 16px}
+/* song player as small as YouTube allows: the embedded player must stay visible and at least 200 by 200 px */
+.vbox{width:356px;max-width:100%;margin:0 auto 12px}.vbox .vfr{aspect-ratio:auto;height:200px;min-width:200px}
 .msong{width:max-content;max-width:100%;margin:0 auto 14px;flex-wrap:nowrap}.msong button{min-height:44px;padding:0 18px;font-size:15px}
 .msong .msl{display:flex;align-items:center;min-height:44px;padding:0 18px;border-radius:19px;color:#fff;background:var(--red);font-weight:700;text-decoration:none}
 .syncd{margin-top:8px;font-size:14px}.syncd summary{cursor:pointer;color:#cfcfd3;font-weight:600;min-height:40px;display:flex;align-items:center;justify-content:center}
