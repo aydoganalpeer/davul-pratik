@@ -5995,7 +5995,15 @@
       }
      ]
     }
-   ]
+   ],
+   "songs": [
+    "blok-the-reason-11"
+   ],
+   "songsNote": {
+    "tr": "Bu, davulda öğrenilen ilk beat ve çoğu beat’in yapı taşı: hi-hat sekizlik, kick 1 ve 3’te, trampet 2 ve 4’te. Pop ve rock’ta sayısız şarkının davulu bu. Michael Jackson’ın “Billie Jean”ı baştan sona bu beat üzerine kurulu; bu uygulamadaki Livin’ on a Prayer ve The Reason’ın kıtalarında da bu var. Diğer beat’lerin çoğu buna bir nota ekleyerek ya da kick’i kaydırarak çıkar. Bu yüzden bu beat’i rahat, dengeli ve zamanında çalabilmek her şeyden önemli.",
+    "nl": "Dit is de eerste beat die je op drums leert en de bouwsteen van de meeste beats: hi-hat in achtsten, kick op 1 en 3, snare op 2 en 4. In ontelbare pop- en rocknummers is dit de drumpartij. “Billie Jean” van Michael Jackson is van begin tot eind op deze beat gebouwd; in deze app zit hij ook in de coupletten van Livin’ on a Prayer en The Reason. De meeste andere beats ontstaan door hier een noot aan toe te voegen of de kick te verschuiven. Daarom is het belangrijker dan alles om deze beat ontspannen, gelijkmatig en strak te kunnen spelen.",
+    "en": "This is the first beat you learn on drums and the building block of most beats: eighth-note hi-hat, kick on 1 and 3, snare on 2 and 4. It is the drum part of countless pop and rock songs. Michael Jackson’s “Billie Jean” is built on this beat from start to finish; in this app you also hear it in the verses of Livin’ on a Prayer and The Reason. Most other beats come from adding a note to it or moving the kick. That is why playing this beat relaxed, even and in time matters more than anything."
+   }
   },
   {
    "id": "beat-b",
