@@ -1030,8 +1030,8 @@ function drawLine(VF,ex,line,li,host,showTs){
         if(bar.volta)st.setVoltaType({begin:VT.BEGIN,end:VT.END,both:VT.BEGIN_END,mid:VT.MID}[bar.volta[1]]||VT.BEGIN_END,bar.volta[0]?bar.volta[0]+'.':'',-10);
         (Array.isArray(bar.rep)?bar.rep:bar.rep?[bar.rep]:[]).forEach(r=>{const k={segno:RT.SEGNO_LEFT,coda:RT.CODA_LEFT,dc:RT.DC,dcfine:RT.DC_AL_FINE,dccoda:RT.DC_AL_CODA,ds:RT.DS,dsfine:RT.DS_AL_FINE,dscoda:RT.DS_AL_CODA,fine:RT.FINE,tocoda:RT.TO_CODA}[r];if(k){st.setRepetitionType(k,k===RT.SEGNO_LEFT?-12:-30);const m=st.getModifiers().filter(x=>x instanceof VF.Repetition).pop();if(m&&k!==RT.SEGNO_LEFT&&k!==RT.CODA_LEFT)m.setShiftX(-16)}});
       }
-      else if(ex.song){if(bi===nb-1)st.setEndBarType(li===ex.L.length-1?VF.Barline.type.END:VF.Barline.type.DOUBLE)}
-      else{if(bi===0)st.setBegBarType(VF.Barline.type.REPEAT_BEGIN);if(bi===nb-1)st.setEndBarType(VF.Barline.type.REPEAT_END)}
+      else if(ex.song){const BT=VF.Barline.type;if(bar.beg==='repeat')st.setBegBarType(BT.REPEAT_BEGIN);if(bar.end==='repeat')st.setEndBarType(BT.REPEAT_END);else if(bi===nb-1)st.setEndBarType(li===ex.L.length-1?BT.END:BT.DOUBLE)}
+      else{if(bi===(ex.pre||0))st.setBegBarType(VF.Barline.type.REPEAT_BEGIN);if(bi===nb-1)st.setEndBarType(VF.Barline.type.REPEAT_END)}
       st.setContext(c).draw();
       if(ex.road&&!ex.song){const t=h('span',{class:'bnum',text:bi+1});t.style.left=(j?x+3:4)*sc+'px';t.style.top=(Y+14)*sc+'px';row.append(t)}
       if(ex.road&&(bar.sec||bar.txt)){

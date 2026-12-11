@@ -326,6 +326,535 @@
    ]
   },
   {
+   "id": "seven-nation-army",
+   "cat": "sarki",
+   "artist": "The White Stripes",
+   "genre": "rock",
+   "song": true,
+   "voices": 1,
+   "start": 0,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 1,
+   "bpm": 124,
+   "goal": 124,
+   "songBpm": 124,
+   "title": {
+    "tr": "The White Stripes – Seven Nation Army",
+    "nl": "The White Stripes – Seven Nation Army",
+    "en": "The White Stripes – Seven Nation Army"
+   },
+   "ytq": "The White Stripes Seven Nation Army",
+   "yt": {
+    "id": "D_QLxj8jCF0",
+    "map": [
+     [
+      0,
+      0.074
+     ],
+     [
+      1,
+      1.951
+     ],
+     [
+      2,
+      3.882
+     ],
+     [
+      3,
+      5.78
+     ],
+     [
+      6,
+      11.71
+     ],
+     [
+      7,
+      13.651
+     ],
+     [
+      8,
+      15.617
+     ],
+     [
+      10,
+      19.489
+     ],
+     [
+      13,
+      25.233
+     ],
+     [
+      14,
+      27.112
+     ],
+     [
+      15,
+      29.07
+     ],
+     [
+      16,
+      30.972
+     ],
+     [
+      17,
+      32.898
+     ],
+     [
+      18,
+      34.854
+     ],
+     [
+      21,
+      40.632
+     ],
+     [
+      24,
+      46.436
+     ],
+     [
+      25,
+      48.34
+     ],
+     [
+      26,
+      50.18
+     ],
+     [
+      27,
+      52.06
+     ],
+     [
+      28,
+      53.964
+     ],
+     [
+      29,
+      55.89
+     ],
+     [
+      30,
+      57.885
+     ],
+     [
+      31,
+      59.799
+     ],
+     [
+      33,
+      63.738
+     ],
+     [
+      34,
+      65.723
+     ],
+     [
+      37,
+      71.617
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "name": {
+      "tr": "Giriş",
+      "nl": "Intro",
+      "en": "Intro"
+     },
+     "bars": [
+      {
+       "mr": 4
+      },
+      {
+       "BD": "xxxx",
+       "FT": "xxxx"
+      },
+      {
+       "sim": true
+      },
+      {
+       "sim": true
+      },
+      {
+       "sim": true
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kıta",
+      "nl": "Couplet",
+      "en": "Verse"
+     },
+     "bars": [
+      {
+       "BD": "xxxx",
+       "FT": "xxxx"
+      },
+      {
+       "sim": true
+      },
+      {
+       "sim": true
+      },
+      {
+       "sim": true
+      },
+      {
+       "sim": true
+      },
+      {
+       "sim": true
+      },
+      {
+       "sim": true
+      },
+      {
+       "sim": true
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kıta: trampetle",
+      "nl": "Couplet: met snare",
+      "en": "Verse: with snare"
+     },
+     "bars": [
+      {
+       "BD": "xxxx",
+       "FT": "xxxx",
+       "SN": "-x-x"
+      },
+      {
+       "sim": true
+      },
+      {
+       "sim": true
+      },
+      {
+       "sim": true
+      },
+      {
+       "sim": true
+      },
+      {
+       "sim": true
+      },
+      {
+       "sim": true
+      },
+      {
+       "sim": true
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Köprü",
+      "nl": "Brug",
+      "en": "Bridge"
+     },
+     "bars": [
+      {
+       "CR": "x---",
+       "BD": "xxxx",
+       "FT": "xxxx",
+       "SN": "-xxx"
+      },
+      {
+       "sim": true
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Nakarat",
+      "nl": "Refrein",
+      "en": "Chorus"
+     },
+     "sub": 3,
+     "bars": [
+      {
+       "CR": "x--x--x--x--",
+       "BD": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "beg": "repeat"
+      },
+      {
+       "sim": true
+      },
+      {
+       "CR": "x--x--x-x-x-",
+       "BD": "x--x--x-x-x-",
+       "SN": "---x------x-"
+      },
+      {
+       "CR": "x--x--x--x--",
+       "BD": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "end": "repeat"
+      }
+     ],
+     "road": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "tip": {
+    "tr": "Dörtlük nota groove’unu en iyi anlatan şarkı. Kıtada bas davul ve yer tomu birlikte, her vuruşta çalar; kıtanın ikinci yarısında 2 ve 4’e trampet eklenir. Köprüde 1’de crash, 2, 3 ve 4’te trampet. Nakaratta her vuruşta crash; 3. ölçünün sonunda dörtlük triole var. Bir bölüm seç, “Bölümü tekrarla”yı aç: o bölüm şarkıyla birlikte döngüde çalar. Nota ilk nakaratın sonuna kadar.",
+    "nl": "Het nummer dat de groove in kwartnoten het best laat horen. In het couplet spelen bassdrum en floor tom samen op elke tel; in de tweede helft van het couplet komt de snare op 2 en 4 erbij. In de brug een crash op 1 en snare op 2, 3 en 4. In het refrein een crash op elke tel; aan het eind van maat 3 zit een kwartnoottriool. Kies een deel en zet “Deel herhalen” aan: dat deel loopt dan mee met het nummer. De notatie gaat tot het eind van het eerste refrein.",
+    "en": "The song that shows the quarter-note groove best. In the verse the bass drum and floor tom play together on every beat; in the second half of the verse the snare joins on 2 and 4. In the bridge, a crash on 1 and snare on 2, 3 and 4. In the chorus, a crash on every beat; at the end of bar 3 there is a quarter-note triplet. Pick a section and turn on “Repeat section”: that section loops along with the song. The notation runs to the end of the first chorus."
+   }
+  },
+  {
+   "id": "vultures",
+   "cat": "sarki",
+   "artist": "John Mayer",
+   "genre": "pop",
+   "loop": true,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 98,
+   "goal": 98,
+   "songBpm": 98,
+   "title": {
+    "tr": "John Mayer – Vultures",
+    "nl": "John Mayer – Vultures",
+    "en": "John Mayer – Vultures"
+   },
+   "tip": {
+    "tr": "Şarkı 4. vuruştaki tek bir trampetle başlar: ilk ölçü bir kez çalınır, sonra giriş groove’u şarkı boyunca döngüde çalar. 1. ölçü temel rock beat (parça 1+1), 2. ölçüde kick 3’ün &’ında da var (parça 1+2). Steve Jordan şarkı boyunca groove’u yer yer biraz değiştiriyor; o değişiklikleri çalmana gerek yok. Önemli olan aynı groove’u baştan sona tutabilmek. Notası çok basit; asıl iş onu groove’lu çalmak. Davulda Steve Jordan var, şarkının yazarlarından ve prodüktörü: basit bir beat’i bu kadar oturaklı çalabilmek, karmaşık şeyler çalmaktan daha değerli. Hi-hat’i eşit ve rahat çal, trampeti her seferinde aynı güçte vur, kick’i basla birlikte oturt. Kendini kaydedip dinle: zaman ve ses dengesi oturuyor mu?",
+    "nl": "Het nummer begint met één snare op tel 4: die eerste maat speel je één keer, daarna loopt de intro-groove door het hele nummer. Maat 1 is de basis-rockbeat (stuk 1+1), in maat 2 komt er ook een kick op de & van 3 (stuk 1+2). Steve Jordan varieert de groove hier en daar een beetje; die variaties hoef je niet te spelen. Het gaat erom dat je dezelfde groove van begin tot eind vasthoudt. De noten zijn heel eenvoudig; het echte werk is ze met groove spelen. Steve Jordan drumt hier, hij schreef en produceerde het nummer mee: een simpele beat zo stevig laten zitten is meer waard dan ingewikkelde dingen spelen. Speel de hi-hat gelijkmatig en ontspannen, sla de snare elke keer even hard, laat de kick samen met de bas zitten. Neem jezelf op en luister: kloppen de timing en de balans?",
+    "en": "The song starts with a single snare on beat 4: that first bar plays once, then the intro groove loops through the whole song. Bar 1 is the basic rock beat (piece 1+1); bar 2 adds a kick on the & of 3 (piece 1+2). Steve Jordan changes the groove a little here and there; you don’t need to play those changes. What matters is holding the same groove from start to finish. The notes are very simple; the real work is playing them with groove. Steve Jordan plays drums here, and co-wrote and produced the song: making a simple beat sit this well is worth more than playing complicated things. Keep the hi-hat even and relaxed, hit the snare equally hard every time, and lock the kick in with the bass. Record yourself and listen: do the timing and the balance sit right?"
+   },
+   "yt": {
+    "id": "9WDkazi__Bw",
+    "map": [
+     [
+      0,
+      -1.435
+     ],
+     [
+      2,
+      3.463
+     ],
+     [
+      5,
+      10.832
+     ],
+     [
+      8,
+      18.18
+     ],
+     [
+      10,
+      23.107
+     ],
+     [
+      12,
+      27.98
+     ],
+     [
+      15,
+      35.357
+     ],
+     [
+      16,
+      37.783
+     ],
+     [
+      18,
+      42.714
+     ],
+     [
+      20,
+      47.604
+     ],
+     [
+      23,
+      54.964
+     ],
+     [
+      24,
+      57.369
+     ],
+     [
+      25,
+      59.865
+     ],
+     [
+      26,
+      62.334
+     ],
+     [
+      32,
+      77.044
+     ],
+     [
+      35,
+      84.418
+     ],
+     [
+      37,
+      89.302
+     ],
+     [
+      38,
+      91.781
+     ],
+     [
+      42,
+      101.587
+     ],
+     [
+      43,
+      104.036
+     ],
+     [
+      44,
+      106.455
+     ],
+     [
+      46,
+      111.39
+     ],
+     [
+      48,
+      116.295
+     ],
+     [
+      53,
+      128.614
+     ],
+     [
+      54,
+      131.069
+     ],
+     [
+      56,
+      135.952
+     ],
+     [
+      57,
+      138.417
+     ],
+     [
+      59,
+      143.288
+     ],
+     [
+      60,
+      145.75
+     ],
+     [
+      61,
+      148.189
+     ],
+     [
+      65,
+      158.047
+     ],
+     [
+      67,
+      162.956
+     ],
+     [
+      68,
+      165.467
+     ],
+     [
+      69,
+      167.859
+     ],
+     [
+      71,
+      172.785
+     ],
+     [
+      74,
+      180.124
+     ],
+     [
+      75,
+      182.583
+     ],
+     [
+      76,
+      184.999
+     ],
+     [
+      77,
+      187.446
+     ],
+     [
+      80,
+      194.827
+     ],
+     [
+      82,
+      199.724
+     ],
+     [
+      84,
+      204.651
+     ],
+     [
+      86,
+      209.541
+     ],
+     [
+      89,
+      216.947
+     ],
+     [
+      90,
+      219.387
+     ],
+     [
+      94,
+      229.219
+     ],
+     [
+      99,
+      241.487
+     ],
+     [
+      102,
+      248.833
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "SN": "------x-"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      }
+     ]
+    }
+   ],
+   "pre": 1
+  },
+  {
    "id": "21-guns",
    "cat": "sarki",
    "artist": "Green Day",
@@ -9330,9 +9859,9 @@
     "en": "Scar Tissue (Red Hot Chili Peppers)"
    },
    "tip": {
-    "tr": "Red Hot Chili Peppers’ın “Scar Tissue” şarkısındaki ritim. Hi-hat sekizlik; kick 1’de ve 3’ün “an”ında; trampet 2’de, 2’nin “a”sında ve 4’te. 3’te kick hi-hat’in arasına, “an”a kayıyor: 3’ü say ama kick’i bekle.",
-    "nl": "Het ritme van “Scar Tissue” van Red Hot Chili Peppers. Hi-hat in achtsten; kick op 1 en 3-en; snare op 2, 2-a en 4. Op 3 schuift de kick tussen de hi-hats, naar “en”: tel 3, maar wacht met de kick.",
-    "en": "The beat from Red Hot Chili Peppers’ “Scar Tissue”. Eighth-note hi-hat; kick on 1 and the “and” of 3; snare on 2, the “a” of 2 and 4. On 3 the kick slides between the hi-hats, to the “and”: count 3, but wait with the kick."
+    "tr": "Red Hot Chili Peppers’ın “Scar Tissue” şarkısındaki ritim. Hi-hat sekizlik; kick 1’de ve 3’ün “an”ında; trampet 2’de, 2’nin “a”sında ve 4’te. 3’te kick hi-hat’in arasına, “an”a kayıyor: 3’ü say ama kick’i bekle. Şarkıyla çalarken bu ana beat şarkı boyunca döngüde çalar; şarkıdaki ataklar ve değişen kısımlar notada yok, sen aynı beat’i tut.",
+    "nl": "Het ritme van “Scar Tissue” van Red Hot Chili Peppers. Hi-hat in achtsten; kick op 1 en 3-en; snare op 2, 2-a en 4. Op 3 schuift de kick tussen de hi-hats, naar “en”: tel 3, maar wacht met de kick. Als je met het nummer speelt, loopt deze hoofdbeat door het hele nummer; de fills en de delen die anders zijn staan niet in de noten, jij houdt dezelfde beat vast.",
+    "en": "The beat from Red Hot Chili Peppers’ “Scar Tissue”. Eighth-note hi-hat; kick on 1 and the “and” of 3; snare on 2, the “a” of 2 and 4. On 3 the kick slides between the hi-hats, to the “and”: count 3, but wait with the kick. When you play along with the song, this main beat loops through the whole song; the fills and the parts that change aren’t in the notation, you keep the same beat."
    },
    "lines": [
     {
@@ -9345,7 +9874,191 @@
      ]
     }
    ],
-   "ytq": "Red Hot Chili Peppers Scar Tissue"
+   "ytq": "Red Hot Chili Peppers Scar Tissue",
+   "artist": "Red Hot Chili Peppers",
+   "loop": true,
+   "songBpm": 89,
+   "yt": {
+    "id": "tpYdGgzCW-M",
+    "map": [
+     [
+      0,
+      10.823
+     ],
+     [
+      1,
+      13.485
+     ],
+     [
+      2,
+      16.178
+     ],
+     [
+      3,
+      18.826
+     ],
+     [
+      8,
+      32.264
+     ],
+     [
+      11,
+      40.298
+     ],
+     [
+      14,
+      48.39
+     ],
+     [
+      15,
+      51.104
+     ],
+     [
+      16,
+      53.8
+     ],
+     [
+      18,
+      59.234
+     ],
+     [
+      20,
+      64.603
+     ],
+     [
+      22,
+      69.951
+     ],
+     [
+      24,
+      75.364
+     ],
+     [
+      25,
+      78.056
+     ],
+     [
+      26,
+      80.799
+     ],
+     [
+      28,
+      86.214
+     ],
+     [
+      29,
+      88.905
+     ],
+     [
+      30,
+      91.63
+     ],
+     [
+      31,
+      94.415
+     ],
+     [
+      32,
+      97.137
+     ],
+     [
+      33,
+      99.809
+     ],
+     [
+      35,
+      105.243
+     ],
+     [
+      37,
+      110.696
+     ],
+     [
+      40,
+      118.812
+     ],
+     [
+      41,
+      121.506
+     ],
+     [
+      43,
+      126.86
+     ],
+     [
+      44,
+      129.566
+     ],
+     [
+      45,
+      132.229
+     ],
+     [
+      46,
+      134.91
+     ],
+     [
+      47,
+      137.568
+     ],
+     [
+      49,
+      142.952
+     ],
+     [
+      51,
+      148.309
+     ],
+     [
+      55,
+      159.149
+     ],
+     [
+      60,
+      172.599
+     ],
+     [
+      61,
+      175.26
+     ],
+     [
+      62,
+      177.947
+     ],
+     [
+      66,
+      188.634
+     ],
+     [
+      67,
+      191.323
+     ],
+     [
+      68,
+      193.994
+     ],
+     [
+      69,
+      196.627
+     ],
+     [
+      70,
+      199.284
+     ],
+     [
+      72,
+      204.619
+     ],
+     [
+      74,
+      209.938
+     ],
+     [
+      75,
+      212.667
+     ]
+    ]
+   }
   },
   {
    "id": "senkop-4",
@@ -9361,9 +10074,9 @@
     "en": "Californication (Red Hot Chili Peppers)"
    },
    "tip": {
-    "tr": "Red Hot Chili Peppers’ın “Californication” şarkısının ana ritmi. Hi-hat sekizlik; kick 1’de ve 3’ün “an”ında; trampet 2’de, 2’nin “a”sında, 3’ün “e”sinde, 4’te ve 4’ün “a”sında. Yavaş başla, “e” ve “a”ları kısa ve net çal.",
-    "nl": "Het hoofdritme van “Californication” van Red Hot Chili Peppers. Hi-hat in achtsten; kick op 1 en 3-en; snare op 2, 2-a, 3-e, 4 en 4-a. Begin langzaam en speel de “e”’s en “a”’s kort en duidelijk.",
-    "en": "The main beat of Red Hot Chili Peppers’ “Californication”. Eighth-note hi-hat; kick on 1 and the “and” of 3; snare on 2, the “a” of 2, the “e” of 3, 4 and the “a” of 4. Start slowly and keep the “e”s and “a”s short and clear."
+    "tr": "Red Hot Chili Peppers’ın “Californication” şarkısının ana ritmi. Hi-hat sekizlik; kick 1’de ve 3’ün “an”ında; trampet 2’de, 2’nin “a”sında, 3’ün “e”sinde, 4’te ve 4’ün “a”sında. Yavaş başla, “e” ve “a”ları kısa ve net çal. Şarkıyla çalarken bu ana beat şarkı boyunca döngüde çalar; şarkıdaki ataklar ve değişen kısımlar notada yok, sen aynı beat’i tut.",
+    "nl": "Het hoofdritme van “Californication” van Red Hot Chili Peppers. Hi-hat in achtsten; kick op 1 en 3-en; snare op 2, 2-a, 3-e, 4 en 4-a. Begin langzaam en speel de “e”’s en “a”’s kort en duidelijk. Als je met het nummer speelt, loopt deze hoofdbeat door het hele nummer; de fills en de delen die anders zijn staan niet in de noten, jij houdt dezelfde beat vast.",
+    "en": "The main beat of Red Hot Chili Peppers’ “Californication”. Eighth-note hi-hat; kick on 1 and the “and” of 3; snare on 2, the “a” of 2, the “e” of 3, 4 and the “a” of 4. Start slowly and keep the “e”s and “a”s short and clear. When you play along with the song, this main beat loops through the whole song; the fills and the parts that change aren’t in the notation, you keep the same beat."
    },
    "lines": [
     {
@@ -9376,7 +10089,403 @@
      ]
     }
    ],
-   "ytq": "Red Hot Chili Peppers Californication"
+   "ytq": "Red Hot Chili Peppers Californication",
+   "artist": "Red Hot Chili Peppers",
+   "loop": true,
+   "songBpm": 97,
+   "yt": {
+    "id": "A__cH65WRvE",
+    "map": [
+     [
+      0,
+      10.69
+     ],
+     [
+      4,
+      20.695
+     ],
+     [
+      5,
+      23.221
+     ],
+     [
+      8,
+      30.752
+     ],
+     [
+      9,
+      33.349
+     ],
+     [
+      11,
+      38.384
+     ],
+     [
+      13,
+      43.373
+     ],
+     [
+      14,
+      45.845
+     ],
+     [
+      17,
+      53.339
+     ],
+     [
+      18,
+      55.81
+     ],
+     [
+      19,
+      58.365
+     ],
+     [
+      20,
+      60.87
+     ],
+     [
+      21,
+      63.417
+     ],
+     [
+      23,
+      68.372
+     ],
+     [
+      24,
+      70.796
+     ],
+     [
+      27,
+      78.261
+     ],
+     [
+      28,
+      80.674
+     ],
+     [
+      29,
+      83.15
+     ],
+     [
+      31,
+      88.067
+     ],
+     [
+      32,
+      90.495
+     ],
+     [
+      33,
+      93.029
+     ],
+     [
+      34,
+      95.472
+     ],
+     [
+      35,
+      97.972
+     ],
+     [
+      36,
+      100.412
+     ],
+     [
+      37,
+      102.914
+     ],
+     [
+      39,
+      107.857
+     ],
+     [
+      40,
+      110.448
+     ],
+     [
+      41,
+      112.957
+     ],
+     [
+      42,
+      115.449
+     ],
+     [
+      43,
+      117.929
+     ],
+     [
+      44,
+      120.377
+     ],
+     [
+      45,
+      122.843
+     ],
+     [
+      48,
+      130.297
+     ],
+     [
+      49,
+      132.825
+     ],
+     [
+      50,
+      135.324
+     ],
+     [
+      52,
+      140.27
+     ],
+     [
+      53,
+      142.755
+     ],
+     [
+      54,
+      145.204
+     ],
+     [
+      55,
+      147.704
+     ],
+     [
+      56,
+      150.168
+     ],
+     [
+      57,
+      152.664
+     ],
+     [
+      58,
+      155.123
+     ],
+     [
+      59,
+      157.653
+     ],
+     [
+      60,
+      160.137
+     ],
+     [
+      61,
+      162.671
+     ],
+     [
+      63,
+      167.613
+     ],
+     [
+      64,
+      170.047
+     ],
+     [
+      65,
+      172.569
+     ],
+     [
+      66,
+      175.008
+     ],
+     [
+      68,
+      179.956
+     ],
+     [
+      72,
+      189.748
+     ],
+     [
+      73,
+      192.27
+     ],
+     [
+      75,
+      197.203
+     ],
+     [
+      76,
+      199.617
+     ],
+     [
+      77,
+      202.167
+     ],
+     [
+      78,
+      204.656
+     ],
+     [
+      79,
+      207.115
+     ],
+     [
+      80,
+      209.643
+     ],
+     [
+      81,
+      212.142
+     ],
+     [
+      82,
+      214.62
+     ],
+     [
+      84,
+      219.522
+     ],
+     [
+      85,
+      221.998
+     ],
+     [
+      86,
+      224.452
+     ],
+     [
+      87,
+      226.93
+     ],
+     [
+      90,
+      234.259
+     ],
+     [
+      91,
+      236.733
+     ],
+     [
+      92,
+      239.169
+     ],
+     [
+      93,
+      241.679
+     ],
+     [
+      94,
+      244.106
+     ],
+     [
+      95,
+      246.556
+     ],
+     [
+      96,
+      248.986
+     ],
+     [
+      97,
+      251.555
+     ],
+     [
+      98,
+      254.061
+     ],
+     [
+      99,
+      256.523
+     ],
+     [
+      101,
+      261.497
+     ],
+     [
+      103,
+      266.455
+     ],
+     [
+      104,
+      268.903
+     ],
+     [
+      105,
+      271.393
+     ],
+     [
+      106,
+      273.83
+     ],
+     [
+      107,
+      276.346
+     ],
+     [
+      108,
+      278.77
+     ],
+     [
+      111,
+      286.081
+     ],
+     [
+      112,
+      288.506
+     ],
+     [
+      113,
+      290.955
+     ],
+     [
+      114,
+      293.379
+     ],
+     [
+      115,
+      295.828
+     ],
+     [
+      116,
+      298.247
+     ],
+     [
+      117,
+      300.703
+     ],
+     [
+      118,
+      303.095
+     ],
+     [
+      120,
+      308.095
+     ],
+     [
+      121,
+      310.539
+     ],
+     [
+      122,
+      312.959
+     ],
+     [
+      123,
+      315.439
+     ],
+     [
+      124,
+      317.871
+     ],
+     [
+      125,
+      320.376
+     ],
+     [
+      126,
+      322.863
+     ],
+     [
+      127,
+      325.375
+     ]
+    ]
+   }
   },
   {
    "id": "bb-128",
@@ -10342,48 +11451,6 @@
        "HH": "xxxxxxxx",
        "SN": "--x---x-",
        "BD": "x--x----"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "vultures",
-   "cat": "sarki",
-   "artist": "John Mayer",
-   "genre": "pop",
-   "loop": true,
-   "level": 1,
-   "ts": "4/4",
-   "sub": 2,
-   "bpm": 98,
-   "goal": 98,
-   "songBpm": 98,
-   "title": {
-    "tr": "John Mayer – Vultures",
-    "nl": "John Mayer – Vultures",
-    "en": "John Mayer – Vultures"
-   },
-   "tip": {
-    "tr": "Şarkının giriş groove’u, şarkı boyunca döngüde çalar. 1. ölçü temel rock beat (parça 1+1), 2. ölçüde kick 3’ün &’ında da var (parça 1+2). Girişte groove 4. vuruştaki tek bir trampetle başlar. Notası çok basit; asıl iş onu groove’lu çalmak. Davulda Steve Jordan var, şarkının yazarlarından ve prodüktörü: basit bir beat’i bu kadar oturaklı çalabilmek, karmaşık şeyler çalmaktan daha değerli. Hi-hat’i eşit ve rahat çal, trampeti her seferinde aynı güçte vur, kick’i basla birlikte oturt. Kendini kaydedip dinle: zaman ve ses dengesi oturuyor mu?",
-    "nl": "De intro-groove van het nummer loopt door het hele nummer. Maat 1 is de basis-rockbeat (stuk 1+1), in maat 2 komt er ook een kick op de & van 3 (stuk 1+2). In de intro begint de groove met één snare op tel 4. De noten zijn heel eenvoudig; het echte werk is ze met groove spelen. Steve Jordan drumt hier, hij schreef en produceerde het nummer mee: een simpele beat zo stevig laten zitten is meer waard dan ingewikkelde dingen spelen. Speel de hi-hat gelijkmatig en ontspannen, sla de snare elke keer even hard, laat de kick samen met de bas zitten. Neem jezelf op en luister: kloppen de timing en de balans?",
-    "en": "The song's intro groove loops through the whole song. Bar 1 is the basic rock beat (piece 1+1); bar 2 adds a kick on the & of 3 (piece 1+2). In the intro the groove starts with a single snare on beat 4. The notes are very simple; the real work is playing them with groove. Steve Jordan plays drums here, and co-wrote and produced the song: making a simple beat sit this well is worth more than playing complicated things. Keep the hi-hat even and relaxed, hit the snare equally hard every time, and lock the kick in with the bass. Record yourself and listen: do the timing and the balance sit right?"
-   },
-   "yt": {
-    "id": "9WDkazi__Bw"
-   },
-   "lines": [
-    {
-     "bars": [
-      {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x---x---"
-      },
-      {
-       "HH": "xxxxxxxx",
-       "SN": "--x---x-",
-       "BD": "x---xx--"
       }
      ]
     }
@@ -15768,13 +16835,16 @@
        "en": "Your first song"
       },
       "note": {
-       "tr": "Temel beat’le bir şarkının tamamını çal. Sonra okuma sınavı.",
-       "nl": "Speel een heel nummer met de basisbeat. Daarna de leestoets.",
-       "en": "Play a whole song with the basic beat. Then the reading test."
+       "tr": "İlk şarkı Seven Nation Army: dörtlük nota groove’u. Sonra Vultures’ın groove’u şarkı boyunca. Sonra okuma sınavları.",
+       "nl": "Het eerste nummer is Seven Nation Army: de groove in kwartnoten. Daarna de groove van Vultures, het hele nummer door. Daarna de leestoetsen.",
+       "en": "The first song is Seven Nation Army: the quarter-note groove. Then the Vultures groove through the whole song. Then the reading tests."
       },
       "items": [
        {
-        "e": "21-guns"
+        "e": "seven-nation-army"
+       },
+       {
+        "e": "vultures"
        },
        {
         "e": "oku-1-sinav"
@@ -15838,7 +16908,7 @@
         "e": "groove-builder"
        },
        {
-        "e": "vultures"
+        "e": "21-guns"
        },
        {
         "e": "oku-3-sinav"
