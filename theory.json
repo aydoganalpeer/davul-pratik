@@ -512,9 +512,57 @@
     {
      "t": "ex",
      "cap": {
-      "tr": "Parça 1: bas davul 1’de.",
-      "nl": "Stuk 1: bassdrum op 1.",
-      "en": "Piece 1: bass drum on 1."
+      "tr": "Parça 8: bas davul yok, sadece hi-hat ve trampet. Sadece eller çalıyor, en kolayı: buradan başla.",
+      "nl": "Stuk 8: geen bassdrum, alleen hi-hat en snare. Alleen je handen spelen, dit is het makkelijkst: begin hier.",
+      "en": "Piece 8: no bass drum, just hi-hat and snare. Only your hands play, so it’s the easiest: start here."
+     },
+     "ex": {
+      "ts": "2/4",
+      "sub": 2,
+      "bpm": 70,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "xxxx",
+          "SN": "--x-",
+          "BD": "----"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Şimdi sadece bas davul ekle: hi-hat ve 1’de bas davul, trampet yok.",
+      "nl": "Voeg nu alleen de bassdrum toe: hi-hat en bassdrum op 1, geen snare.",
+      "en": "Now add only the bass drum: hi-hat and bass drum on 1, no snare."
+     },
+     "ex": {
+      "ts": "2/4",
+      "sub": 2,
+      "bpm": 70,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "xxxx",
+          "SN": "----",
+          "BD": "x---"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Parça 1: ikisini birleştir: hi-hat, 1’de bas davul, 2’de trampet.",
+      "nl": "Stuk 1: zet ze samen: hi-hat, bassdrum op 1, snare op 2.",
+      "en": "Piece 1: put them together: hi-hat, bass drum on 1, snare on 2."
      },
      "ex": {
       "ts": "2/4",
@@ -575,30 +623,6 @@
           "HH": "xxxx",
           "SN": "--x-",
           "BD": "x--x"
-         }
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "t": "ex",
-     "cap": {
-      "tr": "Parça 8: bas davul yok, sadece hi-hat ve trampet.",
-      "nl": "Stuk 8: geen bassdrum, alleen hi-hat en snare.",
-      "en": "Piece 8: no bass drum, just hi-hat and snare."
-     },
-     "ex": {
-      "ts": "2/4",
-      "sub": 2,
-      "bpm": 70,
-      "lines": [
-       {
-        "bars": [
-         {
-          "HH": "xxxx",
-          "SN": "--x-",
-          "BD": "----"
          }
         ]
        }
