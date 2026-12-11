@@ -9469,7 +9469,7 @@
    "artist": "The White Stripes",
    "level": 1,
    "ts": "4/4",
-   "sub": 1,
+   "sub": 3,
    "bpm": 100,
    "goal": 124,
    "title": {
@@ -9480,99 +9480,6 @@
    "ytq": "The White Stripes Seven Nation Army",
    "lines": [
     {
-     "name": {
-      "tr": "Kıta (9. ölçü)",
-      "nl": "Couplet (maat 9)",
-      "en": "Verse (bar 9)"
-     },
-     "bars": [
-      {
-       "BD": "xxxx",
-       "FT": "xxxx"
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      }
-     ]
-    },
-    {
-     "name": {
-      "tr": "Kıta: trampetle (17)",
-      "nl": "Couplet: met snare (17)",
-      "en": "Verse: with snare (17)"
-     },
-     "bars": [
-      {
-       "BD": "xxxx",
-       "FT": "xxxx",
-       "SN": "-x-x"
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      },
-      {
-       "sim": true
-      }
-     ]
-    },
-    {
-     "name": {
-      "tr": "Köprü (25)",
-      "nl": "Brug (25)",
-      "en": "Bridge (25)"
-     },
-     "bars": [
-      {
-       "CR": "x---",
-       "BD": "xxxx",
-       "FT": "xxxx",
-       "SN": "-xxx"
-      },
-      {
-       "sim": true
-      }
-     ]
-    },
-    {
-     "name": {
-      "tr": "Nakarat (27)",
-      "nl": "Refrein (27)",
-      "en": "Chorus (27)"
-     },
-     "sub": 3,
      "bars": [
       {
        "CR": "x--x--x--x--",
@@ -9580,7 +9487,9 @@
        "SN": "---x-----x--"
       },
       {
-       "sim": true
+       "CR": "x--x--x--x--",
+       "BD": "x--x--x--x--",
+       "SN": "---x-----x--"
       },
       {
        "CR": "x--x--x-x-x-",
@@ -9596,88 +9505,49 @@
     }
    ],
    "tip": {
-    "tr": "Dörtlük nota groove’unu en iyi anlatan şarkı. Kıtada bas davul ve yer tomu birlikte, her vuruşta çalar; kıtanın ikinci yarısında 2 ve 4’e trampet eklenir. Köprüde 1’de crash, 2, 3 ve 4’te trampet. Nakaratta her vuruşta crash; 3. ölçünün sonunda dörtlük triplet var. “♪ Şarkıyla” modunda şarkının 9. ölçüsünden 30. ölçüsüne kadarki kısmı (kıta, trampetli kıta, köprü ve nakaratın ilk 4 ölçüsü) döngüde çalar. Bir bölümü ayrıca çalışmak için “Bölümü tekrarla”yı aç.",
-    "nl": "Het nummer dat de groove in kwartnoten het best laat horen. In het couplet spelen bassdrum en floor tom samen op elke tel; in de tweede helft van het couplet komt de snare op 2 en 4 erbij. In de brug een crash op 1 en snare op 2, 3 en 4. In het refrein een crash op elke tel; aan het eind van maat 3 zit een kwartnoottriool. In de modus “♪ Met het nummer” loopt maat 9 tot en met 30 van het nummer (couplet, couplet met snare, brug en de eerste 4 maten van het refrein). Zet “Deel herhalen” aan om één deel apart te oefenen.",
-    "en": "The song that shows the quarter-note groove best. In the verse the bass drum and floor tom play together on every beat; in the second half of the verse the snare joins on 2 and 4. In the bridge, a crash on 1 and snare on 2, 3 and 4. In the chorus, a crash on every beat; at the end of bar 3 there is a quarter-note triplet. In “♪ With the song” mode bars 9 to 30 of the song loop (verse, verse with snare, bridge and the first 4 bars of the chorus). Turn on “Repeat section” to practise one section on its own."
+    "tr": "Dörtlük nota groove’unu en iyi anlatan şarkı; bu, nakaratın beat’i. Her vuruşta crash ve bas davul, 2 ve 4’te trampet. 3. ölçünün sonunda dörtlük triplet var: iki vuruşa üç eşit vuruş. “♪ Şarkıyla” modunda şarkının nakaratı (8 ölçü) döngüde çalar, sen beat’i onunla birlikte çal.",
+    "nl": "Het nummer dat de groove in kwartnoten het best laat horen; dit is de beat van het refrein. Op elke tel crash en bassdrum, snare op 2 en 4. Aan het eind van maat 3 zit een kwartnoottriool: drie gelijke slagen over twee tellen. In de modus “♪ Met het nummer” loopt het refrein (8 maten) en speel jij de beat mee.",
+    "en": "The song that shows the quarter-note groove best; this is the chorus beat. Crash and bass drum on every beat, snare on 2 and 4. At the end of bar 3 there is a quarter-note triplet: three even hits across two beats. In “♪ With the song” mode the chorus (8 bars) loops and you play the beat along."
    },
-   "song": true,
-   "start": 0,
-   "voices": 1,
-   "clip": 22,
+   "clip": 8,
    "yt": {
     "id": "D_QLxj8jCF0",
     "map": [
      [
       -1,
-      15.617
-     ],
-     [
-      1,
-      19.489
-     ],
-     [
-      4,
-      25.233
-     ],
-     [
-      5,
-      27.112
-     ],
-     [
-      6,
-      29.07
-     ],
-     [
-      7,
-      30.972
-     ],
-     [
-      8,
-      32.898
-     ],
-     [
-      9,
-      34.854
-     ],
-     [
-      12,
-      40.632
-     ],
-     [
-      15,
-      46.436
-     ],
-     [
-      16,
-      48.34
-     ],
-     [
-      17,
       50.18
      ],
      [
-      18,
+      0,
       52.06
      ],
      [
-      19,
+      1,
       53.964
      ],
      [
-      20,
+      2,
       55.89
      ],
      [
-      21,
+      3,
       57.885
      ],
      [
-      22,
+      4,
       59.799
      ],
      [
-      24,
+      6,
       63.738
+     ],
+     [
+      7,
+      65.723
+     ],
+     [
+      10,
+      71.617
      ]
     ]
    }
