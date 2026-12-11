@@ -233,20 +233,37 @@
    ]
   },
   {
+   "id": "first-fill",
+   "cat": "atak",
+   "builder": "form1",
+   "level": 1,
+   "bpm": 80,
+   "title": {
+    "tr": "İlk atağın",
+    "nl": "Je eerste fill",
+    "en": "Your first fill"
+   },
+   "tip": {
+    "tr": "İlk atak: 3 ve 4’te dört sekizlik, trampette, sağ-sol sırayla. Önce 2 ölçüde bir çal: bir ölçü groove, bir ölçü groove ve atak. Rahatlayınca 4 ölçüde bire geç. Atak bitince 1’de crash ile yeni cümleye gir. Ölçüleri yüksek sesle say, atağın geleceği yeri önceden hisset.",
+    "nl": "De eerste fill: vier achtsten op 3 en 4, op de snare, rechts-links om en om. Speel eerst om de 2 maten: een maat groove, een maat groove met fill. Ga daarna naar om de 4. Na de fill begin je de nieuwe zin met een crash op 1. Tel de maten hardop en voel van tevoren waar de fill komt.",
+    "en": "Your first fill: four eighth notes on 3 and 4, on the snare, right-left alternating. Play it every 2 bars first: one bar of groove, one bar of groove with the fill. Then go to every 4 bars. After the fill, start the new phrase with a crash on 1. Count the bars out loud and feel where the fill is coming."
+   }
+  },
+  {
    "id": "form-builder",
    "cat": "atak",
    "builder": "form",
    "level": 1,
    "bpm": 80,
    "title": {
-    "tr": "İlk atağın, basit bir formla",
-    "nl": "Je eerste fill, met een simpele vorm",
-    "en": "Your first fill with a simple form"
+    "tr": "8’lik ve 16’lık atak kombinasyonları",
+    "nl": "Fills in achtsten en zestienden: combinaties",
+    "en": "Eighth- and sixteenth-note fill combinations"
    },
    "tip": {
-    "tr": "İlk atak 3 ve 4'te dört sekizlik. Her adımda atak başka bir vuruşta başlar ve ölçünün sonuna kadar sürer: 2'de başlarsa altı, 1'de başlarsa sekiz sekizlik, yani bir ölçülük atak. Önce 2 ölçüde bir çal, rahatlayınca 4 ölçüde bire geç. Atak bitince crash ile yeni cümleye gir; ölçüleri sayarak ne zaman atak geleceğini hisset.",
-    "nl": "De eerste fill: vier achtsten op 3 en 4. Bij elke stap begint de fill op een andere tel en loopt hij door tot het eind van de maat: begint hij op 2, dan zijn het zes achtsten, op 1 acht, een fill van een hele maat. Speel eerst om de 2 maten, ga daarna naar om de 4. Na de fill begin je de nieuwe zin met de crash; tel de maten en voel wanneer de fill komt.",
-    "en": "The first fill: four eighth notes on 3 and 4. At each step the fill starts on another beat and runs to the end of the bar: starting on 2 it is six eighths, on 1 it is eight, a one-bar fill. Play it every 2 bars first, then every 4. After the fill, start the new phrase with the crash; count the bars and feel when the fill is coming."
+    "tr": "Her adımda atak başka bir vuruşta başlar ve ölçünün sonuna kadar sürer: 3’te başlarsa dört, 2’de başlarsa altı, 1’de başlarsa sekiz sekizlik, yani bir ölçülük atak. Sonra onaltılıklar ve sekizlik-onaltılık karışımları, en son tomlar. Önce 2 ölçüde bir çal, rahatlayınca 4 ölçüde bire geç. Atak bitince crash ile yeni cümleye gir; ölçüleri sayarak ne zaman atak geleceğini hisset.",
+    "nl": "Bij elke stap begint de fill op een andere tel en loopt hij door tot het eind van de maat: op 3 zijn het vier achtsten, op 2 zes, op 1 acht, een fill van een hele maat. Daarna zestienden en mengvormen van achtsten en zestienden, als laatste de toms. Speel eerst om de 2 maten, ga daarna naar om de 4. Na de fill begin je de nieuwe zin met de crash; tel de maten en voel wanneer de fill komt.",
+    "en": "At each step the fill starts on another beat and runs to the end of the bar: from 3 it is four eighth notes, from 2 six, from 1 eight, a one-bar fill. Then sixteenths and mixes of eighths and sixteenths, and the toms last. Play it every 2 bars first, then every 4. After the fill, start the new phrase with the crash; count the bars and feel when the fill is coming."
    }
   },
   {
@@ -15944,13 +15961,13 @@
      "en": "First fills"
     },
     "desc": {
-     "tr": "Adım adım atak merdiveni.",
-     "nl": "Stap voor stap de fill-ladder op.",
-     "en": "Step by step up the fill ladder."
+     "tr": "İlk atak: 3 ve 4’te sekizlikler.",
+     "nl": "De eerste fill: achtsten op 3 en 4.",
+     "en": "Your first fill: eighths on 3 and 4."
     },
     "items": [
      {
-      "ex": "form-builder"
+      "ex": "first-fill"
      }
     ]
    },
@@ -16183,7 +16200,7 @@
         "e": "fill-8"
        },
        {
-        "e": "form-builder"
+        "e": "first-fill"
        },
        {
         "e": "oku-4-1"
