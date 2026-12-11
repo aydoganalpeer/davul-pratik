@@ -556,6 +556,8 @@ function grooveControls(o,onChange){
   render();return box;
 }
 function formState(){const st=LS.get('form3',null);return st&&st.o&&CELLS[st.o.cell]&&['2','4'].includes(st.len)?st:{step:0,len:'2',o:Object.assign({},STEPS[0])}}
+// sticking of a fill: with sixteenths, by the count (right on the beat and the &, left on the e and the a: 1 & a = R R L, 1 e & = R L R); eighths alone alternate
+const handsOf=(ps,sub)=>{const g16=sub===4&&ps.some(p=>p%2);return ps.map((p,j)=>g16?(p%2?'L':'R'):(j%2?'L':'R'))};
 const fillBeats=w=>{const b=Math.max(0,Math.min(3,(parseInt(w,10)||3)-1));return[0,1,2,3].slice(b)};
 function cellLabel(cell,w){const syl=['','e','&','a'];return fillBeats(w).map(b=>CELLS[cell].map(p=>p?syl[p]:String(b+1)).join(' ')).join(' ')}
 // the same fill ladder over a chosen groove (from Fill practice) or over empty slash bars to improvise; 16th grid
@@ -568,7 +570,7 @@ function makeForm16(o,len,opt){
   const groove=i=>{if(!gb.length)return basic();const g=gb[i%gb.length],b={};for(const k in g)if(typeof g[k]==='string'&&k.length===2)b[k]=to16(g[k]);return b};
   const slashes=()=>{const SN=blank();for(let q=0;q<16;q+=4)SN[q]='s';return {SN}};
   const notes=[];beats.forEach(bt=>cell.forEach(p=>notes.push(bt*4+p)));
-  const ks=uncross(notes.map((x,j)=>o.src==='toms'?(j<notes.length/3?'SN':j<2*notes.length/3?'T1':'FT'):'SN'),notes.map((x,j)=>j%2?'L':'R'));
+  const hs=handsOf(notes,4),ks=uncross(notes.map((x,j)=>o.src==='toms'?(j<notes.length/3?'SN':j<2*notes.length/3?'T1':'FT'):'SN'),hs);
   const bars=[];
   for(let i=0;i<n;i++){
     const b=opt.imp?slashes():groove(i);
@@ -576,7 +578,7 @@ function makeForm16(o,len,opt){
     if(i===n-1){const from=beats[0]*4;for(const k in b)if(k!=='HF')for(let x=from;x<16;x++)b[k][x]='-';
       notes.forEach((x,j)=>{b[ks[j]]=b[ks[j]]||blank();b[ks[j]][x]='x'})}
     const r={};for(const k in b)r[k]=b[k].join('');bars.push(r)}
-  const st=Array(n*16).fill(' ');notes.forEach((x,j)=>{st[(n-1)*16+x]=j%2?'L':'R'});
+  const st=Array(n*16).fill(' ');notes.forEach((x,j)=>{st[(n-1)*16+x]=hs[j]});
   return {ts:'4/4',sub:4,lines:[{bars,st:st.join('')}]};
 }
 function makeForm(o,len,opt){
@@ -590,10 +592,10 @@ function makeForm(o,len,opt){
   const fb=groove(n===1),notes=[];
   beats.forEach(bt=>{for(let s=bt*sub;s<(bt+1)*sub;s++){fb.HH[s]='-';fb.SN[s]='-';fb.BD[s]='-'}
     cell.forEach(p=>notes.push(bt*sub+p*sub/4))});
-  const ks=uncross(notes.map((s,i)=>o.src==='toms'?(i<notes.length/3?'SN':i<2*notes.length/3?'T1':'FT'):'SN'),notes.map((s,i)=>i%2?'L':'R'));
+  const hs=handsOf(notes,sub),ks=uncross(notes.map((s,i)=>o.src==='toms'?(i<notes.length/3?'SN':i<2*notes.length/3?'T1':'FT'):'SN'),hs);
   notes.forEach((s,i)=>{fb[ks[i]][s]='x'});
   const bars=[];for(let i=0;i<n-1;i++)bars.push(groove(i===0));bars.push(fb);
-  const st=Array(n*res).fill(' ');notes.forEach((s,i)=>{st[(n-1)*res+s]=i%2?'L':'R'});
+  const st=Array(n*res).fill(' ');notes.forEach((s,i)=>{st[(n-1)*res+s]=hs[i]});
   return {ts:'4/4',sub,lines:[{bars:bars.map(b=>{const r={};for(const k in b)r[k]=b[k].join('');return r}),st:st.join('')}]};
 }
 // reading etudes, made like the method books: phrases of 4 bars built from the figures a level knows,
@@ -798,7 +800,7 @@ function orchFill(F,o){
     else if(o==='beat'){const i=beats.indexOf(p>>2);d=DRUMS[Math.round(i*3/(beats.length-1))]}
     else if(o==='hands'){const hnd=(F.st||'')[p];d=hnd==='R'?['T1','T2','FT'][Math.min(2,Math.floor((p-from)*3/(16-from)))]:'SN'}
     out[p]=d});
-  if(o==='down'||o==='beat'){const hs=pos.map((p,j)=>{const c=((F.st||'')[p]||'').toUpperCase();return c==='R'||c==='L'?c:(j%2?'L':'R')});
+  if(o==='down'||o==='beat'){const hs=pos.map((p,j)=>{const c=((F.st||'')[p]||'').toUpperCase();return c==='R'||c==='L'?c:handsOf(pos,4)[j]});
     uncross(pos.map(p=>out[p]),hs).forEach((d,j)=>{out[pos[j]]=d})}
   return out;
 }
