@@ -158,6 +158,11 @@ a.cat.theory:hover{border-color:#fff}
 .bg small{color:#a9a9ad;font-size:13px;font-weight:600}
 .bsel{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 12px;border-radius:22px;background:var(--hw2);color:#fff;border:1px solid #333;max-width:100%}
 .fctl .steps+.sdesc{margin:8px 0 10px}
+.figs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.figs button{border:1px solid #3a3a40;background:var(--hw2);color:#cfcfd3;min-height:40px;padding:0 14px;border-radius:20px;font-weight:600;font-size:14px}
+.figs button[aria-pressed=true]{background:#fff;color:#111;border-color:#fff}
+.figs button.off{opacity:.4}
+.fnote{margin:-4px 0 12px;color:#a9a9ad;font-size:14px}
 .seg{display:flex;flex-wrap:wrap;gap:4px;background:var(--hw2);border-radius:22px;padding:3px;border:1px solid #333}
 .seg button{border:0;background:none;color:#cfcfd3;min-height:40px;padding:0 14px;border-radius:19px;font-weight:600;font-size:14px;white-space:nowrap}
 .seg button[aria-pressed=true]{background:#fff;color:#111}
@@ -480,11 +485,11 @@ body.hasfab{padding-bottom:86px}
 {
 /* ---------- text ---------- */
 const UI={
- tr:{app:'Drum Lab',hero:'Bugün ne çalışıyoruz?',intro:'Bir ders ya da egzersiz aç ve çal tuşuna bas. Notayı takip et, sesi duy, sayımı birlikte say.',n:n=>n+' egzersiz',nl:n=>n+' ders',exH:'Egzersizler',none:'Bu kategoriye yakında egzersiz eklenecek.',home:'Ana sayfa',resume:'Kaldığın yer',lv:['Başlangıç','Orta','İleri'],mine:'Son tempon',goal:'Hedef',click:'Tık',drums:'Davul sesi',count:'1 ölçü sayım',chain:'Sırayla: her satır 4 tur',ramp:'Her 4 turda +5 BPM',prev:'Önceki',next:'Sonraki',bar:'Ölçü',phraseH:'Cümle',fillH:'Atak',hhH:'Hi-hat',hq:'dörtlük',he:'sekizlik',srcH:'Hangi davulda',sn:'trampet',toms:'tomlar',cellH:'Atak ritmi',whereH:'Hangi vuruşta',stepH:'Adım',nextStep:'Sonraki adım',custom:'Kendin kur',own:'Özel',tipH:'Öğretmen notu',load:'Sesler yükleniyor…',nf:'Bu sayfa bulunamadı.',silent:'Ses gelmezse telefonun sessiz modunu kapat.',sample:'Örnek',soon:'Yakında',err:'İçerik yüklenemedi. Sayfayı yenile.',vf:'Nota çizimi yüklenemedi. Sayfayı yenile.',lines:n=>n+' satır',bars:n=>n+' ölçü',play:'Çal',stop:'Durdur',draft:'Taslak: "Örnek" işaretli egzersizler yer tutucu, gerçekleri eklenecek.',secH:'Bölümler',grvA:'1. parça (1–2)',grvB:'2. parça (3–4)',grvMix:'Karıştır',grvKick:'Kick:',pathsH:'Yollar',pathsP:'Adım adım, basitten zora. Her adımda biraz okuma, teknik, groove ve şarkı.',stepN:n=>'Adım '+n,pProg:(a,b)=>a+' / '+b+' adım tamam',pDone:'Bu adımı tamamladım',pUndo:'Tamamlanmadı olarak işaretle',pCont:'Devam',pStart:'Başla',pFin:'Yol bitti! 🎉',soonV:'yakında: video',demoH:'Gösterim videosu',newRead:'Yeni nota',readH:'Nota okuma',readP:'Trampette ritim okuma. Her seferinde yeni bir nota.',gAll:'Tümü',search:'Şarkı ya da sanatçı ara',libNone:'Bu tarzda henüz şarkı yok.',kitH:'Davulu tanı',kitP:'Bir parçaya dokun, sesini duy. Renkler notalardaki renklerle aynı.',kitNote:'Notada böyle görünür',handsH:'Eller',handsP:'Sağ el turuncu, sol el pembe.',hwH:'Ödev olarak gönder',hwP:'Öğrencin linki açınca bu sayfa bu seviye ve bu tempoyla açılır.',copy:'Linki kopyala',copied:'Kopyalandı',hwMsg:(t,l,b,u)=>'Bu haftanın ödevi: '+t+l+' · '+b+' BPM\n'+u,stH:'Yıldız kazan',stP:n=>'Baştan sona 4 kez çal: '+n+'/4',stReady:'Tamam! Çaldıysan bas.',stBtn:'Çaldım! ★',stGot:n=>'Harika! '+n+' yıldız',stHint:'Daha hızlı çalarsan daha çok yıldız.',sSong:'Şarkı sesi',sDrums:'Davul sesi',sClick:'Tık',loop:'Döngü',lpA:'Döngünün ilk ölçüsüne dokun.',lpB:'Şimdi son ölçüsüne dokun. Tek ölçü için aynı ölçüye dokun.',md:{mini:'Minik',kid:'Çocuk',pro:'Genç & yetişkin'},mage:{mini:'3–5 yaş',kid:'6–11 yaş',pro:'12 yaş ve üstü'},mdesc:{mini:'Resimli kolay nota: her davulun kendi çizgisi, büyük sayılar ve eller.',kid:'Renkli notalar, adım adım seviye yolu ve sevdiğin şarkılar.',pro:'Tam nota, teori, rudimentler, ataklar ve şarkıların tam notası.'},who:'Kim çalıyor?',lsH:'Listelerim',lsAdd:'☆ Listeye ekle',lsIn:'★ Listede',lsNew:'Yeni liste adı (ör. Ayşe)',lsMake:'Oluştur',lsNone:'Henüz liste yok. Bir egzersiz ya da konu sayfasında “☆ Listeye ekle”ye bas.',lsEmpty:'Bu liste boş. Egzersiz ve konu sayfalarından ekleyebilirsin.',lsShareH:'Listeyi gönder',lsShareP:'Bu bağlantıyı açan kişi listeyi kendi telefonuna kaydeder. Listeyi değiştirirsen bağlantıyı yeniden gönder; aynı isimli liste güncellenir.',lsSave:'Listelerime kaydet',lsSaved:'Kaydedildi',lsImpP:n=>n+' öğe. Kaydedersen ana sayfadan hep ulaşırsın.',lsDel:'Listeyi sil',lsDelQ:'Emin misin? Tekrar bas.',lsRename:'Liste adı',lsN:n=>n+' öğe',lsMsg:(n,l)=>'Davul çalışma listen: '+n+'\n'+l,tapOpen:'⏱ Dokunarak senkronla',tapHelp:'Videoyu oynat. Notada işaretli ölçüden (davulun ilk girdiği ölçü) başlayarak her ölçünün 1. vuruşunda büyük düğmeye dokun. 8 ölçü kadar dokun, sonra Kaydet.',tapBtn:'1',tapN:n=>n+' dokunuş',tapSave:'Kaydet',tapCopy:'Senkron değerlerini kopyala',tapReset:'Benim senkronumu sil',tapDone:b=>'Senkron kaydedildi (≈ '+b+' BPM). Şimdi şarkıyla çalabilirsin.',tapNeed:'Bu şarkının senkronu henüz ayarlanmadı: “Dokunarak senkronla”ya bas.',cancel:'Vazgeç',tStepsH:'Adım adım',tUseH:'Müzikte kullanımı',tTestH:'Seviye sınavı',tOtherH:'Diğer egzersizler',tN:n=>n+' adım',tTopics:n=>n+' konu',qP:'Konu ya da egzersiz ara: flam, triole, kick…',qNone:'Bir şey bulunamadı. Başka bir kelime dene.',qTopic:'Konu',tTheory:'Önce oku',tLevel:'Seviye',tMore:'Konuya git',whoP:'Yaşına uyan bölümü seç. İstediğin zaman üstten değiştirebilirsin.',inst:'Telefona ekle',instP:'Ana ekrandan uygulama gibi aç: tam ekran, tek dokunuşla.',instBtn:'📲 Ana ekrana ekle',instIOS:'iPhone/iPad: Safari’de Paylaş düğmesine (□↑) dokun, sonra “Ana Ekrana Ekle”yi seç.',instAnd:'Android: Chrome’da sağ üstteki ⋮ menüsünü aç, “Ana ekrana ekle” ya da “Uygulamayı yükle”yi seç.',miniHero:'Hadi davul çalalım!',miniIntro:'Bir oyun seç, büyük düğmeye bas, renkleri takip et.',kidHero:'Davul yolculuğun',kidIntro:'Seviye seviye ilerle. Her durakta bir ritim ve sevdiğin şarkılar var.',songsH:'Şarkılar',rhythmH:'Ritim',lvl:'Seviye',yourTurn:'Sıra sende!',slow:'Yavaş',mid:'Orta',fast:'Hızlı',songT:'Şarkının temposu',hR:'sağ el',hL:'sol el',items:n=>n+' parça',withSong:'Şarkıyla çal',speed:'Hız',syncH:'Senkron',syncHelp:'Nota şarkının gerisinde kalıyorsa +, önünden gidiyorsa − bas.',loopSec:'Bölümü tekrarla',song:'Şarkıyı YouTube’da dinle',secs:n=>n+' bölüm',drumOnly:'Sadece davul',songShort:'Şarkıyla',syncSet:'Senkron ayarı',rdDraw:'Yolu notada çiz',rdH:'Yol haritası',rdHid:'önce soruları cevapla',qzH:'Önce yolu bul',qzP:'Notayı oku ve soruları cevapla. Hepsini bilince yol haritası açılır; sonra çal.',qzNo:'Tekrar dene.',qzDone:'Hepsi doğru! Yol haritası açıldı, şimdi çal.',rdN:n=>'toplam '+n+' ölçü',rdEnd:'son',rdRep:'tekrar',everyH:'Kaç ölçüde bir atak',crashH:'Yeni cümleye crash',yesW:'Evet',noW:'Hayır',
+ tr:{app:'Drum Lab',hero:'Bugün ne çalışıyoruz?',intro:'Bir ders ya da egzersiz aç ve çal tuşuna bas. Notayı takip et, sesi duy, sayımı birlikte say.',n:n=>n+' egzersiz',nl:n=>n+' ders',exH:'Egzersizler',none:'Bu kategoriye yakında egzersiz eklenecek.',home:'Ana sayfa',resume:'Kaldığın yer',lv:['Başlangıç','Orta','İleri'],mine:'Son tempon',goal:'Hedef',click:'Tık',drums:'Davul sesi',count:'1 ölçü sayım',chain:'Sırayla: her satır 4 tur',ramp:'Her 4 turda +5 BPM',prev:'Önceki',next:'Sonraki',bar:'Ölçü',phraseH:'Cümle',fillH:'Atak',hhH:'Hi-hat',hq:'dörtlük',he:'sekizlik',srcH:'Hangi davulda',sn:'trampet',toms:'tomlar',cellH:'Atak ritmi',whereH:'Hangi vuruşta',stepH:'Adım',nextStep:'Sonraki adım',custom:'Kendin kur',own:'Özel',tipH:'Öğretmen notu',load:'Sesler yükleniyor…',nf:'Bu sayfa bulunamadı.',silent:'Ses gelmezse telefonun sessiz modunu kapat.',sample:'Örnek',soon:'Yakında',err:'İçerik yüklenemedi. Sayfayı yenile.',vf:'Nota çizimi yüklenemedi. Sayfayı yenile.',lines:n=>n+' satır',bars:n=>n+' ölçü',play:'Çal',stop:'Durdur',draft:'Taslak: "Örnek" işaretli egzersizler yer tutucu, gerçekleri eklenecek.',secH:'Bölümler',grvA:'1. parça (1–2)',grvB:'2. parça (3–4)',grvMix:'Karıştır',grvKick:'Kick:',pathsH:'Yollar',pathsP:'Adım adım, basitten zora. Her adımda biraz okuma, teknik, groove ve şarkı.',stepN:n=>'Adım '+n,pProg:(a,b)=>a+' / '+b+' adım tamam',pDone:'Bu adımı tamamladım',pUndo:'Tamamlanmadı olarak işaretle',pCont:'Devam',pStart:'Başla',pFin:'Yol bitti! 🎉',soonV:'yakında: video',demoH:'Gösterim videosu',newRead:'Yeni nota',readH:'Nota okuma',readP:'Trampette ritim okuma. Her seferinde yeni bir nota.',gAll:'Tümü',search:'Şarkı ya da sanatçı ara',libNone:'Bu tarzda henüz şarkı yok.',kitH:'Davulu tanı',kitP:'Bir parçaya dokun, sesini duy. Renkler notalardaki renklerle aynı.',kitNote:'Notada böyle görünür',handsH:'Eller',handsP:'Sağ el turuncu, sol el pembe.',hwH:'Ödev olarak gönder',hwP:'Öğrencin linki açınca bu sayfa bu seviye ve bu tempoyla açılır.',copy:'Linki kopyala',copied:'Kopyalandı',hwMsg:(t,l,b,u)=>'Bu haftanın ödevi: '+t+l+' · '+b+' BPM\n'+u,stH:'Yıldız kazan',stP:n=>'Baştan sona 4 kez çal: '+n+'/4',stReady:'Tamam! Çaldıysan bas.',stBtn:'Çaldım! ★',stGot:n=>'Harika! '+n+' yıldız',stHint:'Daha hızlı çalarsan daha çok yıldız.',sSong:'Şarkı sesi',sDrums:'Davul sesi',sClick:'Tık',loop:'Döngü',lpA:'Döngünün ilk ölçüsüne dokun.',lpB:'Şimdi son ölçüsüne dokun. Tek ölçü için aynı ölçüye dokun.',md:{mini:'Minik',kid:'Çocuk',pro:'Genç & yetişkin'},mage:{mini:'3–5 yaş',kid:'6–11 yaş',pro:'12 yaş ve üstü'},mdesc:{mini:'Resimli kolay nota: her davulun kendi çizgisi, büyük sayılar ve eller.',kid:'Renkli notalar, adım adım seviye yolu ve sevdiğin şarkılar.',pro:'Tam nota, teori, rudimentler, ataklar ve şarkıların tam notası.'},who:'Kim çalıyor?',lsH:'Listelerim',lsAdd:'☆ Listeye ekle',lsIn:'★ Listede',lsNew:'Yeni liste adı (ör. Ayşe)',lsMake:'Oluştur',lsNone:'Henüz liste yok. Bir egzersiz ya da konu sayfasında “☆ Listeye ekle”ye bas.',lsEmpty:'Bu liste boş. Egzersiz ve konu sayfalarından ekleyebilirsin.',lsShareH:'Listeyi gönder',lsShareP:'Bu bağlantıyı açan kişi listeyi kendi telefonuna kaydeder. Listeyi değiştirirsen bağlantıyı yeniden gönder; aynı isimli liste güncellenir.',lsSave:'Listelerime kaydet',lsSaved:'Kaydedildi',lsImpP:n=>n+' öğe. Kaydedersen ana sayfadan hep ulaşırsın.',lsDel:'Listeyi sil',lsDelQ:'Emin misin? Tekrar bas.',lsRename:'Liste adı',lsN:n=>n+' öğe',lsMsg:(n,l)=>'Davul çalışma listen: '+n+'\n'+l,tapOpen:'⏱ Dokunarak senkronla',tapHelp:'Videoyu oynat. Notada işaretli ölçüden (davulun ilk girdiği ölçü) başlayarak her ölçünün 1. vuruşunda büyük düğmeye dokun. 8 ölçü kadar dokun, sonra Kaydet.',tapBtn:'1',tapN:n=>n+' dokunuş',tapSave:'Kaydet',tapCopy:'Senkron değerlerini kopyala',tapReset:'Benim senkronumu sil',tapDone:b=>'Senkron kaydedildi (≈ '+b+' BPM). Şimdi şarkıyla çalabilirsin.',tapNeed:'Bu şarkının senkronu henüz ayarlanmadı: “Dokunarak senkronla”ya bas.',cancel:'Vazgeç',tStepsH:'Adım adım',tUseH:'Müzikte kullanımı',tTestH:'Seviye sınavı',tOtherH:'Diğer egzersizler',tN:n=>n+' adım',tTopics:n=>n+' konu',qP:'Konu ya da egzersiz ara: flam, triole, kick…',qNone:'Bir şey bulunamadı. Başka bir kelime dene.',qTopic:'Konu',tTheory:'Önce oku',tLevel:'Seviye',tMore:'Konuya git',whoP:'Yaşına uyan bölümü seç. İstediğin zaman üstten değiştirebilirsin.',inst:'Telefona ekle',instP:'Ana ekrandan uygulama gibi aç: tam ekran, tek dokunuşla.',instBtn:'📲 Ana ekrana ekle',instIOS:'iPhone/iPad: Safari’de Paylaş düğmesine (□↑) dokun, sonra “Ana Ekrana Ekle”yi seç.',instAnd:'Android: Chrome’da sağ üstteki ⋮ menüsünü aç, “Ana ekrana ekle” ya da “Uygulamayı yükle”yi seç.',miniHero:'Hadi davul çalalım!',miniIntro:'Bir oyun seç, büyük düğmeye bas, renkleri takip et.',kidHero:'Davul yolculuğun',kidIntro:'Seviye seviye ilerle. Her durakta bir ritim ve sevdiğin şarkılar var.',songsH:'Şarkılar',rhythmH:'Ritim',lvl:'Seviye',yourTurn:'Sıra sende!',slow:'Yavaş',mid:'Orta',fast:'Hızlı',songT:'Şarkının temposu',hR:'sağ el',hL:'sol el',items:n=>n+' parça',withSong:'Şarkıyla çal',speed:'Hız',syncH:'Senkron',syncHelp:'Nota şarkının gerisinde kalıyorsa +, önünden gidiyorsa − bas.',loopSec:'Bölümü tekrarla',song:'Şarkıyı YouTube’da dinle',secs:n=>n+' bölüm',drumOnly:'Sadece davul',songShort:'Şarkıyla',syncSet:'Senkron ayarı',rdDraw:'Yolu notada çiz',rdH:'Yol haritası',rdHid:'önce soruları cevapla',qzH:'Önce yolu bul',qzP:'Notayı oku ve soruları cevapla. Hepsini bilince yol haritası açılır; sonra çal.',qzNo:'Tekrar dene.',qzDone:'Hepsi doğru! Yol haritası açıldı, şimdi çal.',rdN:n=>'toplam '+n+' ölçü',rdEnd:'son',rdRep:'tekrar',everyH:'Kaç ölçüde bir atak',crashH:'Yeni cümleye crash',yesW:'Evet',noW:'Hayır',figH:'Hangi figürler gelsin?',triNote:'Triole, sekizlik ve onaltılıklarla aynı parçada gelmez: triole seçince onlar kalkar.',tsH:'Ölçü işareti',lenH:'Kaç ölçü',tieH:'Bağlı notalar',impH:'Ritim kısmı',impNo:'Yazılı',impYes:'Boş: doğaçla',
   ins:{CR:'crash',RD:'ride',HH:'hi-hat',T1:'tom 1',T2:'tom 2',SN:'trampet',FT:'yer tomu',BD:'bas davul',HF:'hi-hat ayak'},sym:{acc:'aksan',ghost:'hayalet nota',open:'açık hi-hat',closed:'kapalı hi-hat'}},
- nl:{app:'Drum Lab',hero:'Wat gaan we vandaag oefenen?',intro:'Open een les of oefening en druk op play. Volg de noten, luister en tel mee.',n:n=>n+(n===1?' oefening':' oefeningen'),nl:n=>n+(n===1?' les':' lessen'),exH:'Oefeningen',none:'Hier komen binnenkort oefeningen.',home:'Start',resume:'Verder waar je was',lv:['Beginner','Gemiddeld','Gevorderd'],mine:'Jouw laatste tempo',goal:'Doel',click:'Klik',drums:'Drumgeluid',count:'1 maat aftellen',chain:'Om de beurt: elke regel 4×',ramp:'Elke 4 rondes +5 BPM',prev:'Vorige',next:'Volgende',bar:'Maat',phraseH:'Zin',fillH:'Fill',hhH:'Hi-hat',hq:'kwarten',he:'achtsten',srcH:'Op welke trommel',sn:'snare',toms:'toms',cellH:'Fill-ritme',whereH:'Op welke tel',stepH:'Stap',nextStep:'Volgende stap',custom:'Zelf samenstellen',own:'Eigen',tipH:'Tip van je leraar',load:'Geluiden laden…',nf:'Deze pagina bestaat niet.',silent:'Geen geluid? Zet je telefoon niet op stil.',sample:'Voorbeeld',soon:'Binnenkort',err:'De inhoud kon niet laden. Ververs de pagina.',vf:'Noten konden niet laden. Ververs de pagina.',lines:n=>n+(n===1?' regel':' regels'),bars:n=>n+(n===1?' maat':' maten'),play:'Afspelen',stop:'Stoppen',draft:'Concept: oefeningen met "Voorbeeld" zijn tijdelijk.',secH:'Delen',grvA:'1e stuk (1–2)',grvB:'2e stuk (3–4)',grvMix:'Husselen',grvKick:'Kick:',pathsH:'Routes',pathsP:'Stap voor stap, van makkelijk naar moeilijk. Elke stap een beetje lezen, techniek, groove en een nummer.',stepN:n=>'Stap '+n,pProg:(a,b)=>a+' van '+b+' stappen klaar',pDone:'Deze stap is klaar',pUndo:'Markeer als niet klaar',pCont:'Verder',pStart:'Begin',pFin:'Route klaar! 🎉',soonV:'binnenkort: video',demoH:'Demonstratievideo',newRead:'Nieuwe noten',readH:'Noten lezen',readP:'Ritmes lezen op de snare. Elke keer nieuwe noten.',gAll:'Alles',search:'Zoek nummer of artiest',libNone:'Nog geen nummers in deze stijl.',kitH:'Leer het drumstel kennen',kitP:'Tik op een onderdeel en hoor het geluid. De kleuren zijn dezelfde als in de noten.',kitNote:'Zo ziet het eruit in de noten',handsH:'Handen',handsP:'Rechterhand oranje, linkerhand roze.',hwH:'Als huiswerk sturen',hwP:'Je leerling opent deze pagina dan op dit level en dit tempo.',copy:'Link kopiëren',copied:'Gekopieerd',hwMsg:(t,l,b,u)=>'Huiswerk deze week: '+t+l+' · '+b+' BPM\n'+u,stH:'Verdien sterren',stP:n=>'Speel het 4 keer helemaal: '+n+'/4',stReady:'Klaar! Druk als je het gespeeld hebt.',stBtn:'Ik heb het gespeeld! ★',stGot:n=>'Super! '+n+(n===1?' ster':' sterren'),stHint:'Sneller spelen geeft meer sterren.',sSong:'Geluid van het nummer',sDrums:'Drumgeluid',sClick:'Klik',loop:'Loop',lpA:'Tik op de eerste maat van de loop.',lpB:'Tik nu op de laatste maat. Voor één maat tik je dezelfde maat.',md:{mini:'Mini',kid:'Kinderen',pro:'Tieners & volwassenen'},mage:{mini:'3–5 jaar',kid:'6–11 jaar',pro:'12 jaar en ouder'},mdesc:{mini:'Makkelijke noten met plaatjes: elke trommel een eigen lijn, grote cijfers en handen.',kid:'Gekleurde noten, een route met levels en liedjes die je kent.',pro:'Volledige notatie, theorie, rudiments, fills en complete songs.'},who:'Wie speelt er?',lsH:'Mijn lijsten',lsAdd:'☆ Aan lijst toevoegen',lsIn:'★ In lijst',lsNew:'Naam nieuwe lijst (bv. Sam)',lsMake:'Maken',lsNone:'Nog geen lijsten. Druk op een oefening- of onderwerppagina op “☆ Aan lijst toevoegen”.',lsEmpty:'Deze lijst is leeg. Voeg iets toe vanaf oefening- en onderwerppagina’s.',lsShareH:'Lijst versturen',lsShareP:'Wie deze link opent, bewaart de lijst op zijn eigen telefoon. Verander je de lijst, stuur de link dan opnieuw; de lijst met dezelfde naam wordt bijgewerkt.',lsSave:'Bewaar in mijn lijsten',lsSaved:'Bewaard',lsImpP:n=>n+(n===1?' item':' items')+'. Bewaar je hem, dan staat hij altijd op de startpagina.',lsDel:'Lijst verwijderen',lsDelQ:'Zeker? Druk nog een keer.',lsRename:'Naam van de lijst',lsN:n=>n+(n===1?' item':' items'),lsMsg:(n,l)=>'Je drumoefenlijst: '+n+'\n'+l,tapOpen:'⏱ Synchroniseren door te tikken',tapHelp:'Speel de video af. Tik vanaf de gemarkeerde maat (waar de drums beginnen) op tel 1 van elke maat op de grote knop. Tik zo’n 8 maten, dan Bewaren.',tapBtn:'1',tapN:n=>n+(n===1?' tik':' tikken'),tapSave:'Bewaren',tapCopy:'Synchronisatie kopiëren',tapReset:'Mijn synchronisatie wissen',tapDone:b=>'Synchronisatie bewaard (≈ '+b+' BPM). Je kunt nu met het nummer meespelen.',tapNeed:'Dit nummer is nog niet gesynchroniseerd: druk op “Synchroniseren door te tikken”.',cancel:'Annuleren',tStepsH:'Stap voor stap',tUseH:'In de muziek',tTestH:'Niveautoets',tOtherH:'Andere oefeningen',tN:n=>n+(n===1?' stap':' stappen'),tTopics:n=>n+(n===1?' onderwerp':' onderwerpen'),qP:'Zoek een onderwerp of oefening: flam, triool, kick…',qNone:'Niets gevonden. Probeer een ander woord.',qTopic:'Onderwerp',tTheory:'Lees eerst',tLevel:'Niveau',tMore:'Naar het onderwerp',whoP:'Kies het deel dat bij je leeftijd past. Je kunt altijd bovenaan wisselen.',inst:'Op je telefoon zetten',instP:'Open het vanaf je beginscherm, net als een app: volledig scherm, met één tik.',instBtn:'📲 Op beginscherm zetten',instIOS:'iPhone/iPad: tik in Safari op de deelknop (□↑) en kies “Zet op beginscherm”.',instAnd:'Android: open in Chrome het ⋮-menu rechtsboven en kies “Toevoegen aan startscherm” of “App installeren”.',miniHero:'Kom, we gaan drummen!',miniIntro:'Kies een spel, druk op de grote knop en volg de kleuren.',kidHero:'Jouw drumreis',kidIntro:'Ga level voor level verder. Bij elke stop een ritme en liedjes die je leuk vindt.',songsH:'Liedjes',rhythmH:'Ritme',lvl:'Level',yourTurn:'Jouw beurt!',slow:'Langzaam',mid:'Normaal',fast:'Snel',songT:'Tempo van het nummer',hR:'rechterhand',hL:'linkerhand',items:n=>n+(n===1?' onderdeel':' onderdelen'),withSong:'Speel mee met het nummer',speed:'Snelheid',syncH:'Synchroon',syncHelp:'Loopt de notatie achter op het nummer, druk +; loopt ze voor, druk −.',loopSec:'Deel herhalen',song:'Luister het nummer op YouTube',secs:n=>n+(n===1?' deel':' delen'),drumOnly:'Alleen drums',songShort:'Met het nummer',syncSet:'Synchronisatie instellen',rdDraw:'Route in de noten tekenen',rdH:'Routekaart',rdHid:'beantwoord eerst de vragen',qzH:'Vind eerst de route',qzP:'Lees de noten en beantwoord de vragen. Heb je alles goed, dan gaat de routekaart open; speel daarna.',qzNo:'Probeer opnieuw.',qzDone:'Alles goed! De routekaart is open, speel nu.',rdN:n=>'in totaal '+n+(n===1?' maat':' maten'),rdEnd:'einde',rdRep:'herhaling',everyH:'Fill om de hoeveel maten',crashH:'Crash op de nieuwe zin',yesW:'Ja',noW:'Nee',
+ nl:{app:'Drum Lab',hero:'Wat gaan we vandaag oefenen?',intro:'Open een les of oefening en druk op play. Volg de noten, luister en tel mee.',n:n=>n+(n===1?' oefening':' oefeningen'),nl:n=>n+(n===1?' les':' lessen'),exH:'Oefeningen',none:'Hier komen binnenkort oefeningen.',home:'Start',resume:'Verder waar je was',lv:['Beginner','Gemiddeld','Gevorderd'],mine:'Jouw laatste tempo',goal:'Doel',click:'Klik',drums:'Drumgeluid',count:'1 maat aftellen',chain:'Om de beurt: elke regel 4×',ramp:'Elke 4 rondes +5 BPM',prev:'Vorige',next:'Volgende',bar:'Maat',phraseH:'Zin',fillH:'Fill',hhH:'Hi-hat',hq:'kwarten',he:'achtsten',srcH:'Op welke trommel',sn:'snare',toms:'toms',cellH:'Fill-ritme',whereH:'Op welke tel',stepH:'Stap',nextStep:'Volgende stap',custom:'Zelf samenstellen',own:'Eigen',tipH:'Tip van je leraar',load:'Geluiden laden…',nf:'Deze pagina bestaat niet.',silent:'Geen geluid? Zet je telefoon niet op stil.',sample:'Voorbeeld',soon:'Binnenkort',err:'De inhoud kon niet laden. Ververs de pagina.',vf:'Noten konden niet laden. Ververs de pagina.',lines:n=>n+(n===1?' regel':' regels'),bars:n=>n+(n===1?' maat':' maten'),play:'Afspelen',stop:'Stoppen',draft:'Concept: oefeningen met "Voorbeeld" zijn tijdelijk.',secH:'Delen',grvA:'1e stuk (1–2)',grvB:'2e stuk (3–4)',grvMix:'Husselen',grvKick:'Kick:',pathsH:'Routes',pathsP:'Stap voor stap, van makkelijk naar moeilijk. Elke stap een beetje lezen, techniek, groove en een nummer.',stepN:n=>'Stap '+n,pProg:(a,b)=>a+' van '+b+' stappen klaar',pDone:'Deze stap is klaar',pUndo:'Markeer als niet klaar',pCont:'Verder',pStart:'Begin',pFin:'Route klaar! 🎉',soonV:'binnenkort: video',demoH:'Demonstratievideo',newRead:'Nieuwe noten',readH:'Noten lezen',readP:'Ritmes lezen op de snare. Elke keer nieuwe noten.',gAll:'Alles',search:'Zoek nummer of artiest',libNone:'Nog geen nummers in deze stijl.',kitH:'Leer het drumstel kennen',kitP:'Tik op een onderdeel en hoor het geluid. De kleuren zijn dezelfde als in de noten.',kitNote:'Zo ziet het eruit in de noten',handsH:'Handen',handsP:'Rechterhand oranje, linkerhand roze.',hwH:'Als huiswerk sturen',hwP:'Je leerling opent deze pagina dan op dit level en dit tempo.',copy:'Link kopiëren',copied:'Gekopieerd',hwMsg:(t,l,b,u)=>'Huiswerk deze week: '+t+l+' · '+b+' BPM\n'+u,stH:'Verdien sterren',stP:n=>'Speel het 4 keer helemaal: '+n+'/4',stReady:'Klaar! Druk als je het gespeeld hebt.',stBtn:'Ik heb het gespeeld! ★',stGot:n=>'Super! '+n+(n===1?' ster':' sterren'),stHint:'Sneller spelen geeft meer sterren.',sSong:'Geluid van het nummer',sDrums:'Drumgeluid',sClick:'Klik',loop:'Loop',lpA:'Tik op de eerste maat van de loop.',lpB:'Tik nu op de laatste maat. Voor één maat tik je dezelfde maat.',md:{mini:'Mini',kid:'Kinderen',pro:'Tieners & volwassenen'},mage:{mini:'3–5 jaar',kid:'6–11 jaar',pro:'12 jaar en ouder'},mdesc:{mini:'Makkelijke noten met plaatjes: elke trommel een eigen lijn, grote cijfers en handen.',kid:'Gekleurde noten, een route met levels en liedjes die je kent.',pro:'Volledige notatie, theorie, rudiments, fills en complete songs.'},who:'Wie speelt er?',lsH:'Mijn lijsten',lsAdd:'☆ Aan lijst toevoegen',lsIn:'★ In lijst',lsNew:'Naam nieuwe lijst (bv. Sam)',lsMake:'Maken',lsNone:'Nog geen lijsten. Druk op een oefening- of onderwerppagina op “☆ Aan lijst toevoegen”.',lsEmpty:'Deze lijst is leeg. Voeg iets toe vanaf oefening- en onderwerppagina’s.',lsShareH:'Lijst versturen',lsShareP:'Wie deze link opent, bewaart de lijst op zijn eigen telefoon. Verander je de lijst, stuur de link dan opnieuw; de lijst met dezelfde naam wordt bijgewerkt.',lsSave:'Bewaar in mijn lijsten',lsSaved:'Bewaard',lsImpP:n=>n+(n===1?' item':' items')+'. Bewaar je hem, dan staat hij altijd op de startpagina.',lsDel:'Lijst verwijderen',lsDelQ:'Zeker? Druk nog een keer.',lsRename:'Naam van de lijst',lsN:n=>n+(n===1?' item':' items'),lsMsg:(n,l)=>'Je drumoefenlijst: '+n+'\n'+l,tapOpen:'⏱ Synchroniseren door te tikken',tapHelp:'Speel de video af. Tik vanaf de gemarkeerde maat (waar de drums beginnen) op tel 1 van elke maat op de grote knop. Tik zo’n 8 maten, dan Bewaren.',tapBtn:'1',tapN:n=>n+(n===1?' tik':' tikken'),tapSave:'Bewaren',tapCopy:'Synchronisatie kopiëren',tapReset:'Mijn synchronisatie wissen',tapDone:b=>'Synchronisatie bewaard (≈ '+b+' BPM). Je kunt nu met het nummer meespelen.',tapNeed:'Dit nummer is nog niet gesynchroniseerd: druk op “Synchroniseren door te tikken”.',cancel:'Annuleren',tStepsH:'Stap voor stap',tUseH:'In de muziek',tTestH:'Niveautoets',tOtherH:'Andere oefeningen',tN:n=>n+(n===1?' stap':' stappen'),tTopics:n=>n+(n===1?' onderwerp':' onderwerpen'),qP:'Zoek een onderwerp of oefening: flam, triool, kick…',qNone:'Niets gevonden. Probeer een ander woord.',qTopic:'Onderwerp',tTheory:'Lees eerst',tLevel:'Niveau',tMore:'Naar het onderwerp',whoP:'Kies het deel dat bij je leeftijd past. Je kunt altijd bovenaan wisselen.',inst:'Op je telefoon zetten',instP:'Open het vanaf je beginscherm, net als een app: volledig scherm, met één tik.',instBtn:'📲 Op beginscherm zetten',instIOS:'iPhone/iPad: tik in Safari op de deelknop (□↑) en kies “Zet op beginscherm”.',instAnd:'Android: open in Chrome het ⋮-menu rechtsboven en kies “Toevoegen aan startscherm” of “App installeren”.',miniHero:'Kom, we gaan drummen!',miniIntro:'Kies een spel, druk op de grote knop en volg de kleuren.',kidHero:'Jouw drumreis',kidIntro:'Ga level voor level verder. Bij elke stop een ritme en liedjes die je leuk vindt.',songsH:'Liedjes',rhythmH:'Ritme',lvl:'Level',yourTurn:'Jouw beurt!',slow:'Langzaam',mid:'Normaal',fast:'Snel',songT:'Tempo van het nummer',hR:'rechterhand',hL:'linkerhand',items:n=>n+(n===1?' onderdeel':' onderdelen'),withSong:'Speel mee met het nummer',speed:'Snelheid',syncH:'Synchroon',syncHelp:'Loopt de notatie achter op het nummer, druk +; loopt ze voor, druk −.',loopSec:'Deel herhalen',song:'Luister het nummer op YouTube',secs:n=>n+(n===1?' deel':' delen'),drumOnly:'Alleen drums',songShort:'Met het nummer',syncSet:'Synchronisatie instellen',rdDraw:'Route in de noten tekenen',rdH:'Routekaart',rdHid:'beantwoord eerst de vragen',qzH:'Vind eerst de route',qzP:'Lees de noten en beantwoord de vragen. Heb je alles goed, dan gaat de routekaart open; speel daarna.',qzNo:'Probeer opnieuw.',qzDone:'Alles goed! De routekaart is open, speel nu.',rdN:n=>'in totaal '+n+(n===1?' maat':' maten'),rdEnd:'einde',rdRep:'herhaling',everyH:'Fill om de hoeveel maten',crashH:'Crash op de nieuwe zin',yesW:'Ja',noW:'Nee',figH:'Welke figuren?',triNote:'Triolen komen niet samen met achtsten en zestienden in één stuk: kies je triolen, dan vallen die weg.',tsH:'Maatsoort',lenH:'Hoeveel maten',tieH:'Overgebonden noten',impH:'Groove-deel',impNo:'Uitgeschreven',impYes:'Leeg: improviseer',
   ins:{CR:'crash',RD:'ride',HH:'hi-hat',T1:'tom 1',T2:'tom 2',SN:'snare',FT:'floortom',BD:'bassdrum',HF:'hi-hat voet'},sym:{acc:'accent',ghost:'ghostnoot',open:'open hi-hat',closed:'dichte hi-hat'}},
- en:{app:'Drum Lab',hero:'What are we practising today?',intro:'Open a lesson or exercise and press play. Follow the notes, listen and count along.',n:n=>n+(n===1?' exercise':' exercises'),nl:n=>n+(n===1?' lesson':' lessons'),exH:'Exercises',none:'Exercises are coming here soon.',home:'Home',resume:'Pick up where you left off',lv:['Beginner','Intermediate','Advanced'],mine:'Your last tempo',goal:'Goal',click:'Click',drums:'Drum sound',count:'1-bar count-in',chain:'In order: each line 4×',ramp:'+5 BPM every 4 loops',prev:'Previous',next:'Next',bar:'Bar',phraseH:'Phrase',fillH:'Fill',hhH:'Hi-hat',hq:'quarters',he:'eighths',srcH:'On which drum',sn:'snare',toms:'toms',cellH:'Fill rhythm',whereH:'On which beat',stepH:'Step',nextStep:'Next step',custom:'Build your own',own:'Custom',tipH:"Teacher's tip",load:'Loading sounds…',nf:'This page was not found.',silent:"No sound? Turn off your phone's silent mode.",sample:'Example',soon:'Coming soon',err:'The content could not load. Refresh the page.',vf:'Notation could not load. Refresh the page.',lines:n=>n+(n===1?' line':' lines'),bars:n=>n+(n===1?' bar':' bars'),play:'Play',stop:'Stop',draft:'Draft: exercises marked "Example" are placeholders.',secH:'Sections',grvA:'Piece 1 (beats 1–2)',grvB:'Piece 2 (beats 3–4)',grvMix:'Shuffle',grvKick:'Kick:',pathsH:'Paths',pathsP:'Step by step, from easy to hard. Each step a bit of reading, technique, groove and a song.',stepN:n=>'Step '+n,pProg:(a,b)=>a+' of '+b+' steps done',pDone:'I finished this step',pUndo:'Mark as not done',pCont:'Continue',pStart:'Start',pFin:'Path finished! 🎉',soonV:'coming soon: video',demoH:'Demonstration video',newRead:'New notes',readH:'Reading',readP:'Rhythm reading on the snare. New notes every time.',gAll:'All',search:'Search song or artist',libNone:'No songs in this style yet.',kitH:'Meet the drum kit',kitP:'Tap a part to hear it. The colours are the same as in the notes.',kitNote:'This is how it looks in the notes',handsH:'Hands',handsP:'Right hand orange, left hand pink.',hwH:'Send as homework',hwP:'Your student opens this page at this level and tempo.',copy:'Copy link',copied:'Copied',hwMsg:(t,l,b,u)=>'Homework this week: '+t+l+' · '+b+' BPM\n'+u,stH:'Earn stars',stP:n=>'Play it through 4 times: '+n+'/4',stReady:'Done! Press if you played it.',stBtn:'I played it! ★',stGot:n=>'Great! '+n+(n===1?' star':' stars'),stHint:'Play faster for more stars.',sSong:'Song sound',sDrums:'Drum sound',sClick:'Click',loop:'Loop',lpA:'Tap the first bar of the loop.',lpB:'Now tap the last bar. For a single bar, tap the same one.',md:{mini:'Little ones',kid:'Kids',pro:'Teens & adults'},mage:{mini:'3–5 years',kid:'6–11 years',pro:'12 and up'},mdesc:{mini:'Easy picture notes: every drum its own line, big numbers and hands.',kid:'Coloured notes, a level path and songs you know.',pro:'Full notation, theory, rudiments, fills and full song charts.'},who:'Who is playing?',lsH:'My lists',lsAdd:'☆ Add to list',lsIn:'★ In a list',lsNew:'New list name (e.g. Sam)',lsMake:'Create',lsNone:'No lists yet. Press “☆ Add to list” on an exercise or topic page.',lsEmpty:'This list is empty. Add things from exercise and topic pages.',lsShareH:'Send the list',lsShareP:'Whoever opens this link saves the list on their own phone. If you change the list, send the link again; the list with the same name gets updated.',lsSave:'Save to my lists',lsSaved:'Saved',lsImpP:n=>n+(n===1?' item':' items')+'. Save it and it’s always on your home page.',lsDel:'Delete list',lsDelQ:'Sure? Press again.',lsRename:'List name',lsN:n=>n+(n===1?' item':' items'),lsMsg:(n,l)=>'Your drum practice list: '+n+'\n'+l,tapOpen:'⏱ Sync by tapping',tapHelp:'Play the video. From the marked bar (where the drums come in), tap the big button on beat 1 of every bar. Tap about 8 bars, then Save.',tapBtn:'1',tapN:n=>n+(n===1?' tap':' taps'),tapSave:'Save',tapCopy:'Copy sync values',tapReset:'Delete my sync',tapDone:b=>'Sync saved (≈ '+b+' BPM). You can play along with the song now.',tapNeed:'This song isn’t synced yet: press “Sync by tapping”.',cancel:'Cancel',tStepsH:'Step by step',tUseH:'In music',tTestH:'Level test',tOtherH:'Other exercises',tN:n=>n+(n===1?' step':' steps'),tTopics:n=>n+(n===1?' topic':' topics'),qP:'Search a topic or exercise: flam, triplet, kick…',qNone:'Nothing found. Try another word.',qTopic:'Topic',tTheory:'Read first',tLevel:'Level',tMore:'Go to topic',whoP:'Pick the part that fits your age. You can switch at the top anytime.',inst:'Put it on your phone',instP:'Open it from your home screen like an app: full screen, one tap.',instBtn:'📲 Add to home screen',instIOS:'iPhone/iPad: in Safari, tap the Share button (□↑), then “Add to Home Screen”.',instAnd:'Android: in Chrome, open the ⋮ menu at the top right and choose “Add to Home screen” or “Install app”.',miniHero:"Let's play the drums!",miniIntro:'Pick a game, press the big button and follow the colours.',kidHero:'Your drum journey',kidIntro:'Move up level by level. Every stop has a beat and songs you like.',songsH:'Songs',rhythmH:'Beat',lvl:'Level',yourTurn:'Your turn!',slow:'Slow',mid:'Medium',fast:'Fast',songT:'Song tempo',hR:'right hand',hL:'left hand',items:n=>n+(n===1?' item':' items'),withSong:'Play along with the song',speed:'Speed',syncH:'Sync',syncHelp:'If the notation lags behind the song press +, if it runs ahead press −.',loopSec:'Repeat section',song:'Listen to the song on YouTube',secs:n=>n+(n===1?' section':' sections'),drumOnly:'Drums only',songShort:'With the song',syncSet:'Sync settings',rdDraw:'Draw the route on the notes',rdH:'Road map',rdHid:'answer the questions first',qzH:'Find the route first',qzP:'Read the notes and answer the questions. When they are all right, the road map opens; then play.',qzNo:'Try again.',qzDone:'All correct! The road map is open, now play.',rdN:n=>n+(n===1?' bar':' bars')+' in total',rdEnd:'end',rdRep:'repeat',everyH:'Fill every',crashH:'Crash on the new phrase',yesW:'Yes',noW:'No',
+ en:{app:'Drum Lab',hero:'What are we practising today?',intro:'Open a lesson or exercise and press play. Follow the notes, listen and count along.',n:n=>n+(n===1?' exercise':' exercises'),nl:n=>n+(n===1?' lesson':' lessons'),exH:'Exercises',none:'Exercises are coming here soon.',home:'Home',resume:'Pick up where you left off',lv:['Beginner','Intermediate','Advanced'],mine:'Your last tempo',goal:'Goal',click:'Click',drums:'Drum sound',count:'1-bar count-in',chain:'In order: each line 4×',ramp:'+5 BPM every 4 loops',prev:'Previous',next:'Next',bar:'Bar',phraseH:'Phrase',fillH:'Fill',hhH:'Hi-hat',hq:'quarters',he:'eighths',srcH:'On which drum',sn:'snare',toms:'toms',cellH:'Fill rhythm',whereH:'On which beat',stepH:'Step',nextStep:'Next step',custom:'Build your own',own:'Custom',tipH:"Teacher's tip",load:'Loading sounds…',nf:'This page was not found.',silent:"No sound? Turn off your phone's silent mode.",sample:'Example',soon:'Coming soon',err:'The content could not load. Refresh the page.',vf:'Notation could not load. Refresh the page.',lines:n=>n+(n===1?' line':' lines'),bars:n=>n+(n===1?' bar':' bars'),play:'Play',stop:'Stop',draft:'Draft: exercises marked "Example" are placeholders.',secH:'Sections',grvA:'Piece 1 (beats 1–2)',grvB:'Piece 2 (beats 3–4)',grvMix:'Shuffle',grvKick:'Kick:',pathsH:'Paths',pathsP:'Step by step, from easy to hard. Each step a bit of reading, technique, groove and a song.',stepN:n=>'Step '+n,pProg:(a,b)=>a+' of '+b+' steps done',pDone:'I finished this step',pUndo:'Mark as not done',pCont:'Continue',pStart:'Start',pFin:'Path finished! 🎉',soonV:'coming soon: video',demoH:'Demonstration video',newRead:'New notes',readH:'Reading',readP:'Rhythm reading on the snare. New notes every time.',gAll:'All',search:'Search song or artist',libNone:'No songs in this style yet.',kitH:'Meet the drum kit',kitP:'Tap a part to hear it. The colours are the same as in the notes.',kitNote:'This is how it looks in the notes',handsH:'Hands',handsP:'Right hand orange, left hand pink.',hwH:'Send as homework',hwP:'Your student opens this page at this level and tempo.',copy:'Copy link',copied:'Copied',hwMsg:(t,l,b,u)=>'Homework this week: '+t+l+' · '+b+' BPM\n'+u,stH:'Earn stars',stP:n=>'Play it through 4 times: '+n+'/4',stReady:'Done! Press if you played it.',stBtn:'I played it! ★',stGot:n=>'Great! '+n+(n===1?' star':' stars'),stHint:'Play faster for more stars.',sSong:'Song sound',sDrums:'Drum sound',sClick:'Click',loop:'Loop',lpA:'Tap the first bar of the loop.',lpB:'Now tap the last bar. For a single bar, tap the same one.',md:{mini:'Little ones',kid:'Kids',pro:'Teens & adults'},mage:{mini:'3–5 years',kid:'6–11 years',pro:'12 and up'},mdesc:{mini:'Easy picture notes: every drum its own line, big numbers and hands.',kid:'Coloured notes, a level path and songs you know.',pro:'Full notation, theory, rudiments, fills and full song charts.'},who:'Who is playing?',lsH:'My lists',lsAdd:'☆ Add to list',lsIn:'★ In a list',lsNew:'New list name (e.g. Sam)',lsMake:'Create',lsNone:'No lists yet. Press “☆ Add to list” on an exercise or topic page.',lsEmpty:'This list is empty. Add things from exercise and topic pages.',lsShareH:'Send the list',lsShareP:'Whoever opens this link saves the list on their own phone. If you change the list, send the link again; the list with the same name gets updated.',lsSave:'Save to my lists',lsSaved:'Saved',lsImpP:n=>n+(n===1?' item':' items')+'. Save it and it’s always on your home page.',lsDel:'Delete list',lsDelQ:'Sure? Press again.',lsRename:'List name',lsN:n=>n+(n===1?' item':' items'),lsMsg:(n,l)=>'Your drum practice list: '+n+'\n'+l,tapOpen:'⏱ Sync by tapping',tapHelp:'Play the video. From the marked bar (where the drums come in), tap the big button on beat 1 of every bar. Tap about 8 bars, then Save.',tapBtn:'1',tapN:n=>n+(n===1?' tap':' taps'),tapSave:'Save',tapCopy:'Copy sync values',tapReset:'Delete my sync',tapDone:b=>'Sync saved (≈ '+b+' BPM). You can play along with the song now.',tapNeed:'This song isn’t synced yet: press “Sync by tapping”.',cancel:'Cancel',tStepsH:'Step by step',tUseH:'In music',tTestH:'Level test',tOtherH:'Other exercises',tN:n=>n+(n===1?' step':' steps'),tTopics:n=>n+(n===1?' topic':' topics'),qP:'Search a topic or exercise: flam, triplet, kick…',qNone:'Nothing found. Try another word.',qTopic:'Topic',tTheory:'Read first',tLevel:'Level',tMore:'Go to topic',whoP:'Pick the part that fits your age. You can switch at the top anytime.',inst:'Put it on your phone',instP:'Open it from your home screen like an app: full screen, one tap.',instBtn:'📲 Add to home screen',instIOS:'iPhone/iPad: in Safari, tap the Share button (□↑), then “Add to Home Screen”.',instAnd:'Android: in Chrome, open the ⋮ menu at the top right and choose “Add to Home screen” or “Install app”.',miniHero:"Let's play the drums!",miniIntro:'Pick a game, press the big button and follow the colours.',kidHero:'Your drum journey',kidIntro:'Move up level by level. Every stop has a beat and songs you like.',songsH:'Songs',rhythmH:'Beat',lvl:'Level',yourTurn:'Your turn!',slow:'Slow',mid:'Medium',fast:'Fast',songT:'Song tempo',hR:'right hand',hL:'left hand',items:n=>n+(n===1?' item':' items'),withSong:'Play along with the song',speed:'Speed',syncH:'Sync',syncHelp:'If the notation lags behind the song press +, if it runs ahead press −.',loopSec:'Repeat section',song:'Listen to the song on YouTube',secs:n=>n+(n===1?' section':' sections'),drumOnly:'Drums only',songShort:'With the song',syncSet:'Sync settings',rdDraw:'Draw the route on the notes',rdH:'Road map',rdHid:'answer the questions first',qzH:'Find the route first',qzP:'Read the notes and answer the questions. When they are all right, the road map opens; then play.',qzNo:'Try again.',qzDone:'All correct! The road map is open, now play.',rdN:n=>n+(n===1?' bar':' bars')+' in total',rdEnd:'end',rdRep:'repeat',everyH:'Fill every',crashH:'Crash on the new phrase',yesW:'Yes',noW:'No',figH:'Which figures?',triNote:'Triplets don’t come in the same piece as eighths and sixteenths: picking triplets removes those.',tsH:'Time signature',lenH:'How many bars',tieH:'Tied notes',impH:'Beat part',impNo:'Written',impYes:'Empty: improvise',
   ins:{CR:'crash',RD:'ride',HH:'hi-hat',T1:'tom 1',T2:'tom 2',SN:'snare',FT:'floor tom',BD:'bass drum',HF:'hi-hat foot'},sym:{acc:'accent',ghost:'ghost note',open:'open hi-hat',closed:'closed hi-hat'}}
 };
 const LS={get(k,d){try{const v=localStorage.getItem('dp.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('dp.'+k,JSON.stringify(v))}catch(e){}}};
@@ -510,7 +515,8 @@ const LAYERS={
  RD:{acc:[['ride-acc'],1],norm:[['ride','ride-2'],1],tap:[['ride','ride-2'],.65],ghost:[['ride-2'],.4]}};
 const VEL={acc:1,norm:.78,tap:.5,ghost:.28};
 const COL={CR:'#8b3fd9',RD:'#8b3fd9',HH:'#d9a000',T1:'#1f9e5a',T2:'#1f9e5a',SN:'#e5322d',FT:'#127a8a',BD:'#2456d6',HF:'#d9a000'};
-const CODE={'-':0,'.':0,' ':0,x:1,X:2,g:3,o:4,f:5,d:6,D:7,F:8};
+const CODE={'-':0,'.':0,' ':0,x:1,X:2,g:3,o:4,f:5,d:6,D:7,F:8,t:9,s:10};
+const SILENT=v=>v===9||v===10; // t: tied note, s: slash (play your own thing here): both drawn, not played
 const DYN={pp:.35,p:.5,mp:.68,mf:.85,f:1,ff:1.2};let DYNG=1;
 const ACC=v=>v===2||v===7||v===8,FLAM=v=>v===5||v===8,DRAG=v=>v===6||v===7;
 const DUR={1:'16',2:'8',3:'8d',4:'q',6:'qd',8:'h',12:'hd',16:'w'};
@@ -560,32 +566,132 @@ function makeForm(o){
   const st=Array(n*res).fill(' ');notes.forEach((s,i)=>{st[(n-1)*res+s]=i%2?'L':'R'});
   return {ts:'4/4',sub,lines:[{bars:bars.map(b=>{const r={};for(const k in b)r[k]=b[k].join('');return r}),st:st.join('')}]};
 }
-// rhythm reading: random pieces from the cells a level knows (a cell fills one or more beats);
-// the same rules as scripts/readgen.py, which writes the fixed pieces
-function makeRead(g,nb){
-  const [TN,TD]=String(g.ts||'4/4').split('/').map(Number),beats=TD===8&&TN%3===0?TN/3:TN,S=g.sub;
-  const cells=g.cells.map(c=>({p:c[0],w:c[1],st:c[2]||null,k:c[0].length/S}));
-  const fits=(c,b)=>c.k<=beats-b&&(c.k===1||(c.k===3?b===0:b%c.k===0));
-  const note=p=>/[^-]/.test(p);
-  const bars=[];let st='',rests=0,first=true;
-  for(let bi=0;bi<nb;bi++){
-    let b=0,sn='';
-    while(b<beats){
-      const cs=cells.filter(c=>fits(c,b)),tot=cs.reduce((a,c)=>a+c.w,0);let c,tries=0;
-      do{let r=Math.random()*tot;c=cs[0];for(const x of cs){if((r-=x.w)<0){c=x;break}}tries++}
-      while(tries<50&&((first&&c.p[0]==='-')||(!note(c.p)&&rests+c.k>2)));
-      rests=note(c.p)?0:rests+c.k;first=false;sn+=c.p;
-      st+=c.st||(g.st==='alt'?[...c.p].map((ch,i)=>ch==='-'?' ':((b*S+i)%2?'L':'R')).join(''):' '.repeat(c.p.length));
-      b+=c.k;
+// reading etudes, made like the method books: phrases of 4 bars built from the figures a level knows,
+// a motif that comes back, a landing at the end of every phrase, the new figure often; ties, dynamics by the level.
+// A seed gives the same piece again; a new seed gives a new piece.
+function rngOf(seed){let a=(seed>>>0)||1;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function hashStr(x){let h=2166136261;for(const c of String(x))h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0}
+const newSeed=()=>(Math.random()*4294967296)>>>0;
+function makeRead(g,nb,seed){
+  const rnd=rngOf(seed==null?newSeed():seed),ts=g.ts||'4/4',[TN,TD]=ts.split('/').map(Number),S=g.sub||1;
+  const comp=TD===8&&TN%3===0,B=comp?TN/3:TN,tup=!comp&&(S===3||S===6);
+  const cells=g.cells.map(c=>({p:c[0],w:c[1],st:c[2]||null,k:c[0].length/S,f:(g.focus||[]).includes(c[0])}));
+  const isNote=p=>/[^.\-]/.test(p),startsNote=p=>/[^.\-]/.test(p[0]);
+  const QN='x'+'-'.repeat(S-1),QR='.'.repeat(S),HN='x'+'-'.repeat(2*S-1);
+  const maxRest=g.rests||1,boost=g.boost||1;
+  const fits=(c,b,n)=>c.k<=n-b&&(c.k===1||(c.k===2?(b%2===0||B%2===1):b===0));
+  const pick=arr=>{const tot=arr.reduce((t,c)=>t+c.w,0);let r=rnd()*tot;for(const c of arr)if((r-=c.w)<0)return c;return arr[arr.length-1]};
+  const cell=p=>({p,w:1,st:null,k:p.length/S});
+  // fill n beats with figures
+  function run(n,o){
+    for(let tries=0;;tries++){
+      const out=[];let b=0,rb=0;
+      while(b<n){
+        let cs=cells.filter(c=>fits(c,b,n)&&!(b===0&&o.first&&!startsNote(c.p))&&(isNote(c.p)||rb+c.k<=maxRest));
+        if(!cs.length)cs=[cell(QN)];
+        const c=pick(cs.map(c=>Object.assign({},c,{w:c.w*(c.f&&o.need?boost:1)})));
+        out.push(c);b+=c.k;rb=isNote(c.p)?0:rb+c.k;
+      }
+      if(!o.need||!cells.some(c=>c.f)||out.some(c=>c.f)||tries>30)return out;
     }
-    bars.push(sn);
   }
-  const last=bars[nb-1],cut=last.length-S,tail=last.slice(cut);
-  if(!(tail[0]!=='-'&&/^-*$/.test(tail.slice(1)))){
-    bars[nb-1]=last.slice(0,cut)+'x'+'-'.repeat(S-1);
-    if(/\S/.test(st))st=st.slice(0,st.length-S)+(cut%2?'L':'R')+' '.repeat(S-1);
+  const bar=o=>run(B,o);
+  // phrase end: a quarter and a rest, or a half note; the very end: a quarter, then rests
+  function cad(fin){
+    if(fin&&g.half)return[cell(QN)].concat(Array(B-1).fill(0).map(()=>cell(QR)));
+    const e=Math.min(2,B),head=B-e>0?run(B-e,{need:true}):[];
+    return head.concat(e===1?[cell(QN)]:g.half&&!tup&&rnd()<.4?[cell(HN)]:[cell(QN),cell(QR)]);
   }
-  return {ts:g.ts||'4/4',sub:S,notation:'read',lines:[{bars:bars.map(x=>({SN:x})),st:/\S/.test(st)?st:''}]};
+  // the same bar with one figure changed
+  function vary(cs){
+    const out=cs.slice(),idx=out.map((c,i)=>i).filter(i=>i>0||startsNote(out[i].p));
+    for(let t=0;t<12&&idx.length;t++){
+      const i=idx[Math.floor(rnd()*idx.length)],b=out.slice(0,i).reduce((a,c)=>a+c.k,0);
+      const alt=cells.filter(c=>c.k===out[i].k&&c.p!==out[i].p&&fits(c,b,B)&&(i>0||startsNote(c.p)));
+      if(alt.length){out[i]=pick(alt);return out}
+    }
+    return out;
+  }
+  const P=Math.max(1,Math.round(nb/4)),plan=[];let M=null;
+  for(let ph=0;ph<P;ph++){
+    const last=ph===P-1,kind=ph===0?'A':last?'Z':ph%2?'B':'A2';
+    if(kind==='A'){M=bar({first:true,need:true});plan.push(M,bar({need:true}),vary(M),last?cad(true):cad())}
+    else if(kind==='B'){const y=bar({first:true,need:true});plan.push(y,bar({need:true}),vary(y),cad())}
+    else if(kind==='A2')plan.push(vary(M),bar({need:true}),bar({need:true}),cad());
+    else{const x=bar({need:true});plan.push(M,x,vary(x),cad(true))}
+  }
+  const bars=plan.slice(0,Math.max(1,nb)).map(cs=>cs.map(c=>c.p).join(''));
+  // ties: a note held into the next beat (also over the bar line) by a tied note that is not played
+  if(g.tie&&!tup&&!comp){
+    bars.forEach((x,bi)=>{
+      if(rnd()>=g.tie)return;
+      const cand=[];
+      for(let q=0;q<x.length;q+=S){
+        if(x[q]!=='x'||(bi===0&&q===0))continue;
+        const prev=q>0?x.slice(0,q):bars[bi-1];
+        if(!prev||prev[prev.length-1]==='.')continue;
+        const on=prev.search(/[^.\-]-*$/);if(on<0||prev[on]!=='x')continue;
+        for(let w=q===0?2:1;w>0;w--)cand.push(q);
+      }
+      if(cand.length){const q=cand[Math.floor(rnd()*cand.length)];bars[bi]=x.slice(0,q)+'t'+x.slice(q+1)}
+    });
+  }
+  // dynamics: one mark per phrase
+  const DY=['p','mp','mf','f'],dyn=[];
+  if(g.dyn){let prev='mf';for(let ph=0;ph<P;ph++){let d=ph===0?(rnd()<.5?'mf':'f'):DY[Math.floor(rnd()*4)];if(d===prev&&ph)d=DY[(DY.indexOf(d)+1+Math.floor(rnd()*3))%4];dyn.push(d);prev=d}}
+  // sticking: the cell's own, or right-left by the grid
+  let st='';const sts=plan.slice(0,bars.length).map(cs=>cs.map(c=>c.st||'').join(''));
+  bars.forEach((x,bi)=>{const own=sts[bi];[...x].forEach((ch,i)=>{const o=own&&own[i]&&own[i].trim();st+=/[.\-t]/.test(ch)?' ':o?o:g.st==='alt'?(i%2?'L':'R'):' '})});
+  return {ts,sub:S,notation:'read',lines:[{bars:bars.map((x,bi)=>Object.assign({SN:x},bi%4===0&&dyn[bi/4]?{dyn:dyn[bi/4]}:{})),st:/[RL]/.test(st)?st:''}]};
+}
+// rhythm reading: the student picks the figures; snare notation, but clap or say it too
+const RFIG=[
+ ['q',['x---'],{tr:'Dörtlük nota',nl:'Kwartnoot',en:'Quarter note'}],
+ ['qr',['....'],{tr:'Dörtlük sus',nl:'Kwartrust',en:'Quarter rest'}],
+ ['h',['x-------'],{tr:'İkilik nota',nl:'Halve noot',en:'Half note'}],
+ ['hr',['........'],{tr:'İkilik sus',nl:'Halve rust',en:'Half rest'}],
+ ['w',['x---------------'],{tr:'Birlik nota',nl:'Hele noot',en:'Whole note'}],
+ ['e',['x-x-'],{tr:'Sekizlik nota',nl:'Achtste noten',en:'Eighth notes'}],
+ ['er',['..x-','x-..'],{tr:'Sekizlik sus',nl:'Achtste rust',en:'Eighth rest'}],
+ ['dq',['x-----x-'],{tr:'Noktalı dörtlük',nl:'Gepunteerde kwart',en:'Dotted quarter'}],
+ ['syn',['x-x---x-'],{tr:'Senkop (8 · 4 · 8)',nl:'Syncope (8 · 4 · 8)',en:'Syncopation (8 · 4 · 8)'}],
+ ['s',['xxxx'],{tr:'Onaltılık nota',nl:'Zestiende noten',en:'Sixteenth notes'}],
+ ['ess',['x-xx'],{tr:'8 + 16 16',nl:'8 + 16 16',en:'8 + 16 16'}],
+ ['sse',['xxx-'],{tr:'16 16 + 8',nl:'16 16 + 8',en:'16 16 + 8'}],
+ ['ses',['xx-x'],{tr:'16 + 8 + 16',nl:'16 + 8 + 16',en:'16 + 8 + 16'}],
+ ['des',['x--x','xx--'],{tr:'Noktalı sekizlik',nl:'Gepunteerde achtste',en:'Dotted eighth'}],
+ ['sr',['.xxx','..xx','.x.x','x.xx'],{tr:'Onaltılık sus',nl:'Zestiende rust',en:'Sixteenth rest'}],
+ ['tri',['xxx'],{tr:'Triole',nl:'Triool',en:'Triplet'}]];
+const RTRI_OK=['q','qr','tri'];
+function rhyState(){const st=LS.get('rhy',null);return st&&Array.isArray(st.f)&&st.f.length?st:{f:['q','qr','e','s'],ts:'4/4',nb:8,tie:false,seed:newSeed()}}
+function makeRhythm(st){
+  const F=RFIG.filter(f=>st.f.includes(f[0])),tri=st.f.includes('tri'),W={q:4,qr:1.2,h:1.5,hr:.8,w:.6,e:4,er:2.5,dq:2,syn:2,s:3,ess:3,sse:3,ses:2,des:2,sr:2.5,tri:4};
+  let cells;
+  if(tri)cells=F.filter(f=>RTRI_OK.includes(f[0])).map(f=>[{q:'x--',qr:'...',tri:'xxx'}[f[0]],W[f[0]]]);
+  else{cells=[];F.forEach(f=>f[1].forEach(p=>cells.push([p,W[f[0]]/f[1].length])))}
+  if(!cells.some(c=>/x/.test(c[0])))cells.push(tri?['x--',3]:['x---',3]);
+  let S=tri?3:4;
+  if(!tri){for(const f of [4,2]){if(cells.every(c=>[...c[0]].every((ch,i)=>i%f===0||ch==='-'||(ch==='.'&&c[0][i-i%f]==='.')))){cells=cells.map(c=>[[...c[0]].filter((ch,i)=>i%f===0).join(''),c[1]]);S=4/f;break}}}
+  const [TN]=st.ts.split('/').map(Number);cells=cells.filter(c=>c[0].length/S<=TN);
+  return makeRead({ts:st.ts,sub:S,cells,tie:st.tie&&!tri?.35:0,half:st.f.includes('h'),rests:st.f.includes('hr')?2:1},st.nb,st.seed);
+}
+function rhyControls(st,onChange){
+  const box=h('div',{class:'fctl'});
+  const render=()=>{
+    const tri=st.f.includes('tri');
+    const figs=h('div',{class:'figs',role:'group','aria-label':T('figH')},RFIG.map(f=>{const on=st.f.includes(f[0]);
+      return h('button',{type:'button','aria-pressed':String(on),class:tri&&!RTRI_OK.includes(f[0])?'off':null,text:tx(f[2]),onclick:()=>{
+        if(on){if(st.f.length>1)st.f=st.f.filter(x=>x!==f[0])}
+        else{st.f.push(f[0]);if(f[0]==='tri')st.f=st.f.filter(x=>RTRI_OK.includes(x));else if(!RTRI_OK.includes(f[0]))st.f=st.f.filter(x=>x!=='tri')}
+        st.seed=newSeed();render();onChange()}})}));
+    const grp=(label,key,items)=>h('div',{class:'bg'},h('small',{text:label}),h('div',{class:'seg',role:'group','aria-label':label},
+      items.map(([v,t])=>h('button',{'aria-pressed':String(st[key]===v),text:t,onclick:()=>{if(st[key]===v)return;st[key]=v;st.seed=newSeed();render();onChange()}}))));
+    box.replaceChildren(...[h('div',{class:'bg'},h('small',{text:T('figH')}),figs),tri?h('p',{class:'fnote',text:T('triNote')}):null,
+      h('div',{class:'bld'},grp(T('tsH'),'ts',[['4/4','4/4'],['3/4','3/4'],['2/4','2/4']]),grp(T('lenH'),'nb',[[4,T('bars')(4)],[8,T('bars')(8)],[16,T('bars')(16)]]),
+        grp(T('tieH'),'tie',[[false,T('noW')],[true,T('yesW')]]),
+        h('button',{class:'newr',type:'button',text:'↻ '+T('newRead'),onclick:()=>{st.seed=newSeed();onChange()}}))].filter(Boolean));
+  };
+  render();return box;
 }
 const formDesc=o=>T('bars')(parseInt(o.len,10))+' · '+T('fillH')+': '+cellLabel(o.cell,o.where)+(o.src==='toms'?' · '+T('toms'):'')+(o.hh==='e'?' · hi-hat '+T('he'):'');
 function formControls(state,onChange){
@@ -616,7 +722,7 @@ function formControls(state,onChange){
    the fill comes in the last bar of every 2, 4 or 8 bars, the new phrase can start with a crash */
 let RAWX={};
 function fillState(ex){const st=LS.get('fills',null),F=ex.fills||[],B=ex.grooves||[];
-  return st&&F[st.f]&&B.some(b=>b.ex===st.b)&&['2','4','8'].includes(st.len)?st:{f:0,b:(B[0]||{}).ex,len:'4',cr:true}}
+  return st&&F[st.f]&&B.some(b=>b.ex===st.b)&&['2','4','8'].includes(st.len)?Object.assign({imp:false},st):{f:0,b:(B[0]||{}).ex,len:'4',cr:true,imp:false}}
 function fillWords(F){const syl=['','e','&','a'],out=[];[...F.sn].forEach((c,i)=>{if(c!=='-')out.push(i%4?syl[i%4]:String(i/4+1))});return out.join(' ')}
 function makeFills(ex,st){
   const F=(ex.fills||[])[st.f]||ex.fills[0],B=(ex.grooves||[]).find(b=>b.ex===st.b)||ex.grooves[0],src=RAWX[B.ex];
@@ -625,9 +731,10 @@ function makeFills(ex,st){
   const groove=i=>{const g=gb.length?gb[i%gb.length]:{HH:'xxxxxxxx',SN:'--x---x-',BD:'x---x---'},o={};
     for(const k in g)if(typeof g[k]==='string'&&k.length===2)o[k]=[...(gb.length?to16(g[k]):[...g[k]].map(c=>c+'-').join(''))];return o};
   const n=parseInt(st.len,10)||4,bars=[];
+  const slashes=()=>{const SN=blank();for(let q=0;q<16;q+=4)SN[q]='s';return {SN}};
   for(let i=0;i<n;i++){
-    const b=groove(i);
-    if(i===0&&st.cr){b.CR=b.CR||blank();b.CR[0]='x';if(b.HH)b.HH[0]='-';if(b.RD)b.RD[0]='-';b.BD=b.BD||blank();b.BD[0]='x'}
+    const b=st.imp?slashes():groove(i);
+    if(i===0&&st.cr){b.CR=b.CR||blank();b.CR[0]='x';if(b.HH)b.HH[0]='-';if(b.RD)b.RD[0]='-';if(st.imp)b.SN[0]='-';else{b.BD=b.BD||blank();b.BD[0]='x'}}
     if(i===n-1){
       const from=Math.floor(F.sn.search(/[^-]/)/4)*4;
       for(const k in b)if(k!=='HF')for(let s=from;s<16;s++)if(!(k==='BD'&&s===0))b[k][s]='-';
@@ -650,7 +757,7 @@ function fillControls(ex,st,onChange){
       h('div',{class:'steps'},grp(T('fillH'),'f',ex.fills.map((_,i)=>[i,String(i+1)])),
         h('button',{class:'nexts',type:'button',text:'🎲 '+T('grvMix'),onclick:()=>{let k=st.f;if(ex.fills.length>1)while(k===st.f)k=Math.floor(Math.random()*ex.fills.length);st.f=k;render();onChange()}})),
       h('p',{class:'sdesc'},h('b',{text:T('fillH')+' '+(st.f+1)+':'}),' '+fillWords(F)),
-      h('div',{class:'bld'},h('div',{class:'bg'},h('small',{text:T('rhythmH')}),sel),
+      h('div',{class:'bld'},grp(T('impH'),'imp',[[false,T('impNo')],[true,T('impYes')]]),st.imp?null:h('div',{class:'bg'},h('small',{text:T('rhythmH')}),sel),
         grp(T('everyH'),'len',[['2',T('bars')(2)],['4',T('bars')(4)],['8',T('bars')(8)]]),
         grp(T('crashH'),'cr',[[true,T('yesW')],[false,T('noW')]])));
   };
@@ -713,7 +820,7 @@ function prep(ex){
   let prevTs=G0.ts;
   const L=(ex.lines||[]).map((l,li)=>{
     const G=(l.ts||l.sub)?grid(l.ts||ex.ts,l.sub||ex.sub,l.ts?null:ex.grp):null,R=G?G.res:res;
-    let dg=1;const bars=(l.bars||[]).map(b=>{const mr=b.mr>0,o={mr,n:mr?Math.round(b.mr):1,silent:!!b.silent,beg:b.beg,end:b.end,volta:b.volta,rep:b.rep,dyn:b.dyn,sim:!!b.sim,sim2:!!b.sim2,sec:b.sec,txt:b.txt};if(b.dyn&&DYN[b.dyn])dg=DYN[b.dyn];o.dg=dg;INST.forEach(i=>{o[i.k]=mr?Array(R).fill(0):[...String(b[i.k]||'').padEnd(R,'-')].slice(0,R).map(c=>CODE[c]||0)});return o});
+    let dg=1;const bars=(l.bars||[]).map(b=>{const mr=b.mr>0,o={mr,n:mr?Math.round(b.mr):1,silent:!!b.silent,beg:b.beg,end:b.end,volta:b.volta,rep:b.rep,dyn:b.dyn,sim:!!b.sim,sim2:!!b.sim2,sec:b.sec,txt:b.txt};if(b.dyn&&DYN[b.dyn])dg=DYN[b.dyn];o.dg=dg;INST.forEach(i=>{o[i.k]=mr?Array(R).fill(0):[...String(b[i.k]||'').padEnd(R,'-')].slice(0,R).map(c=>CODE[c]||0)});if(/\./.test(b.SN||''))o.rst=[...String(b.SN).padEnd(R,'-')].slice(0,R).map(c=>c==='.');return o});
     bars.forEach((b,bi)=>{if(b.sim&&bi){const p=bars[bi-1];INST.forEach(i=>{b[i.k]=p[i.k].slice()});b.dg=p.dg}});
     // 2-bar repeat: this bar and the next play the two bars before them
     bars.forEach((b,bi)=>{if(b.sim2&&bi>1&&bars[bi+1]){[0,1].forEach(k=>{const p=bars[bi-2+k],q=bars[bi+k];INST.forEach(i=>{q[i.k]=p[i.k].slice()});q.dg=p.dg});bars[bi+1].sim2b=true}});
@@ -734,7 +841,7 @@ Promise.all([
   fetch('theory.json').then(r=>r.ok?r.json():null).catch(()=>null)
 ]).then(([d,t])=>{
   RAWX=Object.fromEntries((d.exercises||[]).map(e=>[e.id,e]));
-  DB={cats:d.categories||[],topics:d.topics||[],ex:(d.exercises||[]).map(e=>e.builder==='fills'?Object.assign({},e,makeFills(e,fillState(e))):e.builder==='form'?Object.assign({},e,makeForm(formState().o)):e.builder==='groove'?Object.assign({},e,makeGroove(grooveState())):e.builder==='read'?Object.assign({},e,makeRead(e.gen,4)):e.variants?Object.assign({},e,e.variants[0],{variants:e.variants}):e).map(prep).filter(e=>e.L.length),paths:d.paths||{}};
+  DB={cats:d.categories||[],topics:d.topics||[],ex:(d.exercises||[]).map(e=>e.builder==='fills'?Object.assign({},e,makeFills(e,fillState(e))):e.builder==='form'?Object.assign({},e,makeForm(formState().o)):e.builder==='groove'?Object.assign({},e,makeGroove(grooveState())):e.builder==='read'?Object.assign({},e,makeRead(e.gen,e.nb||8,hashStr(e.id))):e.builder==='rhythm'?Object.assign({},e,makeRhythm(rhyState())):e.variants?Object.assign({},e,e.variants[0],{variants:e.variants}):e).map(prep).filter(e=>e.L.length),paths:d.paths||{}};
   TH=t&&Array.isArray(t.lessons)?t:{lessons:[]};
   route();
 }).catch(err=>{console.error(err);view.replaceChildren(h('section',{class:'band'},h('p',{class:'err',text:T('err')})))});
@@ -785,7 +892,8 @@ function click(t,first){
 /* ---------- notation ---------- */
 function mkNote(VF,ex,bar,hit,s,len,dir,multi,dd){
   const d=dd||DUR[len*ex.six];
-  const keys=hit?hit.slice().sort((a,b)=>a.ln-b.ln):null;
+  if(hit&&hit.length===1&&bar[hit[0].k][s]===10){const n=new VF.StaveNote({keys:['b/4'],duration:d,type:'s',stem_direction:1,auto_stem:false});n.setStemStyle({strokeStyle:'transparent',fillStyle:'transparent'});if(d.endsWith('d'))VF.Dot.buildAndAttach([n],{all:true});n._s=s;return n}
+  const keys=hit?hit.filter(i=>bar[i.k][s]!==10).sort((a,b)=>a.ln-b.ln):null;
   const n=new VF.StaveNote({keys:keys?keys.map(i=>i.key):[multi?(dir>0?'e/5':'e/4'):'b/4'],duration:d+(hit?'':'r'),stem_direction:dir,auto_stem:false});
   if(d.endsWith('d'))VF.Dot.buildAndAttach([n],{all:true});
   if(keys){
@@ -798,7 +906,7 @@ function mkNote(VF,ex,bar,hit,s,len,dir,multi,dd){
     else if(dg.length){const gn=[0,1].map(()=>new VF.GraceNote({keys:dg.map(i=>i.key),duration:'16',stem_direction:1,auto_stem:false}));n.addModifier(new VF.GraceNoteGroup(gn,false).beamNotes(),0)}
   }
   if(ex.colors&&keys)keys.forEach((i,ki)=>{const c=COL[i.k];if(c)n.setKeyStyle(ki,{fillStyle:c,strokeStyle:c})});
-  n._s=s;return n;
+  n._s=s;if(keys&&keys.some(i=>bar[i.k][s]===9))n._tie=true;return n;
 }
 function voiceNotes(VF,ex,bar,ins,dir,multi){
   const out=[],add=(hit,s,len,dd)=>{const n=mkNote(VF,ex,bar,hit,s,len,dir,multi,dd);out.push(n);return n};
@@ -837,13 +945,16 @@ function voiceNotes(VF,ex,bar,ins,dir,multi){
       add(null,s,e);s+=e;len-=e}};
     if(!pos.length){rest(0,R);return out}
     if(pos[0]>0)rest(0,pos[0]);
-    pos.forEach((p,j)=>{const len=(j+1<pos.length?pos[j+1]:R)-p;
+    const rs=bar.rst; // reading pieces mark rests with '.': a rest ends the note before it
+    pos.forEach((p,j)=>{const nx=j+1<pos.length?pos[j+1]:R;let stop=nx;if(rs)for(let q=p+1;q<nx;q++)if(rs[q]){stop=q;break}
+      const len=stop-p;
       const ok=l=>DUR[l*ex.six]&&(p%S===0?(!cross(p,l)||p===0||S===1):(S===2&&l===2&&!cross(p,l)));
       let l=len;
       if(!ok(l)){l=Math.min(len,S-(p%S));while(l>1&&!DUR[l*ex.six])l--;
         if(p%S===0&&len>=S){for(const c of [R,3*S,2*S,S])if(c<=len&&ok(c)){l=c;break}}}
-      if(S===4&&p%S===0&&l===3&&len===3){add(at(p),p,3);return} // dotted eighth on the beat
-      add(at(p),p,l);if(len>l)rest(p+l,len-l)});
+      if(S===4&&p%S===0&&l===3&&len===3)add(at(p),p,3); // dotted eighth on the beat
+      else{add(at(p),p,l);if(len>l)rest(p+l,len-l)}
+      if(stop<nx)rest(stop,nx-stop)});
     return out;
   }
   for(let b=0;b<ex.beats;b++){
@@ -860,11 +971,12 @@ function drawLine(VF,ex,line,li,host,showTs){
   const sc=ex.scale||1,W=Wc/sc;
   // width a bar needs depends on how many notes it really has, not on the grid
   const dens=Math.max(4,...line.bars.map(b=>{if(b.mr)return 4;let n=0;for(let s=0;s<ex.res;s++){const v=INST.map(i=>b[i.k][s]);if(v.some(x=>x))n+=v.some(x=>DRAG(x))?2:v.some(x=>FLAM(x))?1.5:1}return n}));
-  const nb=line.bars.length,minW=Math.max(dens,ex.sub===4?6:ex.sub===6?8:0)*24+70,per=Math.max(1,Math.min(nb,Math.floor(W/minW)));
+  const nb=line.bars.length,minW=ex.notation==='read'?Math.max(dens,4)*18+40:Math.max(dens,ex.sub===4?6:ex.sub===6?8:0)*24+70,per=Math.max(1,Math.min(nb,Math.floor(W/minW)));
   const hands=ex.used.filter(i=>i.up),feet=ex.used.filter(i=>!i.up);
   const two=ex.voices!==1&&hands.length&&feet.length;
   const groups=two?[{ins:hands,dir:1},{ins:feet,dir:-1}]:[{ins:ex.used,dir:1}];
-  const hasSt=/\S/.test(line.st),Y=ex.road?58:34,bot=Y+80,H=bot+(two?58:20)+(hasSt?24:0)+(ex.road&&line.bars.some(b=>b.dyn)?26:0),stY=bot+(two?54:18);
+  const showDyn=ex.road||ex.notation==='read',hasSt=/\S/.test(line.st),Y=ex.road?58:34,bot=Y+80,H=bot+(two?58:20)+(hasSt?24:0)+(showDyn&&line.bars.some(b=>b.dyn)?26:0),stY=bot+(two?54:18);
+  let lastN=null;const tieAt0=b=>b&&!b.mr&&INST.some(i=>b[i.k]&&b[i.k][0]===9);
   const LB=ex.tup?(ex.sub===3?['','la','li']:['','la','li','&','la','li']):ex.sub===3?['','&','a']:ex.sub===2?['','&']:ex.sub===4?['','e','&','a']:[''];
   const geo=[];
   for(let r0=0;r0<nb;r0+=per){
@@ -908,6 +1020,11 @@ function drawLine(VF,ex,line,li,host,showTs){
         return {notes,beams,tup:notes.tuplets||[],v:new VF.Voice({num_beats:ex.TN,beat_value:ex.TD}).addTickables(notes)}});
       new VF.Formatter().joinVoices(vs.map(o=>o.v)).formatToStave(vs.map(o=>o.v),st);
       vs.forEach(o=>{o.v.draw(c,st);o.beams.forEach(b=>b.setContext(c).draw());o.tup.forEach(t=>t.setContext(c).draw())});
+      // ties: from the note before (same row), or from the start of the row when that note is on the row above
+      vs[0].notes.forEach(nn=>{if(nn.isRest()||nn.getNoteType&&nn.getNoteType()==='s')return;
+        if(nn._tie)new VF.StaveTie(lastN&&lastN._row===r0?{first_note:lastN,last_note:nn,first_indices:[0],last_indices:[0]}:{last_note:nn,last_indices:[0]}).setContext(c).draw();
+        nn._row=r0;lastN=nn});
+      if(j===n-1&&lastN&&lastN._row===r0&&bi+1<nb&&tieAt0(line.bars[bi+1]))new VF.StaveTie({first_note:lastN,first_indices:[0]}).setContext(c).draw();
       const xs=Array(ex.res+1).fill(null);
       vs.forEach((o,vi)=>o.notes.forEach(nn=>{const cx=(nn.getNoteHeadBeginX()+nn.getNoteHeadEndX())/2;if(xs[nn._s]==null||(vi===0&&!nn.isRest()))xs[nn._s]=cx}));
       xs[ex.res]=st.getNoteEndX();
@@ -920,7 +1037,7 @@ function drawLine(VF,ex,line,li,host,showTs){
         const ch=(line.st[bi*ex.res+s]||' ').trim();
         if(ch){const k=h('span',{class:'stk',text:ch.toUpperCase()});k.style.left=xs[s]+'px';k.style.top=stY*sc+'px';row.append(k);stk.push(k)}else stk.push(null);
       }
-      if(ex.road&&bar.dyn){const dy=h('span',{class:'dyn',text:bar.dyn});dy.style.left=xs[0]+'px';dy.style.top=(Y+84)*sc+'px';row.append(dy)}
+      if(showDyn&&bar.dyn){const dy=h('span',{class:'dyn',text:bar.dyn});dy.style.left=xs[0]+'px';dy.style.top=(hasSt?stY+20:Y+84)*sc+'px';row.append(dy)}
       geo.push({xs,hl,cnt,stk,row,x0:(j?x:st.getNoteStartX()-8)*sc,x1:(x+w)*sc});
     }
   }
@@ -1252,7 +1369,7 @@ function makePlayer(ex,full,style,hooks){
         const f=gm+s/X.res;if(f<=Y.lastG+1e-9||f<fNow-1e-9||f>=fEnd)continue;Y.lastG=f;
         const at=now+(m2t(f)-vt)/Y.rate;if(at<now)continue;
         if(OPTS.sClick&&s%X.sub===0)click(at,s===0);
-        if(OPTS.sDrums&&!bar.mr&&!bar.silent)ex.used.forEach(i=>{const v=bar[i.k][s];if(v)hit(i,v,at,ln.acc.has(i.k))});
+        if(OPTS.sDrums&&!bar.mr&&!bar.silent)ex.used.forEach(i=>{const v=bar[i.k][s];if(v&&!SILENT(v))hit(i,v,at,ln.acc.has(i.k))});
       }
     }
   }
@@ -1316,7 +1433,7 @@ function makePlayer(ex,full,style,hooks){
         }
         const ln=ex.L[S.line],X=ln.x||ex,m=Math.floor(S.pos/X.res),bi=ln.map[m],s=S.pos%X.res,bar=ln.bars[bi];
         if(OPTS.click&&s%X.sub===0)click(t,s===0&&m===0);
-        DYNG=bar.dg||1;if(OPTS.drums&&!bar.mr&&!bar.silent){const la=ln.acc;ex.used.forEach(i=>{const v=bar[i.k][s];if(v)hit(i,v,t,la.has(i.k))})}
+        DYNG=bar.dg||1;if(OPTS.drums&&!bar.mr&&!bar.silent){const la=ln.acc;ex.used.forEach(i=>{const v=bar[i.k][s];if(v&&!SILENT(v))hit(i,v,t,la.has(i.k))})}
         S.q.push({t,line:S.line,bi,m,s,loop:S.loop});S.pos++;
       }
       S.next+=60/S.bpm/((ex.L[S.line]||ex.L[0]).x||ex).sub;
@@ -1778,12 +1895,14 @@ function viewEx(ex,lvWant,bpWant){
   else if(ex.builder==='fills'){const st=fillState(ex),gen=()=>prep(Object.assign({},ex,makeFills(ex,st)));controls=fillControls(ex,st,()=>{LS.set('fills',st);mount(gen())});mount(gen())}
   else if(ex.builder==='groove'){const o=grooveState(),gen=()=>prep(Object.assign({},ex,makeGroove(o)));controls=grooveControls(o,()=>{LS.set('groove24',o);mount(gen())});mount(gen())}
   else if(ex.builder==='read'){
-    let nb=LS.get('readBars',4);
-    const gen=()=>prep(Object.assign({},ex,makeRead(ex.gen,nb)));
-    const seg=h('div',{class:'seg',role:'group','aria-label':T('bar')},[4,8].map(n=>h('button',{'aria-pressed':String(n===nb),text:T('bars')(n),onclick:e=>{const b=e.currentTarget;nb=n;LS.set('readBars',n);seg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));mount(gen())}})));
-    controls=h('div',{class:'lvseg'},h('div',{class:'steps'},seg,h('button',{class:'newr',type:'button',text:'↻ '+T('newRead'),onclick:()=>mount(gen())})));
+    // a reading piece: the same piece until "new notes" is pressed (remembered on this device)
+    let seed=LS.get('rs.'+ex.id,hashStr(ex.id)),nb=LS.get('rb.'+ex.id,ex.nb||8);
+    const gen=()=>prep(Object.assign({},ex,makeRead(ex.gen,nb,seed)));
+    const seg=h('div',{class:'seg',role:'group','aria-label':T('bar')},(ex.nbs||[8,16]).map(n=>h('button',{'aria-pressed':String(n===nb),text:T('bars')(n),onclick:e=>{const b=e.currentTarget;nb=n;LS.set('rb.'+ex.id,n);seg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));mount(gen())}})));
+    controls=h('div',{class:'lvseg'},h('div',{class:'steps'},seg,h('button',{class:'newr',type:'button',text:'↻ '+T('newRead'),onclick:()=>{seed=newSeed();LS.set('rs.'+ex.id,seed);mount(gen())}})));
     mount(gen());
   }
+  else if(ex.builder==='rhythm'){const st=rhyState(),gen=()=>prep(Object.assign({},ex,makeRhythm(st)));controls=rhyControls(st,()=>{LS.set('rhy',st);mount(gen())});mount(gen())}
   else if(ex.variants){
     // one song, several levels: easiest first
     const vs=ex.variants;let cur=Math.max(0,vs.findIndex(v=>v.lv===lvWant));lvNow=vs[cur].lv;
