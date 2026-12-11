@@ -5,6 +5,7 @@ P = 'exercises.json'
 d = json.load(open(P))
 T = lambda tr, nl, en: {"tr": tr, "nl": nl, "en": en}
 HH = "x-xx-xx-xx-x"
+HHR = "x.xx.xx.xx.x"   # same shuffle with the middle rest written (eighth, eighth rest, eighth under the 3)
 def ex(i, lv, goal, title, tip, SN, BD):
     return {"id": i, "cat": "temel", "level": lv, "ts": "4/4", "sub": 3, "bpm": 60, "goal": goal, "title": title, "tip": tip,
             "lines": [{"bars": [{"HH": HH, "SN": SN, "BD": BD}]}]}
@@ -14,10 +15,10 @@ GH = T("Parantezli notalar ghost: baget trampete çok alçaktan, çok hafif dü�
 new = [
   {"id": "shuf-intro", "cat": "temel", "level": 1, "ts": "4/4", "sub": 3, "bpm": 60, "goal": 100,
    "title": T("Üçlemelerden shuffle’a", "Van triolen naar shuffle", "From triplets to shuffle"),
-   "tip": T("1. ölçüde hi-hat’te bütün üçlemeler: her vuruşa üç eşit nota, “1 la li, 2 la li…”. 2. ölçüde ortadaki notayı boş bırak (sus): “1 – li, 2 – li…”. İşte shuffle: uzun–kısa, sallanan bir his. Sadece sağ elle hi-hat.",
-            "In maat 1 alle triolen op de hi-hat: drie gelijke noten per tel, “1 la li, 2 la li…”. In maat 2 laat je de middelste noot weg (rust): “1 – li, 2 – li…”. Dat is de shuffle: een swingend lang–kort gevoel. Alleen de rechterhand op de hi-hat.",
-            "In bar 1, all the triplets on the hi-hat: three even notes per beat, “1 la li, 2 la li…”. In bar 2, leave the middle note out (a rest): “1 – li, 2 – li…”. That is the shuffle: a swinging long–short feel. Right hand only, on the hi-hat."),
-   "lines": [{"bars": [{"HH": "xxxxxxxxxxxx"}, {"HH": HH}]}]},
+   "tip": T("1. ölçüde hi-hat’te bütün üçlemeler: her vuruşa üç eşit nota, “1 trip let, 2 trip let…”. 2. ölçüde ortadaki notayı boş bırak (sus): “1 – let, 2 – let…”. İşte shuffle: uzun–kısa, sallanan bir his. Sadece sağ elle hi-hat. Sonraki egzersizlerde sus yazılmaz: triplet içinde dörtlük + sekizlik olarak yazılır, aynı ritim.",
+            "In maat 1 alle triolen op de hi-hat: drie gelijke noten per tel, “1 trip let, 2 trip let…”. In maat 2 laat je de middelste noot weg (rust): “1 – let, 2 – let…”. Dat is de shuffle: een swingend lang–kort gevoel. Alleen de rechterhand op de hi-hat. In de volgende oefeningen staat de rust er niet: kwart + achtste in de triool, hetzelfde ritme.",
+            "In bar 1, all the triplets on the hi-hat: three even notes per beat, “1 trip let, 2 trip let…”. In bar 2, leave the middle note out (a rest): “1 – let, 2 – let…”. That is the shuffle: a swinging long–short feel. Right hand only, on the hi-hat. In the next exercises the rest isn’t written: quarter + eighth inside the triplet, the same rhythm."),
+   "lines": [{"bars": [{"HH": "xxxxxxxxxxxx"}, {"HH": HHR}]}]},
   ex("shuf-kick-3", 2, 120,
      T("Shuffle: 3’ün son tripletinde kick", "Shuffle: kick op de laatste triool van 3", "Shuffle: kick on the last triplet of 3"),
      T("Temel shuffle’a bir kick eklenir: 1, 3 ve 3’ün son tripleti (hi-hat’le birlikte). Trampet 2 ve 4’te.",
@@ -95,14 +96,18 @@ X = lambda bars, cap: {"t": "ex", "cap": cap, "ex": {"ts": "4/4", "sub": 3, "bpm
 lesson = {"id": "shuffle", "title": T("Üçlemeler ve shuffle", "Triolen en shuffle", "Triplets and the shuffle"),
   "intro": T("Üç eşit nota, ortadaki boş: shuffle.", "Drie gelijke noten, de middelste weg: shuffle.", "Three even notes, the middle one left out: shuffle."),
   "blocks": [
-    {"t": "p", "text": T("Shuffle üçlemelerden (triplet) oluşur. Üçleme: bir vuruşa üç eşit nota. Sayarken her vuruşu üçe böl: “1 la li, 2 la li, 3 la li, 4 la li”.",
-                         "Een shuffle bestaat uit triolen. Een triool: drie gelijke noten op één tel. Verdeel bij het tellen elke tel in drieën: “1 la li, 2 la li, 3 la li, 4 la li”.",
-                         "A shuffle is built from triplets. A triplet: three even notes on one beat. When you count, split every beat in three: “1 la li, 2 la li, 3 la li, 4 la li”.")},
+    {"t": "p", "text": T("Shuffle üçlemelerden (triplet) oluşur. Üçleme: bir vuruşa üç eşit nota. Sayarken her vuruşu üçe böl: “1 trip let, 2 trip let, 3 trip let, 4 trip let”.",
+                         "Een shuffle bestaat uit triolen. Een triool: drie gelijke noten op één tel. Verdeel bij het tellen elke tel in drieën: “1 trip let, 2 trip let, 3 trip let, 4 trip let”.",
+                         "A shuffle is built from triplets. A triplet: three even notes on one beat. When you count, split every beat in three: “1 trip let, 2 trip let, 3 trip let, 4 trip let”.")},
     X([{"HH": "xxxxxxxxxxxx"}], T("Önce bütün üçlemeler: hi-hat’te her vuruşa üç nota.", "Eerst alle triolen: drie noten per tel op de hi-hat.", "First all the triplets: three notes per beat on the hi-hat.")),
-    {"t": "p", "text": T("Shuffle’da üçlemenin hepsini çalmayız: hi-hat’te ortadaki notayı boş bırakırız. Orada bir sus var. “1 – li, 2 – li…”: geriye uzun–kısa, sallanan bir his kalır.",
-                         "In een shuffle spelen we niet de hele triool: op de hi-hat laten we de middelste noot weg. Daar staat een rust. “1 – li, 2 – li…”: wat overblijft is een swingend lang–kort gevoel.",
-                         "In a shuffle we don’t play the whole triplet: on the hi-hat we leave the middle note out. There’s a rest there. “1 – li, 2 – li…”: what’s left is a swinging long–short feel.")},
-    X([{"HH": HH}], T("Ortadaki nota sus: işte shuffle.", "De middelste noot is een rust: dat is de shuffle.", "The middle note is a rest: that’s the shuffle.")),
+    {"t": "p", "text": T("Shuffle’da üçlemenin hepsini çalmayız: hi-hat’te ortadaki notayı boş bırakırız. Orada bir sus var. “1 – let, 2 – let…”: geriye uzun–kısa, sallanan bir his kalır.",
+                         "In een shuffle spelen we niet de hele triool: op de hi-hat laten we de middelste noot weg. Daar staat een rust. “1 – let, 2 – let…”: wat overblijft is een swingend lang–kort gevoel.",
+                         "In a shuffle we don’t play the whole triplet: on the hi-hat we leave the middle note out. There’s a rest there. “1 – let, 2 – let…”: what’s left is a swinging long–short feel.")},
+    X([{"HH": HHR}], T("Ortadaki nota sus: işte shuffle.", "De middelste noot is een rust: dat is de shuffle.", "The middle note is a rest: that’s the shuffle.")),
+    {"t": "p", "text": T("Aynı ritim böyle de yazılabilir: sus yazılmaz, önceki nota onun yerini de tutar. Triplet içinde bir dörtlük ve bir sekizlik olur. Kulağa aynı gelir; çoğu notada shuffle’ı böyle görürsün, bu dersin geri kalanında da böyle yazıyoruz.",
+                         "Hetzelfde ritme kun je ook zo schrijven: de rust valt weg en de noot ervoor duurt door. In de triool staan dan een kwartnoot en een achtste. Het klinkt precies hetzelfde; in de meeste bladmuziek zie je de shuffle zo, en zo schrijven we hem ook in de rest van deze les.",
+                         "The same rhythm can also be written like this: the rest is left out and the note before it lasts through it. Inside the triplet you get a quarter note and an eighth. It sounds exactly the same; most sheet music writes the shuffle this way, and so does the rest of this lesson.")},
+    X([{"HH": HH}], T("Aynı shuffle, kısa yazılışı: triplet içinde dörtlük + sekizlik.", "Dezelfde shuffle, korte schrijfwijze: kwart + achtste in de triool.", "The same shuffle, short way of writing: quarter + eighth inside the triplet.")),
     {"t": "h", "text": T("Normal shuffle", "Gewone shuffle", "Normal shuffle")},
     {"t": "p", "text": T("Hi-hat aynı kalır; kick 1 ve 3’te, trampet 2 ve 4’te.", "De hi-hat blijft hetzelfde; kick op 1 en 3, snare op 2 en 4.", "The hi-hat stays the same; kick on 1 and 3, snare on 2 and 4.")},
     X([{"HH": HH, "SN": "---x-----x--", "BD": "x-----x-----"}], T("Normal shuffle.", "Gewone shuffle.", "Normal shuffle.")),

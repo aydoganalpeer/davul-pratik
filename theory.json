@@ -1004,9 +1004,9 @@
     {
      "t": "p",
      "text": {
-      "tr": "Shuffle üçlemelerden (triplet) oluşur. Üçleme: bir vuruşa üç eşit nota. Sayarken her vuruşu üçe böl: “1 la li, 2 la li, 3 la li, 4 la li”.",
-      "nl": "Een shuffle bestaat uit triolen. Een triool: drie gelijke noten op één tel. Verdeel bij het tellen elke tel in drieën: “1 la li, 2 la li, 3 la li, 4 la li”.",
-      "en": "A shuffle is built from triplets. A triplet: three even notes on one beat. When you count, split every beat in three: “1 la li, 2 la li, 3 la li, 4 la li”."
+      "tr": "Shuffle üçlemelerden (triplet) oluşur. Üçleme: bir vuruşa üç eşit nota. Sayarken her vuruşu üçe böl: “1 trip let, 2 trip let, 3 trip let, 4 trip let”.",
+      "nl": "Een shuffle bestaat uit triolen. Een triool: drie gelijke noten op één tel. Verdeel bij het tellen elke tel in drieën: “1 trip let, 2 trip let, 3 trip let, 4 trip let”.",
+      "en": "A shuffle is built from triplets. A triplet: three even notes on one beat. When you count, split every beat in three: “1 trip let, 2 trip let, 3 trip let, 4 trip let”."
      }
     },
     {
@@ -1034,9 +1034,9 @@
     {
      "t": "p",
      "text": {
-      "tr": "Shuffle’da üçlemenin hepsini çalmayız: hi-hat’te ortadaki notayı boş bırakırız. Orada bir sus var. “1 – li, 2 – li…”: geriye uzun–kısa, sallanan bir his kalır.",
-      "nl": "In een shuffle spelen we niet de hele triool: op de hi-hat laten we de middelste noot weg. Daar staat een rust. “1 – li, 2 – li…”: wat overblijft is een swingend lang–kort gevoel.",
-      "en": "In a shuffle we don’t play the whole triplet: on the hi-hat we leave the middle note out. There’s a rest there. “1 – li, 2 – li…”: what’s left is a swinging long–short feel."
+      "tr": "Shuffle’da üçlemenin hepsini çalmayız: hi-hat’te ortadaki notayı boş bırakırız. Orada bir sus var. “1 – let, 2 – let…”: geriye uzun–kısa, sallanan bir his kalır.",
+      "nl": "In een shuffle spelen we niet de hele triool: op de hi-hat laten we de middelste noot weg. Daar staat een rust. “1 – let, 2 – let…”: wat overblijft is een swingend lang–kort gevoel.",
+      "en": "In a shuffle we don’t play the whole triplet: on the hi-hat we leave the middle note out. There’s a rest there. “1 – let, 2 – let…”: what’s left is a swinging long–short feel."
      }
     },
     {
@@ -1045,6 +1045,36 @@
       "tr": "Ortadaki nota sus: işte shuffle.",
       "nl": "De middelste noot is een rust: dat is de shuffle.",
       "en": "The middle note is a rest: that’s the shuffle."
+     },
+     "ex": {
+      "ts": "4/4",
+      "sub": 3,
+      "bpm": 60,
+      "lines": [
+       {
+        "bars": [
+         {
+          "HH": "x.xx.xx.xx.x"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": "p",
+     "text": {
+      "tr": "Aynı ritim böyle de yazılabilir: sus yazılmaz, önceki nota onun yerini de tutar. Triplet içinde bir dörtlük ve bir sekizlik olur. Kulağa aynı gelir; çoğu notada shuffle’ı böyle görürsün, bu dersin geri kalanında da böyle yazıyoruz.",
+      "nl": "Hetzelfde ritme kun je ook zo schrijven: de rust valt weg en de noot ervoor duurt door. In de triool staan dan een kwartnoot en een achtste. Het klinkt precies hetzelfde; in de meeste bladmuziek zie je de shuffle zo, en zo schrijven we hem ook in de rest van deze les.",
+      "en": "The same rhythm can also be written like this: the rest is left out and the note before it lasts through it. Inside the triplet you get a quarter note and an eighth. It sounds exactly the same; most sheet music writes the shuffle this way, and so does the rest of this lesson."
+     }
+    },
+    {
+     "t": "ex",
+     "cap": {
+      "tr": "Aynı shuffle, kısa yazılışı: triplet içinde dörtlük + sekizlik.",
+      "nl": "Dezelfde shuffle, korte schrijfwijze: kwart + achtste in de triool.",
+      "en": "The same shuffle, short way of writing: quarter + eighth inside the triplet."
      },
      "ex": {
       "ts": "4/4",

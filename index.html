@@ -911,7 +911,7 @@ function prep(ex){
   let prevTs=G0.ts;
   const L=(ex.lines||[]).map((l,li)=>{
     const G=(l.ts||l.sub)?grid(l.ts||ex.ts,l.sub||ex.sub,l.ts?null:ex.grp):null,R=G?G.res:res;
-    let dg=1;const bars=(l.bars||[]).map(b=>{const mr=b.mr>0,o={mr,n:mr?Math.round(b.mr):1,silent:!!b.silent,beg:b.beg,end:b.end,volta:b.volta,rep:b.rep,dyn:b.dyn,sim:!!b.sim,sim2:!!b.sim2,sec:b.sec,txt:b.txt};if(b.dyn&&DYN[b.dyn])dg=DYN[b.dyn];o.dg=dg;INST.forEach(i=>{o[i.k]=mr?Array(R).fill(0):[...String(b[i.k]||'').padEnd(R,'-')].slice(0,R).map(c=>CODE[c]||0)});if(/\./.test(b.SN||''))o.rst=[...String(b.SN).padEnd(R,'-')].slice(0,R).map(c=>c==='.');return o});
+    let dg=1;const bars=(l.bars||[]).map(b=>{const mr=b.mr>0,o={mr,n:mr?Math.round(b.mr):1,silent:!!b.silent,beg:b.beg,end:b.end,volta:b.volta,rep:b.rep,dyn:b.dyn,sim:!!b.sim,sim2:!!b.sim2,sec:b.sec,txt:b.txt};if(b.dyn&&DYN[b.dyn])dg=DYN[b.dyn];o.dg=dg;INST.forEach(i=>{o[i.k]=mr?Array(R).fill(0):[...String(b[i.k]||'').padEnd(R,'-')].slice(0,R).map(c=>CODE[c]||0)});if(/\./.test(b.SN||''))o.rst=[...String(b.SN).padEnd(R,'-')].slice(0,R).map(c=>c==='.');if(!mr){const rk={};INST.forEach(i=>{const v=String(b[i.k]||'');if(v.includes('.'))rk[i.k]=[...v.padEnd(R,'-')].slice(0,R).map(c=>c==='.')});if(Object.keys(rk).length)o.rsk=rk}return o});
     bars.forEach((b,bi)=>{if(b.sim&&bi){const p=bars[bi-1];INST.forEach(i=>{b[i.k]=p[i.k].slice()});b.dg=p.dg}});
     // 2-bar repeat: this bar and the next play the two bars before them
     bars.forEach((b,bi)=>{if(b.sim2&&bi>1&&bars[bi+1]){[0,1].forEach(k=>{const p=bars[bi-2+k],q=bars[bi+k];INST.forEach(i=>{q[i.k]=p[i.k].slice()});q.dg=p.dg});bars[bi+1].sim2b=true}});
@@ -1004,10 +1004,10 @@ function loadVoice(L){
   if(VOX[L])return VOX[L];
   return VOX[L]=Promise.all([1,2,3,4,5,6,7,8].map(n=>decVox('sounds/voice/'+L+'-'+n+'.mp3')));
 }
-// reading aloud ("1, 2 e and, a 3, 4"): the numbers and the syllables e, and, a (triplets: la, li), <lang>-e.mp3 …
+// reading aloud ("1, 2 e and, a 3, 4"): the numbers and the syllables e, and, a (triplets: trip, let), <lang>-e.mp3 …
 function loadSay(L){
   if(SAYV[L])return SAYV[L];
-  const K=['e','and','a','la','li'];
+  const K=['e','and','a','trip','let'];
   return SAYV[L]=Promise.all([loadVoice(L),...K.map(k=>decVox('sounds/voice/'+L+'-'+k+'.mp3'))]).then(([n,...v])=>{const o={n};K.forEach((k,i)=>o[k]=v[i]);return o});
 }
 function sayAt(v,t){const s=ctx.createBufferSource(),g=ctx.createGain();s.buffer=v.buf;g.gain.value=1.1;s.connect(g);g.connect(master);s.start(Math.max(ctx.currentTime,t-v.lead),v.off)}
@@ -1018,9 +1018,12 @@ function sayCut(v,t,gain){
   if(SAYL&&SAYL.end>t0){const p=SAYL;try{p.g.gain.setValueAtTime(p.v,Math.max(p.t0,t0-.025));p.g.gain.linearRampToValueAtTime(0,t0);p.s.stop(t0+.01)}catch(e){}}
   SAYL={s,g,t0,v:gain||1.1,end:t0+v.buf.duration-v.off};
 }
-// what a note at step s of the bar is called: 1, 2… on the beat, then e & a (triplets & a; tuplets la li), as in the count line
+// count labels between the beats: e & a; triplets "1 trip let" (Alper, 11 Dec), sixteenth triplets "1 trip let & trip let"; 6/8 and 12/8 stay "1 & a"
+function countLB(X){const tri=X.tup||(X.sub===3&&!/\/8$/.test(X.ts||''));
+  return tri?(X.sub===3?['','trip','let']:['','trip','let','&','trip','let']):X.sub===3?['','&','a']:X.sub===2?['','&']:X.sub===4?['','e','&','a']:['']}
+// what a note at step s of the bar is called: 1, 2… on the beat, then the count-line label
 function sylKey(X,s){const p=s%X.sub;if(!p)return grpCount(X,Math.floor(s/X.sub));
-  const lb=X.tup?(X.sub===3?['','la','li']:['','la','li','&','la','li']):X.sub===3?['','&','a']:X.sub===2?['','&']:X.sub===4?['','e','&','a']:[''];
+  const lb=countLB(X);
   const k=lb[p];return k==='&'?'and':k||null}
 function sayNote(V,X,s,t,v){const k=sylKey(X,s),b=typeof k==='number'?V.n[(k-1)%8]:V[k];if(b)sayCut(b,t,(typeof k==='number'?1.15:.95)*(v===2?1.15:v===3?.5:1)*(DYNG||1))}
 function click(t,first){
@@ -1055,11 +1058,15 @@ function voiceNotes(VF,ex,bar,ins,dir,multi){
   out.tuplets=[];
   if(ex.tup){
     // triplet grids in simple time: sub 3 = eighth triplets, sub 6 = two sixteenth triplets per beat
+    // '.' in a part = a written rest: it ends the note before it ("x.x" = eighth, eighth rest, eighth under the 3)
+    const isR=q=>!!bar.rsk&&ins.some(i=>bar.rsk[i.k]&&bar.rsk[i.k][q]);
     const grp=(s0,n,base,big,whole,k)=>{ // one group of 3 slots (k cells each): plain note/rest if only its first slot plays, else a triplet
-      k=k||1;const hp=pos.filter(p=>p>=s0&&p<s0+n);
-      if(!hp.length||(hp.length===1&&hp[0]===s0)){add(hp.length?at(s0):null,s0,n,whole);return}
-      const ns=[];if(hp[0]>s0)ns.push(add(null,s0,hp[0]-s0,hp[0]-s0===k?base:big));
-      hp.forEach((p,j)=>{const l=(j+1<hp.length?hp[j+1]:s0+n)-p;ns.push(add(at(p),p,l,l===k?base:big))});
+      k=k||1;const hp=pos.filter(p=>p>=s0&&p<s0+n),rq=[];
+      if(hp.length)for(let q=s0+1;q<s0+n;q++)if(isR(q)&&!isR(q-1))rq.push(q);
+      if(!hp.length||(hp.length===1&&hp[0]===s0&&!rq.length)){add(hp.length?at(s0):null,s0,n,whole);return}
+      const ev=hp.map(p=>[p,1]).concat(rq.map(q=>[q,0])).sort((a,b)=>a[0]-b[0]);
+      const ns=[];if(ev[0][0]>s0)ns.push(add(null,s0,ev[0][0]-s0,ev[0][0]-s0===k?base:big));
+      ev.forEach(([p,hit],j)=>{const l=(j+1<ev.length?ev[j+1][0]:s0+n)-p;ns.push(add(hit?at(p):null,p,l,l===k?base:big))});
       out.tuplets.push(new VF.Tuplet(ns,{num_notes:3,notes_occupied:2,ratioed:false}));
     };
     for(let b=0;b<ex.beats;b++){
@@ -1126,7 +1133,7 @@ function drawLine(VF,ex,line,li,host,showTs){
   const accTup=ex.tup&&line.bars.some(b=>b&&!b.mr&&ex.used.some(i=>b[i.k]&&Array.prototype.some.call(b[i.k],v=>v===2)));
   const showDyn=ex.road||ex.notation==='read',hasSt=/\S/.test(line.st),Y=ex.road||accTup?58:34,bot=Y+80,H=bot+(two?58:20)+(hasSt?24:0)+(showDyn&&line.bars.some(b=>b.dyn)?26:0),stY=bot+(two?54:18);
   let lastN=null;const tieAt0=b=>b&&!b.mr&&INST.some(i=>b[i.k]&&b[i.k][0]===9);
-  const LB=ex.tup?(ex.sub===3?['','la','li']:['','la','li','&','la','li']):ex.sub===3?['','&','a']:ex.sub===2?['','&']:ex.sub===4?['','e','&','a']:[''];
+  const LB=countLB(ex);
   const geo=[];
   for(let r0=0;r0<nb;r0+=per){
     const row=h('div',{class:'row'});host.append(row);
@@ -1165,7 +1172,7 @@ function drawLine(VF,ex,line,li,host,showTs){
         geo.push({xs,hl,cnt:[],stk:[],row,x0:(j?x:st.getNoteStartX()-8)*sc,x1:(x+w)*sc});continue;
       }
       const vs=groups.map(gp=>{const notes=voiceNotes(VF,ex,bar,gp.ins,gp.dir,two);
-        const beams=VF.Beam.generateBeams(notes,{groups:Array.isArray(ex.grp)?ex.grp.map(n=>new VF.Fraction(n,8)):[ex.tup?new VF.Fraction(1,4):new VF.Fraction(ex.sub*ex.six,16)],stem_direction:gp.dir});
+        const beams=VF.Beam.generateBeams(notes,{groups:Array.isArray(ex.grp)?ex.grp.map(n=>new VF.Fraction(n,8)):[ex.tup?new VF.Fraction(1,4):new VF.Fraction(ex.sub*ex.six,16)],stem_direction:gp.dir,beam_rests:!!ex.tup,beam_middle_only:true});
         return {notes,beams,tup:notes.tuplets||[],v:new VF.Voice({num_beats:ex.TN,beat_value:ex.TD}).addTickables(notes)}});
       new VF.Formatter().joinVoices(vs.map(o=>o.v)).formatToStave(vs.map(o=>o.v),st);
       vs.forEach(o=>{o.v.draw(c,st);o.beams.forEach(b=>b.setContext(c).draw());o.tup.forEach(t=>t.setContext(c).draw())});
