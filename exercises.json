@@ -10447,11 +10447,15 @@
     "en": "Fill practice: pick your beat"
    },
    "tip": {
-    "tr": "Bir atak seç, altında çalacağın ritmi ve atağın kaç ölçüde bir geleceğini seç. Atağın suslu yerlerinde ritim devam eder; atak bitince yeni cümleye crash ile girersin. Önce 4 ölçüde bir ve yavaş tempoda başla. Rahatlayınca 2 ölçüye in ya da 8 ölçüye çık, sonra ritmi değiştir.",
-    "nl": "Kies een fill, de beat eronder en om de hoeveel maten de fill komt. Waar de fill rusten heeft, loopt de beat door; na de fill begin je de nieuwe zin met de crash. Begin met om de 4 maten en een langzaam tempo. Gaat het makkelijk, ga dan naar 2 of 8 maten en wissel van beat.",
-    "en": "Pick a fill, the beat under it and how often the fill comes. Where the fill has rests, the beat keeps going; after the fill you start the new phrase with the crash. Start with every 4 bars at a slow tempo. When it feels easy, go to 2 or 8 bars and change the beat."
+    "tr": "Bir atak seç, altında çalacağın ritmi, atağın kaç ölçüde bir geleceğini ve atağın davullara nasıl dağılacağını (orkestrasyon) seç. Atağın suslu yerlerinde ritim devam eder; atak bitince yeni cümleye crash ile girersin. Önce 2 ölçüde bir ve yavaş tempoda başla. Rahatlayınca 4 ya da 8 ölçüye çık, sonra ritmi ve orkestrasyonu değiştir.",
+    "nl": "Kies een fill, de beat eronder, om de hoeveel maten de fill komt en hoe de fill over de trommels gaat (orkestratie). Waar de fill rusten heeft, loopt de beat door; na de fill begin je de nieuwe zin met de crash. Begin met om de 2 maten en een langzaam tempo. Gaat het makkelijk, ga dan naar 4 of 8 maten en wissel van beat en orkestratie.",
+    "en": "Pick a fill, the beat under it, how often the fill comes and how the fill moves around the drums (orchestration). Where the fill has rests, the beat keeps going; after the fill you start the new phrase with the crash. Start with every 2 bars at a slow tempo. When it feels easy, go to 4 or 8 bars, then change the beat and the orchestration."
    },
    "fills": [
+    {
+     "sn": "--------x-x-x-x-",
+     "st": "        R L R L "
+    },
     {
      "sn": "--------x-x-xxx-",
      "st": "        R L RLR "
@@ -10487,10 +10491,6 @@
     {
      "sn": "xxxxxxxxx-x-xxxx",
      "st": "RLRLRLRLR L RLRL"
-    },
-    {
-     "sn": "--------x-x-x-x-",
-     "st": "        R L R L "
     }
    ],
    "grooves": [
