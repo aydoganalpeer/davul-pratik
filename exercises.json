@@ -13951,6 +13951,165 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vultures",
+   "cat": "sarki",
+   "artist": "John Mayer",
+   "genre": "pop",
+   "loop": true,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 98,
+   "goal": 98,
+   "songBpm": 98,
+   "title": {
+    "tr": "John Mayer – Vultures",
+    "nl": "John Mayer – Vultures",
+    "en": "John Mayer – Vultures"
+   },
+   "tip": {
+    "tr": "Şarkının giriş groove’u, şarkı boyunca döngüde çalar. 1. ölçü temel rock beat (parça 1+1), 2. ölçüde kick 3’ün &’ında da var (parça 1+2). Girişte groove 4. vuruştaki tek bir trampetle başlar. Notası çok basit; asıl iş onu groove’lu çalmak. Davulda Steve Jordan var, şarkının yazarlarından ve prodüktörü: basit bir beat’i bu kadar oturaklı çalabilmek, karmaşık şeyler çalmaktan daha değerli. Hi-hat’i eşit ve rahat çal, trampeti her seferinde aynı güçte vur, kick’i basla birlikte oturt. Kendini kaydedip dinle: zaman ve ses dengesi oturuyor mu?",
+    "nl": "De intro-groove van het nummer loopt door het hele nummer. Maat 1 is de basis-rockbeat (stuk 1+1), in maat 2 komt er ook een kick op de & van 3 (stuk 1+2). In de intro begint de groove met één snare op tel 4. De noten zijn heel eenvoudig; het echte werk is ze met groove spelen. Steve Jordan drumt hier, hij schreef en produceerde het nummer mee: een simpele beat zo stevig laten zitten is meer waard dan ingewikkelde dingen spelen. Speel de hi-hat gelijkmatig en ontspannen, sla de snare elke keer even hard, laat de kick samen met de bas zitten. Neem jezelf op en luister: kloppen de timing en de balans?",
+    "en": "The song's intro groove loops through the whole song. Bar 1 is the basic rock beat (piece 1+1); bar 2 adds a kick on the & of 3 (piece 1+2). In the intro the groove starts with a single snare on beat 4. The notes are very simple; the real work is playing them with groove. Steve Jordan plays drums here, and co-wrote and produced the song: making a simple beat sit this well is worth more than playing complicated things. Keep the hi-hat even and relaxed, hit the snare equally hard every time, and lock the kick in with the bass. Record yourself and listen: do the timing and the balance sit right?"
+   },
+   "yt": {
+    "id": "9WDkazi__Bw"
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---x---"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "atak-calisma",
+   "cat": "atak",
+   "builder": "fills",
+   "level": 2,
+   "bpm": 80,
+   "goal": 100,
+   "title": {
+    "tr": "Atak çalışması: ritmini seç",
+    "nl": "Fills oefenen: kies je beat",
+    "en": "Fill practice: pick your beat"
+   },
+   "tip": {
+    "tr": "Bir atak seç, altında çalacağın ritmi ve atağın kaç ölçüde bir geleceğini seç. Atağın suslu yerlerinde ritim devam eder; atak bitince yeni cümleye crash ile girersin. Önce 4 ölçüde bir ve yavaş tempoda başla. Rahatlayınca 2 ölçüye in ya da 8 ölçüye çık, sonra ritmi değiştir.",
+    "nl": "Kies een fill, de beat eronder en om de hoeveel maten de fill komt. Waar de fill rusten heeft, loopt de beat door; na de fill begin je de nieuwe zin met de crash. Begin met om de 4 maten en een langzaam tempo. Gaat het makkelijk, ga dan naar 2 of 8 maten en wissel van beat.",
+    "en": "Pick a fill, the beat under it and how often the fill comes. Where the fill has rests, the beat keeps going; after the fill you start the new phrase with the crash. Start with every 4 bars at a slow tempo. When it feels easy, go to 2 or 8 bars and change the beat."
+   },
+   "fills": [
+    {
+     "sn": "--------x-x-xxx-",
+     "st": "        R L RLR "
+    },
+    {
+     "sn": "--------xxxxx-x-",
+     "st": "        RLRLR L "
+    },
+    {
+     "sn": "xxxxxxxxxxxxxxxx",
+     "st": "RLRLRLRLRLRLRLRL"
+    },
+    {
+     "sn": "x-x-x-x-xxxxx-x-",
+     "st": "R L R L RLRLR L "
+    },
+    {
+     "sn": "------------xxx-",
+     "st": "            RLR "
+    },
+    {
+     "sn": "------------xxxx",
+     "st": "            RLRL"
+    },
+    {
+     "sn": "--------x-x-xxxx",
+     "st": "        R L RLRL"
+    },
+    {
+     "sn": "--------xxxxxxxx",
+     "st": "        RLRLRLRL"
+    },
+    {
+     "sn": "xxxxxxxxx-x-xxxx",
+     "st": "RLRLRLRLR L RLRL"
+    },
+    {
+     "sn": "--------x-x-x-x-",
+     "st": "        R L R L "
+    }
+   ],
+   "grooves": [
+    {
+     "ex": "rock-8"
+    },
+    {
+     "ex": "kick-and-2"
+    },
+    {
+     "ex": "beat-c"
+    },
+    {
+     "ex": "beat-e"
+    },
+    {
+     "ex": "vultures",
+     "name": "Vultures (John Mayer)"
+    },
+    {
+     "ex": "open-hh"
+    },
+    {
+     "ex": "offbeat-1"
+    },
+    {
+     "ex": "hh16-1"
+    },
+    {
+     "ex": "hh16-2"
+    },
+    {
+     "ex": "kick16-3"
+    },
+    {
+     "ex": "kick-pop"
+    },
+    {
+     "ex": "kick-hiphop"
+    },
+    {
+     "ex": "bb-16-1"
+    },
+    {
+     "ex": "bb-16-2"
+    },
+    {
+     "ex": "senkop-3"
+    },
+    {
+     "ex": "senkop-4"
+    },
+    {
+     "ex": "kick-funk"
+    },
+    {
+     "ex": "bb-16-4"
+    }
+   ]
   }
  ],
  "paths": {
@@ -14441,6 +14600,9 @@
         "e": "groove-builder"
        },
        {
+        "e": "vultures"
+       },
+       {
         "e": "oku-3-sinav"
        }
       ]
@@ -14656,6 +14818,9 @@
        },
        {
         "e": "fill-16-toms"
+       },
+       {
+        "e": "atak-calisma"
        },
        {
         "e": "boulevard"

@@ -48,6 +48,7 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - "Müzikte kullanımı" (`use`) bölümleri 11 Aralık'ta bütün konulardan kaldırıldı (Alper istedi). Yerine: her ritim egzersizinin altına, o ritmin çalındığı şarkılardan kısa bir kesit gelecek, sadece o egzersizde. Biçimini Alper söyleyecek.
 - 16'lık hi-hat Moeller (`hh16-1`, `hh16-2`): aksan her sekizlikte (1 ve an) = shank, aradaki e ve a = tip (Alper'in notu).
 - **Stiller ve Ataklar bölümleri tamamen değişecek**: Alper notaları tek tek gönderecek; gelene kadar bu bölümlere yeni içerik ekleme.
+- **Atak çalışması** (`atak-calisma`, `builder: "fills"`, 11 Aralık): Alper'in el yazısı atakları (`fills`: tek 4/4 ölçü, 16'lık ızgarada `sn` ve el sırası `st`; tekrar eden iki ölçü bir kez kondu). Atağın suslu yerlerinde ritim devam eder: atak ölçüsünde ilk atak notasının vuruşundan sonrası temizlenir (1'deki kick kalır). Öğrenci ritmi seçer (`grooves`: egzersiz id'leri, `bars` ile çok ölçülü ritim; alanın adı `beats` OLMASIN, `prep` onu ezer), atağın kaç ölçüde bir geleceğini (2/4/8) ve yeni cümlenin crash'le başlayıp başlamayacağını. Alper ileride stil ritimlerini gönderince `grooves`'a eklenir; atakların ne olduğunu (orkestrasyon vb.) sonra anlatacak. Eski `form-builder` (atak merdiveni) duruyor.
 
 ## Şarkı kesitleri (`clip`)
 - `clip: N` olan egzersiz: kısa bir groove (1–2 ölçü), şarkının bir bölümünde N ölçü boyunca döngüde çalınır, sonra durur. `yt.map` şarkının haritasından kesilir: 0. ölçü bölümün başı (`cmap`, betik `lessons_clips.py` mantığı). Şarkıya 2 saniye önceden girer.
@@ -69,9 +70,14 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - Oturuş, baget tutuşu ve bas davul tekniği dersleri henüz yazılmadı (`soon`); Alper'in kendi videoları bunlara gelecek.
 
 ## Şarkılar ve senkron
+- `loop: true` (şimdilik sadece Vultures): kısa groove şarkı boyunca döngüde çalar, çocuk şarkıları gibi (`loopSong`). **Vultures** (John Mayer, resmi albüm sesi 9WDkazi__Bw, 98 BPM): giriş groove'u 2 ölçü (1+1, sonra 1+2), Alper ilk groove'ları bununla öğretiyor; notta Steve Jordan ve groove'lu çalmanın önemi vurgulanıyor. Haritası yok: Alper "Dokunarak senkronla" ile ayarlayıp değerleri gönderecek. Atak çalışmasında da ritim olarak seçilebilir.
 - Şarkı ölçüleri ile ses arasındaki eşleşme `yt.map` (`[ölçü, saniye]`) ile tutulur; uygulama noktalar arasını ölçü numarasına göre doğrusal doldurur.
 - 10 Aralık 2026: 21 Guns, The Reason, Radioactive ve Sunflower resmi albüm sesine ("Provided to YouTube") geçirildi, haritaları sesin kendisinden çıkarıldı. Yöntem: Alper'in bilgisayarındaki uygulama tarayıcısında videoyu sessizce çalıp WebAudio ile kaydet, kısa bir seek kesitiyle zamanı sabitle, 3 bantlı onset zarfı çıkar, notadaki vuruşları (kick/trampet/hi-hat) şablon olarak ölçü ölçü eşleştir, sonra belirgin yerleri onset listesiyle elle doğrula. Dikkat: rock groove'ları yarım ölçü (2 vuruş) ve sekizlik kaymaya açık; tüm şarkı boyunca uzun pencereyle faz kontrolü yap.
 - Bulgular: 21 Guns kayıtta sabit tempolu değil (≈79 → 83 → 81 BPM), harita ölçü başına nokta içeriyor; girişte 7. ölçü 3 vuruş, 93. ölçü biraz uzun. The Reason 83,0, Radioactive 68,3, Sunflower 90,0 BPM sabit.
+
+## Metot planı (11 Aralık, karar bekliyor)
+- Alper'in sesli notları: kütüphane hem çok detaylı hem anlaşılır olsun, metot ayrı dursun; her öğrenci farklı; kütüphane büyüsün ama çöplüğe dönmesin (şarkının ritmini şarkıyı bilmeden bulabilmek).
+- Taslak Claude dokümanında: https://claude.ai/artifact/KCRintXVLwZKryKwxiNxuW (10 seviyelik omurga, öğrenciye göre değişenler, ana sayfa, kütüphane için otomatik etiketler ve ritimle arama). Alper'in kararları gelmeden ana sayfayı ve yolları değiştirme.
 
 ## Yapılacaklar (senkron, Alper sonraya bıraktı)
 - **Boulevard of Broken Dreams**: video zaten resmi audio (hBvJyi3fbtA); haritası henüz sesle kontrol edilmedi.

@@ -230,7 +230,7 @@
   {
    "id": "sus-noktali",
    "title": {
-    "tr": "Sususlar ve noktalı notalar",
+    "tr": "Suslar ve noktalı notalar",
     "nl": "Rusten en gepunteerde noten",
     "en": "Rests and dotted notes"
    },
@@ -813,6 +813,7 @@
     {
      "t": "songs",
      "items": [
+      "vultures",
       "blok-the-reason-11",
       "blok-21-guns-12",
       "blok-21-guns-22",
