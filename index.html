@@ -100,9 +100,10 @@ a.cat.theory:hover{border-color:#fff}
 .exc:hover{border-color:var(--red)}
 .exc h3{margin:0;font-size:19px;font-weight:800;line-height:1.2}
 .meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;color:var(--mut);font-size:14px}
-.lvl{display:inline-flex;gap:3px;align-items:center}
-.lvl i{width:8px;height:8px;border-radius:50%;background:var(--line)}
-.lvl i.on{background:var(--red)}
+.lvl{display:inline-flex;gap:1px;align-items:center}
+.lvl i{font-style:normal;font-size:12px;line-height:1;color:var(--line)}
+.lvl i.on{color:var(--red)}
+.lvl span{margin-left:4px}
 .tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px;background:var(--line);color:var(--mut)}
 .cat.theory .tag{background:rgba(255,255,255,.25);color:#fff}
 .mine{margin-top:auto;padding-top:6px;font-size:14px;color:var(--red);font-weight:600}
@@ -943,7 +944,7 @@ function prep(ex){
   }).filter(l=>l.bars.length);
   L.forEach(l=>{l.acc=new Set(INST.filter(i=>l.bars.some(b=>b[i.k].some(ACC))).map(i=>i.k))});
   const used=INST.filter(i=>L.some(l=>l.bars.some(b=>b[i.k].some(v=>v))));
-  const out=Object.assign({},ex,G0,{ts:ex.ts||'4/4',L,used,bpm:ex.bpm||60,level:Math.min(3,Math.max(1,ex.level||1))});
+  const out=Object.assign({},ex,G0,{ts:ex.ts||'4/4',L,used,bpm:ex.bpm||60,level:Math.min(6,Math.max(1,ex.level||1))});
   L.forEach(l=>{l.x=l.G?Object.assign({},out,l.G):out});
   return out;
 }
@@ -956,7 +957,9 @@ Promise.all([
   TH=t&&Array.isArray(t.lessons)?t:{lessons:[]};
   route();
 }).catch(err=>{console.error(err);view.replaceChildren(h('section',{class:'band'},h('p',{class:'err',text:T('err')})))});
-const lvl=n=>h('span',{class:'lvl',title:T('lv')[n-1]},[1,2,3].map(i=>h('i',{class:i<=n?'on':null})),h('span',{text:' '+T('lv')[n-1]}));
+// six levels as stars (Alper, 12 Dec 2026): 1-2 Beginner, 3-4 Intermediate, 5-6 Advanced
+const lvName=n=>T('lv')[Math.ceil(n/2)-1];
+const lvl=n=>h('span',{class:'lvl',title:lvName(n)+' · '+n+'/6','aria-label':lvName(n)+' · '+n+'/6'},[1,2,3,4,5,6].map(i=>h('i',{class:i<=n?'on':null,text:'★','aria-hidden':'true'})),h('span',{text:lvName(n)}));
 const inCat=id=>DB.ex.filter(e=>e.cat===id);
 const OPTS=Object.assign({click:true,drums:true,count:true,voice:true,chain:false,ramp:false,loopSec:false,sSong:true,sDrums:false,sClick:false},LS.get('opts',{}));
 
@@ -1952,7 +1955,7 @@ function viewLib2(){
     chips.replaceChildren(
       h('div',{class:'gchips',role:'group'},h('b',{text:T('u2fTs')}),...['4/4','3/4','2/4','6/8','12/8','aksak'].map(v=>chip(v==='aksak'?T('u2Aksak'):v,F.ts===v,set('ts',v),cnt(Object.assign({},F,{ts:v}))))),
       h('div',{class:'gchips',role:'group'},h('b',{text:T('u2fFeel')}),...['8','16','uc'].map(v=>chip(T('u2Feel')[v],F.feel===v,set('feel',v),cnt(Object.assign({},F,{feel:v}))))),
-      h('div',{class:'gchips',role:'group'},h('b',{text:T('u2fLv')}),...[1,2,3].map(v=>chip(T('lv')[v-1],F.lv===v,set('lv',v),cnt(Object.assign({},F,{lv:v})))),chip('♪ '+T('u2Song'),F.song,set('song',true),cnt(Object.assign({},F,{song:true})))));
+      h('div',{class:'gchips',role:'group'},h('b',{text:T('u2fLv')}),...[1,2,3,4,5,6].map(v=>{const c=chip(v+'★',F.lv===v,set('lv',v),cnt(Object.assign({},F,{lv:v})));c.title=lvName(v);return c}),chip('♪ '+T('u2Song'),F.song,set('song',true),cnt(Object.assign({},F,{song:true})))));
     const any=F.ts||F.feel||F.lv||F.song,r=q.trim()?search(q):null;
     shelves.hidden=!!(any||r);out.replaceChildren();
     if(!any&&!r)return;
