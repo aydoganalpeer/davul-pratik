@@ -13115,6 +13115,750 @@
    ]
   },
   {
+   "id": "all-i-want",
+   "cat": "sarki",
+   "artist": "Mariah Carey",
+   "genre": "pop",
+   "song": true,
+   "start": 0,
+   "level": 1,
+   "ts": "4/4",
+   "sub": 3,
+   "bpm": 150,
+   "goal": 150,
+   "songBpm": 150,
+   "title": {
+    "tr": "All I Want for Christmas Is You",
+    "nl": "All I Want for Christmas Is You",
+    "en": "All I Want for Christmas Is You"
+   },
+   "tip": {
+    "tr": "Davul şarkının 0:50’sinde giriyor; ondan önceki yavaş giriş sadece piyano ve ses. Bütün şarkı tek groove: hi-hat ve kick her vuruşta, trampet 2 ve 4’te. His shuffle: ataklar triplet (“1 trip let”). Her bölüm crash’le başlar, bölüm sonlarında trampet ve tomlarda triplet atak. Son nakarattan önce bir durak ve trampette bir crescendo var. Tempo hızlı (150): önce şarkının hızını düşürüp çal.",
+    "nl": "De drums komen op 0:50 binnen; het trage begin daarvoor is alleen piano en zang. Het hele nummer is één groove: hi-hat en kick op elke tel, snare op 2 en 4. Het gevoel is shuffle: de fills zijn triolen (“1 trip let”). Elk deel begint met een crash, aan het eind van een deel een triolenfill op snare en toms. Voor het laatste refrein een stop en een crescendo op de snare. Het tempo is hoog (150): speel eerst met het nummer langzamer.",
+    "en": "The drums come in at 0:50; the slow intro before that is just piano and voice. The whole song is one groove: hi-hat and kick on every beat, snare on 2 and 4. The feel is a shuffle: the fills are triplets (“1 trip let”). Every section starts with a crash, and ends with a triplet fill on snare and toms. Before the last chorus there is a stop and a crescendo on the snare. The tempo is fast (150): first play along with the song slowed down."
+   },
+   "ytq": "Mariah Carey All I Want for Christmas Is You",
+   "yt": {
+    "id": "fRyhqobl0sk",
+    "map": [
+     [
+      0,
+      50.762
+     ],
+     [
+      114,
+      232.967
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "name": {
+      "tr": "Giriş",
+      "nl": "Intro",
+      "en": "Intro"
+     },
+     "bars": [
+      {
+       "mr": 2
+      },
+      {
+       "T1": "xx-x-x------",
+       "T2": "------xxxxx-",
+       "FT": "-----------x"
+      },
+      {
+       "FT": "x-----------",
+       "BD": "x-----------",
+       "SN": "--xx-xx-xx-x"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kıta 1",
+      "nl": "Couplet 1",
+      "en": "Verse 1"
+     },
+     "bars": [
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--------",
+       "BD": "x--x--x--x--",
+       "SN": "---x-x------",
+       "T2": "------xxx---",
+       "FT": "---------xxx"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Nakarat 1",
+      "nl": "Refrein 1",
+      "en": "Chorus 1"
+     },
+     "bars": [
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x-----",
+       "BD": "x--x--x--x--",
+       "SN": "---x---xxx--",
+       "T2": "----------xx"
+      },
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x-----------",
+       "BD": "x--x--x--x--",
+       "SN": "--xx-xx-xx--",
+       "T2": "----------xx"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kıta 2",
+      "nl": "Couplet 2",
+      "en": "Verse 2"
+     },
+     "bars": [
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x-----",
+       "BD": "x--x--x--x--",
+       "SN": "---x---xxx--",
+       "T2": "----------xx"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--------",
+       "BD": "x--x--x--x--",
+       "SN": "---x-xx-x---",
+       "T2": "---------xxx"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Nakarat 2",
+      "nl": "Refrein 2",
+      "en": "Chorus 2"
+     },
+     "bars": [
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x-----",
+       "BD": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "T2": "----------xx"
+      },
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x-----",
+       "BD": "x--x--x--x--",
+       "SN": "---x---xxx--",
+       "T2": "----------xx"
+      },
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--------",
+       "BD": "x--x--x--x--",
+       "SN": "---x-xxxxx--",
+       "T2": "----------xx"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Köprü",
+      "nl": "Brug",
+      "en": "Bridge"
+     },
+     "bars": [
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x-----",
+       "BD": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "T2": "----------xx"
+      },
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "BD": "x--x--x--x--",
+       "SN": "---x-----x-x"
+      },
+      {
+       "HH": "x-----------",
+       "BD": "x--x--x--x--",
+       "SN": "-xxxxxxxx---",
+       "T2": "---------x--",
+       "FT": "----------xx"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Kıta 3",
+      "nl": "Couplet 3",
+      "en": "Verse 3"
+     },
+     "bars": [
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x-----",
+       "BD": "x--x--x--x--",
+       "SN": "---x---xxx--",
+       "T2": "----------xx"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Nakarat 3",
+      "nl": "Refrein 3",
+      "en": "Chorus 3"
+     },
+     "bars": [
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--------",
+       "BD": "x--x--x--x--",
+       "SN": "---x-xx--x--",
+       "T1": "--------x---",
+       "T2": "----------xx"
+      },
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "CR": "x--x--------",
+       "SN": "---x--------",
+       "BD": "x--x--------"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Ara",
+      "nl": "Break",
+      "en": "Break"
+     },
+     "bars": [
+      {
+       "SN": "-----xxxxxxx"
+      },
+      {
+       "SN": "f-xx-xx-xx--",
+       "FT": "--xx-xx-x---",
+       "T2": "----------xx"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Son nakarat",
+      "nl": "Laatste refrein",
+      "en": "Last chorus"
+     },
+     "bars": [
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x-----",
+       "BD": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "T2": "----------xx"
+      },
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x-----------",
+       "BD": "x--x--x--x--",
+       "SN": "--xx-xx-xx--",
+       "T2": "----------xx"
+      }
+     ]
+    },
+    {
+     "name": {
+      "tr": "Çıkış (ses kısılarak biter)",
+      "nl": "Outro (fade-out)",
+      "en": "Outro (fades out)"
+     },
+     "bars": [
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x-----------",
+       "BD": "x--x--x--x--",
+       "SN": "--xxxxxxxx--",
+       "T2": "----------xx"
+      },
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x-----------",
+       "BD": "x--x--x--x--",
+       "SN": "-xxxxxxxxx--",
+       "T2": "----------xx"
+      },
+      {
+       "CR": "x-----------",
+       "HH": "---x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--x--x--",
+       "SN": "---x-----x--",
+       "BD": "x--x--x--x--"
+      },
+      {
+       "HH": "x--x--------",
+       "BD": "x--x--x--x--",
+       "SN": "---x--------",
+       "T2": "------xxx---",
+       "FT": "---------xxx"
+      }
+     ]
+    }
+   ],
+   "easy": []
+  },
+  {
    "id": "beat-a",
    "cat": "temel",
    "level": 1,
