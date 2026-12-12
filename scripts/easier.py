@@ -183,7 +183,9 @@ HAND = {
     'the-reason': ['blok-the-reason-11'], '21-guns': ['blok-21-guns-12'], 'radioactive': ['blok-radioactive-3313'],
     'livin-on-a-prayer': ['blok-livin-on-a-prayer-31'], 'sunflower': ['blok-sunflower-38'], 'roxanne': ['roxanne-verse'],
     'senkop-3-orig': ['senkop-3'], 'groove-builder': ['g24-1'], 'offbeat-1': ['beat-a'], 'kid-2': ['kid-1'], 'kid-3': ['kid-2'],
-    'kick-1and': ['beat-a'],
+    'kick-1and': ['beat-a'], 'blind-128': ['bb-128'], 'nem-68': ['bb-68'],
+    # no easier groove: the lesson on how the bar is counted (Alper, 12 Dec)
+    'bb-68': ['olcu-isaretleri'], 'bb-128': ['olcu-isaretleri'], 'bb-shuffle': ['shuf-intro', 'shuffle'],
 }
 # groove topics all build on the basic beats (the topic before is not always a prerequisite: Shuffle -> Common beats)
 TOPIC_HAND = {'stiller': 'temel-beat', **{t['id']: 'temel-beat' for t in TOP if t['cat'] == 'temel' and t['id'] != 'temel-beat'}}
@@ -210,7 +212,8 @@ for e in X:
         t, ix, items = tp
         pe = E.get(items[ix - 1]) if ix > 0 else None
         song_like = pe is not None and bool(pe.get('clip') or pe.get('artist') or pe.get('song'))
-        if pe and not any(x.get('e') == pe['id'] for x in L) and not song_like:
+        other_ts = pe is not None and (pe.get('ts') or '4/4') != (e.get('ts') or '4/4')  # 6/8 is not an easier 12/8
+        if pe and not any(x.get('e') == pe['id'] for x in L) and not song_like and not other_ts:
             L.append({"e": items[ix - 1], "k": "prev"})
         if cat in ('rudiment',) and ix > 1:
             L.append({"e": items[0], "k": "base"})
@@ -234,8 +237,9 @@ for e in X:
         if key in seen or (x.get('e') and x['e'] not in E) or x.get('e') == i: continue
         seen.add(key); clean.append(x)
     clean = clean[:3]
-    if clean: e['easy'] = clean; out_n['ex'] += 1
-    else: e.pop('easy', None)
+    # an empty list on purpose: without it the app falls back to the step before in the topic (Vultures before 6/8)
+    e['easy'] = clean
+    if clean: out_n['ex'] += 1
 
 for t in TOP:
     pt = TOPIC_HAND.get(t['id'])

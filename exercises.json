@@ -1536,7 +1536,8 @@
     "nl": "Rechts, links, om de beurt. Elke cirkel is één slag. Tel samen: 1, 2, 3, 4.",
     "en": "Right, left, taking turns. Each circle is one hit. Count together: 1, 2, 3, 4."
    },
-   "mlv": 1
+   "mlv": 1,
+   "easy": []
   },
   {
    "id": "m-yavas-hizli",
@@ -1568,7 +1569,8 @@
     "nl": "Eerst lopen we, dan rennen we. De kleine cirkels speel je ertussen.",
     "en": "First we walk, then we run. The small circles go in between."
    },
-   "mlv": 1
+   "mlv": 1,
+   "easy": []
   },
   {
    "id": "m-cal-dur",
@@ -1600,7 +1602,8 @@
     "nl": "Twee slagen, dan handen omhoog en twee tellen wachten.",
     "en": "Two hits, then hands up and wait for two beats."
    },
-   "mlv": 1
+   "mlv": 1,
+   "easy": []
   },
   {
    "id": "m-buyuk-kucuk",
@@ -1634,7 +1637,8 @@
     "nl": "Blauwe cirkel is de grote trom (rechterhand), rode cirkel de kleine trom (linkerhand).",
     "en": "Blue circle is the big drum (right hand), red circle the small drum (left hand)."
    },
-   "mlv": 1
+   "mlv": 1,
+   "easy": []
   },
   {
    "id": "m-tom-trampet",
@@ -1668,7 +1672,8 @@
     "nl": "Rechts op 1 en 3 op de groene tom 1, links op 2 en 4 op de snare.",
     "en": "Right hand on the green tom 1 on 1 and 3, left hand on the snare on 2 and 4."
    },
-   "mlv": 1
+   "mlv": 1,
+   "easy": []
   },
   {
    "id": "m-uc-davul",
@@ -1704,7 +1709,8 @@
     "nl": "Floortom, snare, tom 1, snare. Rechts op de toms, links op de snare.",
     "en": "Floor tom, snare, tom 1, snare. Right hand on the toms, left hand on the snare."
    },
-   "mlv": 1
+   "mlv": 1,
+   "easy": []
   },
   {
    "id": "m-merdiven",
@@ -1740,7 +1746,8 @@
     "nl": "De trap af: bovenaan tom 1, in het midden de snare, onderaan de floortom, dan één tel rust.",
     "en": "Walk down the stairs: tom 1 at the top, the snare in the middle, the floor tom at the bottom, then rest for one beat."
    },
-   "mlv": 1
+   "mlv": 1,
+   "easy": []
   },
   {
    "id": "m-iki-tom",
@@ -1774,7 +1781,8 @@
     "nl": "Op 1 en 3 twee keer de floortom met rechts (1 en), op 2 en 4 één keer de snare met links.",
     "en": "On 1 and 3 hit the floor tom twice with the right hand (1 and), on 2 and 4 the snare once with the left."
    },
-   "mlv": 1
+   "mlv": 1,
+   "easy": []
   },
   {
    "id": "m-tom1",
@@ -1808,7 +1816,8 @@
     "nl": "Hetzelfde ritme, nu op de groene tom 1: twee keer tom, één keer snare.",
     "en": "The same beat, now on the green tom 1: tom twice, snare once."
    },
-   "mlv": 1
+   "mlv": 1,
+   "easy": []
   },
   {
    "id": "m-tom-turu",
@@ -1844,7 +1853,8 @@
     "nl": "Eerst floortom, dan tom 1: twee keer floortom, snare, twee keer tom 1, snare. Elke ronde een andere tom.",
     "en": "Floor tom first, then tom 1: two floor toms, snare, two tom 1s, snare. Each round a different tom."
    },
-   "mlv": 1
+   "mlv": 1,
+   "easy": []
   },
   {
    "id": "m-tom-turu-2",
@@ -1886,7 +1896,8 @@
     "nl": "Eén maat floortom, één maat tom 1. De snare blijft op 2 en 4.",
     "en": "One bar floor tom, one bar tom 1. The snare stays on 2 and 4."
    },
-   "mlv": 1
+   "mlv": 1,
+   "easy": []
   },
   {
    "id": "m-yanki",
@@ -1919,7 +1930,8 @@
     "nl": "Eerst luisteren, dan speel jij hetzelfde. In het blauwe deel zwijgt de drum: jouw beurt.",
     "en": "Listen first, then play the same. In the blue part the drum is quiet: your turn."
    },
-   "mlv": 1
+   "mlv": 1,
+   "easy": []
   },
   {
    "id": "m-wwry",
@@ -1953,7 +1965,8 @@
     "nl": "Het nummer van Queen: twee keer op de grote trom, één keer op de kleine. Boem boem tak!",
     "en": "The Queen song: twice on the big drum, once on the small one. Boom boom clap!"
    },
-   "mlv": 1
+   "mlv": 1,
+   "easy": []
   },
   {
    "id": "m-hh-saat",
@@ -1985,7 +1998,8 @@
     "nl": "Rechterhand op de hi-hat, op elke tel één keer: tik, tak, tik, tak. Netjes als een klok.",
     "en": "Right hand on the hi-hat, once on every beat: tick, tock, tick, tock. Steady like a clock."
    },
-   "mlv": 2
+   "mlv": 2,
+   "easy": []
   },
   {
    "id": "m-hh-4",
@@ -2019,7 +2033,8 @@
     "nl": "De hi-hat loopt door. Alleen op 4 speelt links ook de snare: twee handen tegelijk.",
     "en": "The hi-hat keeps going. Only on 4 the left hand hits the snare too: both hands together."
    },
-   "mlv": 2
+   "mlv": 2,
+   "easy": []
   },
   {
    "id": "m-hh-24",
@@ -2053,7 +2068,8 @@
     "nl": "Rechts op elke tel de hi-hat, links op 2 en 4 de snare.",
     "en": "Right hand on the hi-hat every beat, left hand on the snare on 2 and 4."
    },
-   "mlv": 2
+   "mlv": 2,
+   "easy": []
   },
   {
    "id": "m-hh-once-sonra",
@@ -2093,7 +2109,8 @@
     "nl": "Eén maat alleen hi-hat, één maat doet de snare mee. De hi-hat stopt nooit.",
     "en": "One bar hi-hat alone, one bar the snare joins in. The hi-hat never stops."
    },
-   "mlv": 2
+   "mlv": 2,
+   "easy": []
   },
   {
    "id": "m-ayak-1-3",
@@ -2127,7 +2144,8 @@
     "nl": "Met de voet de bassdrum op 1, met de hand de snare op 3. Daartussen wachten.",
     "en": "Bass drum with the foot on 1, snare with the hand on 3. Wait in between."
    },
-   "mlv": 3
+   "mlv": 3,
+   "easy": []
   },
   {
    "id": "m-ayak-hh",
@@ -2163,7 +2181,8 @@
     "nl": "Hi-hat op elke tel. Voet op 1, snare op 3.",
     "en": "Hi-hat on every beat. Foot on 1, snare on 3."
    },
-   "mlv": 3
+   "mlv": 3,
+   "easy": []
   },
   {
    "id": "m-bum-ta",
@@ -2197,7 +2216,8 @@
     "nl": "Voet op 1 en 3, hand op 2 en 4: om de beurt voet, hand, voet, hand.",
     "en": "Foot on 1 and 3, hand on 2 and 4: foot, hand, foot, hand."
    },
-   "mlv": 3
+   "mlv": 3,
+   "easy": []
   },
   {
    "id": "m-ilk-ritim",
@@ -2233,7 +2253,8 @@
     "nl": "Drie rijen, drie drums: rechts op elke tel de hi-hat, links op 2 en 4 de snare, voet op 1 en 3 de bassdrum. Eerst los, dan samen.",
     "en": "Three rows, three drums: right hand on the hi-hat every beat, left hand on the snare on 2 and 4, foot on the bass drum on 1 and 3. One at a time first, then together."
    },
-   "mlv": 3
+   "mlv": 3,
+   "easy": []
   },
   {
    "id": "m-orman",
@@ -2269,7 +2290,8 @@
     "nl": "Voet, floortom, voet, snare. Voet en handen om de beurt.",
     "en": "Foot, floor tom, foot, snare. Foot and hands take turns."
    },
-   "mlv": 4
+   "mlv": 4,
+   "easy": []
   },
   {
    "id": "m-tom-ritmi",
@@ -2305,7 +2327,8 @@
     "nl": "Hetzelfde als je eerste ritme, maar rechts speelt op de floortom in plaats van de hi-hat. Een groot geluid!",
     "en": "The same as your first beat, but the right hand plays the floor tom instead of the hi-hat. A big sound!"
    },
-   "mlv": 4
+   "mlv": 4,
+   "easy": []
   },
   {
    "id": "m-wwry-ayak",
@@ -2339,7 +2362,8 @@
     "nl": "Het ritme van We Will Rock You: twee keer de bassdrum met de voet, één keer de snare met de hand.",
     "en": "The We Will Rock You beat: bass drum twice with the foot, snare once with the hand."
    },
-   "mlv": 4
+   "mlv": 4,
+   "easy": []
   },
   {
    "id": "m-tom-turu-ayak",
@@ -2377,7 +2401,8 @@
     "nl": "De tomronde, maar op 1 en 3 speelt de voet mee: samen met de floortom en tom 1.",
     "en": "The tom round, but on 1 and 3 the foot plays too: together with the floor tom and tom 1."
    },
-   "mlv": 4
+   "mlv": 4,
+   "easy": []
   },
   {
    "id": "m-hh-tom",
@@ -2423,7 +2448,8 @@
     "nl": "Eén maat je eerste ritme, één maat toms: floortom, tom 1, floortom, tom 1. De voet blijft op 1 en 3.",
     "en": "One bar your first beat, one bar toms: floor tom, tom 1, floor tom, tom 1. The foot stays on 1 and 3."
    },
-   "mlv": 4
+   "mlv": 4,
+   "easy": []
   },
   {
    "id": "kid-1",
@@ -2465,7 +2491,8 @@
     "nl": "Voet op 1 en 3, hand op 2 en 4. Tel hardop.",
     "en": "Foot on 1 and 3, hand on 2 and 4. Count out loud."
    },
-   "goal": 100
+   "goal": 100,
+   "easy": []
   },
   {
    "id": "kid-2",
@@ -2844,7 +2871,8 @@
       119.264
      ]
     ]
-   }
+   },
+   "easy": []
   },
   {
    "id": "cant-stop",
@@ -3215,7 +3243,8 @@
      ]
     ]
    },
-   "clip": 40
+   "clip": 40,
+   "easy": []
   },
   {
    "id": "another-one",
@@ -3412,7 +3441,8 @@
      ]
     ]
    },
-   "clip": 28
+   "clip": 28,
+   "easy": []
   },
   {
    "id": "billie-jean",
@@ -3950,7 +3980,8 @@
      ]
     ]
    },
-   "clip": 54
+   "clip": 54,
+   "easy": []
   },
   {
    "id": "uptown-funk",
@@ -4385,7 +4416,8 @@
      ]
     ]
    },
-   "clip": 44
+   "clip": 44,
+   "easy": []
   },
   {
    "id": "believer",
@@ -4820,7 +4852,8 @@
      ]
     ]
    },
-   "clip": 44
+   "clip": 44,
+   "easy": []
   },
   {
    "id": "golden",
@@ -4949,7 +4982,8 @@
      ]
     ]
    },
-   "clip": 48
+   "clip": 48,
+   "easy": []
   },
   {
    "id": "eye-tiger",
@@ -5394,7 +5428,8 @@
      ]
     ]
    },
-   "clip": 46
+   "clip": 46,
+   "easy": []
   },
   {
    "id": "back-in-black",
@@ -5799,7 +5834,8 @@
      ]
     ]
    },
-   "clip": 26
+   "clip": 26,
+   "easy": []
   },
   {
    "id": "dance-monkey",
@@ -6123,7 +6159,8 @@
      ]
     ]
    },
-   "clip": 27
+   "clip": 27,
+   "easy": []
   },
   {
    "id": "roar",
@@ -6459,7 +6496,8 @@
      ]
     ]
    },
-   "clip": 31
+   "clip": 31,
+   "easy": []
   },
   {
    "id": "soda-pop",
@@ -6865,7 +6903,8 @@
      ]
     ]
    },
-   "clip": 45
+   "clip": 45,
+   "easy": []
   },
   {
    "id": "livin-on-a-prayer",
@@ -14497,7 +14536,8 @@
      ],
      "st": "RLRLRLRL"
     }
-   ]
+   ],
+   "easy": []
   },
   {
    "id": "rud-tek-8",
@@ -14654,7 +14694,8 @@
      ],
      "st": "RRLLRRLLRRLLRRLL"
     }
-   ]
+   ],
+   "easy": []
   },
   {
    "id": "double-stroke",
@@ -15006,7 +15047,8 @@
      ],
      "st": "RLRRLRLLRLRRLRLL"
     }
-   ]
+   ],
+   "easy": []
   },
   {
    "id": "rud-dbl-para",
@@ -15115,7 +15157,8 @@
      ],
      "st": "RRRRLLLL"
     }
-   ]
+   ],
+   "easy": []
   },
   {
    "id": "rud-flam",
@@ -15388,7 +15431,8 @@
      ],
      "st": "LLR RRL LLR RRL "
     }
-   ]
+   ],
+   "easy": []
   },
   {
    "id": "rud-drag",
@@ -15657,7 +15701,8 @@
      ],
      "st": "RLRL  LRLR  RLRL  LRLR  "
     }
-   ]
+   ],
+   "easy": []
   },
   {
    "id": "rud-rata1",
@@ -16464,7 +16509,8 @@
       }
      ]
     }
-   ]
+   ],
+   "easy": []
   },
   {
    "id": "g24-2",
@@ -16799,12 +16845,7 @@
      ]
     }
    ],
-   "easy": [
-    {
-     "e": "g24-8",
-     "k": "prev"
-    }
-   ]
+   "easy": []
   },
   {
    "id": "g44-1-3",
@@ -17817,6 +17858,102 @@
    ]
   },
   {
+   "id": "bb-68",
+   "cat": "temel",
+   "level": 1,
+   "ts": "6/8",
+   "sub": 3,
+   "bpm": 40,
+   "goal": 60,
+   "title": {
+    "tr": "6/8 groove",
+    "nl": "6/8-groove",
+    "en": "6/8 groove"
+   },
+   "tip": {
+    "tr": "6/8’de bir ölçüde altı sekizlik var ve iki büyük vuruşa ayrılıyor: “1 & a 2 & a” (ya da “1 2 3 4 5 6”). Hi-hat altı sekizliğin hepsinde, kick 1’de, trampet 2’de, yani ölçünün ortasında (dördüncü sekizlik). Tempo büyük vuruşa göre (noktalı dörtlük). Yavaş rock baladlarında ve 6/8’lik şarkılarda çok sık.",
+    "nl": "In 6/8 heeft een maat zes achtsten, verdeeld in twee grote tellen: “1 & a 2 & a” (of “1 2 3 4 5 6”). Hi-hat op alle zes achtsten, kick op 1, snare op 2, dus midden in de maat (de vierde achtste). Het tempo telt de grote tel (gepunteerde kwart). Heel gewoon in trage rockballads en nummers in 6/8.",
+    "en": "In 6/8 a bar has six eighths, split into two big beats: “1 & a 2 & a” (or “1 2 3 4 5 6”). Hi-hat on all six eighths, kick on 1, snare on 2, the middle of the bar (the fourth eighth). The tempo counts the big beat (dotted quarter). Very common in slow rock ballads and songs in 6/8."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxx",
+       "SN": "---x--",
+       "BD": "x-----"
+      }
+     ]
+    }
+   ],
+   "songs": [
+    "nem-68"
+   ],
+   "easy": [
+    {
+     "t": "olcu-isaretleri"
+    }
+   ]
+  },
+  {
+   "id": "nem-68",
+   "cat": "temel",
+   "level": 2,
+   "ts": "6/8",
+   "sub": 3,
+   "bpm": 40,
+   "goal": 47,
+   "artist": "Metallica",
+   "songBpm": 47,
+   "clip": 8,
+   "title": {
+    "tr": "Nothing Else Matters (Metallica)",
+    "nl": "Nothing Else Matters (Metallica)",
+    "en": "Nothing Else Matters (Metallica)"
+   },
+   "tip": {
+    "tr": "Metallica’nın “Nothing Else Matters” şarkısındaki 6/8 beat. Hi-hat altı sekizlik, kick 1’de, trampet 2’de (dördüncü sekizlik). İkinci ölçüde son sekizlikte (2’nin “a”sı) bir kick daha var, sonraki 1’e iter. “♪ Şarkıyla” modunda ilk kıta (8 ölçü, davulun girdiği yerden) döngüde çalar.",
+    "nl": "De 6/8-beat uit “Nothing Else Matters” van Metallica. Hi-hat in zes achtsten, kick op 1, snare op 2 (de vierde achtste). In de tweede maat zit op de laatste achtste (de “a” van 2) nog een kick, die naar de volgende 1 duwt. In de modus “♪ Met het nummer” loopt het eerste couplet (8 maten, vanaf waar de drums inkomen) mee.",
+    "en": "The 6/8 beat from Metallica’s “Nothing Else Matters”. Six eighths on the hi-hat, kick on 1, snare on 2 (the fourth eighth). In the second bar there’s one more kick on the last eighth (the “a” of 2), pushing into the next 1. In “♪ With the song” mode the first verse (8 bars, from where the drums come in) loops."
+   },
+   "ytq": "Metallica Nothing Else Matters",
+   "yt": {
+    "id": "ozXZnwYTMbs",
+    "map": [
+     [
+      0,
+      59.412
+     ],
+     [
+      8,
+      79.659
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxx",
+       "SN": "---x--",
+       "BD": "x-----"
+      },
+      {
+       "HH": "xxxxxx",
+       "SN": "---x--",
+       "BD": "x----x"
+      }
+     ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "bb-68",
+     "k": "try"
+    }
+   ]
+  },
+  {
    "id": "bb-128",
    "cat": "temel",
    "level": 1,
@@ -17843,6 +17980,127 @@
        "BD": "x-----x-----"
       }
      ]
+    }
+   ],
+   "songs": [
+    "blind-128"
+   ],
+   "easy": [
+    {
+     "t": "olcu-isaretleri"
+    }
+   ]
+  },
+  {
+   "id": "blind-128",
+   "cat": "temel",
+   "level": 2,
+   "ts": "12/8",
+   "sub": 3,
+   "bpm": 45,
+   "goal": 55,
+   "artist": "Etta James",
+   "songBpm": 55,
+   "clip": 16,
+   "title": {
+    "tr": "I’d Rather Go Blind (Etta James)",
+    "nl": "I’d Rather Go Blind (Etta James)",
+    "en": "I’d Rather Go Blind (Etta James)"
+   },
+   "tip": {
+    "tr": "Etta James’in “I’d Rather Go Blind” şarkısındaki 12/8 groove. Hi-hat’te 12 sekizlik (her vuruşta üç, hafif), trampet 2 ve 4’te. Kick 1’de, 2’nin “a”sında (3’e iten vuruş), 3’te ve 3’ün “a”sında. “♪ Şarkıyla” modunda şarkının başı (giriş, ilk kıta ve ilk nakarat, 16 ölçü) döngüde çalar.",
+    "nl": "De 12/8-groove uit “I’d Rather Go Blind” van Etta James. Twaalf achtsten op de hi-hat (drie per tel, zacht), snare op 2 en 4. Kick op 1, op de “a” van 2 (een duw naar 3), op 3 en op de “a” van 3. In de modus “♪ Met het nummer” loopt het begin van het nummer (intro, eerste couplet en eerste refrein, 16 maten) mee.",
+    "en": "The 12/8 groove from Etta James’s “I’d Rather Go Blind”. Twelve eighths on the hi-hat (three per beat, soft), snare on 2 and 4. Kick on 1, on the “a” of 2 (a push into 3), on 3 and on the “a” of 3. In “♪ With the song” mode the start of the song (intro, first verse and first chorus, 16 bars) loops."
+   },
+   "ytq": "Etta James I'd Rather Go Blind",
+   "yt": {
+    "id": "Bcus42ihkTI",
+    "map": [
+     [
+      0,
+      0.836
+     ],
+     [
+      1,
+      5.166
+     ],
+     [
+      2,
+      9.487
+     ],
+     [
+      3,
+      13.811
+     ],
+     [
+      4,
+      18.148
+     ],
+     [
+      5,
+      22.499
+     ],
+     [
+      6,
+      26.868
+     ],
+     [
+      7,
+      31.236
+     ],
+     [
+      8,
+      35.604
+     ],
+     [
+      9,
+      39.969
+     ],
+     [
+      10,
+      44.349
+     ],
+     [
+      11,
+      48.752
+     ],
+     [
+      12,
+      53.177
+     ],
+     [
+      13,
+      57.604
+     ],
+     [
+      14,
+      62.017
+     ],
+     [
+      15,
+      66.428
+     ],
+     [
+      16,
+      70.834
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxxxxxx",
+       "SN": "---x-----x--",
+       "BD": "x----xx-x---"
+      }
+     ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "bb-128",
+     "k": "try"
     }
    ]
   },
@@ -17877,8 +18135,11 @@
    ],
    "easy": [
     {
-     "e": "bb-128",
-     "k": "prev"
+     "e": "shuf-intro",
+     "k": "try"
+    },
+    {
+     "t": "shuffle"
     }
    ]
   },
@@ -18517,7 +18778,8 @@
    "grp": [
     3,
     2
-   ]
+   ],
+   "easy": []
   },
   {
    "id": "aksak-5-2",
@@ -18598,12 +18860,7 @@
     2,
     3
    ],
-   "easy": [
-    {
-     "e": "aksak-5-2",
-     "k": "prev"
-    }
-   ]
+   "easy": []
   },
   {
    "id": "aksak-9-1",
@@ -18640,12 +18897,7 @@
     2,
     3
    ],
-   "easy": [
-    {
-     "e": "aksak-7-1",
-     "k": "prev"
-    }
-   ]
+   "easy": []
   },
   {
    "id": "aksak-7-2",
@@ -18685,10 +18937,6 @@
     {
      "e": "aksak-7-1",
      "k": "step"
-    },
-    {
-     "e": "aksak-9-1",
-     "k": "prev"
     }
    ]
   },
@@ -18725,12 +18973,7 @@
     2,
     3
    ],
-   "easy": [
-    {
-     "e": "aksak-7-2",
-     "k": "prev"
-    }
-   ]
+   "easy": []
   },
   {
    "id": "aksak-7-3",
@@ -18774,10 +19017,6 @@
     {
      "e": "aksak-7-1",
      "k": "base"
-    },
-    {
-     "e": "aksak-5-3",
-     "k": "prev"
     }
    ]
   },
@@ -19295,7 +19534,8 @@
       }
      ]
     }
-   ]
+   ],
+   "easy": []
   },
   {
    "id": "blok-sunflower-38",
@@ -21207,10 +21447,6 @@
    },
    "easy": [
     {
-     "e": "oku-7-1",
-     "k": "prev"
-    },
-    {
      "t": "nota-degerleri"
     }
    ]
@@ -21290,10 +21526,6 @@
    },
    "test": true,
    "easy": [
-    {
-     "e": "oku-7-2",
-     "k": "prev"
-    },
     {
      "t": "nota-degerleri"
     }
@@ -24534,7 +24766,8 @@
     "tr": "Önce çal tuşuna basıp dinle. Sonra tıkla birlikte alkışla ve sayıyı yüksek sesle söyle: notalarda alkış ve sesli sayı, suslarda sadece içinden sayı. Takılırsan tempoyu düşür. Rahatça sayabildiğinde “↻ Yeni ritim” ile yeni bir tane oku. Trampete, sayabildiğin ritmi taşı.",
     "nl": "Druk eerst op play en luister. Klap daarna mee met de klik en tel hardop: bij de noten klappen en hardop tellen, bij de rusten alleen in jezelf tellen. Lukt het niet, zet het tempo lager. Kun je het rustig tellen, lees dan een nieuw ritme met “↻ Nieuw ritme”. Neem pas naar de snare mee wat je kunt tellen.",
     "en": "Press play first and listen. Then clap along with the click and count out loud: clap and say the count on the notes, count silently in the rests. If you get stuck, lower the tempo. When you can count it easily, read a new one with “↻ New rhythm”. Only take to the snare what you can count."
-   }
+   },
+   "easy": []
   },
   {
    "id": "solfej-2",
@@ -25075,7 +25308,8 @@
       }
      ]
     }
-   ]
+   ],
+   "easy": []
   },
   {
    "id": "kr-2-ex",
@@ -28212,7 +28446,16 @@
      "ex": "vultures"
     },
     {
+     "ex": "bb-68"
+    },
+    {
+     "ex": "nem-68"
+    },
+    {
      "ex": "bb-128"
+    },
+    {
+     "ex": "blind-128"
     },
     {
      "ex": "bb-shuffle"
