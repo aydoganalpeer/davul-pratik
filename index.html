@@ -1081,10 +1081,14 @@ function voiceNotes(VF,ex,bar,ins,dir,multi){
   if(ex.tup){
     // triplet grids in simple time: sub 3 = eighth triplets, sub 6 = two sixteenth triplets per beat
     // '.' in a part = a written rest: it ends the note before it ("x.x" = eighth, eighth rest, eighth under the 3)
+    // grooves (not reading): every empty place in a triplet is a rest of its own, so a triplet always shows three values
+    // (Alper, 12 Dec 2026: "x-x" was drawn as quarter + eighth; he wants eighth, eighth rest, eighth). short3 keeps the short form.
     const isR=q=>!!bar.rsk&&ins.some(i=>bar.rsk[i.k]&&bar.rsk[i.k][q]);
+    const implicit=!(ex.notation==='read'||ex.sustain||ex.short3);
     const grp=(s0,n,base,big,whole,k)=>{ // one group of 3 slots (k cells each): plain note/rest if only its first slot plays, else a triplet
       k=k||1;const hp=pos.filter(p=>p>=s0&&p<s0+n),rq=[];
-      if(hp.length)for(let q=s0+1;q<s0+n;q++)if(isR(q)&&!isR(q-1))rq.push(q);
+      if(implicit&&hp.some(p=>p>s0)){for(let q=s0+k;q<s0+n;q+=k)if(!hp.includes(q))rq.push(q)}
+      else if(hp.length)for(let q=s0+1;q<s0+n;q++)if(isR(q)&&!isR(q-1))rq.push(q);
       if(!hp.length||(hp.length===1&&hp[0]===s0&&!rq.length)){add(hp.length?at(s0):null,s0,n,whole);return}
       const ev=hp.map(p=>[p,1]).concat(rq.map(q=>[q,0])).sort((a,b)=>a[0]-b[0]);
       const ns=[];if(ev[0][0]>s0)ns.push(add(null,s0,ev[0][0]-s0,ev[0][0]-s0===k?base:big));
