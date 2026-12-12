@@ -1746,7 +1746,7 @@ function useMode(m){MODE=m;LS.set('mode',m);applyMode()}
 function applyMode(){
   document.body.classList.remove('m-mini','m-kid','m-pro');document.body.classList.add('m-'+(MODE||'pro'));
   const b=document.getElementById('modeB');b.hidden=!MODE;if(MODE){b.textContent=T('md')[MODE];b.setAttribute('aria-label',T('who'))}
-  const g=document.getElementById('guideB');if(g){g.hidden=!(MODE==='pro'&&LS.get('ui2',false));g.replaceChildren('📖',h('span',{class:'gbt',text:' '+T('u2Guide')}));g.setAttribute('aria-label',T('u2Guide'))}
+  const g=document.getElementById('guideB');if(g){g.hidden=!(MODE==='pro'&&LS.get('ui3',true));g.replaceChildren('📖',h('span',{class:'gbt',text:' '+T('u2Guide')}));g.setAttribute('aria-label',T('u2Guide'))}
 }
 function setLangUI(){
   document.documentElement.lang=lang;
@@ -1763,8 +1763,8 @@ function route(keep){
   if(!keep)window.scrollTo(0,0);
   if(!/^(e|l)-/.test(id))LS.set('curList','');
   if(!/^(e|t|d|y)-/.test(id))LS.set('curPath','');
-  if(id==='yeni'){LS.set('ui2',true);useMode('pro');return viewHome()}
-  if(id==='eski'){LS.set('ui2',false);applyMode();location.replace('#'+HASH.pro);return}
+  if(id==='yeni'){LS.set('ui3',true);useMode('pro');return viewHome()}
+  if(id==='eski'){LS.set('ui3',false);applyMode();location.replace('#'+HASH.pro);return}
   if(id==='kutuphane'){if(MODE!=='pro')useMode('pro');return viewLib2()}
   if(id==='rehber')return viewGuide();
   if(id.startsWith('raf-')){const s=SHELF.find(x=>'raf-'+x.id===id);return s?viewShelf(s):viewMsg()}
@@ -1789,7 +1789,7 @@ addEventListener('hashchange',()=>route());
 function viewMsg(){view.replaceChildren(h('section',{class:'band'},h('div',{class:'wrap'},h('p',{class:'err',text:T('nf')}),h('p',{},h('a',{href:'#',text:'← '+T('home')})))))}
 function hero(crumb,title,text){return h('section',{class:'band hero'},h('div',{class:'wrap'},crumb&&h('a',{class:'crumb',href:crumb[0],text:'← '+crumb[1]}),h('h1',{text:title}),text&&h('p',{text})))}
 /* learning paths (teens & adults): ordered routes through the library */
-const pathsPro=()=>{const P=DB.paths.pro||[],D=DB.paths.pro2||[];return LS.get('ui2',false)&&MODE==='pro'&&D.length?P.map(x=>D.find(y=>y.replaces===x.id)||x):P};
+const pathsPro=()=>{const P=DB.paths.pro||[],D=DB.paths.pro2||[];return LS.get('ui3',true)&&MODE==='pro'&&D.length?P.map(x=>D.find(y=>y.replaces===x.id)||x):P};
 // progress is kept by step number: when a step is inserted, move the marks after it once
 (()=>{if(LS.get('pver',0)>=1)return;const a=LS.get('pdone',null);if(a&&Array.isArray(a.groove)){a.groove=a.groove.map(i=>i>=7?i+1:i);LS.set('pdone',a)}LS.set('pver',1)})();
 function pDone(pid){return new Set((LS.get('pdone',{})[pid])||[])}
@@ -1869,10 +1869,10 @@ function viewHome(){
     ))
   );
 }
-/* new layout, on trial (12 Dec 2026): opened with #yeni, closed with #eski (ui2 kept on the device).
+/* new layout, the default since 12 Dec 2026 (ui3, default true); #eski brings the old one back on that device, #yeni undoes that.
    Home: where you left off, your path's current step, the teacher's lists, one door to the library.
    Library: six shelves, each easy to hard, plus search with filters (time signature, feel, level, with a song). */
-const ui2=()=>MODE==='pro'&&LS.get('ui2',false);
+const ui2=()=>MODE==='pro'&&LS.get('ui3',true);
 const SHELF=[
   {id:'okuma',cats:['solfej','okuma']},{id:'teknik',cats:['rudiment']},{id:'groove',cats:['temel','stil']},
   {id:'atak',cats:['atak']},{id:'sarki',href:'#k-sarki',cats:['sarki']},{id:'teori',href:'#teori',cats:[]}];
@@ -1906,8 +1906,7 @@ function viewHome2(){
     h('section',{class:'band'},h('div',{class:'wrap'},
       box,firstSongs(),listChips(),
       h('a',{class:'cat u2lib',href:'#rehber'},h('span',{class:'no',text:'📖'}),h('div',{},h('h2',{text:T('u2Guide')}),h('p',{text:T('u2GuideP')})),h('span',{class:'ct',text:'→'})),
-      h('a',{class:'cat u2lib',href:'#kutuphane'},h('span',{class:'no',text:'▤'}),h('div',{},h('h2',{text:T('u2Lib')}),h('p',{text:T('u2LibP')})),h('span',{class:'ct',text:'→'})),
-      h('p',{class:'u2note'},T('u2Note')+' ',h('a',{href:'#eski',text:T('u2Back')})))));
+      h('a',{class:'cat u2lib',href:'#kutuphane'},h('span',{class:'no',text:'▤'}),h('div',{},h('h2',{text:T('u2Lib')}),h('p',{text:T('u2LibP')})),h('span',{class:'ct',text:'→'})))));
 }
 function firstSongs(){const es=(DB.paths.firstSongs||[]).map(exById).filter(Boolean);if(!es.length)return null;
   return h('div',{class:'u2first'},h('h2',{class:'sec',text:T('u2First')}),h('p',{class:'secp',text:T('u2FirstP')}),
