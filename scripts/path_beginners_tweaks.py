@@ -23,5 +23,6 @@ S[11]['note'] = {"tr": "Üç yeni rudiment (flam da var) ve hi-hat’i açıp ka
 S[13]['note'] = {"tr": "Onaltılık okuma, 16’lık hi-hat ve ilk 16’lık atak; en sonda 21 Guns (flam, açık hi-hat ve 16’lık ataklarla). Buradan sonra “Okumayı geliştir” ve “Groove’u geliştir” yolları.",
                  "nl": "Zestienden lezen, zestienden op de hi-hat en de eerste zestiende fill; als laatste 21 Guns (met flams, open hi-hat en zestiende fills). Daarna de routes “Beter lezen” en “Betere grooves”.",
                  "en": "Reading sixteenths, sixteenth-note hi-hat and the first sixteenth-note fill; last of all 21 Guns (with flams, open hi-hat and sixteenth-note fills). After this: the “Better reading” and “Better grooves” paths."}
+S[3]['note'] = {"tr": "Vultures’ın groove’u, sonra okuma sınavları.", "nl": "De groove van Vultures, daarna de leestoetsen.", "en": "The Vultures groove, then the reading tests."}  # Seven Nation Army was removed
 json.dump(d, open(P, 'w'), ensure_ascii=False, indent=1)
 for n in (1, 6, 12, 14): print(n, S[n - 1]['title']['tr'], [x.get('e') or x.get('t') or x.get('d') for x in S[n - 1]['items']])

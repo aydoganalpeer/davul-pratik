@@ -125,6 +125,12 @@ Alper'in (Amsterdam'da davul öğretmeni) öğrencileri için davul pratik uygul
 - 10 Aralık 2026: 21 Guns, The Reason, Radioactive ve Sunflower resmi albüm sesine ("Provided to YouTube") geçirildi, haritaları sesin kendisinden çıkarıldı. Yöntem: Alper'in bilgisayarındaki uygulama tarayıcısında videoyu sessizce çalıp WebAudio ile kaydet, kısa bir seek kesitiyle zamanı sabitle, 3 bantlı onset zarfı çıkar, notadaki vuruşları (kick/trampet/hi-hat) şablon olarak ölçü ölçü eşleştir, sonra belirgin yerleri onset listesiyle elle doğrula. Dikkat: rock groove'ları yarım ölçü (2 vuruş) ve sekizlik kaymaya açık; tüm şarkı boyunca uzun pencereyle faz kontrolü yap.
 - Bulgular: 21 Guns kayıtta sabit tempolu değil (≈79 → 83 → 81 BPM), harita ölçü başına nokta içeriyor; girişte 7. ölçü 3 vuruş, 93. ölçü biraz uzun. The Reason 83,0, Radioactive 68,3, Sunflower 90,0 BPM sabit.
 
+## Yeni düzen denemesi (12 Aralık gece, Alper "deneyelim" dedi)
+- Genç/yetişkin için ayrı önizleme, öğrencilerin ana sayfası değişmedi: `#yeni` açar (cihazda `ui2` = true, mod `pro`), `#eski` kapatır. Açıkken `#` / Ana sayfa yeni ana sayfayı gösterir (`viewHome2`).
+- Ana sayfa: kaldığın yer, **Senin yolun** (yol seçici; seçilen yolun sıradaki adımı, maddeleri ve "Bu adımı tamamladım"; `myPath`), öğretmenin listeleri, tek kapı **Kütüphane**, altta "Eski düzene dön".
+- Kütüphane (`#kutuphane`, `viewLib2`): arama + katlanır **Filtrele** (Ölçü: 4/4, 3/4, 2/4, 6/8, 12/8, Aksak; His: sekizlik / onaltılık / triplet-shuffle (`exFeel`); Seviye; ♪ Şarkıyla); filtre yokken altı raf (`SHELF`): Okuma (Ritmik solfej + Nota okuma, "günde 5 dakika" kutusu), Teknik, Groove (Groove ve koordinasyon + Stiller), Ataklar, Şarkılar (`#k-sarki`), Teori (`#teori`). Raf sayfası `#raf-<id>` (`viewShelf`). Kategori sayfasının geri linki yeni düzende Kütüphane'ye gider.
+- Alper öğretmen arkadaşlarına da gösterecek; karar gelirse ya varsayılan yapılır ya da kaldırılır.
+
 ## Metot planı (11 Aralık, karar bekliyor)
 - Alper'in sesli notları: kütüphane hem çok detaylı hem anlaşılır olsun, metot ayrı dursun; her öğrenci farklı; kütüphane büyüsün ama çöplüğe dönmesin (şarkının ritmini şarkıyı bilmeden bulabilmek).
 - Taslak Claude dokümanında: https://claude.ai/artifact/KCRintXVLwZKryKwxiNxuW (10 seviyelik omurga, öğrenciye göre değişenler, ana sayfa, kütüphane için otomatik etiketler ve ritimle arama). Alper'in kararları gelmeden ana sayfayı ve yolları değiştirme.
