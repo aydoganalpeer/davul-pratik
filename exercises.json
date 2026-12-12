@@ -1497,7 +1497,7 @@
      "k": "try"
     },
     {
-     "e": "g44-1-5",
+     "e": "g44-1-2",
      "k": "beat"
     },
     {
@@ -9770,7 +9770,7 @@
    },
    "easy": [
     {
-     "e": "g44-1-5",
+     "e": "g44-1-2",
      "k": "beat"
     },
     {
@@ -10599,7 +10599,7 @@
    ],
    "easy": [
     {
-     "e": "g44-1-5",
+     "e": "g44-1-2",
      "k": "beat"
     },
     {
@@ -11877,7 +11877,7 @@
    },
    "easy": [
     {
-     "e": "g44-1-5",
+     "e": "g44-1-2",
      "k": "beat"
     },
     {
@@ -16848,6 +16848,51 @@
    "easy": []
   },
   {
+   "id": "g44-1-2",
+   "cat": "temel",
+   "level": 1,
+   "ts": "4/4",
+   "sub": 2,
+   "bpm": 80,
+   "goal": 120,
+   "title": {
+    "tr": "Parça 1 + parça 2",
+    "nl": "Stuk 1 + stuk 2",
+    "en": "Piece 1 + piece 2"
+   },
+   "tip": {
+    "tr": "1–2’de parça 1, 3–4’te parça 2: kick 1 · 3 · 3&. Önce iki parçayı ayrı ayrı döngüde çal, sonra birleştir. 21 Guns, Clint Eastwood ve Like a Stone bu beat’le çalınır.",
+    "nl": "Op 1–2 stuk 1, op 3–4 stuk 2: kick op 1 · 3 · 3&. Speel eerst beide stukken los in een lus, dan samen. 21 Guns, Clint Eastwood en Like a Stone speel je met deze beat.",
+    "en": "Piece 1 on 1–2, piece 2 on 3–4: kick on 1 · 3 · 3&. First loop each piece on its own, then join them. 21 Guns, Clint Eastwood and Like a Stone are played with this beat."
+   },
+   "lines": [
+    {
+     "bars": [
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      },
+      {
+       "HH": "xxxxxxxx",
+       "SN": "--x---x-",
+       "BD": "x---xx--"
+      }
+     ]
+    }
+   ],
+   "easy": [
+    {
+     "e": "beat-a",
+     "k": "step"
+    },
+    {
+     "e": "g44-1-1",
+     "k": "prev"
+    }
+   ]
+  },
+  {
    "id": "g44-1-3",
    "cat": "temel",
    "level": 2,
@@ -16887,7 +16932,7 @@
      "k": "step"
     },
     {
-     "e": "g44-1-1",
+     "e": "g44-1-2",
      "k": "prev"
     }
    ]
@@ -19326,7 +19371,7 @@
    ],
    "easy": [
     {
-     "e": "g44-1-5",
+     "e": "g44-1-2",
      "k": "beat"
     },
     {
@@ -27653,6 +27698,381 @@
      }
     ]
    }
+  ],
+  "pro2": [
+   {
+    "id": "baslangic2",
+    "replaces": "baslangic",
+    "title": {
+     "tr": "Sıfırdan başlayanlar",
+     "nl": "Vanaf nul beginnen",
+     "en": "Starting from zero"
+    },
+    "desc": {
+     "tr": "Her adım bir şarkıyla başlar: şarkını seç, sonra onun için gereken beat’i ve kısa bir okuma ya da teknik çalış.",
+     "nl": "Elke stap begint met een nummer: kies je nummer en oefen dan de beat die je ervoor nodig hebt, plus wat lezen of techniek.",
+     "en": "Every step starts with a song: pick your song, then practise the beat it needs and a little reading or technique."
+    },
+    "steps": [
+     {
+      "title": {
+       "tr": "İlk beat’in, şarkıyla",
+       "nl": "Je eerste beat, met een nummer",
+       "en": "Your first beat, with a song"
+      },
+      "note": {
+       "tr": "Önce sadece eller: hi-hat sekizlik, trampet 2’de. Sonra kick 1 ve 3’te: rock beat. Hedef: bu beat’le bir şarkı çalmak.",
+       "nl": "Eerst alleen handen: hi-hat in achtsten, snare op 2. Dan de kick op 1 en 3: de rockbeat. Doel: met deze beat een nummer spelen.",
+       "en": "Hands only first: eighths on the hi-hat, snare on 2. Then the kick on 1 and 3: the rock beat. Goal: play a song with this beat."
+      },
+      "read": [
+       "oturus",
+       "baget-tutusu",
+       "nota-okuma"
+      ],
+      "song": [
+       "bj-beat-a",
+       "blok-the-reason-11"
+      ],
+      "items": [
+       {
+        "e": "g24-8"
+       },
+       {
+        "e": "beat-a"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Aynı beat, yeni şarkı",
+       "nl": "Dezelfde beat, een nieuw nummer",
+       "en": "Same beat, new song"
+      },
+      "note": {
+       "tr": "Rock beat, ikinci ölçüde bir kick fazla. Okumaya dörtlüklerle, tekniğe tek vuruşlarla başla.",
+       "nl": "De rockbeat, in de tweede maat één kick extra. Begin met lezen in kwarten en met enkele slagen.",
+       "en": "The rock beat with one extra kick in the second bar. Start reading with quarter notes and technique with single strokes."
+      },
+      "read": [
+       "nota-degerleri",
+       "bas-davul-teknigi"
+      ],
+      "song": [
+       "vultures"
+      ],
+      "items": [
+       {
+        "e": "oku-1-1"
+       },
+       {
+        "e": "rud-tek-4"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Kick 3’ün “ve”sinde",
+       "nl": "Kick op 3-en",
+       "en": "Kick on the “and” of 3"
+      },
+      "note": {
+       "tr": "Kick’e bir nota ekle: 1, 3 ve 3&. Bu beat’le Clint Eastwood ve Like a Stone baştan sona çalınıyor.",
+       "nl": "Eén noot erbij in de kick: 1, 3 en 3&. Met deze beat speel je Clint Eastwood en Like a Stone van begin tot eind.",
+       "en": "Add one note to the kick: 1, 3 and 3&. With this beat you can play Clint Eastwood and Like a Stone from start to finish."
+      },
+      "song": [
+       "blok-21-guns-12",
+       "clint-eastwood",
+       "like-a-stone"
+      ],
+      "items": [
+       {
+        "e": "g44-1-2"
+       },
+       {
+        "e": "oku-1-2"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Kick 2’nin “ve”sinde",
+       "nl": "Kick op 2-en",
+       "en": "Kick on the “and” of 2"
+      },
+      "note": {
+       "tr": "Kick 3’ten önceye kayar: 1 ve 2&. Okumada ikilik ve birlik notalar.",
+       "nl": "De kick schuift naar vóór 3: 1 en 2&. Bij lezen halve en hele noten.",
+       "en": "The kick moves to just before 3: 1 and 2&. In reading: half and whole notes."
+      },
+      "song": [
+       "blok-sunflower-38",
+       "blok-livin-on-a-prayer-31"
+      ],
+      "items": [
+       {
+        "e": "kick-and-2"
+       },
+       {
+        "e": "oku-2-1"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "İlk atak, ilk tam şarkı",
+       "nl": "Eerste fill, eerste hele nummer",
+       "en": "First fill, first full song"
+      },
+      "note": {
+       "tr": "Bölüm sonlarında 3 & 4 &’te dört sekizlik. Okumada sekizlikler. İlk tam şarkın: The Reason.",
+       "nl": "Aan het eind van een deel vier achtsten op 3 & 4 &. Bij lezen achtsten. Je eerste hele nummer: The Reason.",
+       "en": "At the end of a section, four eighths on 3 & 4 &. In reading: eighth notes. Your first full song: The Reason."
+      },
+      "song": [
+       "the-reason"
+      ],
+      "items": [
+       {
+        "e": "first-fill"
+       },
+       {
+        "e": "oku-3-1"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Kendi groove’unu kur",
+       "nl": "Bouw je eigen groove",
+       "en": "Build your own groove"
+      },
+      "note": {
+       "tr": "İki vuruşluk parçaları birleştir. Radioactive’de kick 1, 2&, 3 ve 4&.",
+       "nl": "Combineer de stukken van twee tellen. In Radioactive: kick op 1, 2&, 3 en 4&.",
+       "en": "Combine the two-beat pieces. In Radioactive: kick on 1, 2&, 3 and 4&."
+      },
+      "song": [
+       "blok-radioactive-3313",
+       "radioactive"
+      ],
+      "items": [
+       {
+        "e": "groove-builder"
+       },
+       {
+        "e": "oku-3-2"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Şarkının haritası: tekrar ve volta",
+       "nl": "De kaart van het nummer: herhaling en volta",
+       "en": "The song’s map: repeats and voltas"
+      },
+      "note": {
+       "tr": "Notada geri dönmek: tekrar işaretleri ve 1.–2. son. Sunflower’ın notası bunlarla yazılı.",
+       "nl": "Terug in de noten: herhalingstekens en 1e en 2e eind. De noten van Sunflower staan zo geschreven.",
+       "en": "Going back in the music: repeat signs and 1st and 2nd endings. Sunflower’s chart is written with them."
+      },
+      "song": [
+       "sunflower"
+      ],
+      "items": [
+       {
+        "e": "isaret-tekrar"
+       },
+       {
+        "e": "isaret-volta"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Kick’te yeni yerler, sekizlik sus",
+       "nl": "Nieuwe plekken voor de kick, achtste rusten",
+       "en": "New kick spots, eighth rests"
+      },
+      "note": {
+       "tr": "Kick 1, 2&, 3 ve 4&. Okumada sekizlik suslar. Livin’ on a Prayer baştan sona.",
+       "nl": "Kick op 1, 2&, 3 en 4&. Bij lezen achtste rusten. Livin’ on a Prayer van begin tot eind.",
+       "en": "Kick on 1, 2&, 3 and 4&. In reading: eighth rests. Livin’ on a Prayer from start to finish."
+      },
+      "song": [
+       "livin-on-a-prayer"
+      ],
+      "items": [
+       {
+        "e": "beat-c"
+       },
+       {
+        "e": "oku-4-1"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Açık hi-hat, kick “ve”de",
+       "nl": "Open hi-hat, kick op en",
+       "en": "Open hi-hat, kick on the and"
+      },
+      "note": {
+       "tr": "Hi-hat’i 4&’te aç, 1’de ayakla kapat. Roxanne’de kick 1’in “ve”sinde.",
+       "nl": "Open de hi-hat op 4& en sluit hem op 1 met je voet. In Roxanne staat de kick op 1-en.",
+       "en": "Open the hi-hat on 4& and close it with your foot on 1. In Roxanne the kick is on the “and” of 1."
+      },
+      "read": [
+       "acik-hh"
+      ],
+      "song": [
+       "roxanne-verse"
+      ],
+      "items": [
+       {
+        "e": "ohh-1"
+       },
+       {
+        "e": "kick-1and"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Her vuruşta üç: 12/8 ve 6/8",
+       "nl": "Drie per tel: 12/8 en 6/8",
+       "en": "Three per beat: 12/8 and 6/8"
+      },
+      "note": {
+       "tr": "Vuruşlar üçe bölünür. Blues baladı ya da Metallica: birini seç.",
+       "nl": "De tellen worden in drieën verdeeld. Een bluesballad of Metallica: kies er een.",
+       "en": "The beats split into three. A blues ballad or Metallica: pick one."
+      },
+      "read": [
+       "olcu-isaretleri"
+      ],
+      "song": [
+       "blind-128",
+       "nem-68"
+      ],
+      "items": [
+       {
+        "e": "bb-128"
+       },
+       {
+        "e": "oku-12-1"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Onaltılıklar",
+       "nl": "Zestienden",
+       "en": "Sixteenth notes"
+      },
+      "note": {
+       "tr": "Hi-hat’te ve okumada onaltılıklar. Creep’te kick 3’ten hemen önce bir onaltılıkta.",
+       "nl": "Zestienden op de hi-hat en bij lezen. In Creep staat de kick een zestiende vóór 3.",
+       "en": "Sixteenths on the hi-hat and in reading. In Creep the kick lands one sixteenth before 3."
+      },
+      "song": [
+       "kick-pop"
+      ],
+      "items": [
+       {
+        "e": "hh16-1"
+       },
+       {
+        "e": "oku-8-1"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "16’lık atak",
+       "nl": "Zestiende fills",
+       "en": "Sixteenth-note fills"
+      },
+      "note": {
+       "tr": "Trampetten tomlara onaltılık atak ve çift vuruş. Boulevard of Broken Dreams baştan sona.",
+       "nl": "Een zestiende fill van snare naar toms en dubbele slagen. Boulevard of Broken Dreams van begin tot eind.",
+       "en": "A sixteenth-note fill from snare to toms, and double strokes. Boulevard of Broken Dreams from start to finish."
+      },
+      "song": [
+       "boulevard"
+      ],
+      "items": [
+       {
+        "e": "fill-16-toms"
+       },
+       {
+        "e": "double-stroke"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Flam ve paradiddle: 21 Guns",
+       "nl": "Flam en paradiddle: 21 Guns",
+       "en": "Flam and paradiddle: 21 Guns"
+      },
+      "note": {
+       "tr": "21 Guns’ın ataklarında ikisi de var.",
+       "nl": "Je hoort ze allebei in de fills van 21 Guns.",
+       "en": "Both are in the fills of 21 Guns."
+      },
+      "song": [
+       "21-guns"
+      ],
+      "items": [
+       {
+        "e": "rud-flam"
+       },
+       {
+        "e": "paradiddle"
+       }
+      ]
+     },
+     {
+      "title": {
+       "tr": "Senkop",
+       "nl": "Syncope",
+       "en": "Syncopation"
+      },
+      "note": {
+       "tr": "Trampet ve kick vuruşların arasına kayar. Red Hot Chili Peppers’tan birini seç. Buradan sonra “Okumayı geliştir” ve “Groove’u geliştir” yolları.",
+       "nl": "Snare en kick schuiven tussen de tellen. Kies er een van de Red Hot Chili Peppers. Daarna de routes “Beter lezen” en “Betere grooves”.",
+       "en": "Snare and kick move between the beats. Pick one by the Red Hot Chili Peppers. After this: the “Better reading” and “Better grooves” paths."
+      },
+      "song": [
+       "senkop-3",
+       "senkop-4",
+       "cant-stop-rhcp"
+      ],
+      "items": [
+       {
+        "e": "senkop-1"
+       },
+       {
+        "e": "oku-6-1"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "firstSongs": [
+   "bj-beat-a",
+   "blok-the-reason-11",
+   "vultures",
+   "blok-21-guns-12",
+   "clint-eastwood",
+   "blok-sunflower-38",
+   "blok-livin-on-a-prayer-31",
+   "the-reason",
+   "blok-radioactive-3313",
+   "roxanne-verse"
   ]
  },
  "topics": [
@@ -28305,6 +28725,9 @@
     },
     {
      "ex": "g44-1-1"
+    },
+    {
+     "ex": "g44-1-2"
     },
     {
      "ex": "g44-1-3"
