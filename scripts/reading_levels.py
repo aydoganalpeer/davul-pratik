@@ -63,6 +63,10 @@ intro[15]=T('Aksan (>) o notayı daha yüksekten ve güçlü çal demek; diğer 
  'Een accent (>) betekent: speel die noot hoger en harder, de andere noten laag. Dynamiektekens geven het volume van de hele zin: p zacht, mp half zacht, mf half luid, f luid. Accenten moet je in elke dynamiek horen: ook in p is het accent luider dan de rest.',
  'An accent (>) means play that note from higher up and stronger, the other notes low. Dynamic marks give the volume of the whole phrase: p soft, mp medium soft, mf medium loud, f loud. You should hear the accents at every dynamic: even in p the accent stands out.')
 theory[5]='nota-degerleri';theory[7]=theory.get(7) or 'yapi-taslari'
+# the lesson that explains each level's new thing (12 Dec: triplets went to rests, 6/8 to note values; 16 has no lesson yet)
+theory={1:'nota-degerleri',2:'nota-degerleri',3:'nota-degerleri',4:'sus-noktali',5:'nota-degerleri',6:'sus-noktali',
+        7:'olcu-isaretleri',8:'nota-degerleri',9:'nota-degerleri',10:'sus-noktali',11:'sus-noktali',12:'shuffle',
+        13:'shuffle',14:'olcu-isaretleri',15:'nota-okuma',16:None}
 
 TIP1=T('Bu seviyenin yeni figürü bolca geçer. Önce davul sesini kapat, sadece tıkla oku; takılırsan sesi aç ve dinle. Çalmadan önce alkışlayarak ya da sayarak söyle. “↻ Yeni nota” her basışta yeni bir etüt getirir.',
  'Het nieuwe figuur van dit niveau komt vaak voor. Zet eerst het drumgeluid uit en lees alleen met de klik; lukt het niet, zet het geluid aan en luister. Klap of zeg het ritme eerst voordat je speelt. “↻ Nieuwe noten” geeft elke keer een nieuwe etude.',
@@ -117,7 +121,7 @@ for i,lv in enumerate(L):
         exs.append(e)
     tops.append({"id":"okuma-%d"%n,"cat":"okuma","no":n,"level":GROUP(n),"title":lv['title'],"intro":intro[n],
                  "steps":[{"ex":"oku-%d-1"%n},{"ex":"oku-%d-2"%n}],"test":"oku-%d-sinav"%n,
-                 "tags":"okuma reading lezen nota etüt etude "+lv['title']['tr']+" "+lv['title']['en'],"theory":theory.get(n) or 'nota-degerleri'})
+                 "tags":"okuma reading lezen nota etüt etude "+lv['title']['tr']+" "+lv['title']['en'],"theory":theory.get(n)})
 
 # mixed reading and big tests: everything that can share a grid
 def union(idx,extra=()):

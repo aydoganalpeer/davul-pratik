@@ -105,6 +105,8 @@ for t in gtops:
     for s in t['steps'] + ([{'ex': t['test']}] if t.get('test') else []):
         i = s['ex']; order_min.setdefault(i, k); order_max[i] = k; k += 1
 INF = 10 ** 6
+# Piece 8 (hands only) is the very first rhythm in the lessons and in the beginner path, though it is last in its topic
+order_min['g24-8'] = -1
 
 def is_practice(e):
     return (e['cat'] in ('temel', 'stil') and not e.get('clip') and not e.get('artist') and not e.get('builder')
@@ -186,7 +188,21 @@ HAND = {
     'kick-1and': ['beat-a'], 'blind-128': ['bb-128'], 'nem-68': ['bb-68'],
     # no easier groove: the lesson on how the bar is counted (Alper, 12 Dec)
     'bb-68': ['olcu-isaretleri'], 'bb-128': ['olcu-isaretleri'], 'bb-shuffle': ['shuf-intro', 'shuffle'],
+    # rudiments: the one that is really simpler, not just the one before in the list
+    'rud-flam-acc': ['rud-flam'], 'rud-flamacue': ['rud-flam-acc'], 'rud-flam-pdd': ['rud-pdd', 'rud-flam-para'],
+    'rud-l25': ['rud-sdt'], 'rud-dp1': ['paradiddle', 'rud-drag'],
+    # road-map signs: the sign it builds on (dynamics and long rests build on none)
+    'isaret-volta': ['isaret-tekrar'], 'isaret-dc-fine': ['isaret-tekrar'], 'isaret-dc-coda': ['isaret-dc-fine'],
+    # mixed reading: the level it mixes
+    'oku-k-1': ['oku-6-1'], 'oku-k-3': ['oku-12-1'], 'oku-k-4': ['oku-15-1', 'oku-16-1'], 'oku-bs-1': ['oku-k-1'], 'oku-bs-2': ['oku-k-2'],
+    'oku-16-1': ['rud-flam', 'rud-drag'],
 }
+# the step before in the topic is not an easier version for these (Alper, 12 Dec: never offer something harder)
+NOPREV = {'rud-5', 'rud-pdd', 'rud-flam-acc', 'rud-flamacue', 'rud-flam-pdd', 'rud-l25', 'rud-dp1',
+          'isaret-volta', 'isaret-dc-fine', 'isaret-dc-coda', 'isaret-dinamik', 'isaret-uzun-sus', 'isaret-sarki',
+          'oku-k-1', 'oku-k-3', 'oku-k-4', 'oku-bs-1', 'oku-bs-2'}
+# reading levels: the earlier level that is really the easier version (a new time signature is not an easier sixteenth)
+LEVEL_EASY = {'okuma-8': 'okuma-3', 'okuma-11': 'okuma-9', 'okuma-12': 'okuma-3', 'okuma-14': 'okuma-12', 'okuma-15': 'okuma-9'}
 # groove topics all build on the basic beats (the topic before is not always a prerequisite: Shuffle -> Common beats)
 TOPIC_HAND = {'stiller': 'temel-beat', **{t['id']: 'temel-beat' for t in TOP if t['cat'] == 'temel' and t['id'] != 'temel-beat'}}
 
@@ -213,12 +229,28 @@ for e in X:
         pe = E.get(items[ix - 1]) if ix > 0 else None
         song_like = pe is not None and bool(pe.get('clip') or pe.get('artist') or pe.get('song'))
         other_ts = pe is not None and (pe.get('ts') or '4/4') != (e.get('ts') or '4/4')  # 6/8 is not an easier 12/8
-        if pe and not any(x.get('e') == pe['id'] for x in L) and not song_like and not other_ts:
+        # the step before is only offered when it really is easier: for grooves its notes must all be in this one
+        # (Alper, 12 Dec: the first rhythm, Piece 8, got Piece 7 with kicks as its "easier" step)
+        # (easier = its notes are all in this one, or fewer notes per bar and nothing this one does not have:
+        #  no new drum, ghost note, accent or open hi-hat)
+        harder = False
+        if pe is not None and PAT.get(i) and PAT.get(pe['id']):
+            kinds = lambda P: {n for b in P for n, _ in b}
+            A, B = PAT[i], PAT[pe['id']]
+            nb = int(str(e.get('ts', '4/4')).split('/')[0])
+            easier = subset(B, A, nb) or (size(B) < size(A) and kinds(B) <= kinds(A))   # a step to the side (same amount) is not easier
+            harder = feel(pe) != feel(e) or not easier or size(B) > size(A)
+        elif pe is not None and (PAT.get(i) or PAT.get(pe['id'])) and cat in ('temel', 'stil'):
+            harder = True   # a groove next to a builder page: no way to compare, leave it out
+        if i in NOPREV: harder = True
+        if pe and not any(x.get('e') == pe['id'] for x in L) and not song_like and not other_ts and not harder:
             L.append({"e": items[ix - 1], "k": "prev"})
         if cat in ('rudiment',) and ix > 1:
             L.append({"e": items[0], "k": "base"})
         if ix == 0 and cat in ('okuma',):
             pt = prev_topic(t)
+            if t['id'] in LEVEL_EASY: pt = next(x for x in TOP if x['id'] == LEVEL_EASY[t['id']])
+            if i in NOPREV: pt = None
             if pt: L.append({"e": pt['steps'][0]['ex'], "k": "level"})
         if t.get('theory') and t['theory'] in TH: L.append({"t": t['theory']})
     # children's reading: the example first, then the step before
@@ -229,7 +261,9 @@ for e in X:
             if i in its:
                 j = its.index(i)
                 if j > 0: L.append({"e": its[0], "k": "prev"})
-                elif si > 0: L.append({"e": steps[si - 1]['items'][-1]['ex'], "k": "prev"})
+                elif si > 0:   # the example of the step before (a test step has none: go further back)
+                    ex = next((st2['items'][0]['ex'] for st2 in reversed(steps[:si]) if st2['items'][0]['ex'].endswith('-ex')), None)
+                    if ex: L.append({"e": ex, "k": "prev"})
     # unique, existing, max 3
     seen, clean = set(), []
     for x in L:
